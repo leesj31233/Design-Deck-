@@ -19,3 +19,6 @@ tests/private/
 # Supabase CLI link state
 supabase/.temp/
 supabase/.branches/
+
+# NAYSOR News copy built at deploy time (scripts/news-static.ts); data never goes into this public repo
+public/news-data/

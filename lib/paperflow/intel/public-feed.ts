@@ -166,11 +166,11 @@ function scrub(value: unknown, key = ""): unknown {
 }
 
 /** An item as the public sees it (null: an open question, or NAYSOR's own analysis, which stay internal). */
-export function publicItem(raw: IntelItem, base: string, at: string, hasCover: boolean): IntelItem | null {
+export function publicItem(raw: IntelItem, base: string, at: string, hasCover: boolean, figureUrl: (id: string, at: string, figure: number) => string = (id, when, figure) => mediaUrl(base, id, when, figure)): IntelItem | null {
   if (raw.kind === "gap" || SELF.test(`${raw.title} ${raw.titleKo ?? ""} ${raw.org ?? ""}`)) return null;
   const { user: _user, libraryDoc: _doc, cover: _cover, naysor: _naysor, en, ...rest } = raw;
   // Pictures become URLs first, by their place in the stored list (the media route reads that same place).
-  if (rest.dossier?.figures) rest.dossier = { ...rest.dossier, figures: rest.dossier.figures.map((figure, index) => ({ ...figure, src: figure.src.startsWith("data:") ? mediaUrl(base, rest.id, at, index) : figure.src })) };
+  if (rest.dossier?.figures) rest.dossier = { ...rest.dossier, figures: rest.dossier.figures.map((figure, index) => ({ ...figure, src: figure.src.startsWith("data:") ? figureUrl(rest.id, at, index) : figure.src })) };
   const item = scrub(rest) as typeof rest;
   void _user; void _doc; void _cover; void _naysor;
   const dossier = item.dossier ? {
@@ -185,7 +185,7 @@ export function publicItem(raw: IntelItem, base: string, at: string, hasCover: b
 }
 
 type RegistryEntity = { code: string; parentCode?: string; canonicalItemId?: string; itemIds?: string[]; mentionIds?: string[] };
-function withPublicItems(brief: IntelBrief, ids: Set<string>): IntelBrief {
+export function withPublicItems(brief: IntelBrief, ids: Set<string>): IntelBrief {
   try {
     const registry = JSON.parse(brief.body) as { entities?: RegistryEntity[] };
     const entities = registry.entities ?? [];

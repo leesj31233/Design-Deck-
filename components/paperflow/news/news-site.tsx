@@ -97,7 +97,11 @@ function NewsPage() {
         // The page's first script has usually started it already (window.__naysorFeed); otherwise start it now.
         const early = await ((window as unknown as { __naysorFeed?: Promise<{ manifest: Manifest; parts: Promise<Part>[] | null } | null> }).__naysorFeed ?? Promise.resolve(null));
         let manifest: Manifest | null = early?.manifest ?? null;
-        if (!manifest && SNAPSHOT) try { const response = await fetch(`${SNAPSHOT}/manifest.json?t=${Math.floor(Date.now() / 60_000)}`); if (response.ok) manifest = await response.json() as Manifest; } catch { /* the server assembles it instead */ }
+        // The copy deployed with the site first, then the storage bucket.
+        for (const source of ["/news-data", ...(SNAPSHOT ? [SNAPSHOT] : [])]) {
+          if (manifest) break;
+          try { const response = await fetch(`${source}/manifest.json?t=${Math.floor(Date.now() / 60_000)}`); if (response.ok) { const body = await response.json() as Manifest; if (body?.parts) manifest = body; } } catch { /* the next source */ }
+        }
         if (manifest && held && read(VERSION_KEY) === manifest.version) return;
         // Korean keys: the progress bar shows them in the reader's language.
         const label = held ? "일일 업데이트 및 기존 뉴스 반영 중" : "NAYSOR News 전체 자료를 받는 중";

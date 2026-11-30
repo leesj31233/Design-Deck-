@@ -8,7 +8,9 @@ const SNAPSHOT = process.env.NEXT_PUBLIC_SUPABASE_URL ? `${process.env.NEXT_PUBL
  * Starts the download before React and the reader's code arrive: the manifest, and when this device does not
  * hold its version yet, every part at once. The page picks the promises up (window.__naysorFeed).
  */
-const EARLY = SNAPSHOT ? `(function(){try{var s=${JSON.stringify(SNAPSHOT)},v=null;try{v=localStorage.getItem("naysor-news-version")}catch(e){}window.__naysorFeed=fetch(s+"/manifest.json?t="+Math.floor(Date.now()/6e4)).then(function(r){return r.ok?r.json():null}).then(function(m){if(!m)return null;return{manifest:m,parts:m.version===v?null:m.parts.map(function(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})})}}).catch(function(){return null})}catch(e){}})();` : "";
+// The copy deployed with the site itself (/news-data) comes first; the storage bucket is the second source.
+const SOURCES = ["/news-data", ...(SNAPSHOT ? [SNAPSHOT] : [])];
+const EARLY = `(function(){try{var s=${JSON.stringify(SOURCES)},v=null,t=Math.floor(Date.now()/6e4);try{v=localStorage.getItem("naysor-news-version")}catch(e){}var get=function(i){return i>=s.length?Promise.resolve(null):fetch(s[i]+"/manifest.json?t="+t).then(function(r){return r.ok?r.json():null},function(){return null}).then(function(m){return m&&m.parts?m:get(i+1)})};window.__naysorFeed=get(0).then(function(m){if(!m)return null;return{manifest:m,parts:m.version===v?null:m.parts.map(function(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})})}}).catch(function(){return null})}catch(e){}})();`;
 
 export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" as const };
 export const metadata = {
@@ -19,5 +21,5 @@ export const metadata = {
 
 /** NAYSOR News: the Intelligence tab as its own public site (no account, no library). */
 export default function NewsLayout({ children }: { children: React.ReactNode }) {
-  return <div className={`${paperSerifKr.variable} ${handKr.variable} ${guideSansKr.variable}`} style={{ display: "contents" }}>{SNAPSHOT && <link rel="preconnect" href={new URL(SNAPSHOT).origin} crossOrigin=""/>}{EARLY && <script dangerouslySetInnerHTML={{ __html: EARLY }}/>}<PaperFonts family={paperSerifKr.style.fontFamily}/><style>{`:root{--font-paper-serif-kr:${paperSerifKr.style.fontFamily};--font-guide-sans:${guideSansKr.style.fontFamily};--font-hand-kr:${handKr.style.fontFamily}}`}</style>{children}</div>;
+  return <div className={`${paperSerifKr.variable} ${handKr.variable} ${guideSansKr.variable}`} style={{ display: "contents" }}>{SNAPSHOT && <link rel="preconnect" href={new URL(SNAPSHOT).origin} crossOrigin=""/>}<script dangerouslySetInnerHTML={{ __html: EARLY }}/><PaperFonts family={paperSerifKr.style.fontFamily}/><style>{`:root{--font-paper-serif-kr:${paperSerifKr.style.fontFamily};--font-guide-sans:${guideSansKr.style.fontFamily};--font-hand-kr:${handKr.style.fontFamily}}`}</style>{children}</div>;
 }
