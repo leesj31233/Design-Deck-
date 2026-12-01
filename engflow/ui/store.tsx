@@ -1,5 +1,6 @@
 "use client";
 import * as React from "react";
+import { createVocabState, type VocabState } from "../core/vocab";
 import { QUESTIONS } from "../content";
 import {
   applyDiagnostic as applyDiag, createInitialState, migrateState, recordAttempt, recordTalkLine, rememberApproved, type RecordInput, type RecordResult,
@@ -51,6 +52,8 @@ export interface AppContextValue {
   updateProfile: (patch: Partial<Profile>) => void;
   addGenerated: (q: Question) => void;
   replaceState: (s: LearnerState) => void;
+  /** Change the word book state (created on first use). */
+  updateVocab: (fn: (v: VocabState) => VocabState) => void;
   reset: () => Promise<void>;
   refreshStatus: () => void;
 }
@@ -147,6 +150,7 @@ export function AppProvider({ platform, children }: { platform: Platform; childr
     updateProfile: (patch) => setState((s) => ({ ...s, profile: { ...s.profile, ...patch }, updatedAt: clock.now() })),
     addGenerated: (q) => setState((s) => ({ ...s, generated: [...s.generated.filter((g) => g.id !== q.id), q].slice(-40), updatedAt: clock.now() })),
     replaceState: (s) => setState({ ...migrateState(s, clock.now()), updatedAt: clock.now() }),
+    updateVocab: (fn) => setState((s) => ({ ...s, vocab: fn(s.vocab ?? createVocabState()), updatedAt: clock.now() })),
     reset: async () => {
       await platform.storage.clear();
       const fresh = createInitialState(clock.now());

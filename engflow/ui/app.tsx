@@ -2,7 +2,7 @@
 import * as React from "react";
 import { MotionConfig } from "motion/react";
 import { Toaster as Sonner } from "sonner";
-import { CalendarCheck2, ChartColumn, ClipboardCheck, NotebookPen, PenLine, RotateCcw, Settings } from "lucide-react";
+import { BookA, CalendarCheck2, ChartColumn, ClipboardCheck, NotebookPen, PenLine, RotateCcw, Settings } from "lucide-react";
 import type { Platform } from "../platform/types";
 import { AppProvider, clock, useApp, usePreferences } from "./store";
 import { Badge, Button, IconButton, cn, LevelBadge, useMediaQuery } from "./kit";
@@ -11,6 +11,7 @@ import { dueItems } from "../core/session";
 import { SessionRunner, type SessionSpec } from "./practice/session";
 import { TodayScreen } from "./screens/today";
 import { LearnScreen } from "./screens/learn";
+import { VocabScreen } from "./screens/vocab";
 import { ReviewScreen } from "./screens/review";
 import { MistakesScreen } from "./screens/mistakes";
 import { LevelTestScreen } from "./screens/level-test";
@@ -20,8 +21,8 @@ import { GuideSheet } from "./guide";
 import { ExpressionStudy } from "./expressions";
 import { FreeTalk } from "./freetalk";
 
-export type Route = "today" | "learn" | "review" | "mistakes" | "test" | "progress" | "settings";
-const ROUTES: Route[] = ["today", "learn", "review", "mistakes", "test", "progress", "settings"];
+export type Route = "today" | "learn" | "vocab" | "review" | "mistakes" | "test" | "progress" | "settings";
+const ROUTES: Route[] = ["today", "learn", "vocab", "review", "mistakes", "test", "progress", "settings"];
 
 export interface Nav {
   route: Route;
@@ -53,6 +54,7 @@ function readHash(): Route {
 const NAV_ITEMS: { id: Route; label: string; icon: React.ElementType; mobile?: boolean }[] = [
   { id: "today", label: "오늘", icon: CalendarCheck2, mobile: true },
   { id: "learn", label: "학습", icon: PenLine, mobile: true },
+  { id: "vocab", label: "단어장", icon: BookA, mobile: true },
   { id: "review", label: "복습", icon: RotateCcw, mobile: true },
   { id: "mistakes", label: "표현 노트", icon: NotebookPen, mobile: true },
   { id: "test", label: "레벨 테스트", icon: ClipboardCheck },
@@ -160,6 +162,7 @@ function Shell() {
   const Screen = {
     today: TodayScreen,
     learn: LearnScreen,
+    vocab: VocabScreen,
     review: ReviewScreen,
     mistakes: MistakesScreen,
     test: LevelTestScreen,

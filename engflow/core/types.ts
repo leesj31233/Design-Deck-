@@ -493,5 +493,7 @@ export interface LearnerState {
   generated: Question[];
   /** Frequent grammar mistakes, keyed `${skill}:${category}` (added after v1; may be missing in old states). */
   weak?: Record<string, GrammarWeakPoint>;
+  /** The word book: daily new words, spaced review (added later; missing in old states). */
+  vocab?: import("./vocab").VocabState;
   updatedAt: number;
 }
