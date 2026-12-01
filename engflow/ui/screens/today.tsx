@@ -1,5 +1,6 @@
 "use client";
 import * as React from "react";
+import { RecommendCard } from "../recommend";
 import { ArrowRight, BookOpen, ClipboardCheck, Flame, RotateCcw, Sparkles } from "lucide-react";
 import { buildSession, dueItems, weakSkills } from "../../core/session";
 import { levelEstimate, streakDays, weekSeries } from "../../core/store";
@@ -55,6 +56,8 @@ export function TodayScreen() {
         <Eyebrow>{dateKo(now)} · 오늘</Eyebrow>
         <h1 className="mt-1.5 text-[28px] font-semibold tracking-[-.04em] md:text-[34px]">회의와 일상에서 바로 쓰는 한마디씩.</h1>
       </div>
+
+      {s.profile.onboarded ? <RecommendCard onLesson={() => start()} /> : null}
 
       {!s.profile.onboarded ? (
         <Card className="overflow-hidden p-5">

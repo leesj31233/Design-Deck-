@@ -88,13 +88,30 @@ export function meaningOptions(entry: VocabEntry, pool: VocabEntry[], seed: stri
   return { options, answer };
 }
 
-const SET_ORDER = ["bigvoca", "emotion", "daily", "expression", "phrasal", "business", "engineering", "science", "math"];
+/**
+ * Teaching order for "all": everyday conversation first. Blocks weave everyday words, spoken expressions, feelings,
+ * phrasal verbs and BIG VOCA (by frequency) — mixing kinds helps them stick (interleaving) — then work and technical
+ * sets follow (business, engineering, science, math).
+ */
+const WEAVE: [string, number][] = [["daily", 3], ["expression", 2], ["emotion", 2], ["phrasal", 1], ["bigvoca", 2]];
+const LATER = ["business", "engineering", "science", "math"];
 
-/** Words never taught, in teaching order: the focus set, else BIG VOCA by frequency first, then the other sets. */
+/** Words never taught, in teaching order: the focus set by rank, or for "all" the conversation-first weave. */
 export function newWordQueue(state: VocabState, entries: VocabEntry[]): VocabEntry[] {
   const fresh = entries.filter((e) => !state.cards[e.id]);
-  const inFocus = state.focus === "all" ? fresh : fresh.filter((e) => e.set === state.focus);
-  return [...inFocus].sort((a, b) => SET_ORDER.indexOf(a.set) - SET_ORDER.indexOf(b.set) || a.rank - b.rank);
+  const byRank = (list: VocabEntry[]) => [...list].sort((a, b) => a.rank - b.rank);
+  if (state.focus !== "all") return byRank(fresh.filter((e) => e.set === state.focus));
+  const lists = WEAVE.map(([set, w]) => ({ items: byRank(fresh.filter((e) => e.set === set)), w }));
+  const out: VocabEntry[] = [];
+  while (lists.some((l) => l.items.length)) for (const l of lists) out.push(...l.items.splice(0, l.w));
+  for (const set of LATER) out.push(...byRank(fresh.filter((e) => e.set === set)));
+  return out;
+}
+
+/** "I know this one": the word skips teaching and comes back only after a long interval, to confirm. */
+export function markKnown(state: VocabState, id: string, now: number): VocabState {
+  const card: VocabCard = { stability: 30, difficulty: 3, reps: 1, lapses: 0, lastReview: now, due: now + 30 * DAY_MS, introduced: now, right: 1, wrong: 0 };
+  return { ...state, cards: { ...state.cards, [id]: card } };
 }
 
 export function dueCards(state: VocabState, now: number): string[] {

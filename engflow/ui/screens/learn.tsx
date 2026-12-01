@@ -1,5 +1,6 @@
 "use client";
 import * as React from "react";
+import { PatternStudy } from "../patterns";
 import { ArrowRight, Sparkles } from "lucide-react";
 import { buildSession } from "../../core/session";
 import { difficultyLevel, sceneDifficulty, situationOf } from "../../core/situations";
@@ -134,6 +135,8 @@ export function LearnScreen() {
         <h1 className="mt-1.5 text-[28px] font-semibold tracking-[-.04em]">어떤 상황에서 말해 볼까요?</h1>
         <p className="ef-ko mt-1 max-w-[62ch] text-[14px] text-[var(--muted)]">상대의 말에 이어 내가 할 말을 영어로 씁니다. 상황과 난이도(1–10)를 고르면 그에 맞는 대화 문제가 나옵니다.</p>
       </div>
+
+      <PatternStudy />
 
       {/* Scene */}
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4" role="radiogroup" aria-label="상황">

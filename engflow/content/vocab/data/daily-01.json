@@ -1,0 +1,4182 @@
+[
+ {
+  "id": "dl0001",
+  "w": "living room",
+  "pos": "n.",
+  "ko": "거실",
+  "ex": "We watch TV together in the living room.",
+  "exKo": "우리는 거실에서 함께 TV를 본다.",
+  "order": [
+   "우리는",
+   "TV를 본다",
+   "함께",
+   "[거실]에서"
+  ],
+  "set": "daily",
+  "rank": 1,
+  "tag": "home"
+ },
+ {
+  "id": "dl0002",
+  "w": "bedroom",
+  "pos": "n.",
+  "ko": "침실; 방",
+  "ex": "Our apartment has three bedrooms.",
+  "f": "bedrooms",
+  "exKo": "우리 아파트는 방이 세 개다.",
+  "order": [
+   "우리 아파트는",
+   "가지고 있다",
+   "세 개의 [침실]을"
+  ],
+  "set": "daily",
+  "rank": 2,
+  "tag": "home",
+  "note": "부동산에서 방 개수를 셀 때 씀"
+ },
+ {
+  "id": "dl0003",
+  "w": "bathroom",
+  "pos": "n.",
+  "ko": "욕실; 화장실",
+  "ex": "Excuse me, where is the bathroom?",
+  "exKo": "실례합니다, 화장실이 어디예요?",
+  "order": [
+   "실례합니다",
+   "어디에 있나요",
+   "[화장실]이"
+  ],
+  "set": "daily",
+  "rank": 3,
+  "tag": "home",
+  "note": "미국에서는 집 밖 화장실도 bathroom/restroom"
+ },
+ {
+  "id": "dl0004",
+  "w": "fridge",
+  "pos": "n.",
+  "ko": "냉장고",
+  "ex": "Put the milk back in the fridge.",
+  "exKo": "우유를 냉장고에 다시 넣어 둬.",
+  "order": [
+   "넣어 둬",
+   "우유를",
+   "다시",
+   "[냉장고]에"
+  ],
+  "set": "daily",
+  "rank": 4,
+  "tag": "home",
+  "note": "refrigerator의 구어"
+ },
+ {
+  "id": "dl0005",
+  "w": "microwave",
+  "pos": "n. / v.",
+  "ko": "전자레인지; 전자레인지에 데우다",
+  "ex": "Heat the soup in the microwave for two minutes.",
+  "exKo": "수프를 전자레인지에 2분 데워.",
+  "order": [
+   "데워",
+   "수프를",
+   "[전자레인지]에서",
+   "2분 동안"
+  ],
+  "set": "daily",
+  "rank": 5,
+  "tag": "home",
+  "note": "동사로도 씀: microwave the rice"
+ },
+ {
+  "id": "dl0006",
+  "w": "washing machine",
+  "pos": "n.",
+  "ko": "세탁기",
+  "ex": "The washing machine is making a strange noise.",
+  "exKo": "세탁기에서 이상한 소리가 난다.",
+  "order": [
+   "[세탁기]가",
+   "내고 있다",
+   "이상한 소리를"
+  ],
+  "set": "daily",
+  "rank": 6,
+  "tag": "home"
+ },
+ {
+  "id": "dl0007",
+  "w": "dryer",
+  "pos": "n.",
+  "ko": "건조기; 드라이어",
+  "ex": "Don't put this sweater in the dryer.",
+  "exKo": "이 스웨터는 건조기에 넣지 마.",
+  "order": [
+   "넣지 마",
+   "이 스웨터를",
+   "[건조기]에"
+  ],
+  "set": "daily",
+  "rank": 7,
+  "tag": "home",
+  "note": "hair dryer: 헤어드라이어"
+ },
+ {
+  "id": "dl0008",
+  "w": "vacuum cleaner",
+  "pos": "n.",
+  "ko": "진공청소기",
+  "ex": "Our vacuum cleaner is too loud.",
+  "exKo": "우리 집 청소기는 너무 시끄럽다.",
+  "order": [
+   "우리 [진공청소기]는",
+   "너무 시끄럽다"
+  ],
+  "set": "daily",
+  "rank": 8,
+  "tag": "home"
+ },
+ {
+  "id": "dl0009",
+  "w": "air conditioner",
+  "pos": "n.",
+  "ko": "에어컨",
+  "ex": "Can you turn on the air conditioner?",
+  "exKo": "에어컨 좀 켜 줄래?",
+  "order": [
+   "켜 줄 수 있니",
+   "[에어컨]을"
+  ],
+  "set": "daily",
+  "rank": 9,
+  "tag": "home",
+  "note": "줄여서 AC; aircon은 콩글리시에 가까움"
+ },
+ {
+  "id": "dl0010",
+  "w": "heater",
+  "pos": "n.",
+  "ko": "히터; 난방기",
+  "ex": "The heater in my room doesn't work.",
+  "exKo": "내 방 히터가 작동하지 않는다.",
+  "order": [
+   "[히터]는",
+   "내 방의",
+   "작동하지 않는다"
+  ],
+  "set": "daily",
+  "rank": 10,
+  "tag": "home"
+ },
+ {
+  "id": "dl0011",
+  "w": "sofa",
+  "pos": "n.",
+  "ko": "소파",
+  "ex": "I fell asleep on the sofa last night.",
+  "exKo": "어젯밤 소파에서 잠들었다.",
+  "order": [
+   "나는",
+   "잠들었다",
+   "[소파] 위에서",
+   "어젯밤"
+  ],
+  "set": "daily",
+  "rank": 11,
+  "tag": "home",
+  "note": "couch와 같은 뜻"
+ },
+ {
+  "id": "dl0012",
+  "w": "chores",
+  "pos": "n.",
+  "ko": "집안일; 허드렛일",
+  "ex": "We share the chores at home.",
+  "exKo": "우리는 집안일을 나눠서 한다.",
+  "order": [
+   "우리는",
+   "나눈다",
+   "[집안일]을",
+   "집에서"
+  ],
+  "set": "daily",
+  "rank": 12,
+  "tag": "home",
+  "note": "보통 복수형 chores"
+ },
+ {
+  "id": "dl0013",
+  "w": "housework",
+  "pos": "n.",
+  "ko": "가사; 집안일",
+  "ex": "I do the housework on Saturday mornings.",
+  "exKo": "나는 토요일 아침에 집안일을 한다.",
+  "order": [
+   "나는",
+   "한다",
+   "[집안일]을",
+   "토요일 아침에"
+  ],
+  "set": "daily",
+  "rank": 13,
+  "tag": "home",
+  "note": "셀 수 없는 명사"
+ },
+ {
+  "id": "dl0014",
+  "w": "do the dishes",
+  "pos": "expr.",
+  "ko": "설거지하다",
+  "ex": "I cooked, so my husband did the dishes.",
+  "f": "did the dishes",
+  "exKo": "내가 요리해서 남편이 설거지를 했다.",
+  "order": [
+   "나는 요리했다",
+   "그래서 내 남편이",
+   "[설거지를 했다]"
+  ],
+  "set": "daily",
+  "rank": 14,
+  "tag": "home",
+  "note": "wash the dishes도 같은 뜻"
+ },
+ {
+  "id": "dl0015",
+  "w": "do the laundry",
+  "pos": "expr.",
+  "ko": "빨래하다",
+  "ex": "I do the laundry twice a week.",
+  "exKo": "나는 일주일에 두 번 빨래한다.",
+  "order": [
+   "나는",
+   "[빨래한다]",
+   "일주일에 두 번"
+  ],
+  "set": "daily",
+  "rank": 15,
+  "tag": "home"
+ },
+ {
+  "id": "dl0016",
+  "w": "take out the trash",
+  "pos": "expr.",
+  "ko": "쓰레기를 내다 버리다",
+  "ex": "Can you take out the trash tonight?",
+  "exKo": "오늘 밤에 쓰레기 좀 내다 버려 줄래?",
+  "order": [
+   "해 줄 수 있니",
+   "[쓰레기를 내다 버리는 것을]",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 16,
+  "tag": "home",
+  "note": "영국: take out the rubbish"
+ },
+ {
+  "id": "dl0017",
+  "w": "make the bed",
+  "pos": "expr.",
+  "ko": "침대를 정리하다; 이불을 개다",
+  "ex": "I make the bed every morning.",
+  "exKo": "나는 매일 아침 침대를 정리한다.",
+  "order": [
+   "나는",
+   "[침대를 정리한다]",
+   "매일 아침"
+  ],
+  "set": "daily",
+  "rank": 17,
+  "tag": "home"
+ },
+ {
+  "id": "dl0018",
+  "w": "laundry detergent",
+  "pos": "n.",
+  "ko": "세탁 세제",
+  "ex": "We're out of laundry detergent.",
+  "exKo": "세탁 세제가 다 떨어졌다.",
+  "order": [
+   "우리는",
+   "다 떨어졌다",
+   "[세탁 세제]가"
+  ],
+  "set": "daily",
+  "rank": 18,
+  "tag": "home"
+ },
+ {
+  "id": "dl0019",
+  "w": "dish soap",
+  "pos": "n.",
+  "ko": "주방 세제",
+  "ex": "Use a little dish soap on the sponge.",
+  "exKo": "수세미에 주방 세제를 조금 묻혀.",
+  "order": [
+   "사용해",
+   "약간의 [주방 세제]를",
+   "스펀지에"
+  ],
+  "set": "daily",
+  "rank": 19,
+  "tag": "home",
+  "note": "dishwashing liquid라고도 함"
+ },
+ {
+  "id": "dl0020",
+  "w": "trash can",
+  "pos": "n.",
+  "ko": "쓰레기통",
+  "ex": "Throw it in the trash can, please.",
+  "exKo": "그거 쓰레기통에 버려 주세요.",
+  "order": [
+   "버려 주세요",
+   "그것을",
+   "[쓰레기통]에"
+  ],
+  "set": "daily",
+  "rank": 20,
+  "tag": "home",
+  "note": "영국: bin"
+ },
+ {
+  "id": "dl0021",
+  "w": "garbage bag",
+  "pos": "n.",
+  "ko": "쓰레기봉투",
+  "ex": "I need to buy more garbage bags.",
+  "f": "garbage bags",
+  "exKo": "쓰레기봉투를 더 사야 한다.",
+  "order": [
+   "나는",
+   "사야 한다",
+   "더 많은 [쓰레기봉투]를"
+  ],
+  "set": "daily",
+  "rank": 21,
+  "tag": "home",
+  "note": "trash bag도 같은 뜻"
+ },
+ {
+  "id": "dl0022",
+  "w": "recycling",
+  "pos": "n.",
+  "ko": "재활용; 재활용품",
+  "ex": "Put the bottles in the recycling.",
+  "exKo": "병은 재활용품에 넣어.",
+  "order": [
+   "넣어",
+   "병들을",
+   "[재활용품]에"
+  ],
+  "set": "daily",
+  "rank": 22,
+  "tag": "home"
+ },
+ {
+  "id": "dl0023",
+  "w": "food waste",
+  "pos": "n.",
+  "ko": "음식물 쓰레기",
+  "ex": "Food waste goes in the yellow bag.",
+  "exKo": "음식물 쓰레기는 노란 봉투에 넣는다.",
+  "order": [
+   "[음식물 쓰레기]는",
+   "들어간다",
+   "노란 봉투에"
+  ],
+  "set": "daily",
+  "rank": 23,
+  "tag": "home"
+ },
+ {
+  "id": "dl0024",
+  "w": "mop",
+  "pos": "n. / v.",
+  "ko": "대걸레; 대걸레로 닦다",
+  "ex": "I mopped the kitchen floor after dinner.",
+  "f": "mopped",
+  "exKo": "저녁 먹고 부엌 바닥을 대걸레로 닦았다.",
+  "order": [
+   "나는",
+   "[대걸레로 닦았다]",
+   "부엌 바닥을",
+   "저녁 후에"
+  ],
+  "set": "daily",
+  "rank": 24,
+  "tag": "home"
+ },
+ {
+  "id": "dl0025",
+  "w": "broom",
+  "pos": "n.",
+  "ko": "빗자루",
+  "ex": "The broom is behind the door.",
+  "exKo": "빗자루는 문 뒤에 있다.",
+  "order": [
+   "[빗자루]는",
+   "있다",
+   "문 뒤에"
+  ],
+  "set": "daily",
+  "rank": 25,
+  "tag": "home"
+ },
+ {
+  "id": "dl0026",
+  "w": "dustpan",
+  "pos": "n.",
+  "ko": "쓰레받기",
+  "ex": "Sweep the glass into the dustpan carefully.",
+  "exKo": "유리 조각을 조심해서 쓰레받기에 쓸어 담아.",
+  "order": [
+   "쓸어 담아",
+   "유리를",
+   "[쓰레받기]에",
+   "조심해서"
+  ],
+  "set": "daily",
+  "rank": 26,
+  "tag": "home"
+ },
+ {
+  "id": "dl0027",
+  "w": "sponge",
+  "pos": "n.",
+  "ko": "스펀지; 수세미",
+  "ex": "This sponge is old and smells bad.",
+  "exKo": "이 수세미는 오래돼서 냄새가 난다.",
+  "order": [
+   "이 [수세미]는",
+   "오래됐다",
+   "그리고 냄새가 나쁘다"
+  ],
+  "set": "daily",
+  "rank": 27,
+  "tag": "home"
+ },
+ {
+  "id": "dl0028",
+  "w": "rag",
+  "pos": "n.",
+  "ko": "걸레; 헝겊",
+  "ex": "Wipe the table with a wet rag.",
+  "exKo": "젖은 걸레로 식탁을 닦아.",
+  "order": [
+   "닦아",
+   "식탁을",
+   "젖은 [걸레]로"
+  ],
+  "set": "daily",
+  "rank": 28,
+  "tag": "home"
+ },
+ {
+  "id": "dl0029",
+  "w": "rubber gloves",
+  "pos": "n.",
+  "ko": "고무장갑",
+  "ex": "I wear rubber gloves when I clean the toilet.",
+  "exKo": "변기 청소할 때 고무장갑을 낀다.",
+  "order": [
+   "나는",
+   "낀다",
+   "[고무장갑]을",
+   "내가 변기를 청소할 때"
+  ],
+  "set": "daily",
+  "rank": 29,
+  "tag": "home"
+ },
+ {
+  "id": "dl0030",
+  "w": "paper towel",
+  "pos": "n.",
+  "ko": "키친타월; 종이 타월",
+  "ex": "Grab a paper towel and wipe up the milk.",
+  "exKo": "키친타월 한 장 가져와서 우유를 닦아.",
+  "order": [
+   "가져와",
+   "[키친타월]을",
+   "그리고 닦아",
+   "우유를"
+  ],
+  "set": "daily",
+  "rank": 30,
+  "tag": "home",
+  "note": "kitchen towel은 영국식"
+ },
+ {
+  "id": "dl0031",
+  "w": "toilet paper",
+  "pos": "n.",
+  "ko": "화장지; 휴지",
+  "ex": "There's no toilet paper in the bathroom.",
+  "exKo": "화장실에 휴지가 없다.",
+  "order": [
+   "없다",
+   "[화장지]가",
+   "화장실에"
+  ],
+  "set": "daily",
+  "rank": 31,
+  "tag": "home"
+ },
+ {
+  "id": "dl0032",
+  "w": "wet wipes",
+  "pos": "n.",
+  "ko": "물티슈",
+  "ex": "I always carry wet wipes for the kids.",
+  "exKo": "아이들 때문에 항상 물티슈를 갖고 다닌다.",
+  "order": [
+   "나는",
+   "항상",
+   "가지고 다닌다",
+   "[물티슈]를",
+   "아이들을 위해"
+  ],
+  "set": "daily",
+  "rank": 32,
+  "tag": "home"
+ },
+ {
+  "id": "dl0033",
+  "w": "faucet",
+  "pos": "n.",
+  "ko": "수도꼭지",
+  "ex": "The kitchen faucet is dripping.",
+  "exKo": "부엌 수도꼭지에서 물이 똑똑 샌다.",
+  "order": [
+   "부엌 [수도꼭지]가",
+   "똑똑 새고 있다"
+  ],
+  "set": "daily",
+  "rank": 33,
+  "tag": "home",
+  "note": "영국: tap"
+ },
+ {
+  "id": "dl0034",
+  "w": "clogged",
+  "pos": "adj.",
+  "ko": "막힌",
+  "ex": "The bathroom sink is clogged again.",
+  "exKo": "욕실 세면대가 또 막혔다.",
+  "order": [
+   "욕실 세면대가",
+   "[막혔다]",
+   "또"
+  ],
+  "set": "daily",
+  "rank": 34,
+  "tag": "home",
+  "note": "clog(v.) 막다, 막히다"
+ },
+ {
+  "id": "dl0035",
+  "w": "plunger",
+  "pos": "n.",
+  "ko": "뚫어뻥; 압축기",
+  "ex": "Use the plunger to unclog the toilet.",
+  "exKo": "뚫어뻥으로 막힌 변기를 뚫어.",
+  "order": [
+   "사용해",
+   "[뚫어뻥]을",
+   "변기를 뚫기 위해"
+  ],
+  "set": "daily",
+  "rank": 35,
+  "tag": "home"
+ },
+ {
+  "id": "dl0036",
+  "w": "leaky",
+  "pos": "adj.",
+  "ko": "새는",
+  "ex": "We called a plumber about the leaky pipe.",
+  "exKo": "새는 배관 때문에 배관공을 불렀다.",
+  "order": [
+   "우리는",
+   "불렀다",
+   "배관공을",
+   "[새는] 배관에 대해"
+  ],
+  "set": "daily",
+  "rank": 36,
+  "tag": "home",
+  "note": "leak(v./n.)는 BIG VOCA"
+ },
+ {
+  "id": "dl0037",
+  "w": "power outage",
+  "pos": "n.",
+  "ko": "정전",
+  "ex": "There was a power outage during the storm.",
+  "exKo": "폭풍 중에 정전이 됐다.",
+  "order": [
+   "있었다",
+   "[정전]이",
+   "폭풍 동안"
+  ],
+  "set": "daily",
+  "rank": 37,
+  "tag": "home",
+  "note": "blackout과 비슷"
+ },
+ {
+  "id": "dl0038",
+  "w": "light bulb",
+  "pos": "n.",
+  "ko": "전구",
+  "ex": "Can you change the light bulb in the bathroom?",
+  "exKo": "욕실 전구 좀 갈아 줄래?",
+  "order": [
+   "갈아 줄 수 있니",
+   "[전구]를",
+   "욕실의"
+  ],
+  "set": "daily",
+  "rank": 38,
+  "tag": "home"
+ },
+ {
+  "id": "dl0039",
+  "w": "extension cord",
+  "pos": "n.",
+  "ko": "연장선; 연장 코드",
+  "ex": "I need an extension cord for the fan.",
+  "exKo": "선풍기에 쓸 연장선이 필요하다.",
+  "order": [
+   "나는",
+   "필요하다",
+   "[연장선]이",
+   "선풍기를 위해"
+  ],
+  "set": "daily",
+  "rank": 39,
+  "tag": "home"
+ },
+ {
+  "id": "dl0040",
+  "w": "power strip",
+  "pos": "n.",
+  "ko": "멀티탭",
+  "ex": "Plug the TV into the power strip.",
+  "exKo": "TV를 멀티탭에 꽂아.",
+  "order": [
+   "꽂아",
+   "TV를",
+   "[멀티탭]에"
+  ],
+  "set": "daily",
+  "rank": 40,
+  "tag": "home",
+  "note": "멀티탭은 콩글리시"
+ },
+ {
+  "id": "dl0041",
+  "w": "charger",
+  "pos": "n.",
+  "ko": "충전기",
+  "ex": "Did you bring your phone charger?",
+  "exKo": "휴대폰 충전기 가져왔어?",
+  "order": [
+   "가져왔니",
+   "네 휴대폰 [충전기]를"
+  ],
+  "set": "daily",
+  "rank": 41,
+  "tag": "home"
+ },
+ {
+  "id": "dl0042",
+  "w": "remote control",
+  "pos": "n.",
+  "ko": "리모컨",
+  "ex": "I can't find the remote control again.",
+  "exKo": "또 리모컨을 못 찾겠다.",
+  "order": [
+   "나는",
+   "찾을 수 없다",
+   "[리모컨]을",
+   "또"
+  ],
+  "set": "daily",
+  "rank": 42,
+  "tag": "home",
+  "note": "줄여서 remote"
+ },
+ {
+  "id": "dl0043",
+  "w": "doorbell",
+  "pos": "n.",
+  "ko": "초인종",
+  "ex": "The doorbell rang while I was in the shower.",
+  "exKo": "샤워하는 중에 초인종이 울렸다.",
+  "order": [
+   "[초인종]이",
+   "울렸다",
+   "내가 샤워 중일 때"
+  ],
+  "set": "daily",
+  "rank": 43,
+  "tag": "home"
+ },
+ {
+  "id": "dl0044",
+  "w": "front door",
+  "pos": "n.",
+  "ko": "현관문",
+  "ex": "Did you lock the front door?",
+  "exKo": "현관문 잠갔어?",
+  "order": [
+   "잠갔니",
+   "[현관문]을"
+  ],
+  "set": "daily",
+  "rank": 44,
+  "tag": "home"
+ },
+ {
+  "id": "dl0045",
+  "w": "doorknob",
+  "pos": "n.",
+  "ko": "문손잡이",
+  "ex": "The doorknob came off in my hand.",
+  "exKo": "문손잡이가 손에서 빠져 버렸다.",
+  "order": [
+   "[문손잡이]가",
+   "빠졌다",
+   "내 손에서"
+  ],
+  "set": "daily",
+  "rank": 45,
+  "tag": "home"
+ },
+ {
+  "id": "dl0046",
+  "w": "door lock",
+  "pos": "n.",
+  "ko": "도어락; 문 자물쇠",
+  "ex": "The battery in the door lock is low.",
+  "exKo": "도어락 배터리가 다 돼 간다.",
+  "order": [
+   "배터리가",
+   "[도어락]의",
+   "부족하다"
+  ],
+  "set": "daily",
+  "rank": 46,
+  "tag": "home"
+ },
+ {
+  "id": "dl0047",
+  "w": "keypad",
+  "pos": "n.",
+  "ko": "키패드; 번호판",
+  "ex": "Enter the code on the keypad to open the door.",
+  "exKo": "문을 열려면 키패드에 비밀번호를 누르세요.",
+  "order": [
+   "입력하세요",
+   "비밀번호를",
+   "[키패드]에",
+   "문을 열기 위해"
+  ],
+  "set": "daily",
+  "rank": 47,
+  "tag": "home"
+ },
+ {
+  "id": "dl0048",
+  "w": "intercom",
+  "pos": "n.",
+  "ko": "인터폰",
+  "ex": "The guard called me on the intercom.",
+  "exKo": "경비원이 인터폰으로 나를 불렀다.",
+  "order": [
+   "경비원이",
+   "불렀다",
+   "나를",
+   "[인터폰]으로"
+  ],
+  "set": "daily",
+  "rank": 48,
+  "tag": "home",
+  "note": "인터폰은 콩글리시에 가까움"
+ },
+ {
+  "id": "dl0049",
+  "w": "hallway",
+  "pos": "n.",
+  "ko": "복도",
+  "ex": "Please leave your shoes in the hallway.",
+  "exKo": "신발은 복도에 벗어 두세요.",
+  "order": [
+   "두세요",
+   "당신의 신발을",
+   "[복도]에"
+  ],
+  "set": "daily",
+  "rank": 49,
+  "tag": "home"
+ },
+ {
+  "id": "dl0050",
+  "w": "stairs",
+  "pos": "n.",
+  "ko": "계단",
+  "ex": "I take the stairs instead of the elevator.",
+  "exKo": "나는 엘리베이터 대신 계단을 이용한다.",
+  "order": [
+   "나는",
+   "이용한다",
+   "[계단]을",
+   "엘리베이터 대신"
+  ],
+  "set": "daily",
+  "rank": 50,
+  "tag": "home"
+ },
+ {
+  "id": "dl0051",
+  "w": "upstairs",
+  "pos": "adv. / n.",
+  "ko": "위층에; 위층",
+  "ex": "The people upstairs are very noisy.",
+  "exKo": "위층 사람들이 아주 시끄럽다.",
+  "order": [
+   "사람들은",
+   "[위층의]",
+   "아주 시끄럽다"
+  ],
+  "set": "daily",
+  "rank": 51,
+  "tag": "home"
+ },
+ {
+  "id": "dl0052",
+  "w": "downstairs",
+  "pos": "adv. / n.",
+  "ko": "아래층에; 아래층",
+  "ex": "Breakfast is ready. Come downstairs!",
+  "exKo": "아침 준비됐어. 아래층으로 내려와!",
+  "order": [
+   "아침이",
+   "준비됐다",
+   "와라",
+   "[아래층으로]"
+  ],
+  "set": "daily",
+  "rank": 52,
+  "tag": "home"
+ },
+ {
+  "id": "dl0053",
+  "w": "utility bill",
+  "pos": "n.",
+  "ko": "공과금 고지서",
+  "ex": "Our utility bills are high in winter.",
+  "f": "utility bills",
+  "exKo": "겨울에는 공과금이 많이 나온다.",
+  "order": [
+   "우리 [공과금 고지서]는",
+   "높다",
+   "겨울에"
+  ],
+  "set": "daily",
+  "rank": 53,
+  "tag": "home",
+  "note": "전기·가스·수도 요금"
+ },
+ {
+  "id": "dl0054",
+  "w": "electricity bill",
+  "pos": "n.",
+  "ko": "전기 요금",
+  "ex": "The electricity bill doubled this summer.",
+  "exKo": "이번 여름에 전기 요금이 두 배가 됐다.",
+  "order": [
+   "[전기 요금]이",
+   "두 배가 됐다",
+   "이번 여름에"
+  ],
+  "set": "daily",
+  "rank": 54,
+  "tag": "home"
+ },
+ {
+  "id": "dl0055",
+  "w": "maintenance fee",
+  "pos": "n.",
+  "ko": "관리비",
+  "ex": "The maintenance fee for our apartment went up.",
+  "exKo": "우리 아파트 관리비가 올랐다.",
+  "order": [
+   "[관리비]가",
+   "우리 아파트의",
+   "올랐다"
+  ],
+  "set": "daily",
+  "rank": 55,
+  "tag": "home"
+ },
+ {
+  "id": "dl0056",
+  "w": "moving company",
+  "pos": "n.",
+  "ko": "이삿짐센터",
+  "ex": "We hired a moving company for the big furniture.",
+  "exKo": "큰 가구 때문에 이삿짐센터를 불렀다.",
+  "order": [
+   "우리는",
+   "고용했다",
+   "[이삿짐센터]를",
+   "큰 가구를 위해"
+  ],
+  "set": "daily",
+  "rank": 56,
+  "tag": "home",
+  "note": "movers라고도 함"
+ },
+ {
+  "id": "dl0057",
+  "w": "noise complaint",
+  "pos": "n.",
+  "ko": "소음 민원",
+  "ex": "Our neighbor made a noise complaint about our dog.",
+  "exKo": "이웃이 우리 개 때문에 소음 민원을 넣었다.",
+  "order": [
+   "우리 이웃이",
+   "넣었다",
+   "[소음 민원]을",
+   "우리 개에 대해"
+  ],
+  "set": "daily",
+  "rank": 57,
+  "tag": "home"
+ },
+ {
+  "id": "dl0058",
+  "w": "blinds",
+  "pos": "n.",
+  "ko": "블라인드",
+  "ex": "Close the blinds. The sun is too bright.",
+  "exKo": "블라인드 좀 내려. 햇빛이 너무 강해.",
+  "order": [
+   "닫아",
+   "[블라인드]를",
+   "햇빛이 너무 밝다"
+  ],
+  "set": "daily",
+  "rank": 58,
+  "tag": "home",
+  "note": "보통 복수형"
+ },
+ {
+  "id": "dl0059",
+  "w": "doormat",
+  "pos": "n.",
+  "ko": "현관 매트; 발판",
+  "ex": "Wipe your feet on the doormat.",
+  "exKo": "현관 매트에 발을 닦아.",
+  "order": [
+   "닦아",
+   "네 발을",
+   "[현관 매트]에"
+  ],
+  "set": "daily",
+  "rank": 59,
+  "tag": "home"
+ },
+ {
+  "id": "dl0060",
+  "w": "wallpaper",
+  "pos": "n.",
+  "ko": "벽지; 배경 화면",
+  "ex": "We chose light gray wallpaper for the bedroom.",
+  "exKo": "침실 벽지로 연한 회색을 골랐다.",
+  "order": [
+   "우리는",
+   "골랐다",
+   "연한 회색 [벽지]를",
+   "침실을 위해"
+  ],
+  "set": "daily",
+  "rank": 60,
+  "tag": "home",
+  "note": "휴대폰 '배경 화면'의 뜻도"
+ },
+ {
+  "id": "dl0061",
+  "w": "armchair",
+  "pos": "n.",
+  "ko": "안락의자; 팔걸이의자",
+  "ex": "My dad reads the newspaper in his armchair.",
+  "exKo": "아버지는 안락의자에 앉아 신문을 읽으신다.",
+  "order": [
+   "내 아빠는",
+   "읽는다",
+   "신문을",
+   "그의 [안락의자]에서"
+  ],
+  "set": "daily",
+  "rank": 61,
+  "tag": "home"
+ },
+ {
+  "id": "dl0062",
+  "w": "coffee table",
+  "pos": "n.",
+  "ko": "거실 탁자; 소파 테이블",
+  "ex": "Don't put your feet on the coffee table.",
+  "exKo": "거실 탁자에 발 올리지 마.",
+  "order": [
+   "올리지 마",
+   "네 발을",
+   "[거실 탁자] 위에"
+  ],
+  "set": "daily",
+  "rank": 62,
+  "tag": "home"
+ },
+ {
+  "id": "dl0063",
+  "w": "dining table",
+  "pos": "n.",
+  "ko": "식탁",
+  "ex": "We bought a new dining table for six people.",
+  "exKo": "6인용 식탁을 새로 샀다.",
+  "order": [
+   "우리는",
+   "샀다",
+   "새 [식탁]을",
+   "여섯 명을 위한"
+  ],
+  "set": "daily",
+  "rank": 63,
+  "tag": "home"
+ },
+ {
+  "id": "dl0064",
+  "w": "stool",
+  "pos": "n.",
+  "ko": "등받이 없는 의자; 스툴",
+  "ex": "I stood on a stool to reach the top shelf.",
+  "exKo": "맨 위 선반에 닿으려고 스툴 위에 올라섰다.",
+  "order": [
+   "나는",
+   "올라섰다",
+   "[스툴] 위에",
+   "닿기 위해",
+   "맨 위 선반에"
+  ],
+  "set": "daily",
+  "rank": 64,
+  "tag": "home",
+  "note": "의학에서는 '대변'의 뜻도"
+ },
+ {
+  "id": "dl0065",
+  "w": "bookshelf",
+  "pos": "n.",
+  "ko": "책장; 책꽂이",
+  "ex": "The bookshelf is full of my son's comics.",
+  "exKo": "책장이 아들 만화책으로 꽉 찼다.",
+  "order": [
+   "[책장]은",
+   "가득 차 있다",
+   "내 아들의 만화책으로"
+  ],
+  "set": "daily",
+  "rank": 65,
+  "tag": "home"
+ },
+ {
+  "id": "dl0066",
+  "w": "drawer",
+  "pos": "n.",
+  "ko": "서랍",
+  "ex": "The scissors are in the top drawer.",
+  "exKo": "가위는 맨 위 서랍에 있다.",
+  "order": [
+   "가위는",
+   "있다",
+   "맨 위 [서랍]에"
+  ],
+  "set": "daily",
+  "rank": 66,
+  "tag": "home"
+ },
+ {
+  "id": "dl0067",
+  "w": "wardrobe",
+  "pos": "n.",
+  "ko": "옷장; (가진) 옷 전체",
+  "ex": "My wardrobe is too small for all my clothes.",
+  "exKo": "내 옷장은 내 옷을 다 넣기엔 너무 작다.",
+  "order": [
+   "내 [옷장]은",
+   "너무 작다",
+   "내 모든 옷을 위해"
+  ],
+  "set": "daily",
+  "rank": 67,
+  "tag": "home",
+  "note": "미국은 closet을 더 많이 씀"
+ },
+ {
+  "id": "dl0068",
+  "w": "dresser",
+  "pos": "n.",
+  "ko": "서랍장",
+  "ex": "My socks are in the second drawer of the dresser.",
+  "exKo": "양말은 서랍장 두 번째 칸에 있다.",
+  "order": [
+   "내 양말은",
+   "있다",
+   "두 번째 서랍에",
+   "[서랍장]의"
+  ],
+  "set": "daily",
+  "rank": 68,
+  "tag": "home"
+ },
+ {
+  "id": "dl0069",
+  "w": "nightstand",
+  "pos": "n.",
+  "ko": "침대 옆 협탁",
+  "ex": "I keep my glasses on the nightstand.",
+  "exKo": "나는 안경을 침대 옆 협탁에 둔다.",
+  "order": [
+   "나는",
+   "둔다",
+   "내 안경을",
+   "[협탁] 위에"
+  ],
+  "set": "daily",
+  "rank": 69,
+  "tag": "home",
+  "note": "bedside table과 같은 뜻"
+ },
+ {
+  "id": "dl0070",
+  "w": "mattress",
+  "pos": "n.",
+  "ko": "매트리스",
+  "ex": "This mattress is too soft for my back.",
+  "exKo": "이 매트리스는 내 허리에 너무 푹신하다.",
+  "order": [
+   "이 [매트리스]는",
+   "너무 푹신하다",
+   "내 허리에"
+  ],
+  "set": "daily",
+  "rank": 70,
+  "tag": "home"
+ },
+ {
+  "id": "dl0071",
+  "w": "crib",
+  "pos": "n.",
+  "ko": "아기 침대",
+  "ex": "The baby is sleeping in her crib.",
+  "exKo": "아기가 아기 침대에서 자고 있다.",
+  "order": [
+   "아기는",
+   "자고 있다",
+   "그녀의 [아기 침대]에서"
+  ],
+  "set": "daily",
+  "rank": 71,
+  "tag": "home",
+  "note": "영국: cot"
+ },
+ {
+  "id": "dl0072",
+  "w": "pillowcase",
+  "pos": "n.",
+  "ko": "베갯잇",
+  "ex": "I change the pillowcases every week.",
+  "f": "pillowcases",
+  "exKo": "베갯잇을 매주 간다.",
+  "order": [
+   "나는",
+   "간다",
+   "[베갯잇]을",
+   "매주"
+  ],
+  "set": "daily",
+  "rank": 72,
+  "tag": "home"
+ },
+ {
+  "id": "dl0073",
+  "w": "duvet",
+  "pos": "n.",
+  "ko": "이불; 오리털 이불",
+  "ex": "It's cold, so I need a thicker duvet.",
+  "exKo": "추워서 더 두꺼운 이불이 필요하다.",
+  "order": [
+   "춥다",
+   "그래서 나는 필요하다",
+   "더 두꺼운 [이불]이"
+  ],
+  "set": "daily",
+  "rank": 73,
+  "tag": "home",
+  "note": "미국에서는 comforter도 많이 씀"
+ },
+ {
+  "id": "dl0074",
+  "w": "hanger",
+  "pos": "n.",
+  "ko": "옷걸이",
+  "ex": "Hang your coat on a hanger.",
+  "exKo": "코트를 옷걸이에 걸어.",
+  "order": [
+   "걸어",
+   "네 코트를",
+   "[옷걸이]에"
+  ],
+  "set": "daily",
+  "rank": 74,
+  "tag": "home"
+ },
+ {
+  "id": "dl0075",
+  "w": "light switch",
+  "pos": "n.",
+  "ko": "전등 스위치",
+  "ex": "The light switch is next to the door.",
+  "exKo": "전등 스위치는 문 옆에 있다.",
+  "order": [
+   "[전등 스위치]는",
+   "있다",
+   "문 옆에"
+  ],
+  "set": "daily",
+  "rank": 75,
+  "tag": "home"
+ },
+ {
+  "id": "dl0076",
+  "w": "humidifier",
+  "pos": "n.",
+  "ko": "가습기",
+  "ex": "I turn on the humidifier when the air is dry.",
+  "exKo": "공기가 건조하면 가습기를 켠다.",
+  "order": [
+   "나는",
+   "켠다",
+   "[가습기]를",
+   "공기가 건조할 때"
+  ],
+  "set": "daily",
+  "rank": 76,
+  "tag": "home"
+ },
+ {
+  "id": "dl0077",
+  "w": "dehumidifier",
+  "pos": "n.",
+  "ko": "제습기",
+  "ex": "We run the dehumidifier in the rainy season.",
+  "exKo": "장마철에는 제습기를 돌린다.",
+  "order": [
+   "우리는",
+   "돌린다",
+   "[제습기]를",
+   "장마철에"
+  ],
+  "set": "daily",
+  "rank": 77,
+  "tag": "home"
+ },
+ {
+  "id": "dl0078",
+  "w": "air purifier",
+  "pos": "n.",
+  "ko": "공기청정기",
+  "ex": "The air purifier is on because of the fine dust.",
+  "exKo": "미세먼지 때문에 공기청정기를 켜 두었다.",
+  "order": [
+   "[공기청정기]가",
+   "켜져 있다",
+   "미세먼지 때문에"
+  ],
+  "set": "daily",
+  "rank": 78,
+  "tag": "home"
+ },
+ {
+  "id": "dl0079",
+  "w": "thermostat",
+  "pos": "n.",
+  "ko": "온도 조절기",
+  "ex": "Set the thermostat to 22 degrees.",
+  "exKo": "온도 조절기를 22도로 맞춰.",
+  "order": [
+   "맞춰",
+   "[온도 조절기]를",
+   "22도로"
+  ],
+  "set": "daily",
+  "rank": 79,
+  "tag": "home"
+ },
+ {
+  "id": "dl0080",
+  "w": "boiler",
+  "pos": "n.",
+  "ko": "보일러",
+  "ex": "The boiler broke, so we have no hot water.",
+  "exKo": "보일러가 고장 나서 온수가 안 나온다.",
+  "order": [
+   "[보일러]가",
+   "고장 났다",
+   "그래서 우리는 온수가 없다"
+  ],
+  "set": "daily",
+  "rank": 80,
+  "tag": "home"
+ },
+ {
+  "id": "dl0081",
+  "w": "floor heating",
+  "pos": "n.",
+  "ko": "바닥 난방",
+  "ex": "Korean apartments usually have floor heating.",
+  "exKo": "한국 아파트에는 보통 바닥 난방이 있다.",
+  "order": [
+   "한국 아파트들은",
+   "보통",
+   "가지고 있다",
+   "[바닥 난방]을"
+  ],
+  "set": "daily",
+  "rank": 81,
+  "tag": "home",
+  "note": "온돌; underfloor heating이라고도 함"
+ },
+ {
+  "id": "dl0082",
+  "w": "freezer",
+  "pos": "n.",
+  "ko": "냉동실; 냉동고",
+  "ex": "There's ice cream in the freezer.",
+  "exKo": "냉동실에 아이스크림이 있다.",
+  "order": [
+   "있다",
+   "아이스크림이",
+   "[냉동실]에"
+  ],
+  "set": "daily",
+  "rank": 82,
+  "tag": "home"
+ },
+ {
+  "id": "dl0083",
+  "w": "gas stove",
+  "pos": "n.",
+  "ko": "가스레인지",
+  "ex": "Turn off the gas stove before you leave.",
+  "exKo": "나가기 전에 가스레인지를 꺼.",
+  "order": [
+   "꺼",
+   "[가스레인지]를",
+   "네가 나가기 전에"
+  ],
+  "set": "daily",
+  "rank": 83,
+  "tag": "home",
+  "note": "가스레인지는 콩글리시"
+ },
+ {
+  "id": "dl0084",
+  "w": "range hood",
+  "pos": "n.",
+  "ko": "주방 후드; 환풍기",
+  "ex": "Turn on the range hood when you fry fish.",
+  "exKo": "생선 구울 때 후드를 켜.",
+  "order": [
+   "켜",
+   "[주방 후드]를",
+   "네가 생선을 튀길 때"
+  ],
+  "set": "daily",
+  "rank": 84,
+  "tag": "home"
+ },
+ {
+  "id": "dl0085",
+  "w": "dishwasher",
+  "pos": "n.",
+  "ko": "식기세척기",
+  "ex": "Put the plates in the dishwasher.",
+  "exKo": "접시는 식기세척기에 넣어.",
+  "order": [
+   "넣어",
+   "접시들을",
+   "[식기세척기]에"
+  ],
+  "set": "daily",
+  "rank": 85,
+  "tag": "home"
+ },
+ {
+  "id": "dl0086",
+  "w": "rice cooker",
+  "pos": "n.",
+  "ko": "전기밥솥",
+  "ex": "The rice cooker plays a song when the rice is ready.",
+  "exKo": "밥이 다 되면 밥솥에서 노래가 나온다.",
+  "order": [
+   "[전기밥솥]이",
+   "노래를 튼다",
+   "밥이 준비되면"
+  ],
+  "set": "daily",
+  "rank": 86,
+  "tag": "home"
+ },
+ {
+  "id": "dl0087",
+  "w": "toaster",
+  "pos": "n.",
+  "ko": "토스터",
+  "ex": "The bread is stuck in the toaster.",
+  "exKo": "빵이 토스터에 끼었다.",
+  "order": [
+   "빵이",
+   "끼었다",
+   "[토스터]에"
+  ],
+  "set": "daily",
+  "rank": 87,
+  "tag": "home"
+ },
+ {
+  "id": "dl0088",
+  "w": "blender",
+  "pos": "n.",
+  "ko": "믹서기; 블렌더",
+  "ex": "I make smoothies in the blender every morning.",
+  "exKo": "매일 아침 믹서기로 스무디를 만든다.",
+  "order": [
+   "나는",
+   "만든다",
+   "스무디를",
+   "[믹서기]로",
+   "매일 아침"
+  ],
+  "set": "daily",
+  "rank": 88,
+  "tag": "home",
+  "note": "믹서는 콩글리시; mixer는 반죽기"
+ },
+ {
+  "id": "dl0089",
+  "w": "kettle",
+  "pos": "n.",
+  "ko": "주전자; 전기 포트",
+  "ex": "The kettle is boiling. Do you want tea?",
+  "exKo": "물 끓고 있어. 차 마실래?",
+  "order": [
+   "[주전자]가",
+   "끓고 있다",
+   "너 차 원하니"
+  ],
+  "set": "daily",
+  "rank": 89,
+  "tag": "home",
+  "note": "electric kettle: 전기 포트"
+ },
+ {
+  "id": "dl0090",
+  "w": "coffee maker",
+  "pos": "n.",
+  "ko": "커피 메이커",
+  "ex": "I set the coffee maker before I go to bed.",
+  "exKo": "자기 전에 커피 메이커를 맞춰 둔다.",
+  "order": [
+   "나는",
+   "맞춘다",
+   "[커피 메이커]를",
+   "내가 자러 가기 전에"
+  ],
+  "set": "daily",
+  "rank": 90,
+  "tag": "home"
+ },
+ {
+  "id": "dl0091",
+  "w": "water purifier",
+  "pos": "n.",
+  "ko": "정수기",
+  "ex": "We drink water from the water purifier.",
+  "exKo": "우리는 정수기 물을 마신다.",
+  "order": [
+   "우리는",
+   "마신다",
+   "물을",
+   "[정수기]에서"
+  ],
+  "set": "daily",
+  "rank": 91,
+  "tag": "home"
+ },
+ {
+  "id": "dl0092",
+  "w": "robot vacuum",
+  "pos": "n.",
+  "ko": "로봇 청소기",
+  "ex": "The robot vacuum cleans while we're at work.",
+  "exKo": "우리가 출근해 있는 동안 로봇 청소기가 청소한다.",
+  "order": [
+   "[로봇 청소기]가",
+   "청소한다",
+   "우리가 일하는 동안"
+  ],
+  "set": "daily",
+  "rank": 92,
+  "tag": "home"
+ },
+ {
+  "id": "dl0093",
+  "w": "ironing board",
+  "pos": "n.",
+  "ko": "다림질판",
+  "ex": "Set up the ironing board in the bedroom.",
+  "exKo": "다림질판을 침실에 펴 놔.",
+  "order": [
+   "펴 놔",
+   "[다림질판]을",
+   "침실에"
+  ],
+  "set": "daily",
+  "rank": 93,
+  "tag": "home"
+ },
+ {
+  "id": "dl0094",
+  "w": "sewing machine",
+  "pos": "n.",
+  "ko": "재봉틀",
+  "ex": "My mother fixed my pants with her sewing machine.",
+  "exKo": "엄마가 재봉틀로 내 바지를 고쳐 주셨다.",
+  "order": [
+   "내 엄마는",
+   "고쳤다",
+   "내 바지를",
+   "그녀의 [재봉틀]로"
+  ],
+  "set": "daily",
+  "rank": 94,
+  "tag": "home"
+ },
+ {
+  "id": "dl0095",
+  "w": "mildew",
+  "pos": "n.",
+  "ko": "곰팡이; 흰곰팡이",
+  "ex": "There is mildew on the shower curtain.",
+  "exKo": "샤워 커튼에 곰팡이가 피었다.",
+  "order": [
+   "있다",
+   "[곰팡이]가",
+   "샤워 커튼에"
+  ],
+  "set": "daily",
+  "rank": 95,
+  "tag": "home",
+  "note": "mold보다 습한 곳의 얇은 곰팡이"
+ },
+ {
+  "id": "dl0096",
+  "w": "dusty",
+  "pos": "adj.",
+  "ko": "먼지투성이인",
+  "ex": "The old fan is very dusty.",
+  "exKo": "오래된 선풍기에 먼지가 잔뜩 끼었다.",
+  "order": [
+   "오래된 선풍기는",
+   "아주",
+   "[먼지투성이다]"
+  ],
+  "set": "daily",
+  "rank": 96,
+  "tag": "home"
+ },
+ {
+  "id": "dl0097",
+  "w": "cobweb",
+  "pos": "n.",
+  "ko": "거미줄",
+  "ex": "There are cobwebs in the corner of the ceiling.",
+  "f": "cobwebs",
+  "exKo": "천장 구석에 거미줄이 있다.",
+  "order": [
+   "있다",
+   "[거미줄]이",
+   "구석에",
+   "천장의"
+  ],
+  "set": "daily",
+  "rank": 97,
+  "tag": "home"
+ },
+ {
+  "id": "dl0098",
+  "w": "cockroach",
+  "pos": "n.",
+  "ko": "바퀴벌레",
+  "ex": "I saw a cockroach in the kitchen last night.",
+  "exKo": "어젯밤 부엌에서 바퀴벌레를 봤다.",
+  "order": [
+   "나는",
+   "봤다",
+   "[바퀴벌레]를",
+   "부엌에서",
+   "어젯밤"
+  ],
+  "set": "daily",
+  "rank": 98,
+  "tag": "home",
+  "note": "줄여서 roach"
+ },
+ {
+  "id": "dl0099",
+  "w": "pest control",
+  "pos": "n.",
+  "ko": "해충 방제",
+  "ex": "We called pest control about the ants.",
+  "exKo": "개미 때문에 해충 방제 업체를 불렀다.",
+  "order": [
+   "우리는",
+   "불렀다",
+   "[해충 방제 업체]를",
+   "개미에 대해"
+  ],
+  "set": "daily",
+  "rank": 99,
+  "tag": "home"
+ },
+ {
+  "id": "dl0100",
+  "w": "bug spray",
+  "pos": "n.",
+  "ko": "살충제; 벌레 퇴치제",
+  "ex": "Spray some bug spray before we go camping.",
+  "exKo": "캠핑 가기 전에 벌레 퇴치제를 좀 뿌려.",
+  "order": [
+   "뿌려",
+   "약간의 [벌레 퇴치제]를",
+   "우리가 캠핑 가기 전에"
+  ],
+  "set": "daily",
+  "rank": 100,
+  "tag": "home"
+ },
+ {
+  "id": "dl0101",
+  "w": "mousetrap",
+  "pos": "n.",
+  "ko": "쥐덫",
+  "ex": "We put a mousetrap in the garage.",
+  "exKo": "차고에 쥐덫을 놓았다.",
+  "order": [
+   "우리는",
+   "놓았다",
+   "[쥐덫]을",
+   "차고에"
+  ],
+  "set": "daily",
+  "rank": 101,
+  "tag": "home"
+ },
+ {
+  "id": "dl0102",
+  "w": "scrubber",
+  "pos": "n.",
+  "ko": "수세미; 솔",
+  "ex": "Use a scrubber for the burnt pan.",
+  "exKo": "탄 냄비는 수세미로 문질러.",
+  "order": [
+   "사용해",
+   "[수세미]를",
+   "탄 냄비에"
+  ],
+  "set": "daily",
+  "rank": 102,
+  "tag": "home"
+ },
+ {
+  "id": "dl0103",
+  "w": "fabric softener",
+  "pos": "n.",
+  "ko": "섬유 유연제",
+  "ex": "I like the smell of this fabric softener.",
+  "exKo": "이 섬유 유연제 냄새가 좋다.",
+  "order": [
+   "나는",
+   "좋아한다",
+   "냄새를",
+   "이 [섬유 유연제]의"
+  ],
+  "set": "daily",
+  "rank": 103,
+  "tag": "home"
+ },
+ {
+  "id": "dl0104",
+  "w": "bleach",
+  "pos": "n. / v.",
+  "ko": "표백제; 표백하다",
+  "ex": "Don't use bleach on colored clothes.",
+  "exKo": "색깔 옷에는 표백제를 쓰지 마.",
+  "order": [
+   "쓰지 마",
+   "[표백제]를",
+   "색깔 있는 옷에"
+  ],
+  "set": "daily",
+  "rank": 104,
+  "tag": "home",
+  "note": "락스(상표명)를 bleach라고 함"
+ },
+ {
+  "id": "dl0105",
+  "w": "glass cleaner",
+  "pos": "n.",
+  "ko": "유리 세정제",
+  "ex": "Spray glass cleaner on the mirror and wipe it.",
+  "exKo": "거울에 유리 세정제를 뿌리고 닦아.",
+  "order": [
+   "뿌려",
+   "[유리 세정제]를",
+   "거울에",
+   "그리고 닦아"
+  ],
+  "set": "daily",
+  "rank": 105,
+  "tag": "home"
+ },
+ {
+  "id": "dl0106",
+  "w": "declutter",
+  "pos": "v.",
+  "ko": "(안 쓰는 물건을) 정리하다; 비우다",
+  "ex": "I want to declutter my closet this weekend.",
+  "exKo": "이번 주말에 옷장을 정리하고 싶다.",
+  "order": [
+   "나는",
+   "원한다",
+   "[정리하기를]",
+   "내 옷장을",
+   "이번 주말에"
+  ],
+  "set": "daily",
+  "rank": 106,
+  "tag": "home",
+  "note": "버리고 줄이는 정리"
+ },
+ {
+  "id": "dl0107",
+  "w": "scrub",
+  "pos": "v.",
+  "ko": "문질러 씻다; 박박 닦다",
+  "ex": "I scrubbed the bathtub for an hour.",
+  "f": "scrubbed",
+  "exKo": "욕조를 한 시간 동안 박박 닦았다.",
+  "order": [
+   "나는",
+   "[박박 닦았다]",
+   "욕조를",
+   "한 시간 동안"
+  ],
+  "set": "daily",
+  "rank": 107,
+  "tag": "home"
+ },
+ {
+  "id": "dl0108",
+  "w": "polish",
+  "pos": "v.",
+  "ko": "광내다; 닦다",
+  "ex": "He polishes his shoes every Sunday.",
+  "f": "polishes",
+  "exKo": "그는 일요일마다 구두를 닦는다.",
+  "order": [
+   "그는",
+   "[광을 낸다]",
+   "그의 구두를",
+   "일요일마다"
+  ],
+  "set": "daily",
+  "rank": 108,
+  "tag": "home",
+  "note": "Polish(폴란드어)와 철자 같음"
+ },
+ {
+  "id": "dl0109",
+  "w": "dry the dishes",
+  "pos": "expr.",
+  "ko": "그릇의 물기를 닦다",
+  "ex": "You wash, and I'll dry the dishes.",
+  "exKo": "네가 씻으면 내가 그릇 물기를 닦을게.",
+  "order": [
+   "네가 씻어라",
+   "그리고 나는",
+   "[그릇 물기를 닦을게]"
+  ],
+  "set": "daily",
+  "rank": 109,
+  "tag": "home"
+ },
+ {
+  "id": "dl0110",
+  "w": "hang the laundry",
+  "pos": "expr.",
+  "ko": "빨래를 널다",
+  "ex": "I hang the laundry on the balcony.",
+  "exKo": "나는 베란다에 빨래를 넌다.",
+  "order": [
+   "나는",
+   "[빨래를 넌다]",
+   "베란다에"
+  ],
+  "set": "daily",
+  "rank": 110,
+  "tag": "home"
+ },
+ {
+  "id": "dl0111",
+  "w": "unload",
+  "pos": "v.",
+  "ko": "(짐·식기 등을) 꺼내다; 내리다",
+  "ex": "Can you unload the dishwasher?",
+  "exKo": "식기세척기에서 그릇 좀 꺼내 줄래?",
+  "order": [
+   "해 줄 수 있니",
+   "[꺼내는 것을]",
+   "식기세척기를"
+  ],
+  "set": "daily",
+  "rank": 111,
+  "tag": "home",
+  "note": "반대: load"
+ },
+ {
+  "id": "dl0112",
+  "w": "toilet seat",
+  "pos": "n.",
+  "ko": "변기 시트",
+  "ex": "Please put the toilet seat down.",
+  "exKo": "변기 시트 좀 내려 줘.",
+  "order": [
+   "내려 줘",
+   "[변기 시트]를"
+  ],
+  "set": "daily",
+  "rank": 112,
+  "tag": "home"
+ },
+ {
+  "id": "dl0113",
+  "w": "bathtub",
+  "pos": "n.",
+  "ko": "욕조",
+  "ex": "The kids love playing in the bathtub.",
+  "exKo": "아이들은 욕조에서 노는 걸 좋아한다.",
+  "order": [
+   "아이들은",
+   "좋아한다",
+   "노는 것을",
+   "[욕조]에서"
+  ],
+  "set": "daily",
+  "rank": 113,
+  "tag": "home",
+  "note": "줄여서 tub"
+ },
+ {
+  "id": "dl0114",
+  "w": "shower head",
+  "pos": "n.",
+  "ko": "샤워기 헤드",
+  "ex": "The water pressure from the shower head is weak.",
+  "exKo": "샤워기 수압이 약하다.",
+  "order": [
+   "수압이",
+   "[샤워기 헤드]에서 나오는",
+   "약하다"
+  ],
+  "set": "daily",
+  "rank": 114,
+  "tag": "home"
+ },
+ {
+  "id": "dl0115",
+  "w": "shower curtain",
+  "pos": "n.",
+  "ko": "샤워 커튼",
+  "ex": "Close the shower curtain so the floor stays dry.",
+  "exKo": "바닥이 젖지 않게 샤워 커튼을 쳐.",
+  "order": [
+   "닫아",
+   "[샤워 커튼]을",
+   "바닥이 마른 상태로 있게"
+  ],
+  "set": "daily",
+  "rank": 115,
+  "tag": "home"
+ },
+ {
+  "id": "dl0116",
+  "w": "towel rack",
+  "pos": "n.",
+  "ko": "수건걸이",
+  "ex": "Hang your wet towel on the towel rack.",
+  "exKo": "젖은 수건은 수건걸이에 걸어.",
+  "order": [
+   "걸어",
+   "네 젖은 수건을",
+   "[수건걸이]에"
+  ],
+  "set": "daily",
+  "rank": 116,
+  "tag": "home"
+ },
+ {
+  "id": "dl0117",
+  "w": "soap dispenser",
+  "pos": "n.",
+  "ko": "비누 디스펜서; 물비누 통",
+  "ex": "The soap dispenser in the restroom is empty.",
+  "exKo": "화장실 물비누 통이 비어 있다.",
+  "order": [
+   "[물비누 통]이",
+   "화장실의",
+   "비어 있다"
+  ],
+  "set": "daily",
+  "rank": 117,
+  "tag": "home"
+ },
+ {
+  "id": "dl0118",
+  "w": "bath mat",
+  "pos": "n.",
+  "ko": "욕실 매트",
+  "ex": "Step on the bath mat when you get out.",
+  "exKo": "나올 때 욕실 매트를 밟아.",
+  "order": [
+   "밟아",
+   "[욕실 매트]를",
+   "네가 나올 때"
+  ],
+  "set": "daily",
+  "rank": 118,
+  "tag": "home"
+ },
+ {
+  "id": "dl0119",
+  "w": "laundry basket",
+  "pos": "n.",
+  "ko": "빨래 바구니",
+  "ex": "Put your dirty socks in the laundry basket.",
+  "exKo": "더러운 양말은 빨래 바구니에 넣어.",
+  "order": [
+   "넣어",
+   "네 더러운 양말을",
+   "[빨래 바구니]에"
+  ],
+  "set": "daily",
+  "rank": 119,
+  "tag": "home"
+ },
+ {
+  "id": "dl0120",
+  "w": "clothespin",
+  "pos": "n.",
+  "ko": "빨래집게",
+  "ex": "Use clothespins so the shirts don't fly away.",
+  "f": "clothespins",
+  "exKo": "셔츠가 날아가지 않게 빨래집게를 써.",
+  "order": [
+   "사용해",
+   "[빨래집게]를",
+   "셔츠가 날아가지 않도록"
+  ],
+  "set": "daily",
+  "rank": 120,
+  "tag": "home",
+  "note": "영국: clothes peg"
+ },
+ {
+  "id": "dl0121",
+  "w": "drying rack",
+  "pos": "n.",
+  "ko": "빨래 건조대",
+  "ex": "The towels are on the drying rack.",
+  "exKo": "수건은 빨래 건조대에 있다.",
+  "order": [
+   "수건들은",
+   "있다",
+   "[빨래 건조대]에"
+  ],
+  "set": "daily",
+  "rank": 121,
+  "tag": "home"
+ },
+ {
+  "id": "dl0122",
+  "w": "stain remover",
+  "pos": "n.",
+  "ko": "얼룩 제거제",
+  "ex": "Try a stain remover on the coffee stain.",
+  "exKo": "커피 얼룩에 얼룩 제거제를 써 봐.",
+  "order": [
+   "써 봐",
+   "[얼룩 제거제]를",
+   "커피 얼룩에"
+  ],
+  "set": "daily",
+  "rank": 122,
+  "tag": "home"
+ },
+ {
+  "id": "dl0123",
+  "w": "lint",
+  "pos": "n.",
+  "ko": "보풀; 섬유 먼지",
+  "ex": "Clean the lint out of the dryer filter.",
+  "exKo": "건조기 필터의 먼지를 청소해.",
+  "order": [
+   "청소해",
+   "[섬유 먼지]를",
+   "건조기 필터에서"
+  ],
+  "set": "daily",
+  "rank": 123,
+  "tag": "home",
+  "note": "lint roller: 돌돌이"
+ },
+ {
+  "id": "dl0124",
+  "w": "spin cycle",
+  "pos": "n.",
+  "ko": "탈수",
+  "ex": "The washer shakes during the spin cycle.",
+  "exKo": "세탁기가 탈수할 때 흔들린다.",
+  "order": [
+   "세탁기가",
+   "흔들린다",
+   "[탈수] 중에"
+  ],
+  "set": "daily",
+  "rank": 124,
+  "tag": "home"
+ },
+ {
+  "id": "dl0125",
+  "w": "handyman",
+  "pos": "n.",
+  "ko": "수리공; 손재주 좋은 사람",
+  "ex": "We hired a handyman to fix the door.",
+  "exKo": "문을 고치려고 수리공을 불렀다.",
+  "order": [
+   "우리는",
+   "고용했다",
+   "[수리공]을",
+   "문을 고치기 위해"
+  ],
+  "set": "daily",
+  "rank": 125,
+  "tag": "home"
+ },
+ {
+  "id": "dl0126",
+  "w": "plumber",
+  "pos": "n.",
+  "ko": "배관공",
+  "ex": "The plumber is coming at 3 p.m.",
+  "exKo": "배관공이 오후 3시에 온다.",
+  "order": [
+   "[배관공]이",
+   "온다",
+   "오후 3시에"
+  ],
+  "set": "daily",
+  "rank": 126,
+  "tag": "home"
+ },
+ {
+  "id": "dl0127",
+  "w": "electrician",
+  "pos": "n.",
+  "ko": "전기 기사",
+  "ex": "Call an electrician. Don't fix it yourself.",
+  "exKo": "전기 기사를 불러. 직접 고치지 마.",
+  "order": [
+   "불러",
+   "[전기 기사]를",
+   "고치지 마",
+   "직접"
+  ],
+  "set": "daily",
+  "rank": 127,
+  "tag": "home"
+ },
+ {
+  "id": "dl0128",
+  "w": "toolbox",
+  "pos": "n.",
+  "ko": "공구함",
+  "ex": "The screwdriver is in the red toolbox.",
+  "exKo": "드라이버는 빨간 공구함에 있다.",
+  "order": [
+   "드라이버는",
+   "있다",
+   "빨간 [공구함]에"
+  ],
+  "set": "daily",
+  "rank": 128,
+  "tag": "home"
+ },
+ {
+  "id": "dl0129",
+  "w": "screwdriver",
+  "pos": "n.",
+  "ko": "드라이버",
+  "ex": "I need a small screwdriver to open the battery cover.",
+  "exKo": "배터리 덮개를 열려면 작은 드라이버가 필요하다.",
+  "order": [
+   "나는",
+   "필요하다",
+   "작은 [드라이버]가",
+   "배터리 덮개를 열기 위해"
+  ],
+  "set": "daily",
+  "rank": 129,
+  "tag": "home",
+  "note": "자동차 운전자(driver)와 다름"
+ },
+ {
+  "id": "dl0130",
+  "w": "wrench",
+  "pos": "n.",
+  "ko": "렌치; 스패너",
+  "ex": "Pass me the wrench, please.",
+  "exKo": "렌치 좀 건네 줘.",
+  "order": [
+   "건네 줘",
+   "나에게",
+   "[렌치]를",
+   "부탁해"
+  ],
+  "set": "daily",
+  "rank": 130,
+  "tag": "home",
+  "note": "영국: spanner"
+ },
+ {
+  "id": "dl0131",
+  "w": "pliers",
+  "pos": "n.",
+  "ko": "펜치; 집게",
+  "ex": "Use pliers to pull out the old nail.",
+  "exKo": "펜치로 오래된 못을 뽑아.",
+  "order": [
+   "사용해",
+   "[펜치]를",
+   "뽑기 위해",
+   "오래된 못을"
+  ],
+  "set": "daily",
+  "rank": 131,
+  "tag": "home",
+  "note": "항상 복수형"
+ },
+ {
+  "id": "dl0132",
+  "w": "tape measure",
+  "pos": "n.",
+  "ko": "줄자",
+  "ex": "Measure the window with a tape measure.",
+  "exKo": "줄자로 창문 크기를 재.",
+  "order": [
+   "재",
+   "창문을",
+   "[줄자]로"
+  ],
+  "set": "daily",
+  "rank": 132,
+  "tag": "home"
+ },
+ {
+  "id": "dl0133",
+  "w": "duct tape",
+  "pos": "n.",
+  "ko": "강력 테이프; 덕트 테이프",
+  "ex": "I fixed the box with duct tape.",
+  "exKo": "강력 테이프로 상자를 고쳤다.",
+  "order": [
+   "나는",
+   "고쳤다",
+   "상자를",
+   "[강력 테이프]로"
+  ],
+  "set": "daily",
+  "rank": 133,
+  "tag": "home"
+ },
+ {
+  "id": "dl0134",
+  "w": "circuit breaker",
+  "pos": "n.",
+  "ko": "누전 차단기",
+  "ex": "The circuit breaker tripped, and the lights went out.",
+  "exKo": "차단기가 내려가서 불이 나갔다.",
+  "order": [
+   "[누전 차단기]가",
+   "내려갔다",
+   "그리고 불이 나갔다"
+  ],
+  "set": "daily",
+  "rank": 134,
+  "tag": "home"
+ },
+ {
+  "id": "dl0135",
+  "w": "smoke detector",
+  "pos": "n.",
+  "ko": "화재경보기; 연기 감지기",
+  "ex": "The smoke detector beeps when I cook fish.",
+  "exKo": "생선을 구우면 화재경보기가 삑삑 울린다.",
+  "order": [
+   "[연기 감지기]가",
+   "삑삑 울린다",
+   "내가 생선을 요리할 때"
+  ],
+  "set": "daily",
+  "rank": 135,
+  "tag": "home"
+ },
+ {
+  "id": "dl0136",
+  "w": "fire extinguisher",
+  "pos": "n.",
+  "ko": "소화기",
+  "ex": "Keep a fire extinguisher in the kitchen.",
+  "exKo": "부엌에 소화기를 두세요.",
+  "order": [
+   "두세요",
+   "[소화기]를",
+   "부엌에"
+  ],
+  "set": "daily",
+  "rank": 136,
+  "tag": "home"
+ },
+ {
+  "id": "dl0137",
+  "w": "gas leak",
+  "pos": "n.",
+  "ko": "가스 누출",
+  "ex": "If you smell gas, there may be a gas leak.",
+  "exKo": "가스 냄새가 나면 가스가 새는 것일 수 있다.",
+  "order": [
+   "만약 가스 냄새가 나면",
+   "있을 수 있다",
+   "[가스 누출]이"
+  ],
+  "set": "daily",
+  "rank": 137,
+  "tag": "home"
+ },
+ {
+  "id": "dl0138",
+  "w": "spare key",
+  "pos": "n.",
+  "ko": "여분 열쇠; 보조 키",
+  "ex": "I keep a spare key at my mom's house.",
+  "exKo": "여분 열쇠를 엄마 집에 둔다.",
+  "order": [
+   "나는",
+   "둔다",
+   "[여분 열쇠]를",
+   "내 엄마 집에"
+  ],
+  "set": "daily",
+  "rank": 138,
+  "tag": "home"
+ },
+ {
+  "id": "dl0139",
+  "w": "locksmith",
+  "pos": "n.",
+  "ko": "열쇠공; 열쇠 수리점",
+  "ex": "I called a locksmith because I lost my keys.",
+  "exKo": "열쇠를 잃어버려서 열쇠공을 불렀다.",
+  "order": [
+   "나는",
+   "불렀다",
+   "[열쇠공]을",
+   "내가 열쇠를 잃어버려서"
+  ],
+  "set": "daily",
+  "rank": 139,
+  "tag": "home"
+ },
+ {
+  "id": "dl0140",
+  "w": "locked out",
+  "pos": "adj.",
+  "ko": "문이 잠겨 못 들어가는",
+  "ex": "I got locked out of my apartment again.",
+  "exKo": "또 문이 잠겨서 집에 못 들어갔다.",
+  "order": [
+   "나는",
+   "[문이 잠겨 못 들어갔다]",
+   "내 아파트에",
+   "또"
+  ],
+  "set": "daily",
+  "rank": 140,
+  "tag": "home",
+  "note": "lock myself out: 열쇠를 두고 나와 문이 잠기다"
+ },
+ {
+  "id": "dl0141",
+  "w": "shoe rack",
+  "pos": "n.",
+  "ko": "신발장; 신발 거치대",
+  "ex": "Put your shoes on the shoe rack.",
+  "exKo": "신발은 신발장에 올려놔.",
+  "order": [
+   "놓아",
+   "네 신발을",
+   "[신발장]에"
+  ],
+  "set": "daily",
+  "rank": 141,
+  "tag": "home"
+ },
+ {
+  "id": "dl0142",
+  "w": "umbrella stand",
+  "pos": "n.",
+  "ko": "우산꽂이",
+  "ex": "Leave your wet umbrella in the umbrella stand.",
+  "exKo": "젖은 우산은 우산꽂이에 두세요.",
+  "order": [
+   "두세요",
+   "당신의 젖은 우산을",
+   "[우산꽂이]에"
+  ],
+  "set": "daily",
+  "rank": 142,
+  "tag": "home"
+ },
+ {
+  "id": "dl0143",
+  "w": "coat rack",
+  "pos": "n.",
+  "ko": "옷걸이 스탠드",
+  "ex": "You can hang your jacket on the coat rack.",
+  "exKo": "재킷은 옷걸이에 걸어도 돼요.",
+  "order": [
+   "당신은 걸 수 있다",
+   "당신의 재킷을",
+   "[옷걸이 스탠드]에"
+  ],
+  "set": "daily",
+  "rank": 143,
+  "tag": "home"
+ },
+ {
+  "id": "dl0144",
+  "w": "storage box",
+  "pos": "n.",
+  "ko": "수납함; 보관 상자",
+  "ex": "I keep winter clothes in a storage box.",
+  "exKo": "겨울옷은 수납함에 보관한다.",
+  "order": [
+   "나는",
+   "보관한다",
+   "겨울옷을",
+   "[수납함]에"
+  ],
+  "set": "daily",
+  "rank": 144,
+  "tag": "home"
+ },
+ {
+  "id": "dl0145",
+  "w": "walk-in closet",
+  "pos": "n.",
+  "ko": "드레스룸",
+  "ex": "The main bedroom has a walk-in closet.",
+  "exKo": "안방에 드레스룸이 있다.",
+  "order": [
+   "안방은",
+   "가지고 있다",
+   "[드레스룸]을"
+  ],
+  "set": "daily",
+  "rank": 145,
+  "tag": "home",
+  "note": "드레스룸은 콩글리시"
+ },
+ {
+  "id": "dl0146",
+  "w": "cushion",
+  "pos": "n.",
+  "ko": "쿠션; 방석",
+  "ex": "She put a soft cushion on the chair.",
+  "exKo": "그녀는 의자에 부드러운 방석을 깔았다.",
+  "order": [
+   "그녀는",
+   "놓았다",
+   "부드러운 [방석]을",
+   "의자에"
+  ],
+  "set": "daily",
+  "rank": 146,
+  "tag": "home"
+ },
+ {
+  "id": "dl0147",
+  "w": "picture frame",
+  "pos": "n.",
+  "ko": "액자",
+  "ex": "There is a family photo in the picture frame.",
+  "exKo": "액자에 가족사진이 있다.",
+  "order": [
+   "있다",
+   "가족사진이",
+   "[액자]에"
+  ],
+  "set": "daily",
+  "rank": 147,
+  "tag": "home"
+ },
+ {
+  "id": "dl0148",
+  "w": "vase",
+  "pos": "n.",
+  "ko": "꽃병",
+  "ex": "Put the flowers in a vase with water.",
+  "exKo": "꽃을 물 담긴 꽃병에 꽂아.",
+  "order": [
+   "꽂아",
+   "꽃을",
+   "[꽃병]에",
+   "물이 담긴"
+  ],
+  "set": "daily",
+  "rank": 148,
+  "tag": "home",
+  "note": "미국 발음 '베이스', 영국 '바즈'"
+ },
+ {
+  "id": "dl0149",
+  "w": "houseplant",
+  "pos": "n.",
+  "ko": "실내 화초",
+  "ex": "Houseplants make the room feel fresh.",
+  "f": "Houseplants",
+  "exKo": "실내 화초는 방을 상쾌하게 만든다.",
+  "order": [
+   "[실내 화초]들은",
+   "만든다",
+   "방을",
+   "상쾌하게 느껴지게"
+  ],
+  "set": "daily",
+  "rank": 149,
+  "tag": "home"
+ },
+ {
+  "id": "dl0150",
+  "w": "flowerpot",
+  "pos": "n.",
+  "ko": "화분",
+  "ex": "The cat knocked over my flowerpot.",
+  "exKo": "고양이가 내 화분을 넘어뜨렸다.",
+  "order": [
+   "고양이가",
+   "넘어뜨렸다",
+   "내 [화분]을"
+  ],
+  "set": "daily",
+  "rank": 150,
+  "tag": "home"
+ },
+ {
+  "id": "dl0151",
+  "w": "watering can",
+  "pos": "n.",
+  "ko": "물뿌리개",
+  "ex": "Fill the watering can and water the plants.",
+  "exKo": "물뿌리개에 물을 채워서 화초에 물을 줘.",
+  "order": [
+   "채워",
+   "[물뿌리개]를",
+   "그리고 물을 줘",
+   "화초에"
+  ],
+  "set": "daily",
+  "rank": 151,
+  "tag": "home"
+ },
+ {
+  "id": "dl0152",
+  "w": "lawn mower",
+  "pos": "n.",
+  "ko": "잔디 깎는 기계",
+  "ex": "My neighbor's lawn mower woke me up.",
+  "exKo": "옆집 잔디 깎는 기계 소리에 잠이 깼다.",
+  "order": [
+   "내 이웃의 [잔디 깎는 기계]가",
+   "깨웠다",
+   "나를"
+  ],
+  "set": "daily",
+  "rank": 152,
+  "tag": "home"
+ },
+ {
+  "id": "dl0153",
+  "w": "mailbox",
+  "pos": "n.",
+  "ko": "우편함",
+  "ex": "Check the mailbox for the electricity bill.",
+  "exKo": "우편함에 전기 요금 고지서 왔는지 봐.",
+  "order": [
+   "확인해",
+   "[우편함]을",
+   "전기 요금 고지서를 찾아"
+  ],
+  "set": "daily",
+  "rank": 153,
+  "tag": "home",
+  "note": "영국: postbox(우체통)"
+ },
+ {
+  "id": "dl0154",
+  "w": "litter box",
+  "pos": "n.",
+  "ko": "고양이 화장실",
+  "ex": "I clean the cat's litter box every day.",
+  "exKo": "매일 고양이 화장실을 청소한다.",
+  "order": [
+   "나는",
+   "청소한다",
+   "고양이의 [화장실]을",
+   "매일"
+  ],
+  "set": "daily",
+  "rank": 154,
+  "tag": "home"
+ },
+ {
+  "id": "dl0155",
+  "w": "leash",
+  "pos": "n.",
+  "ko": "(개) 목줄",
+  "ex": "Keep your dog on a leash in the park.",
+  "exKo": "공원에서는 개에게 목줄을 채우세요.",
+  "order": [
+   "유지하세요",
+   "당신의 개를",
+   "[목줄]에",
+   "공원에서"
+  ],
+  "set": "daily",
+  "rank": 155,
+  "tag": "home"
+ },
+ {
+  "id": "dl0156",
+  "w": "clutter",
+  "pos": "n.",
+  "ko": "잡동사니; 어수선함",
+  "ex": "There's too much clutter on my desk.",
+  "exKo": "내 책상 위에 잡동사니가 너무 많다.",
+  "order": [
+   "있다",
+   "너무 많은 [잡동사니]가",
+   "내 책상 위에"
+  ],
+  "set": "daily",
+  "rank": 156,
+  "tag": "home"
+ },
+ {
+  "id": "dl0157",
+  "w": "cluttered",
+  "pos": "adj.",
+  "ko": "어수선한; 잡동사니로 가득한",
+  "ex": "The garage is cluttered with old boxes.",
+  "exKo": "차고가 낡은 상자들로 어수선하다.",
+  "order": [
+   "차고는",
+   "[어수선하다]",
+   "낡은 상자들로"
+  ],
+  "set": "daily",
+  "rank": 157,
+  "tag": "home"
+ },
+ {
+  "id": "dl0158",
+  "w": "spotless",
+  "pos": "adj.",
+  "ko": "티 없이 깨끗한",
+  "ex": "The hotel room was spotless.",
+  "exKo": "호텔 방은 티 하나 없이 깨끗했다.",
+  "order": [
+   "호텔 방은",
+   "[티 없이 깨끗했다]"
+  ],
+  "set": "daily",
+  "rank": 158,
+  "tag": "home"
+ },
+ {
+  "id": "dl0159",
+  "w": "cozy",
+  "pos": "adj.",
+  "ko": "아늑한",
+  "ex": "We stayed in a small, cozy cabin.",
+  "exKo": "우리는 작고 아늑한 오두막에 묵었다.",
+  "order": [
+   "우리는",
+   "묵었다",
+   "작고 [아늑한] 오두막에"
+  ],
+  "set": "daily",
+  "rank": 159,
+  "tag": "home",
+  "note": "영국: cosy"
+ },
+ {
+  "id": "dl0160",
+  "w": "spacious",
+  "pos": "adj.",
+  "ko": "넓은",
+  "ex": "The new apartment is bright and spacious.",
+  "exKo": "새 아파트는 밝고 넓다.",
+  "order": [
+   "새 아파트는",
+   "밝고",
+   "[넓다]"
+  ],
+  "set": "daily",
+  "rank": 160,
+  "tag": "home"
+ },
+ {
+  "id": "dl0161",
+  "w": "cramped",
+  "pos": "adj.",
+  "ko": "비좁은",
+  "ex": "The studio is cramped for two people.",
+  "exKo": "그 원룸은 두 사람이 살기엔 비좁다.",
+  "order": [
+   "그 원룸은",
+   "[비좁다]",
+   "두 사람에게"
+  ],
+  "set": "daily",
+  "rank": 161,
+  "tag": "home"
+ },
+ {
+  "id": "dl0162",
+  "w": "furnished",
+  "pos": "adj.",
+  "ko": "가구가 딸린",
+  "ex": "I'm looking for a furnished apartment near work.",
+  "exKo": "회사 근처에 가구 딸린 집을 찾고 있다.",
+  "order": [
+   "나는",
+   "찾고 있다",
+   "[가구가 딸린] 아파트를",
+   "회사 근처에"
+  ],
+  "set": "daily",
+  "rank": 162,
+  "tag": "home",
+  "note": "반대: unfurnished"
+ },
+ {
+  "id": "dl0163",
+  "w": "renovate",
+  "pos": "v.",
+  "ko": "개조하다; 리모델링하다",
+  "ex": "We renovated the kitchen last year.",
+  "f": "renovated",
+  "exKo": "작년에 부엌을 리모델링했다.",
+  "order": [
+   "우리는",
+   "[리모델링했다]",
+   "부엌을",
+   "작년에"
+  ],
+  "set": "daily",
+  "rank": 163,
+  "tag": "home",
+  "note": "remodel과 비슷"
+ },
+ {
+  "id": "dl0164",
+  "w": "ceiling light",
+  "pos": "n.",
+  "ko": "천장 조명",
+  "ex": "The ceiling light in the hallway is flickering.",
+  "exKo": "복도 천장 조명이 깜빡거린다.",
+  "order": [
+   "[천장 조명]이",
+   "복도의",
+   "깜빡거리고 있다"
+  ],
+  "set": "daily",
+  "rank": 164,
+  "tag": "home"
+ },
+ {
+  "id": "dl0165",
+  "w": "desk lamp",
+  "pos": "n.",
+  "ko": "스탠드; 책상 램프",
+  "ex": "I read with a desk lamp at night.",
+  "exKo": "밤에는 스탠드를 켜고 책을 읽는다.",
+  "order": [
+   "나는",
+   "읽는다",
+   "[스탠드]와 함께",
+   "밤에"
+  ],
+  "set": "daily",
+  "rank": 165,
+  "tag": "home",
+  "note": "스탠드는 콩글리시"
+ },
+ {
+  "id": "dl0166",
+  "w": "flashlight",
+  "pos": "n.",
+  "ko": "손전등",
+  "ex": "Keep a flashlight in case of a power outage.",
+  "exKo": "정전에 대비해 손전등을 두세요.",
+  "order": [
+   "두세요",
+   "[손전등]을",
+   "정전에 대비해"
+  ],
+  "set": "daily",
+  "rank": 166,
+  "tag": "home",
+  "note": "영국: torch"
+ },
+ {
+  "id": "dl0167",
+  "w": "alarm clock",
+  "pos": "n.",
+  "ko": "자명종; 알람 시계",
+  "ex": "I didn't hear my alarm clock this morning.",
+  "exKo": "오늘 아침 알람 소리를 못 들었다.",
+  "order": [
+   "나는",
+   "듣지 못했다",
+   "내 [알람 시계]를",
+   "오늘 아침"
+  ],
+  "set": "daily",
+  "rank": 167,
+  "tag": "home"
+ },
+ {
+  "id": "dl0168",
+  "w": "dispose of",
+  "pos": "v.",
+  "ko": "처리하다; 버리다",
+  "ex": "How do I dispose of old batteries?",
+  "exKo": "다 쓴 배터리는 어떻게 버려요?",
+  "order": [
+   "어떻게",
+   "내가 [버리나요]",
+   "오래된 배터리를"
+  ],
+  "set": "daily",
+  "rank": 168,
+  "tag": "home",
+  "note": "throw away보다 격식"
+ },
+ {
+  "id": "dl0169",
+  "w": "pantry",
+  "pos": "n.",
+  "ko": "식료품 저장실; 팬트리",
+  "ex": "We keep rice and snacks in the pantry.",
+  "exKo": "쌀과 간식은 팬트리에 둔다.",
+  "order": [
+   "우리는",
+   "둔다",
+   "쌀과 간식을",
+   "[식료품 저장실]에"
+  ],
+  "set": "daily",
+  "rank": 169,
+  "tag": "home"
+ },
+ {
+  "id": "dl0170",
+  "w": "countertop",
+  "pos": "n.",
+  "ko": "조리대 상판",
+  "ex": "Wipe the countertop after you cook.",
+  "exKo": "요리한 후에 조리대를 닦아.",
+  "order": [
+   "닦아",
+   "[조리대]를",
+   "네가 요리한 후에"
+  ],
+  "set": "daily",
+  "rank": 170,
+  "tag": "home"
+ },
+ {
+  "id": "dl0171",
+  "w": "cupboard",
+  "pos": "n.",
+  "ko": "찬장; 수납장",
+  "ex": "The cups are in the cupboard above the sink.",
+  "exKo": "컵은 싱크대 위 찬장에 있다.",
+  "order": [
+   "컵들은",
+   "있다",
+   "[찬장]에",
+   "싱크대 위의"
+  ],
+  "set": "daily",
+  "rank": 171,
+  "tag": "home",
+  "note": "발음: 커버드"
+ },
+ {
+  "id": "dl0172",
+  "w": "coaster",
+  "pos": "n.",
+  "ko": "컵 받침",
+  "ex": "Please use a coaster on the wooden table.",
+  "exKo": "나무 탁자에는 컵 받침을 써 주세요.",
+  "order": [
+   "사용해 주세요",
+   "[컵 받침]을",
+   "나무 탁자 위에서"
+  ],
+  "set": "daily",
+  "rank": 172,
+  "tag": "home"
+ },
+ {
+  "id": "dl0173",
+  "w": "placemat",
+  "pos": "n.",
+  "ko": "식탁 매트",
+  "ex": "The kids' placemats have maps on them.",
+  "f": "placemats",
+  "exKo": "아이들 식탁 매트에는 지도가 그려져 있다.",
+  "order": [
+   "아이들의 [식탁 매트]에는",
+   "있다",
+   "지도가"
+  ],
+  "set": "daily",
+  "rank": 173,
+  "tag": "home"
+ },
+ {
+  "id": "dl0174",
+  "w": "tablecloth",
+  "pos": "n.",
+  "ko": "식탁보",
+  "ex": "She spilled wine on the white tablecloth.",
+  "exKo": "그녀는 흰 식탁보에 와인을 쏟았다.",
+  "order": [
+   "그녀는",
+   "쏟았다",
+   "와인을",
+   "흰 [식탁보]에"
+  ],
+  "set": "daily",
+  "rank": 174,
+  "tag": "home"
+ },
+ {
+  "id": "dl0175",
+  "w": "oven mitt",
+  "pos": "n.",
+  "ko": "오븐 장갑",
+  "ex": "Use an oven mitt. The pan is very hot.",
+  "exKo": "오븐 장갑 껴. 팬이 아주 뜨거워.",
+  "order": [
+   "사용해",
+   "[오븐 장갑]을",
+   "팬이 아주 뜨겁다"
+  ],
+  "set": "daily",
+  "rank": 175,
+  "tag": "home"
+ },
+ {
+  "id": "dl0176",
+  "w": "cutting board",
+  "pos": "n.",
+  "ko": "도마",
+  "ex": "Use a different cutting board for raw meat.",
+  "exKo": "날고기에는 다른 도마를 써.",
+  "order": [
+   "사용해",
+   "다른 [도마]를",
+   "날고기에"
+  ],
+  "set": "daily",
+  "rank": 176,
+  "tag": "home",
+  "note": "chopping board(영국)"
+ },
+ {
+  "id": "dl0177",
+  "w": "peeler",
+  "pos": "n.",
+  "ko": "필러; 감자칼",
+  "ex": "Peel the carrots with a peeler.",
+  "exKo": "필러로 당근 껍질을 벗겨.",
+  "order": [
+   "벗겨",
+   "당근 껍질을",
+   "[필러]로"
+  ],
+  "set": "daily",
+  "rank": 177,
+  "tag": "home"
+ },
+ {
+  "id": "dl0178",
+  "w": "grater",
+  "pos": "n.",
+  "ko": "강판",
+  "ex": "Grate the cheese with a grater.",
+  "exKo": "강판에 치즈를 갈아.",
+  "order": [
+   "갈아",
+   "치즈를",
+   "[강판]으로"
+  ],
+  "set": "daily",
+  "rank": 178,
+  "tag": "home",
+  "note": "grate(v.) 갈다"
+ },
+ {
+  "id": "dl0179",
+  "w": "whisk",
+  "pos": "n. / v.",
+  "ko": "거품기; 휘젓다",
+  "ex": "Whisk the eggs and milk together.",
+  "exKo": "달걀과 우유를 함께 휘저어.",
+  "order": [
+   "[휘저어]",
+   "달걀과 우유를",
+   "함께"
+  ],
+  "set": "daily",
+  "rank": 179,
+  "tag": "home"
+ },
+ {
+  "id": "dl0180",
+  "w": "spatula",
+  "pos": "n.",
+  "ko": "뒤집개; 주걱",
+  "ex": "Turn the pancake over with a spatula.",
+  "exKo": "뒤집개로 팬케이크를 뒤집어.",
+  "order": [
+   "뒤집어",
+   "팬케이크를",
+   "[뒤집개]로"
+  ],
+  "set": "daily",
+  "rank": 180,
+  "tag": "home"
+ },
+ {
+  "id": "dl0181",
+  "w": "tongs",
+  "pos": "n.",
+  "ko": "집게",
+  "ex": "Use the tongs to turn the meat.",
+  "exKo": "집게로 고기를 뒤집어.",
+  "order": [
+   "사용해",
+   "[집게]를",
+   "고기를 뒤집기 위해"
+  ],
+  "set": "daily",
+  "rank": 181,
+  "tag": "home",
+  "note": "항상 복수형"
+ },
+ {
+  "id": "dl0182",
+  "w": "ladle",
+  "pos": "n.",
+  "ko": "국자",
+  "ex": "Serve the soup with a ladle.",
+  "exKo": "국자로 국을 떠 줘.",
+  "order": [
+   "떠 줘",
+   "국을",
+   "[국자]로"
+  ],
+  "set": "daily",
+  "rank": 182,
+  "tag": "home"
+ },
+ {
+  "id": "dl0183",
+  "w": "colander",
+  "pos": "n.",
+  "ko": "소쿠리; 채반",
+  "ex": "Drain the pasta in a colander.",
+  "exKo": "파스타 물을 소쿠리에 빼.",
+  "order": [
+   "물기를 빼",
+   "파스타를",
+   "[소쿠리]에"
+  ],
+  "set": "daily",
+  "rank": 183,
+  "tag": "home",
+  "note": "strainer는 더 촘촘한 체"
+ },
+ {
+  "id": "dl0184",
+  "w": "strainer",
+  "pos": "n.",
+  "ko": "체; 거름망",
+  "ex": "Pour the tea through a strainer.",
+  "exKo": "차를 거름망에 부어 걸러.",
+  "order": [
+   "부어",
+   "차를",
+   "[거름망]을 통해"
+  ],
+  "set": "daily",
+  "rank": 184,
+  "tag": "home"
+ },
+ {
+  "id": "dl0185",
+  "w": "measuring cup",
+  "pos": "n.",
+  "ko": "계량컵",
+  "ex": "Add one measuring cup of water.",
+  "exKo": "물을 계량컵으로 한 컵 넣어.",
+  "order": [
+   "넣어",
+   "한 [계량컵]의 물을"
+  ],
+  "set": "daily",
+  "rank": 185,
+  "tag": "home"
+ },
+ {
+  "id": "dl0186",
+  "w": "can opener",
+  "pos": "n.",
+  "ko": "캔 따개",
+  "ex": "I can't open this can without a can opener.",
+  "exKo": "캔 따개 없이는 이 캔을 못 열겠다.",
+  "order": [
+   "나는",
+   "열 수 없다",
+   "이 캔을",
+   "[캔 따개] 없이"
+  ],
+  "set": "daily",
+  "rank": 186,
+  "tag": "home"
+ },
+ {
+  "id": "dl0187",
+  "w": "bottle opener",
+  "pos": "n.",
+  "ko": "병따개",
+  "ex": "Do you have a bottle opener for this beer?",
+  "exKo": "이 맥주 딸 병따개 있어?",
+  "order": [
+   "너는 가지고 있니",
+   "[병따개]를",
+   "이 맥주를 위한"
+  ],
+  "set": "daily",
+  "rank": 187,
+  "tag": "home"
+ },
+ {
+  "id": "dl0188",
+  "w": "frying pan",
+  "pos": "n.",
+  "ko": "프라이팬",
+  "ex": "Heat some oil in a frying pan.",
+  "exKo": "프라이팬에 기름을 조금 달궈.",
+  "order": [
+   "달궈",
+   "약간의 기름을",
+   "[프라이팬]에"
+  ],
+  "set": "daily",
+  "rank": 188,
+  "tag": "home"
+ },
+ {
+  "id": "dl0189",
+  "w": "saucepan",
+  "pos": "n.",
+  "ko": "소스팬; 편수 냄비",
+  "ex": "Boil the milk in a small saucepan.",
+  "exKo": "작은 편수 냄비에 우유를 끓여.",
+  "order": [
+   "끓여",
+   "우유를",
+   "작은 [편수 냄비]에"
+  ],
+  "set": "daily",
+  "rank": 189,
+  "tag": "home",
+  "note": "손잡이 하나 달린 냄비"
+ },
+ {
+  "id": "dl0190",
+  "w": "wok",
+  "pos": "n.",
+  "ko": "웍; 중국식 프라이팬",
+  "ex": "He stir-fried the vegetables in a wok.",
+  "exKo": "그는 웍에 채소를 볶았다.",
+  "order": [
+   "그는",
+   "볶았다",
+   "채소를",
+   "[웍]에"
+  ],
+  "set": "daily",
+  "rank": 190,
+  "tag": "home"
+ },
+ {
+  "id": "dl0191",
+  "w": "steamer",
+  "pos": "n.",
+  "ko": "찜기",
+  "ex": "Steam the dumplings in a steamer for ten minutes.",
+  "exKo": "만두를 찜기에 10분 쪄.",
+  "order": [
+   "쪄",
+   "만두를",
+   "[찜기]에",
+   "10분 동안"
+  ],
+  "set": "daily",
+  "rank": 191,
+  "tag": "home"
+ },
+ {
+  "id": "dl0192",
+  "w": "baking tray",
+  "pos": "n.",
+  "ko": "오븐 팬; 베이킹 트레이",
+  "ex": "Put the cookies on a baking tray.",
+  "exKo": "쿠키를 오븐 팬에 올려.",
+  "order": [
+   "올려",
+   "쿠키를",
+   "[오븐 팬]에"
+  ],
+  "set": "daily",
+  "rank": 192,
+  "tag": "home",
+  "note": "baking sheet(미국)"
+ },
+ {
+  "id": "dl0193",
+  "w": "mixing bowl",
+  "pos": "n.",
+  "ko": "믹싱 볼; 큰 그릇",
+  "ex": "Put the flour in a large mixing bowl.",
+  "exKo": "밀가루를 큰 믹싱 볼에 넣어.",
+  "order": [
+   "넣어",
+   "밀가루를",
+   "큰 [믹싱 볼]에"
+  ],
+  "set": "daily",
+  "rank": 193,
+  "tag": "home"
+ },
+ {
+  "id": "dl0194",
+  "w": "mug",
+  "pos": "n.",
+  "ko": "머그잔",
+  "ex": "I drink coffee from my favorite mug.",
+  "exKo": "나는 가장 좋아하는 머그잔으로 커피를 마신다.",
+  "order": [
+   "나는",
+   "마신다",
+   "커피를",
+   "내가 가장 좋아하는 [머그잔]으로"
+  ],
+  "set": "daily",
+  "rank": 194,
+  "tag": "home",
+  "note": "동사 mug는 '강도질하다'"
+ },
+ {
+  "id": "dl0195",
+  "w": "plastic wrap",
+  "pos": "n.",
+  "ko": "랩; 비닐 랩",
+  "ex": "Cover the bowl with plastic wrap.",
+  "exKo": "그릇을 랩으로 씌워.",
+  "order": [
+   "씌워",
+   "그릇을",
+   "[랩]으로"
+  ],
+  "set": "daily",
+  "rank": 195,
+  "tag": "home",
+  "note": "영국: cling film"
+ },
+ {
+  "id": "dl0196",
+  "w": "aluminum foil",
+  "pos": "n.",
+  "ko": "쿠킹 포일; 은박지",
+  "ex": "Wrap the fish in aluminum foil.",
+  "exKo": "생선을 쿠킹 포일로 싸.",
+  "order": [
+   "싸",
+   "생선을",
+   "[쿠킹 포일]로"
+  ],
+  "set": "daily",
+  "rank": 196,
+  "tag": "home",
+  "note": "영국: aluminium foil, tin foil"
+ },
+ {
+  "id": "dl0197",
+  "w": "zip bag",
+  "pos": "n.",
+  "ko": "지퍼백",
+  "ex": "Put the leftovers in a zip bag.",
+  "exKo": "남은 음식은 지퍼백에 넣어.",
+  "order": [
+   "넣어",
+   "남은 음식을",
+   "[지퍼백]에"
+  ],
+  "set": "daily",
+  "rank": 197,
+  "tag": "home",
+  "note": "미국: Ziploc bag(상표)도 많이 씀"
+ },
+ {
+  "id": "dl0198",
+  "w": "lunch box",
+  "pos": "n.",
+  "ko": "도시락통",
+  "ex": "I forgot my lunch box at home.",
+  "exKo": "도시락통을 집에 두고 왔다.",
+  "order": [
+   "나는",
+   "잊었다",
+   "내 [도시락통]을",
+   "집에"
+  ],
+  "set": "daily",
+  "rank": 198,
+  "tag": "home"
+ },
+ {
+  "id": "dl0199",
+  "w": "thermos",
+  "pos": "n.",
+  "ko": "보온병",
+  "ex": "I bring hot tea to work in a thermos.",
+  "exKo": "나는 보온병에 뜨거운 차를 담아 출근한다.",
+  "order": [
+   "나는",
+   "가져간다",
+   "뜨거운 차를",
+   "직장에",
+   "[보온병]에 담아"
+  ],
+  "set": "daily",
+  "rank": 199,
+  "tag": "home"
+ },
+ {
+  "id": "dl0200",
+  "w": "tumbler",
+  "pos": "n.",
+  "ko": "텀블러",
+  "ex": "Bring your own tumbler for a coffee discount.",
+  "exKo": "개인 텀블러를 가져오면 커피 할인이 돼요.",
+  "order": [
+   "가져오세요",
+   "당신 자신의 [텀블러]를",
+   "커피 할인을 위해"
+  ],
+  "set": "daily",
+  "rank": 200,
+  "tag": "home"
+ },
+ {
+  "id": "dl0201",
+  "w": "ice tray",
+  "pos": "n.",
+  "ko": "얼음틀",
+  "ex": "Fill the ice tray and put it in the freezer.",
+  "exKo": "얼음틀에 물을 채워서 냉동실에 넣어.",
+  "order": [
+   "채워",
+   "[얼음틀]을",
+   "그리고 넣어",
+   "냉동실에"
+  ],
+  "set": "daily",
+  "rank": 201,
+  "tag": "home"
+ },
+ {
+  "id": "dl0202",
+  "w": "dish rack",
+  "pos": "n.",
+  "ko": "식기 건조대",
+  "ex": "Leave the plates on the dish rack to dry.",
+  "exKo": "접시는 식기 건조대에 두고 말려.",
+  "order": [
+   "두어",
+   "접시들을",
+   "[식기 건조대]에",
+   "마르도록"
+  ],
+  "set": "daily",
+  "rank": 202,
+  "tag": "home"
+ },
+ {
+  "id": "dl0203",
+  "w": "dish towel",
+  "pos": "n.",
+  "ko": "행주",
+  "ex": "Dry the glasses with a clean dish towel.",
+  "exKo": "깨끗한 행주로 컵을 닦아.",
+  "order": [
+   "말려",
+   "컵들을",
+   "깨끗한 [행주]로"
+  ],
+  "set": "daily",
+  "rank": 203,
+  "tag": "home",
+  "note": "tea towel(영국)"
+ },
+ {
+  "id": "dl0204",
+  "w": "scouring pad",
+  "pos": "n.",
+  "ko": "철 수세미; 연마 수세미",
+  "ex": "Don't use a scouring pad on this pan.",
+  "exKo": "이 팬에는 철 수세미를 쓰지 마.",
+  "order": [
+   "쓰지 마",
+   "[철 수세미]를",
+   "이 팬에"
+  ],
+  "set": "daily",
+  "rank": 204,
+  "tag": "home"
+ },
+ {
+  "id": "dl0205",
+  "w": "peephole",
+  "pos": "n.",
+  "ko": "(현관문) 외시경",
+  "ex": "Look through the peephole before you open the door.",
+  "exKo": "문 열기 전에 외시경으로 확인해.",
+  "order": [
+   "봐",
+   "[외시경]을 통해",
+   "네가 문을 열기 전에"
+  ],
+  "set": "daily",
+  "rank": 205,
+  "tag": "home"
+ },
+ {
+  "id": "dl0206",
+  "w": "window screen",
+  "pos": "n.",
+  "ko": "방충망",
+  "ex": "There's a hole in the window screen.",
+  "exKo": "방충망에 구멍이 났다.",
+  "order": [
+   "있다",
+   "구멍이",
+   "[방충망]에"
+  ],
+  "set": "daily",
+  "rank": 206,
+  "tag": "home"
+ },
+ {
+  "id": "dl0207",
+  "w": "sliding door",
+  "pos": "n.",
+  "ko": "미닫이문",
+  "ex": "Close the sliding door to the balcony.",
+  "exKo": "베란다로 가는 미닫이문을 닫아.",
+  "order": [
+   "닫아",
+   "[미닫이문]을",
+   "베란다로 가는"
+  ],
+  "set": "daily",
+  "rank": 207,
+  "tag": "home"
+ },
+ {
+  "id": "dl0208",
+  "w": "entryway",
+  "pos": "n.",
+  "ko": "현관; 입구",
+  "ex": "We take off our shoes in the entryway.",
+  "exKo": "우리는 현관에서 신발을 벗는다.",
+  "order": [
+   "우리는",
+   "벗는다",
+   "우리의 신발을",
+   "[현관]에서"
+  ],
+  "set": "daily",
+  "rank": 208,
+  "tag": "home"
+ },
+ {
+  "id": "dl0209",
+  "w": "slippers",
+  "pos": "n.",
+  "ko": "실내화; 슬리퍼",
+  "ex": "Put on your slippers. The floor is cold.",
+  "exKo": "실내화 신어. 바닥이 차가워.",
+  "order": [
+   "신어",
+   "네 [실내화]를",
+   "바닥이 차갑다"
+  ],
+  "set": "daily",
+  "rank": 209,
+  "tag": "home"
+ },
+ {
+  "id": "dl0210",
+  "w": "electric blanket",
+  "pos": "n.",
+  "ko": "전기장판; 전기담요",
+  "ex": "I sleep with an electric blanket in winter.",
+  "exKo": "겨울에는 전기장판을 켜고 잔다.",
+  "order": [
+   "나는",
+   "잔다",
+   "[전기장판]과 함께",
+   "겨울에"
+  ],
+  "set": "daily",
+  "rank": 210,
+  "tag": "home"
+ },
+ {
+  "id": "dl0211",
+  "w": "ceiling fan",
+  "pos": "n.",
+  "ko": "천장 선풍기",
+  "ex": "Turn on the ceiling fan. It's hot in here.",
+  "exKo": "천장 선풍기 켜. 여기 덥다.",
+  "order": [
+   "켜",
+   "[천장 선풍기]를",
+   "여기 안은 덥다"
+  ],
+  "set": "daily",
+  "rank": 211,
+  "tag": "home"
+ },
+ {
+  "id": "dl0212",
+  "w": "space heater",
+  "pos": "n.",
+  "ko": "소형 난방기; 온풍기",
+  "ex": "I use a small space heater under my desk.",
+  "exKo": "책상 밑에 작은 온풍기를 쓴다.",
+  "order": [
+   "나는",
+   "사용한다",
+   "작은 [온풍기]를",
+   "내 책상 밑에"
+  ],
+  "set": "daily",
+  "rank": 212,
+  "tag": "home"
+ },
+ {
+  "id": "dl0213",
+  "w": "electric fan",
+  "pos": "n.",
+  "ko": "선풍기",
+  "ex": "The electric fan is enough for this summer.",
+  "exKo": "이번 여름은 선풍기로 충분하다.",
+  "order": [
+   "[선풍기]는",
+   "충분하다",
+   "이번 여름에"
+  ],
+  "set": "daily",
+  "rank": 213,
+  "tag": "home",
+  "note": "보통 그냥 fan이라고 함"
+ },
+ {
+  "id": "dl0214",
+  "w": "sofa bed",
+  "pos": "n.",
+  "ko": "소파 베드",
+  "ex": "Guests can sleep on the sofa bed.",
+  "exKo": "손님은 소파 베드에서 자면 된다.",
+  "order": [
+   "손님들은",
+   "잘 수 있다",
+   "[소파 베드]에서"
+  ],
+  "set": "daily",
+  "rank": 214,
+  "tag": "home"
+ },
+ {
+  "id": "dl0215",
+  "w": "high chair",
+  "pos": "n.",
+  "ko": "아기 식탁 의자",
+  "ex": "Could we get a high chair for our baby?",
+  "exKo": "아기 의자 하나 주실 수 있나요?",
+  "order": [
+   "받을 수 있을까요",
+   "[아기 식탁 의자]를",
+   "우리 아기를 위해"
+  ],
+  "set": "daily",
+  "rank": 215,
+  "tag": "home",
+  "note": "식당에서 자주 씀"
+ },
+ {
+  "id": "dl0216",
+  "w": "step stool",
+  "pos": "n.",
+  "ko": "발판 의자",
+  "ex": "My daughter uses a step stool to brush her teeth.",
+  "exKo": "딸은 발판에 올라서 양치를 한다.",
+  "order": [
+   "내 딸은",
+   "사용한다",
+   "[발판 의자]를",
+   "이를 닦기 위해"
+  ],
+  "set": "daily",
+  "rank": 216,
+  "tag": "home"
+ },
+ {
+  "id": "dl0217",
+  "w": "recycling bin",
+  "pos": "n.",
+  "ko": "분리수거함",
+  "ex": "Cans go in the blue recycling bin.",
+  "exKo": "캔은 파란 분리수거함에 넣는다.",
+  "order": [
+   "캔은",
+   "들어간다",
+   "파란 [분리수거함]에"
+  ],
+  "set": "daily",
+  "rank": 217,
+  "tag": "home"
+ },
+ {
+  "id": "dl0218",
+  "w": "exhaust fan",
+  "pos": "n.",
+  "ko": "환풍기",
+  "ex": "Turn on the exhaust fan after your shower.",
+  "exKo": "샤워 후에 환풍기를 켜.",
+  "order": [
+   "켜",
+   "[환풍기]를",
+   "네 샤워 후에"
+  ],
+  "set": "daily",
+  "rank": 218,
+  "tag": "home"
+ },
+ {
+  "id": "dl0219",
+  "w": "air vent",
+  "pos": "n.",
+  "ko": "통풍구; 환기구",
+  "ex": "Don't block the air vent with boxes.",
+  "exKo": "상자로 통풍구를 막지 마.",
+  "order": [
+   "막지 마",
+   "[통풍구]를",
+   "상자들로"
+  ],
+  "set": "daily",
+  "rank": 219,
+  "tag": "home"
+ },
+ {
+  "id": "dl0220",
+  "w": "windowsill",
+  "pos": "n.",
+  "ko": "창턱",
+  "ex": "The cat likes to sleep on the windowsill.",
+  "exKo": "고양이는 창턱에서 자는 걸 좋아한다.",
+  "order": [
+   "고양이는",
+   "좋아한다",
+   "자는 것을",
+   "[창턱] 위에서"
+  ],
+  "set": "daily",
+  "rank": 220,
+  "tag": "home"
+ },
+ {
+  "id": "dl0221",
+  "w": "hinge",
+  "pos": "n.",
+  "ko": "경첩",
+  "ex": "The door hinge needs some oil.",
+  "exKo": "문 경첩에 기름칠이 필요하다.",
+  "order": [
+   "문 [경첩]은",
+   "필요하다",
+   "약간의 기름이"
+  ],
+  "set": "daily",
+  "rank": 221,
+  "tag": "home"
+ },
+ {
+  "id": "dl0222",
+  "w": "squeaky",
+  "pos": "adj.",
+  "ko": "삐걱거리는; 끽끽 소리 나는",
+  "ex": "The squeaky door wakes the baby.",
+  "exKo": "삐걱거리는 문소리에 아기가 깬다.",
+  "order": [
+   "[삐걱거리는] 문이",
+   "깨운다",
+   "아기를"
+  ],
+  "set": "daily",
+  "rank": 222,
+  "tag": "home"
+ },
+ {
+  "id": "dl0223",
+  "w": "creaky",
+  "pos": "adj.",
+  "ko": "삐걱대는",
+  "ex": "The old wooden floor is creaky.",
+  "exKo": "오래된 나무 바닥이 삐걱댄다.",
+  "order": [
+   "오래된 나무 바닥은",
+   "[삐걱댄다]"
+  ],
+  "set": "daily",
+  "rank": 223,
+  "tag": "home"
+ },
+ {
+  "id": "dl0224",
+  "w": "drip",
+  "pos": "v.",
+  "ko": "뚝뚝 떨어지다; 새다",
+  "ex": "Water is dripping from the ceiling.",
+  "f": "dripping",
+  "exKo": "천장에서 물이 뚝뚝 떨어진다.",
+  "order": [
+   "물이",
+   "[뚝뚝 떨어지고] 있다",
+   "천장에서"
+  ],
+  "set": "daily",
+  "rank": 224,
+  "tag": "home",
+  "note": "수도꼭지가 똑똑 샐 때도 씀"
+ },
+ {
+  "id": "dl0225",
+  "w": "overflow",
+  "pos": "v.",
+  "ko": "넘치다",
+  "ex": "The bathtub overflowed while I was on the phone.",
+  "f": "overflowed",
+  "exKo": "통화하는 사이에 욕조 물이 넘쳤다.",
+  "order": [
+   "욕조가",
+   "[넘쳤다]",
+   "내가 통화하는 동안"
+  ],
+  "set": "daily",
+  "rank": 225,
+  "tag": "home"
+ },
+ {
+  "id": "dl0226",
+  "w": "unclog",
+  "pos": "v.",
+  "ko": "막힌 것을 뚫다",
+  "ex": "I unclogged the drain with hot water.",
+  "f": "unclogged",
+  "exKo": "뜨거운 물로 막힌 배수구를 뚫었다.",
+  "order": [
+   "나는",
+   "[뚫었다]",
+   "배수구를",
+   "뜨거운 물로"
+  ],
+  "set": "daily",
+  "rank": 226,
+  "tag": "home"
+ },
+ {
+  "id": "dl0227",
+  "w": "instruction manual",
+  "pos": "n.",
+  "ko": "사용 설명서",
+  "ex": "Read the instruction manual before you use it.",
+  "exKo": "사용하기 전에 설명서를 읽어.",
+  "order": [
+   "읽어",
+   "[사용 설명서]를",
+   "네가 그것을 사용하기 전에"
+  ],
+  "set": "daily",
+  "rank": 227,
+  "tag": "home",
+  "note": "줄여서 manual"
+ },
+ {
+  "id": "dl0228",
+  "w": "tissue box",
+  "pos": "n.",
+  "ko": "티슈 상자; 각티슈",
+  "ex": "Can you pass me the tissue box?",
+  "exKo": "티슈 상자 좀 건네줄래?",
+  "order": [
+   "건네줄 수 있니",
+   "나에게",
+   "[티슈 상자]를"
+  ],
+  "set": "daily",
+  "rank": 228,
+  "tag": "home"
+ },
+ {
+  "id": "dl0229",
+  "w": "shoehorn",
+  "pos": "n.",
+  "ko": "구둣주걱",
+  "ex": "Use a shoehorn so you don't break your shoes.",
+  "exKo": "신발 망가지지 않게 구둣주걱을 써.",
+  "order": [
+   "사용해",
+   "[구둣주걱]을",
+   "네가 신발을 망가뜨리지 않게"
+  ],
+  "set": "daily",
+  "rank": 229,
+  "tag": "home"
+ },
+ {
+  "id": "dl0230",
+  "w": "unplug",
+  "pos": "v.",
+  "ko": "플러그를 뽑다",
+  "ex": "Unplug the iron when you're done.",
+  "exKo": "다 쓰면 다리미 플러그를 뽑아.",
+  "order": [
+   "[플러그를 뽑아]",
+   "다리미의",
+   "네가 다 끝나면"
+  ],
+  "set": "daily",
+  "rank": 230,
+  "tag": "home"
+ },
+ {
+  "id": "dl0231",
+  "w": "set the table",
+  "pos": "expr.",
+  "ko": "상을 차리다",
+  "ex": "Can you set the table for dinner?",
+  "exKo": "저녁 상 좀 차려 줄래?",
+  "order": [
+   "해 줄 수 있니",
+   "[상을 차리는 것을]",
+   "저녁을 위해"
+  ],
+  "set": "daily",
+  "rank": 231,
+  "tag": "home"
+ },
+ {
+  "id": "dl0232",
+  "w": "clear the table",
+  "pos": "expr.",
+  "ko": "상을 치우다",
+  "ex": "The kids help clear the table after meals.",
+  "exKo": "아이들은 식사 후 상 치우는 걸 돕는다.",
+  "order": [
+   "아이들은",
+   "돕는다",
+   "[상을 치우는 것을]",
+   "식사 후에"
+  ],
+  "set": "daily",
+  "rank": 232,
+  "tag": "home"
+ },
+ {
+  "id": "dl0233",
+  "w": "air out",
+  "pos": "phr.v.",
+  "ko": "환기하다; 바람을 쐬다",
+  "ex": "Open the windows to air out the room.",
+  "exKo": "방을 환기하게 창문을 열어.",
+  "order": [
+   "열어",
+   "창문들을",
+   "[환기하기] 위해",
+   "방을"
+  ],
+  "set": "daily",
+  "rank": 233,
+  "tag": "home"
+ },
+ {
+  "id": "dl0234",
+  "w": "laundromat",
+  "pos": "n.",
+  "ko": "빨래방",
+  "ex": "Our washer broke, so I went to the laundromat.",
+  "exKo": "세탁기가 고장 나서 빨래방에 갔다.",
+  "order": [
+   "우리 세탁기가 고장 났다",
+   "그래서 나는 갔다",
+   "[빨래방]에"
+  ],
+  "set": "daily",
+  "rank": 234,
+  "tag": "home"
+ },
+ {
+  "id": "dl0235",
+  "w": "dry cleaner's",
+  "pos": "n.",
+  "ko": "세탁소",
+  "ex": "I took my suit to the dry cleaner's.",
+  "exKo": "양복을 세탁소에 맡겼다.",
+  "order": [
+   "나는",
+   "가져갔다",
+   "내 양복을",
+   "[세탁소]에"
+  ],
+  "set": "daily",
+  "rank": 235,
+  "tag": "home",
+  "note": "dry-clean(v.) 드라이클리닝하다"
+ },
+ {
+  "id": "dl0236",
+  "w": "hand wash",
+  "pos": "v.",
+  "ko": "손빨래하다",
+  "ex": "Hand wash this sweater in cold water.",
+  "exKo": "이 스웨터는 찬물에 손빨래하세요.",
+  "order": [
+   "[손빨래하세요]",
+   "이 스웨터를",
+   "찬물에"
+  ],
+  "set": "daily",
+  "rank": 236,
+  "tag": "home",
+  "note": "옷 라벨에 자주 나옴"
+ },
+ {
+  "id": "dl0237",
+  "w": "lint roller",
+  "pos": "n.",
+  "ko": "돌돌이; 먼지 제거 롤러",
+  "ex": "Use a lint roller to remove the dog hair.",
+  "exKo": "개털은 돌돌이로 떼어 내.",
+  "order": [
+   "사용해",
+   "[돌돌이]를",
+   "개털을 없애기 위해"
+  ],
+  "set": "daily",
+  "rank": 237,
+  "tag": "home"
+ },
+ {
+  "id": "dl0238",
+  "w": "needle and thread",
+  "pos": "n.",
+  "ko": "바늘과 실",
+  "ex": "Do you have a needle and thread? My button came off.",
+  "exKo": "바늘이랑 실 있어? 단추가 떨어졌어.",
+  "order": [
+   "너는 가지고 있니",
+   "[바늘과 실]을",
+   "내 단추가 떨어졌다"
+  ],
+  "set": "daily",
+  "rank": 238,
+  "tag": "home"
+ },
+ {
+  "id": "dl0239",
+  "w": "safety pin",
+  "pos": "n.",
+  "ko": "옷핀",
+  "ex": "I used a safety pin to fix my skirt.",
+  "exKo": "옷핀으로 치마를 고정했다.",
+  "order": [
+   "나는",
+   "사용했다",
+   "[옷핀]을",
+   "내 치마를 고정하기 위해"
+  ],
+  "set": "daily",
+  "rank": 239,
+  "tag": "home"
+ },
+ {
+  "id": "dl0240",
+  "w": "housewarming party",
+  "pos": "n.",
+  "ko": "집들이",
+  "ex": "We're having a housewarming party on Saturday.",
+  "exKo": "토요일에 집들이를 할 거예요.",
+  "order": [
+   "우리는",
+   "할 거다",
+   "[집들이]를",
+   "토요일에"
+  ],
+  "set": "daily",
+  "rank": 240,
+  "tag": "home"
+ },
+ {
+  "id": "dl0241",
+  "w": "roommate",
+  "pos": "n.",
+  "ko": "룸메이트; 함께 사는 사람",
+  "ex": "My roommate always forgets to buy toilet paper.",
+  "exKo": "룸메이트는 늘 휴지 사는 걸 잊는다.",
+  "order": [
+   "내 [룸메이트]는",
+   "항상",
+   "잊는다",
+   "휴지 사는 것을"
+  ],
+  "set": "daily",
+  "rank": 241,
+  "tag": "home"
+ },
+ {
+  "id": "dl0242",
+  "w": "monthly rent",
+  "pos": "n.",
+  "ko": "월세",
+  "ex": "The monthly rent includes the internet.",
+  "exKo": "월세에 인터넷이 포함돼 있다.",
+  "order": [
+   "[월세]는",
+   "포함한다",
+   "인터넷을"
+  ],
+  "set": "daily",
+  "rank": 242,
+  "tag": "home"
+ },
+ {
+  "id": "dl0243",
+  "w": "apartment complex",
+  "pos": "n.",
+  "ko": "아파트 단지",
+  "ex": "Our apartment complex has a small gym.",
+  "exKo": "우리 아파트 단지에는 작은 헬스장이 있다.",
+  "order": [
+   "우리 [아파트 단지]는",
+   "가지고 있다",
+   "작은 헬스장을"
+  ],
+  "set": "daily",
+  "rank": 243,
+  "tag": "home"
+ },
+ {
+  "id": "dl0244",
+  "w": "management office",
+  "pos": "n.",
+  "ko": "관리사무소",
+  "ex": "Report the broken light to the management office.",
+  "exKo": "고장 난 전등은 관리사무소에 신고하세요.",
+  "order": [
+   "신고하세요",
+   "고장 난 전등을",
+   "[관리사무소]에"
+  ],
+  "set": "daily",
+  "rank": 244,
+  "tag": "home"
+ },
+ {
+  "id": "dl0245",
+  "w": "security deposit",
+  "pos": "n.",
+  "ko": "보증금",
+  "ex": "I got my security deposit back when I moved out.",
+  "exKo": "이사 나갈 때 보증금을 돌려받았다.",
+  "order": [
+   "나는",
+   "돌려받았다",
+   "내 [보증금]을",
+   "내가 이사 나갈 때"
+  ],
+  "set": "daily",
+  "rank": 245,
+  "tag": "home"
+ },
+ {
+  "id": "dl0246",
+  "w": "studio apartment",
+  "pos": "n.",
+  "ko": "원룸",
+  "ex": "I lived in a studio apartment when I was single.",
+  "exKo": "혼자 살 때 원룸에서 살았다.",
+  "order": [
+   "나는",
+   "살았다",
+   "[원룸]에서",
+   "내가 혼자였을 때"
+  ],
+  "set": "daily",
+  "rank": 246,
+  "tag": "home",
+  "note": "원룸은 콩글리시"
+ },
+ {
+  "id": "dl0247",
+  "w": "laundry room",
+  "pos": "n.",
+  "ko": "세탁실",
+  "ex": "The washer and dryer are in the laundry room.",
+  "exKo": "세탁기와 건조기는 세탁실에 있다.",
+  "order": [
+   "세탁기와 건조기는",
+   "있다",
+   "[세탁실]에"
+  ],
+  "set": "daily",
+  "rank": 247,
+  "tag": "home"
+ },
+ {
+  "id": "dl0248",
+  "w": "attic",
+  "pos": "n.",
+  "ko": "다락방",
+  "ex": "We keep old toys in the attic.",
+  "exKo": "오래된 장난감은 다락방에 둔다.",
+  "order": [
+   "우리는",
+   "둔다",
+   "오래된 장난감을",
+   "[다락방]에"
+  ],
+  "set": "daily",
+  "rank": 248,
+  "tag": "home"
+ },
+ {
+  "id": "dl0249",
+  "w": "porch",
+  "pos": "n.",
+  "ko": "현관 앞; 베란다",
+  "ex": "The package was left on the front porch.",
+  "exKo": "택배가 현관 앞에 놓여 있었다.",
+  "order": [
+   "택배가",
+   "놓여 있었다",
+   "앞 [현관]에"
+  ],
+  "set": "daily",
+  "rank": 249,
+  "tag": "home"
+ },
+ {
+  "id": "dl0250",
+  "w": "doorstop",
+  "pos": "n.",
+  "ko": "문버팀쇠; 도어 스토퍼",
+  "ex": "Put a doorstop here so the door stays open.",
+  "exKo": "문이 열려 있게 여기에 도어 스토퍼를 놓아.",
+  "order": [
+   "놓아",
+   "[도어 스토퍼]를",
+   "여기에",
+   "문이 열려 있도록"
+  ],
+  "set": "daily",
+  "rank": 250,
+  "tag": "home"
+ }
+]

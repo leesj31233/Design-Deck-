@@ -3,6 +3,13 @@ import { SENTENCES_A } from "./bank/sentences-a";
 import { SENTENCES_B } from "./bank/sentences-b";
 import { PHRASES } from "./bank/phrases";
 import { VARIATIONS } from "./bank/variations";
+import { PATTERN_TO_DRILLS } from "./bank/pattern-to";
+import { PATTERN_PREP_DRILLS } from "./bank/pattern-prep";
+import { PATTERN_ARTICLE_DRILLS } from "./bank/pattern-article";
+import { PATTERN_TENSE_DRILLS } from "./bank/pattern-tense";
+import { PATTERN_CLAUSE_DRILLS } from "./bank/pattern-clause";
+import { PATTERN_VERB_DRILLS } from "./bank/pattern-verb";
+import { PATTERN_FLOW_DRILLS } from "./bank/pattern-flow";
 import { DIAGNOSTIC_ITEMS } from "./bank/diagnostic";
 import { bankDiagnosticItems } from "./diagnostic-pool";
 import { TALK_ONLINE } from "./bank/talk-online";
@@ -119,6 +126,17 @@ export const MIXED_BANKS: Record<string, Question[]> = {
   "talk-short-long": TALK_SHORT_LONG,
 };
 
+/** Practice for the sentence patterns (engflow/content/patterns): full-sentence questions tagged with `pattern`. */
+export const PATTERN_BANKS: Record<string, Question[]> = {
+  "pattern-to": PATTERN_TO_DRILLS,
+  "pattern-prep": PATTERN_PREP_DRILLS,
+  "pattern-article": PATTERN_ARTICLE_DRILLS,
+  "pattern-tense": PATTERN_TENSE_DRILLS,
+  "pattern-clause": PATTERN_CLAUSE_DRILLS,
+  "pattern-verb": PATTERN_VERB_DRILLS,
+  "pattern-flow": PATTERN_FLOW_DRILLS,
+};
+
 /** Scene of a talk-<scene>[-n] file. */
 export function sceneOfBank(name: string): string {
   return name.replace(/^talk-/, "").replace(/-\d+$/, "");
@@ -132,7 +150,7 @@ export function withDialogue(q: Question): Question {
 
 /** The curated, QC-validated question bank (lessons + conversation + review variations). */
 export const QUESTIONS: Question[] = [
-  ...SENTENCES_A, ...SENTENCES_B, ...PHRASES, ...Object.values(TALK_BANKS).flat(), ...Object.values(MIXED_BANKS).flat(), ...VARIATIONS,
+  ...SENTENCES_A, ...SENTENCES_B, ...PHRASES, ...Object.values(TALK_BANKS).flat(), ...Object.values(MIXED_BANKS).flat(), ...Object.values(PATTERN_BANKS).flat(), ...VARIATIONS,
 ].map((q) => ({
   ...withDialogue(q),
   source: "curated" as const,

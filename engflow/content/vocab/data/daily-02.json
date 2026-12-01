@@ -1,0 +1,4203 @@
+[
+ {
+  "id": "dl0251",
+  "w": "leftovers",
+  "pos": "n.",
+  "ko": "남은 음식",
+  "ex": "I'll eat the leftovers for lunch tomorrow.",
+  "exKo": "남은 음식은 내일 점심으로 먹을 거야.",
+  "order": [
+   "나는",
+   "먹을 것이다",
+   "[남은 음식]을",
+   "점심으로",
+   "내일"
+  ],
+  "set": "daily",
+  "rank": 251,
+  "tag": "food",
+  "note": "보통 복수형"
+ },
+ {
+  "id": "dl0252",
+  "w": "takeout",
+  "pos": "n.",
+  "ko": "포장 음식; 테이크아웃",
+  "ex": "Let's get Chinese takeout tonight.",
+  "exKo": "오늘 밤엔 중국 음식 포장해 오자.",
+  "order": [
+   "사 오자",
+   "중국 [포장 음식]을",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 252,
+  "tag": "food",
+  "note": "영국: takeaway"
+ },
+ {
+  "id": "dl0253",
+  "w": "to go",
+  "pos": "expr.",
+  "ko": "포장해 가는",
+  "ex": "Can I get a large latte to go?",
+  "exKo": "라지 라테 하나 포장해 주실래요?",
+  "order": [
+   "받을 수 있나요",
+   "라지 라테 하나를",
+   "[포장으로]"
+  ],
+  "set": "daily",
+  "rank": 253,
+  "tag": "food",
+  "note": "반대: for here(매장에서 먹기)"
+ },
+ {
+  "id": "dl0254",
+  "w": "for here",
+  "pos": "expr.",
+  "ko": "매장에서 먹는",
+  "ex": "Is this for here or to go?",
+  "exKo": "드시고 가세요, 가져가세요?",
+  "order": [
+   "이것은",
+   "[매장에서 드시는] 건가요",
+   "아니면 포장인가요"
+  ],
+  "set": "daily",
+  "rank": 254,
+  "tag": "food"
+ },
+ {
+  "id": "dl0255",
+  "w": "spicy",
+  "pos": "adj.",
+  "ko": "매운",
+  "ex": "Is this soup too spicy for you?",
+  "exKo": "이 국 너무 맵니?",
+  "order": [
+   "이 국이",
+   "너무 [맵니]",
+   "너에게"
+  ],
+  "set": "daily",
+  "rank": 255,
+  "tag": "food",
+  "note": "hot도 '매운'의 뜻; mild는 '순한'"
+ },
+ {
+  "id": "dl0256",
+  "w": "salty",
+  "pos": "adj.",
+  "ko": "짠",
+  "ex": "The soup is a little salty.",
+  "exKo": "국이 좀 짜다.",
+  "order": [
+   "국이",
+   "약간 [짜다]"
+  ],
+  "set": "daily",
+  "rank": 256,
+  "tag": "food"
+ },
+ {
+  "id": "dl0257",
+  "w": "bland",
+  "pos": "adj.",
+  "ko": "싱거운; 밍밍한",
+  "ex": "The hospital food was bland.",
+  "exKo": "병원 밥은 싱거웠다.",
+  "order": [
+   "병원 음식은",
+   "[싱거웠다]"
+  ],
+  "set": "daily",
+  "rank": 257,
+  "tag": "food"
+ },
+ {
+  "id": "dl0258",
+  "w": "greasy",
+  "pos": "adj.",
+  "ko": "기름진; 느끼한",
+  "ex": "I don't feel like greasy food today.",
+  "exKo": "오늘은 기름진 음식이 당기지 않는다.",
+  "order": [
+   "나는",
+   "당기지 않는다",
+   "[기름진] 음식이",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 258,
+  "tag": "food",
+  "note": "'느끼하다'에 가장 가까운 말"
+ },
+ {
+  "id": "dl0259",
+  "w": "crispy",
+  "pos": "adj.",
+  "ko": "바삭한",
+  "ex": "I love crispy fried chicken.",
+  "exKo": "나는 바삭한 프라이드치킨을 정말 좋아한다.",
+  "order": [
+   "나는",
+   "정말 좋아한다",
+   "[바삭한] 프라이드치킨을"
+  ],
+  "set": "daily",
+  "rank": 259,
+  "tag": "food",
+  "note": "튀김·과자의 바삭함"
+ },
+ {
+  "id": "dl0260",
+  "w": "crunchy",
+  "pos": "adj.",
+  "ko": "아삭한; 오도독한",
+  "ex": "These apples are sweet and crunchy.",
+  "exKo": "이 사과는 달고 아삭하다.",
+  "order": [
+   "이 사과들은",
+   "달고",
+   "[아삭하다]"
+  ],
+  "set": "daily",
+  "rank": 260,
+  "tag": "food",
+  "note": "채소·견과류의 씹히는 소리"
+ },
+ {
+  "id": "dl0261",
+  "w": "chewy",
+  "pos": "adj.",
+  "ko": "쫄깃한; 질긴",
+  "ex": "Rice cakes are soft and chewy.",
+  "exKo": "떡은 부드럽고 쫄깃하다.",
+  "order": [
+   "떡은",
+   "부드럽고",
+   "[쫄깃하다]"
+  ],
+  "set": "daily",
+  "rank": 261,
+  "tag": "food"
+ },
+ {
+  "id": "dl0262",
+  "w": "juicy",
+  "pos": "adj.",
+  "ko": "육즙이 많은; 즙이 많은",
+  "ex": "The steak was thick and juicy.",
+  "exKo": "스테이크가 두툼하고 육즙이 많았다.",
+  "order": [
+   "스테이크는",
+   "두툼하고",
+   "[육즙이 많았다]"
+  ],
+  "set": "daily",
+  "rank": 262,
+  "tag": "food"
+ },
+ {
+  "id": "dl0263",
+  "w": "creamy",
+  "pos": "adj.",
+  "ko": "크림 같은; 부드러운",
+  "ex": "This pasta has a creamy sauce.",
+  "exKo": "이 파스타는 소스가 크리미하다.",
+  "order": [
+   "이 파스타는",
+   "가지고 있다",
+   "[크림 같은] 소스를"
+  ],
+  "set": "daily",
+  "rank": 263,
+  "tag": "food"
+ },
+ {
+  "id": "dl0264",
+  "w": "savory",
+  "pos": "adj.",
+  "ko": "짭짤한; 감칠맛 나는",
+  "ex": "I prefer savory snacks to sweet ones.",
+  "exKo": "나는 단 간식보다 짭짤한 간식이 좋다.",
+  "order": [
+   "나는",
+   "더 좋아한다",
+   "[짭짤한] 간식을",
+   "단 것보다"
+  ],
+  "set": "daily",
+  "rank": 264,
+  "tag": "food",
+  "note": "sweet의 반대 개념; 영국: savoury"
+ },
+ {
+  "id": "dl0265",
+  "w": "stale",
+  "pos": "adj.",
+  "ko": "오래된; 눅눅한",
+  "ex": "The bread is stale. Don't eat it.",
+  "exKo": "빵이 오래돼서 딱딱해. 먹지 마.",
+  "order": [
+   "빵이",
+   "[오래됐다]",
+   "먹지 마",
+   "그것을"
+  ],
+  "set": "daily",
+  "rank": 265,
+  "tag": "food",
+  "note": "빵은 딱딱해지고 과자는 눅눅해짐"
+ },
+ {
+  "id": "dl0266",
+  "w": "rotten",
+  "pos": "adj.",
+  "ko": "썩은",
+  "ex": "There's a rotten tomato in the bag.",
+  "exKo": "봉지에 썩은 토마토가 하나 있다.",
+  "order": [
+   "있다",
+   "[썩은] 토마토가",
+   "봉지에"
+  ],
+  "set": "daily",
+  "rank": 266,
+  "tag": "food"
+ },
+ {
+  "id": "dl0267",
+  "w": "expired",
+  "pos": "adj.",
+  "ko": "유통기한이 지난; 만료된",
+  "ex": "This milk is expired. Throw it away.",
+  "exKo": "이 우유는 유통기한이 지났어. 버려.",
+  "order": [
+   "이 우유는",
+   "[유통기한이 지났다]",
+   "버려",
+   "그것을"
+  ],
+  "set": "daily",
+  "rank": 267,
+  "tag": "food"
+ },
+ {
+  "id": "dl0268",
+  "w": "undercooked",
+  "pos": "adj.",
+  "ko": "덜 익은",
+  "ex": "The chicken is undercooked. It's still pink inside.",
+  "exKo": "닭고기가 덜 익었어. 속이 아직 분홍색이야.",
+  "order": [
+   "닭고기가",
+   "[덜 익었다]",
+   "그것은 아직 분홍색이다",
+   "안쪽이"
+  ],
+  "set": "daily",
+  "rank": 268,
+  "tag": "food"
+ },
+ {
+  "id": "dl0269",
+  "w": "overcooked",
+  "pos": "adj.",
+  "ko": "너무 익힌",
+  "ex": "The pasta is overcooked and soft.",
+  "exKo": "파스타가 너무 익어서 퍼졌다.",
+  "order": [
+   "파스타가",
+   "[너무 익었다]",
+   "그리고 물렀다"
+  ],
+  "set": "daily",
+  "rank": 269,
+  "tag": "food"
+ },
+ {
+  "id": "dl0270",
+  "w": "burnt",
+  "pos": "adj.",
+  "ko": "탄",
+  "ex": "Sorry, the toast is a little burnt.",
+  "exKo": "미안, 토스트가 좀 탔어.",
+  "order": [
+   "미안해",
+   "토스트가",
+   "약간 [탔다]"
+  ],
+  "set": "daily",
+  "rank": 270,
+  "tag": "food",
+  "note": "burned로도 씀"
+ },
+ {
+  "id": "dl0271",
+  "w": "tasty",
+  "pos": "adj.",
+  "ko": "맛있는",
+  "ex": "Thanks for the tasty dinner.",
+  "exKo": "맛있는 저녁 고마워요.",
+  "order": [
+   "고마워요",
+   "[맛있는] 저녁에 대해"
+  ],
+  "set": "daily",
+  "rank": 271,
+  "tag": "food",
+  "note": "delicious보다 가벼운 말"
+ },
+ {
+  "id": "dl0272",
+  "w": "yummy",
+  "pos": "adj.",
+  "ko": "맛있는 (구어)",
+  "ex": "Mom, this soup is so yummy!",
+  "exKo": "엄마, 이 국 너무 맛있어요!",
+  "order": [
+   "엄마",
+   "이 국은",
+   "너무 [맛있어요]"
+  ],
+  "set": "daily",
+  "rank": 272,
+  "tag": "food",
+  "note": "아이들·친한 사이에서 쓰는 말"
+ },
+ {
+  "id": "dl0273",
+  "w": "mouth-watering",
+  "pos": "adj.",
+  "ko": "군침 도는",
+  "ex": "The smell from the bakery is mouth-watering.",
+  "exKo": "빵집에서 나는 냄새에 군침이 돈다.",
+  "order": [
+   "냄새가",
+   "빵집에서 나는",
+   "[군침 돌게 한다]"
+  ],
+  "set": "daily",
+  "rank": 273,
+  "tag": "food"
+ },
+ {
+  "id": "dl0274",
+  "w": "starving",
+  "pos": "adj.",
+  "ko": "몹시 배고픈",
+  "ex": "I skipped lunch, so I'm starving.",
+  "exKo": "점심을 걸러서 배고파 죽겠다.",
+  "order": [
+   "나는",
+   "점심을 걸렀다",
+   "그래서 나는",
+   "[배고파 죽겠다]"
+  ],
+  "set": "daily",
+  "rank": 274,
+  "tag": "food",
+  "note": "very hungry의 구어"
+ },
+ {
+  "id": "dl0275",
+  "w": "stuffed",
+  "pos": "adj.",
+  "ko": "배가 꽉 찬; 속을 채운",
+  "ex": "No more, thanks. I'm stuffed.",
+  "exKo": "고마워요, 그만 먹을게요. 배불러요.",
+  "order": [
+   "그만이요",
+   "고마워요",
+   "나는 [배가 꽉 찼다]"
+  ],
+  "set": "daily",
+  "rank": 275,
+  "tag": "food",
+  "note": "요리에서는 '속을 채운'(stuffed peppers)"
+ },
+ {
+  "id": "dl0276",
+  "w": "thirsty",
+  "pos": "adj.",
+  "ko": "목마른",
+  "ex": "I'm thirsty. Is there any cold water?",
+  "exKo": "목말라. 시원한 물 있어?",
+  "order": [
+   "나는",
+   "[목마르다]",
+   "있니",
+   "시원한 물이"
+  ],
+  "set": "daily",
+  "rank": 276,
+  "tag": "food"
+ },
+ {
+  "id": "dl0277",
+  "w": "craving",
+  "pos": "n.",
+  "ko": "갈망; (음식이) 당김",
+  "ex": "I have a craving for something sweet.",
+  "exKo": "단 게 당긴다.",
+  "order": [
+   "나는",
+   "가지고 있다",
+   "[당김]을",
+   "단 무언가에 대한"
+  ],
+  "set": "daily",
+  "rank": 277,
+  "tag": "food",
+  "note": "crave(v.) 몹시 먹고 싶다"
+ },
+ {
+  "id": "dl0278",
+  "w": "crave",
+  "pos": "v.",
+  "ko": "몹시 원하다; 당기다",
+  "ex": "I always crave noodles on rainy days.",
+  "exKo": "비 오는 날엔 항상 국수가 당긴다.",
+  "order": [
+   "나는",
+   "항상",
+   "[당긴다]",
+   "국수가",
+   "비 오는 날에"
+  ],
+  "set": "daily",
+  "rank": 278,
+  "tag": "food"
+ },
+ {
+  "id": "dl0279",
+  "w": "chew",
+  "pos": "v.",
+  "ko": "씹다",
+  "ex": "Chew your food slowly and don't talk while eating.",
+  "exKo": "음식을 천천히 씹고, 먹으면서 말하지 마.",
+  "order": [
+   "[씹어]",
+   "네 음식을",
+   "천천히",
+   "그리고 말하지 마",
+   "먹는 동안"
+  ],
+  "set": "daily",
+  "rank": 279,
+  "tag": "food"
+ },
+ {
+  "id": "dl0280",
+  "w": "waiter",
+  "pos": "n.",
+  "ko": "웨이터; 종업원",
+  "ex": "Let's ask the waiter for more water.",
+  "exKo": "웨이터에게 물을 더 달라고 하자.",
+  "order": [
+   "요청하자",
+   "[웨이터]에게",
+   "더 많은 물을"
+  ],
+  "set": "daily",
+  "rank": 280,
+  "tag": "food",
+  "note": "성별 구분 없이 server도 많이 씀"
+ },
+ {
+  "id": "dl0281",
+  "w": "server",
+  "pos": "n.",
+  "ko": "서빙 직원; 서버",
+  "ex": "Our server was very friendly.",
+  "exKo": "우리 테이블 담당 직원은 아주 친절했다.",
+  "order": [
+   "우리 [서빙 직원]은",
+   "아주 친절했다"
+  ],
+  "set": "daily",
+  "rank": 281,
+  "tag": "food",
+  "note": "컴퓨터 '서버'의 뜻도 있음"
+ },
+ {
+  "id": "dl0282",
+  "w": "chef",
+  "pos": "n.",
+  "ko": "요리사; 주방장",
+  "ex": "The chef came out to say hello.",
+  "exKo": "주방장이 인사하러 나왔다.",
+  "order": [
+   "[주방장]이",
+   "나왔다",
+   "인사하러"
+  ],
+  "set": "daily",
+  "rank": 282,
+  "tag": "food",
+  "note": "cook보다 전문 요리사"
+ },
+ {
+  "id": "dl0283",
+  "w": "menu",
+  "pos": "n.",
+  "ko": "메뉴; 차림표",
+  "ex": "Can I see the menu, please?",
+  "exKo": "메뉴판 좀 볼 수 있을까요?",
+  "order": [
+   "볼 수 있을까요",
+   "[메뉴]를",
+   "부탁해요"
+  ],
+  "set": "daily",
+  "rank": 283,
+  "tag": "food"
+ },
+ {
+  "id": "dl0284",
+  "w": "refill",
+  "pos": "n. / v.",
+  "ko": "리필; 다시 채우다",
+  "ex": "Can I get a refill on my coffee?",
+  "exKo": "커피 리필해 주실 수 있나요?",
+  "order": [
+   "받을 수 있나요",
+   "[리필]을",
+   "내 커피에"
+  ],
+  "set": "daily",
+  "rank": 284,
+  "tag": "food",
+  "note": "free refill: 무료 리필"
+ },
+ {
+  "id": "dl0285",
+  "w": "side dish",
+  "pos": "n.",
+  "ko": "반찬; 곁들이는 요리",
+  "ex": "Korean meals come with many side dishes.",
+  "f": "side dishes",
+  "exKo": "한국 식사는 반찬이 많이 나온다.",
+  "order": [
+   "한국 식사는",
+   "함께 나온다",
+   "많은 [반찬]과"
+  ],
+  "set": "daily",
+  "rank": 285,
+  "tag": "food"
+ },
+ {
+  "id": "dl0286",
+  "w": "appetizer",
+  "pos": "n.",
+  "ko": "전채 요리; 애피타이저",
+  "ex": "Let's share a salad as an appetizer.",
+  "exKo": "애피타이저로 샐러드 하나 나눠 먹자.",
+  "order": [
+   "나눠 먹자",
+   "샐러드를",
+   "[애피타이저]로"
+  ],
+  "set": "daily",
+  "rank": 286,
+  "tag": "food",
+  "note": "영국: starter"
+ },
+ {
+  "id": "dl0287",
+  "w": "main course",
+  "pos": "n.",
+  "ko": "메인 요리",
+  "ex": "For the main course, I'll have the fish.",
+  "exKo": "메인 요리로 생선을 먹을게요.",
+  "order": [
+   "[메인 요리]로",
+   "나는 먹겠다",
+   "생선을"
+  ],
+  "set": "daily",
+  "rank": 287,
+  "tag": "food"
+ },
+ {
+  "id": "dl0288",
+  "w": "dessert",
+  "pos": "n.",
+  "ko": "디저트; 후식",
+  "ex": "Do you have room for dessert?",
+  "exKo": "디저트 먹을 배 남았어?",
+  "order": [
+   "너는 가지고 있니",
+   "공간을",
+   "[디저트]를 위한"
+  ],
+  "set": "daily",
+  "rank": 288,
+  "tag": "food",
+  "note": "desert(사막)와 철자 주의"
+ },
+ {
+  "id": "dl0289",
+  "w": "set menu",
+  "pos": "n.",
+  "ko": "세트 메뉴; 코스 메뉴",
+  "ex": "The lunch set menu is only 12 dollars.",
+  "exKo": "점심 세트 메뉴는 12달러밖에 안 한다.",
+  "order": [
+   "점심 [세트 메뉴]는",
+   "겨우 12달러다"
+  ],
+  "set": "daily",
+  "rank": 289,
+  "tag": "food"
+ },
+ {
+  "id": "dl0290",
+  "w": "today's special",
+  "pos": "n.",
+  "ko": "오늘의 특선",
+  "ex": "Excuse me, what's today's special at lunch?",
+  "exKo": "실례지만, 오늘 점심 특선이 뭐예요?",
+  "order": [
+   "실례합니다",
+   "무엇인가요",
+   "[오늘의 특선]은",
+   "점심에"
+  ],
+  "set": "daily",
+  "rank": 290,
+  "tag": "food"
+ },
+ {
+  "id": "dl0291",
+  "w": "signature dish",
+  "pos": "n.",
+  "ko": "대표 메뉴",
+  "ex": "Their signature dish is spicy pork.",
+  "exKo": "그 집 대표 메뉴는 매운 돼지고기다.",
+  "order": [
+   "그들의 [대표 메뉴]는",
+   "매운 돼지고기다"
+  ],
+  "set": "daily",
+  "rank": 291,
+  "tag": "food"
+ },
+ {
+  "id": "dl0292",
+  "w": "self-service",
+  "pos": "adj. / n.",
+  "ko": "셀프서비스",
+  "ex": "Water and side dishes are self-service here.",
+  "exKo": "여기는 물과 반찬은 셀프입니다.",
+  "order": [
+   "물과 반찬은",
+   "[셀프서비스]다",
+   "여기서"
+  ],
+  "set": "daily",
+  "rank": 292,
+  "tag": "food",
+  "note": "'물은 셀프'를 영어로"
+ },
+ {
+  "id": "dl0293",
+  "w": "buffet",
+  "pos": "n.",
+  "ko": "뷔페",
+  "ex": "The hotel has a breakfast buffet.",
+  "exKo": "그 호텔은 조식 뷔페가 있다.",
+  "order": [
+   "그 호텔은",
+   "가지고 있다",
+   "아침 [뷔페]를"
+  ],
+  "set": "daily",
+  "rank": 293,
+  "tag": "food",
+  "note": "발음: 버페이"
+ },
+ {
+  "id": "dl0294",
+  "w": "all-you-can-eat",
+  "pos": "adj.",
+  "ko": "무한 리필의; 무제한으로 먹는",
+  "ex": "We went to an all-you-can-eat barbecue place.",
+  "exKo": "우리는 무한 리필 고깃집에 갔다.",
+  "order": [
+   "우리는",
+   "갔다",
+   "[무한 리필] 바비큐 집에"
+  ],
+  "set": "daily",
+  "rank": 294,
+  "tag": "food"
+ },
+ {
+  "id": "dl0295",
+  "w": "waiting list",
+  "pos": "n.",
+  "ko": "대기자 명단",
+  "ex": "There's a waiting list, so we wrote our name down.",
+  "exKo": "대기 명단이 있어서 이름을 적었다.",
+  "order": [
+   "있다",
+   "[대기자 명단]이",
+   "그래서 우리는",
+   "우리 이름을 적었다"
+  ],
+  "set": "daily",
+  "rank": 295,
+  "tag": "food"
+ },
+ {
+  "id": "dl0296",
+  "w": "last order",
+  "pos": "n.",
+  "ko": "마지막 주문",
+  "ex": "Last orders are at 9:30 on weekdays.",
+  "f": "Last orders",
+  "exKo": "평일 마지막 주문은 9시 30분이다.",
+  "order": [
+   "[마지막 주문]은",
+   "9시 30분이다",
+   "평일에는"
+  ],
+  "set": "daily",
+  "rank": 296,
+  "tag": "food",
+  "note": "영국 pub에서는 last orders"
+ },
+ {
+  "id": "dl0297",
+  "w": "happy hour",
+  "pos": "n.",
+  "ko": "해피 아워; 할인 시간대",
+  "ex": "Drinks are half price during happy hour.",
+  "exKo": "해피 아워에는 음료가 반값이다.",
+  "order": [
+   "음료는",
+   "반값이다",
+   "[해피 아워] 동안"
+  ],
+  "set": "daily",
+  "rank": 297,
+  "tag": "food"
+ },
+ {
+  "id": "dl0298",
+  "w": "food court",
+  "pos": "n.",
+  "ko": "푸드코트",
+  "ex": "Let's eat at the food court in the mall.",
+  "exKo": "쇼핑몰 푸드코트에서 먹자.",
+  "order": [
+   "먹자",
+   "[푸드코트]에서",
+   "쇼핑몰의"
+  ],
+  "set": "daily",
+  "rank": 298,
+  "tag": "food"
+ },
+ {
+  "id": "dl0299",
+  "w": "cafeteria",
+  "pos": "n.",
+  "ko": "구내식당",
+  "ex": "The company cafeteria opens at 11:30.",
+  "exKo": "회사 구내식당은 11시 30분에 연다.",
+  "order": [
+   "회사 [구내식당]은",
+   "연다",
+   "11시 30분에"
+  ],
+  "set": "daily",
+  "rank": 299,
+  "tag": "food"
+ },
+ {
+  "id": "dl0300",
+  "w": "bakery",
+  "pos": "n.",
+  "ko": "빵집; 제과점",
+  "ex": "I buy bread at the bakery on the corner.",
+  "exKo": "모퉁이 빵집에서 빵을 산다.",
+  "order": [
+   "나는",
+   "산다",
+   "빵을",
+   "[빵집]에서",
+   "모퉁이의"
+  ],
+  "set": "daily",
+  "rank": 300,
+  "tag": "food"
+ },
+ {
+  "id": "dl0301",
+  "w": "butcher",
+  "pos": "n.",
+  "ko": "정육점; 정육점 주인",
+  "ex": "I bought pork belly from the butcher.",
+  "exKo": "정육점에서 삼겹살을 샀다.",
+  "order": [
+   "나는",
+   "샀다",
+   "삼겹살을",
+   "[정육점]에서"
+  ],
+  "set": "daily",
+  "rank": 301,
+  "tag": "food",
+  "note": "butcher shop, butcher's"
+ },
+ {
+  "id": "dl0302",
+  "w": "coffee shop",
+  "pos": "n.",
+  "ko": "커피숍; 카페",
+  "ex": "Let's meet at the coffee shop near the station.",
+  "exKo": "역 근처 커피숍에서 만나자.",
+  "order": [
+   "만나자",
+   "[커피숍]에서",
+   "역 근처의"
+  ],
+  "set": "daily",
+  "rank": 302,
+  "tag": "food"
+ },
+ {
+  "id": "dl0303",
+  "w": "fast food",
+  "pos": "n.",
+  "ko": "패스트푸드",
+  "ex": "I try not to eat fast food too often.",
+  "exKo": "패스트푸드를 너무 자주 먹지 않으려고 한다.",
+  "order": [
+   "나는",
+   "노력한다",
+   "먹지 않으려고",
+   "[패스트푸드]를",
+   "너무 자주"
+  ],
+  "set": "daily",
+  "rank": 303,
+  "tag": "food"
+ },
+ {
+  "id": "dl0304",
+  "w": "junk food",
+  "pos": "n.",
+  "ko": "정크푸드; 불량 식품",
+  "ex": "My kids love junk food like chips and soda.",
+  "exKo": "우리 아이들은 감자칩과 탄산음료 같은 정크푸드를 좋아한다.",
+  "order": [
+   "내 아이들은",
+   "좋아한다",
+   "[정크푸드]를",
+   "감자칩과 탄산음료 같은"
+  ],
+  "set": "daily",
+  "rank": 304,
+  "tag": "food"
+ },
+ {
+  "id": "dl0305",
+  "w": "street food",
+  "pos": "n.",
+  "ko": "길거리 음식",
+  "ex": "Tteokbokki is a popular street food in Korea.",
+  "exKo": "떡볶이는 한국에서 인기 있는 길거리 음식이다.",
+  "order": [
+   "떡볶이는",
+   "인기 있는 [길거리 음식]이다",
+   "한국에서"
+  ],
+  "set": "daily",
+  "rank": 305,
+  "tag": "food"
+ },
+ {
+  "id": "dl0306",
+  "w": "food delivery",
+  "pos": "n.",
+  "ko": "배달 음식; 음식 배달",
+  "ex": "Food delivery is very fast in Seoul.",
+  "exKo": "서울은 음식 배달이 아주 빠르다.",
+  "order": [
+   "[음식 배달]은",
+   "아주 빠르다",
+   "서울에서"
+  ],
+  "set": "daily",
+  "rank": 306,
+  "tag": "food"
+ },
+ {
+  "id": "dl0307",
+  "w": "delivery app",
+  "pos": "n.",
+  "ko": "배달 앱",
+  "ex": "I ordered pizza through a delivery app.",
+  "exKo": "배달 앱으로 피자를 주문했다.",
+  "order": [
+   "나는",
+   "주문했다",
+   "피자를",
+   "[배달 앱]을 통해"
+  ],
+  "set": "daily",
+  "rank": 307,
+  "tag": "food"
+ },
+ {
+  "id": "dl0308",
+  "w": "drive-through",
+  "pos": "n.",
+  "ko": "드라이브 스루",
+  "ex": "We got coffee at the drive-through.",
+  "exKo": "드라이브 스루에서 커피를 샀다.",
+  "order": [
+   "우리는",
+   "샀다",
+   "커피를",
+   "[드라이브 스루]에서"
+  ],
+  "set": "daily",
+  "rank": 308,
+  "tag": "food",
+  "note": "drive-thru로도 씀"
+ },
+ {
+  "id": "dl0309",
+  "w": "grocery store",
+  "pos": "n.",
+  "ko": "식료품점; 마트",
+  "ex": "I stopped at the grocery store on the way home.",
+  "exKo": "집에 오는 길에 마트에 들렀다.",
+  "order": [
+   "나는",
+   "들렀다",
+   "[식료품점]에",
+   "집에 오는 길에"
+  ],
+  "set": "daily",
+  "rank": 309,
+  "tag": "food"
+ },
+ {
+  "id": "dl0310",
+  "w": "supermarket",
+  "pos": "n.",
+  "ko": "슈퍼마켓; 마트",
+  "ex": "The supermarket closes at 10 p.m.",
+  "exKo": "그 슈퍼마켓은 밤 10시에 문을 닫는다.",
+  "order": [
+   "그 [슈퍼마켓]은",
+   "문을 닫는다",
+   "밤 10시에"
+  ],
+  "set": "daily",
+  "rank": 310,
+  "tag": "food"
+ },
+ {
+  "id": "dl0311",
+  "w": "groceries",
+  "pos": "n.",
+  "ko": "식료품; 장 본 것",
+  "ex": "Can you help me carry the groceries?",
+  "exKo": "장 본 것 좀 같이 들어 줄래?",
+  "order": [
+   "도와줄 수 있니",
+   "내가 나르는 것을",
+   "[장 본 것]을"
+  ],
+  "set": "daily",
+  "rank": 311,
+  "tag": "food"
+ },
+ {
+  "id": "dl0312",
+  "w": "napkin",
+  "pos": "n.",
+  "ko": "냅킨",
+  "ex": "Could I have some more napkins?",
+  "f": "napkins",
+  "exKo": "냅킨 좀 더 주시겠어요?",
+  "order": [
+   "받을 수 있을까요",
+   "좀 더 많은 [냅킨]을"
+  ],
+  "set": "daily",
+  "rank": 312,
+  "tag": "food",
+  "note": "영국에서는 serviette도"
+ },
+ {
+  "id": "dl0313",
+  "w": "chopsticks",
+  "pos": "n.",
+  "ko": "젓가락",
+  "ex": "Can you use chopsticks well?",
+  "exKo": "젓가락 잘 쓸 줄 알아요?",
+  "order": [
+   "너는 사용할 수 있니",
+   "[젓가락]을",
+   "잘"
+  ],
+  "set": "daily",
+  "rank": 313,
+  "tag": "food",
+  "note": "항상 복수형; a pair of chopsticks"
+ },
+ {
+  "id": "dl0314",
+  "w": "toothpick",
+  "pos": "n.",
+  "ko": "이쑤시개",
+  "ex": "There are toothpicks next to the counter.",
+  "f": "toothpicks",
+  "exKo": "계산대 옆에 이쑤시개가 있다.",
+  "order": [
+   "있다",
+   "[이쑤시개]가",
+   "계산대 옆에"
+  ],
+  "set": "daily",
+  "rank": 314,
+  "tag": "food"
+ },
+ {
+  "id": "dl0315",
+  "w": "teaspoon",
+  "pos": "n.",
+  "ko": "찻숟가락; 티스푼",
+  "ex": "Add a teaspoon of sugar to the tea.",
+  "exKo": "차에 설탕 한 티스푼을 넣어.",
+  "order": [
+   "넣어",
+   "한 [티스푼]의 설탕을",
+   "차에"
+  ],
+  "set": "daily",
+  "rank": 315,
+  "tag": "food",
+  "note": "레시피에서 tsp로 줄여 씀"
+ },
+ {
+  "id": "dl0316",
+  "w": "tablespoon",
+  "pos": "n.",
+  "ko": "큰술; 테이블스푼",
+  "ex": "Add two tablespoons of soy sauce.",
+  "f": "tablespoons",
+  "exKo": "간장 두 큰술을 넣어.",
+  "order": [
+   "넣어",
+   "두 [큰술]의 간장을"
+  ],
+  "set": "daily",
+  "rank": 316,
+  "tag": "food",
+  "note": "레시피에서 tbsp로 줄여 씀"
+ },
+ {
+  "id": "dl0317",
+  "w": "fry",
+  "pos": "v.",
+  "ko": "튀기다; 부치다; 굽다",
+  "ex": "Fry the eggs in a little butter.",
+  "exKo": "버터를 조금 넣고 달걀을 부쳐.",
+  "order": [
+   "[부쳐]",
+   "달걀을",
+   "약간의 버터에"
+  ],
+  "set": "daily",
+  "rank": 317,
+  "tag": "food",
+  "note": "기름에 지지는 것 전반"
+ },
+ {
+  "id": "dl0318",
+  "w": "deep-fry",
+  "pos": "v.",
+  "ko": "튀기다",
+  "ex": "They deep-fry the chicken twice.",
+  "exKo": "그들은 닭을 두 번 튀긴다.",
+  "order": [
+   "그들은",
+   "[튀긴다]",
+   "닭을",
+   "두 번"
+  ],
+  "set": "daily",
+  "rank": 318,
+  "tag": "food",
+  "note": "기름에 푹 담가 튀김"
+ },
+ {
+  "id": "dl0319",
+  "w": "stir-fry",
+  "pos": "v. / n.",
+  "ko": "볶다; 볶음 요리",
+  "ex": "Stir-fry the vegetables for three minutes.",
+  "exKo": "채소를 3분 동안 볶아.",
+  "order": [
+   "[볶아]",
+   "채소를",
+   "3분 동안"
+  ],
+  "set": "daily",
+  "rank": 319,
+  "tag": "food"
+ },
+ {
+  "id": "dl0320",
+  "w": "grill",
+  "pos": "v. / n.",
+  "ko": "굽다; 석쇠",
+  "ex": "We grilled pork on the balcony.",
+  "f": "grilled",
+  "exKo": "우리는 베란다에서 돼지고기를 구웠다.",
+  "order": [
+   "우리는",
+   "[구웠다]",
+   "돼지고기를",
+   "베란다에서"
+  ],
+  "set": "daily",
+  "rank": 320,
+  "tag": "food",
+  "note": "직화·석쇠에 굽기"
+ },
+ {
+  "id": "dl0321",
+  "w": "roast",
+  "pos": "v.",
+  "ko": "굽다; 볶다",
+  "ex": "Roast the potatoes in the oven for 40 minutes.",
+  "exKo": "감자를 오븐에 40분 구워.",
+  "order": [
+   "[구워]",
+   "감자를",
+   "오븐에서",
+   "40분 동안"
+  ],
+  "set": "daily",
+  "rank": 321,
+  "tag": "food",
+  "note": "오븐에 통째로 굽기; 원두 '로스팅'"
+ },
+ {
+  "id": "dl0322",
+  "w": "bake",
+  "pos": "v.",
+  "ko": "(빵·과자를) 굽다",
+  "ex": "My wife bakes bread on weekends.",
+  "f": "bakes",
+  "exKo": "아내는 주말마다 빵을 굽는다.",
+  "order": [
+   "내 아내는",
+   "[굽는다]",
+   "빵을",
+   "주말마다"
+  ],
+  "set": "daily",
+  "rank": 322,
+  "tag": "food"
+ },
+ {
+  "id": "dl0323",
+  "w": "simmer",
+  "pos": "v.",
+  "ko": "약한 불에 끓이다",
+  "ex": "Let the soup simmer for twenty minutes.",
+  "exKo": "국을 20분 동안 약한 불에 끓여.",
+  "order": [
+   "두어라",
+   "국이",
+   "[약한 불에 끓도록]",
+   "20분 동안"
+  ],
+  "set": "daily",
+  "rank": 323,
+  "tag": "food",
+  "note": "boil(팔팔 끓이다)보다 약한 불"
+ },
+ {
+  "id": "dl0324",
+  "w": "marinate",
+  "pos": "v.",
+  "ko": "양념에 재우다",
+  "ex": "Marinate the beef in soy sauce overnight.",
+  "exKo": "소고기를 간장에 하룻밤 재워 둬.",
+  "order": [
+   "[양념에 재워]",
+   "소고기를",
+   "간장에",
+   "하룻밤 동안"
+  ],
+  "set": "daily",
+  "rank": 324,
+  "tag": "food"
+ },
+ {
+  "id": "dl0325",
+  "w": "seasoning",
+  "pos": "n.",
+  "ko": "양념; 조미료",
+  "ex": "It needs a little more seasoning.",
+  "exKo": "간이 조금 더 필요하다.",
+  "order": [
+   "그것은",
+   "필요하다",
+   "조금 더 [양념]이"
+  ],
+  "set": "daily",
+  "rank": 325,
+  "tag": "food"
+ },
+ {
+  "id": "dl0326",
+  "w": "chop",
+  "pos": "v.",
+  "ko": "썰다; 다지다",
+  "ex": "Chop the onions into small pieces.",
+  "exKo": "양파를 잘게 썰어.",
+  "order": [
+   "[썰어]",
+   "양파를",
+   "작은 조각으로"
+  ],
+  "set": "daily",
+  "rank": 326,
+  "tag": "food"
+ },
+ {
+  "id": "dl0327",
+  "w": "dice",
+  "pos": "v.",
+  "ko": "깍둑썰기하다",
+  "ex": "Dice the potatoes and carrots.",
+  "exKo": "감자와 당근을 깍둑썰기해.",
+  "order": [
+   "[깍둑썰기해]",
+   "감자와 당근을"
+  ],
+  "set": "daily",
+  "rank": 327,
+  "tag": "food",
+  "note": "주사위(dice)처럼 썰기"
+ },
+ {
+  "id": "dl0328",
+  "w": "mince",
+  "pos": "v.",
+  "ko": "다지다; 갈다",
+  "ex": "Mince the garlic very finely.",
+  "exKo": "마늘을 아주 곱게 다져.",
+  "order": [
+   "[다져]",
+   "마늘을",
+   "아주 곱게"
+  ],
+  "set": "daily",
+  "rank": 328,
+  "tag": "food",
+  "note": "minced meat: 다진 고기"
+ },
+ {
+  "id": "dl0329",
+  "w": "peel",
+  "pos": "v. / n.",
+  "ko": "껍질을 벗기다; 껍질",
+  "ex": "Can you peel the apples for me?",
+  "exKo": "사과 껍질 좀 깎아 줄래?",
+  "order": [
+   "[껍질을 깎아] 줄 수 있니",
+   "사과의",
+   "나를 위해"
+  ],
+  "set": "daily",
+  "rank": 329,
+  "tag": "food"
+ },
+ {
+  "id": "dl0330",
+  "w": "mix",
+  "pos": "v.",
+  "ko": "섞다",
+  "ex": "Mix the flour and water in a bowl.",
+  "exKo": "그릇에 밀가루와 물을 섞어.",
+  "order": [
+   "[섞어]",
+   "밀가루와 물을",
+   "그릇에"
+  ],
+  "set": "daily",
+  "rank": 330,
+  "tag": "food"
+ },
+ {
+  "id": "dl0331",
+  "w": "sprinkle",
+  "pos": "v.",
+  "ko": "뿌리다",
+  "ex": "Sprinkle some sesame seeds on top.",
+  "exKo": "위에 깨를 조금 뿌려.",
+  "order": [
+   "[뿌려]",
+   "약간의 깨를",
+   "위에"
+  ],
+  "set": "daily",
+  "rank": 331,
+  "tag": "food"
+ },
+ {
+  "id": "dl0332",
+  "w": "rinse",
+  "pos": "v.",
+  "ko": "헹구다; 씻다",
+  "ex": "Rinse the rice three times.",
+  "exKo": "쌀을 세 번 씻어.",
+  "order": [
+   "[씻어]",
+   "쌀을",
+   "세 번"
+  ],
+  "set": "daily",
+  "rank": 332,
+  "tag": "food"
+ },
+ {
+  "id": "dl0333",
+  "w": "soak",
+  "pos": "v.",
+  "ko": "담가 두다; 불리다",
+  "ex": "Soak the beans in water overnight.",
+  "exKo": "콩을 물에 하룻밤 불려 둬.",
+  "order": [
+   "[불려]",
+   "콩을",
+   "물에",
+   "하룻밤 동안"
+  ],
+  "set": "daily",
+  "rank": 333,
+  "tag": "food"
+ },
+ {
+  "id": "dl0334",
+  "w": "knead",
+  "pos": "v.",
+  "ko": "반죽하다",
+  "ex": "Knead the dough for ten minutes.",
+  "exKo": "반죽을 10분 동안 치대.",
+  "order": [
+   "[반죽해]",
+   "반죽을",
+   "10분 동안"
+  ],
+  "set": "daily",
+  "rank": 334,
+  "tag": "food",
+  "note": "k는 묵음: 니드"
+ },
+ {
+  "id": "dl0335",
+  "w": "preheat",
+  "pos": "v.",
+  "ko": "예열하다",
+  "ex": "Preheat the oven to 180 degrees.",
+  "exKo": "오븐을 180도로 예열해.",
+  "order": [
+   "[예열해]",
+   "오븐을",
+   "180도로"
+  ],
+  "set": "daily",
+  "rank": 335,
+  "tag": "food"
+ },
+ {
+  "id": "dl0336",
+  "w": "reheat",
+  "pos": "v.",
+  "ko": "다시 데우다",
+  "ex": "You can reheat the soup in the microwave.",
+  "exKo": "국은 전자레인지에 다시 데우면 된다.",
+  "order": [
+   "너는",
+   "[다시 데울] 수 있다",
+   "국을",
+   "전자레인지에"
+  ],
+  "set": "daily",
+  "rank": 336,
+  "tag": "food"
+ },
+ {
+  "id": "dl0337",
+  "w": "thaw",
+  "pos": "v.",
+  "ko": "해동하다; 녹다",
+  "ex": "Thaw the meat in the fridge overnight.",
+  "exKo": "고기를 냉장고에서 하룻밤 해동해.",
+  "order": [
+   "[해동해]",
+   "고기를",
+   "냉장고에서",
+   "하룻밤 동안"
+  ],
+  "set": "daily",
+  "rank": 337,
+  "tag": "food",
+  "note": "defrost와 비슷"
+ },
+ {
+  "id": "dl0338",
+  "w": "defrost",
+  "pos": "v.",
+  "ko": "해동하다; 성에를 제거하다",
+  "ex": "Defrost the chicken before you cook it.",
+  "exKo": "요리하기 전에 닭고기를 해동해.",
+  "order": [
+   "[해동해]",
+   "닭고기를",
+   "네가 그것을 요리하기 전에"
+  ],
+  "set": "daily",
+  "rank": 338,
+  "tag": "food"
+ },
+ {
+  "id": "dl0339",
+  "w": "well-done",
+  "pos": "adj.",
+  "ko": "(고기가) 바싹 익힌",
+  "ex": "I'd like my steak well-done, please.",
+  "exKo": "스테이크는 웰던으로 해 주세요.",
+  "order": [
+   "나는 원한다",
+   "내 스테이크를",
+   "[바싹 익힌] 상태로",
+   "부탁해요"
+  ],
+  "set": "daily",
+  "rank": 339,
+  "tag": "food",
+  "note": "rare < medium < well-done"
+ },
+ {
+  "id": "dl0340",
+  "w": "medium-rare",
+  "pos": "adj.",
+  "ko": "미디엄 레어",
+  "ex": "Medium-rare steak is pink in the middle.",
+  "exKo": "미디엄 레어 스테이크는 가운데가 분홍색이다.",
+  "order": [
+   "[미디엄 레어] 스테이크는",
+   "분홍색이다",
+   "가운데가"
+  ],
+  "set": "daily",
+  "rank": 340,
+  "tag": "food"
+ },
+ {
+  "id": "dl0341",
+  "w": "soy sauce",
+  "pos": "n.",
+  "ko": "간장",
+  "ex": "Dip the dumpling in soy sauce.",
+  "exKo": "만두를 간장에 찍어.",
+  "order": [
+   "찍어",
+   "만두를",
+   "[간장]에"
+  ],
+  "set": "daily",
+  "rank": 341,
+  "tag": "food"
+ },
+ {
+  "id": "dl0342",
+  "w": "sesame oil",
+  "pos": "n.",
+  "ko": "참기름",
+  "ex": "Add a few drops of sesame oil at the end.",
+  "exKo": "마지막에 참기름을 몇 방울 넣어.",
+  "order": [
+   "넣어",
+   "몇 방울의 [참기름]을",
+   "마지막에"
+  ],
+  "set": "daily",
+  "rank": 342,
+  "tag": "food"
+ },
+ {
+  "id": "dl0343",
+  "w": "olive oil",
+  "pos": "n.",
+  "ko": "올리브유",
+  "ex": "I use olive oil for salads.",
+  "exKo": "샐러드에는 올리브유를 쓴다.",
+  "order": [
+   "나는",
+   "사용한다",
+   "[올리브유]를",
+   "샐러드에"
+  ],
+  "set": "daily",
+  "rank": 343,
+  "tag": "food"
+ },
+ {
+  "id": "dl0344",
+  "w": "cooking oil",
+  "pos": "n.",
+  "ko": "식용유",
+  "ex": "We're almost out of cooking oil.",
+  "exKo": "식용유가 거의 다 떨어졌다.",
+  "order": [
+   "우리는",
+   "거의 다 떨어졌다",
+   "[식용유]가"
+  ],
+  "set": "daily",
+  "rank": 344,
+  "tag": "food"
+ },
+ {
+  "id": "dl0345",
+  "w": "black pepper",
+  "pos": "n.",
+  "ko": "후추",
+  "ex": "Add salt and black pepper to taste.",
+  "exKo": "소금과 후추로 입맛에 맞게 간해.",
+  "order": [
+   "넣어",
+   "소금과 [후추]를",
+   "입맛에 맞게"
+  ],
+  "set": "daily",
+  "rank": 345,
+  "tag": "food"
+ },
+ {
+  "id": "dl0346",
+  "w": "ginger",
+  "pos": "n.",
+  "ko": "생강",
+  "ex": "Ginger tea is good for a cold.",
+  "exKo": "생강차는 감기에 좋다.",
+  "order": [
+   "[생강]차는",
+   "좋다",
+   "감기에"
+  ],
+  "set": "daily",
+  "rank": 346,
+  "tag": "food"
+ },
+ {
+  "id": "dl0347",
+  "w": "green onion",
+  "pos": "n.",
+  "ko": "파",
+  "ex": "Cut some green onions for the soup.",
+  "f": "green onions",
+  "exKo": "국에 넣을 파를 좀 썰어.",
+  "order": [
+   "썰어",
+   "약간의 [파]를",
+   "국을 위해"
+  ],
+  "set": "daily",
+  "rank": 347,
+  "tag": "food",
+  "note": "scallion이라고도 함"
+ },
+ {
+  "id": "dl0348",
+  "w": "cabbage",
+  "pos": "n.",
+  "ko": "양배추; 배추",
+  "ex": "Kimchi is usually made with napa cabbage.",
+  "exKo": "김치는 보통 배추로 만든다.",
+  "order": [
+   "김치는",
+   "보통 만들어진다",
+   "나파 [배추]로"
+  ],
+  "set": "daily",
+  "rank": 348,
+  "tag": "food",
+  "note": "napa cabbage: 배추"
+ },
+ {
+  "id": "dl0349",
+  "w": "lettuce",
+  "pos": "n.",
+  "ko": "상추; 양상추",
+  "ex": "We wrap the meat in lettuce.",
+  "exKo": "우리는 고기를 상추에 싸 먹는다.",
+  "order": [
+   "우리는",
+   "싼다",
+   "고기를",
+   "[상추]에"
+  ],
+  "set": "daily",
+  "rank": 349,
+  "tag": "food"
+ },
+ {
+  "id": "dl0350",
+  "w": "spinach",
+  "pos": "n.",
+  "ko": "시금치",
+  "ex": "My son won't eat spinach.",
+  "exKo": "아들은 시금치를 안 먹으려 한다.",
+  "order": [
+   "내 아들은",
+   "먹으려 하지 않는다",
+   "[시금치]를"
+  ],
+  "set": "daily",
+  "rank": 350,
+  "tag": "food"
+ },
+ {
+  "id": "dl0351",
+  "w": "cucumber",
+  "pos": "n.",
+  "ko": "오이",
+  "ex": "I put cucumber slices in my salad.",
+  "exKo": "샐러드에 오이를 썰어 넣는다.",
+  "order": [
+   "나는",
+   "넣는다",
+   "[오이] 조각들을",
+   "내 샐러드에"
+  ],
+  "set": "daily",
+  "rank": 351,
+  "tag": "food"
+ },
+ {
+  "id": "dl0352",
+  "w": "carrot",
+  "pos": "n.",
+  "ko": "당근",
+  "ex": "Peel and cut the carrots.",
+  "f": "carrots",
+  "exKo": "당근 껍질을 벗기고 썰어.",
+  "order": [
+   "껍질 벗기고 썰어",
+   "[당근]을"
+  ],
+  "set": "daily",
+  "rank": 352,
+  "tag": "food"
+ },
+ {
+  "id": "dl0353",
+  "w": "sweet potato",
+  "pos": "n.",
+  "ko": "고구마",
+  "ex": "Roasted sweet potatoes are a great winter snack.",
+  "f": "sweet potatoes",
+  "exKo": "군고구마는 좋은 겨울 간식이다.",
+  "order": [
+   "구운 [고구마]는",
+   "좋은 겨울 간식이다"
+  ],
+  "set": "daily",
+  "rank": 353,
+  "tag": "food"
+ },
+ {
+  "id": "dl0354",
+  "w": "mushroom",
+  "pos": "n.",
+  "ko": "버섯",
+  "ex": "I added mushrooms to the pasta.",
+  "f": "mushrooms",
+  "exKo": "파스타에 버섯을 넣었다.",
+  "order": [
+   "나는",
+   "넣었다",
+   "[버섯]을",
+   "파스타에"
+  ],
+  "set": "daily",
+  "rank": 354,
+  "tag": "food"
+ },
+ {
+  "id": "dl0355",
+  "w": "bean sprouts",
+  "pos": "n.",
+  "ko": "콩나물; 숙주",
+  "ex": "Bean sprouts are cheap and healthy.",
+  "exKo": "콩나물은 싸고 건강에 좋다.",
+  "order": [
+   "[콩나물]은",
+   "싸고",
+   "건강에 좋다"
+  ],
+  "set": "daily",
+  "rank": 355,
+  "tag": "food"
+ },
+ {
+  "id": "dl0356",
+  "w": "tofu",
+  "pos": "n.",
+  "ko": "두부",
+  "ex": "I put tofu in the soybean paste stew.",
+  "exKo": "된장찌개에 두부를 넣었다.",
+  "order": [
+   "나는",
+   "넣었다",
+   "[두부]를",
+   "된장찌개에"
+  ],
+  "set": "daily",
+  "rank": 356,
+  "tag": "food",
+  "note": "bean curd라고도 함"
+ },
+ {
+  "id": "dl0357",
+  "w": "noodles",
+  "pos": "n.",
+  "ko": "국수; 면",
+  "ex": "Do you want rice or noodles?",
+  "exKo": "밥으로 할래, 면으로 할래?",
+  "order": [
+   "너는 원하니",
+   "밥을",
+   "아니면 [국수]를"
+  ],
+  "set": "daily",
+  "rank": 357,
+  "tag": "food"
+ },
+ {
+  "id": "dl0358",
+  "w": "instant noodles",
+  "pos": "n.",
+  "ko": "라면; 즉석면",
+  "ex": "I ate instant noodles for a late-night snack.",
+  "exKo": "야식으로 라면을 먹었다.",
+  "order": [
+   "나는",
+   "먹었다",
+   "[라면]을",
+   "야식으로"
+  ],
+  "set": "daily",
+  "rank": 358,
+  "tag": "food",
+  "note": "ramen은 일본식 라멘을 뜻하기도"
+ },
+ {
+  "id": "dl0359",
+  "w": "yogurt",
+  "pos": "n.",
+  "ko": "요구르트; 요거트",
+  "ex": "I have yogurt and fruit for breakfast.",
+  "exKo": "아침으로 요거트와 과일을 먹는다.",
+  "order": [
+   "나는",
+   "먹는다",
+   "[요거트]와 과일을",
+   "아침으로"
+  ],
+  "set": "daily",
+  "rank": 359,
+  "tag": "food"
+ },
+ {
+  "id": "dl0360",
+  "w": "mayonnaise",
+  "pos": "n.",
+  "ko": "마요네즈",
+  "ex": "Do you want mayonnaise on your sandwich?",
+  "exKo": "샌드위치에 마요네즈 넣을래?",
+  "order": [
+   "너는 원하니",
+   "[마요네즈]를",
+   "네 샌드위치에"
+  ],
+  "set": "daily",
+  "rank": 360,
+  "tag": "food",
+  "note": "줄여서 mayo"
+ },
+ {
+  "id": "dl0361",
+  "w": "ketchup",
+  "pos": "n.",
+  "ko": "케첩",
+  "ex": "The kids put ketchup on everything.",
+  "exKo": "아이들은 뭐든지 케첩을 뿌린다.",
+  "order": [
+   "아이들은",
+   "뿌린다",
+   "[케첩]을",
+   "모든 것에"
+  ],
+  "set": "daily",
+  "rank": 361,
+  "tag": "food"
+ },
+ {
+  "id": "dl0362",
+  "w": "mustard",
+  "pos": "n.",
+  "ko": "머스터드; 겨자",
+  "ex": "I like hot dogs with mustard.",
+  "exKo": "나는 머스터드 뿌린 핫도그를 좋아한다.",
+  "order": [
+   "나는",
+   "좋아한다",
+   "핫도그를",
+   "[머스터드]와 함께"
+  ],
+  "set": "daily",
+  "rank": 362,
+  "tag": "food"
+ },
+ {
+  "id": "dl0363",
+  "w": "hot sauce",
+  "pos": "n.",
+  "ko": "핫소스; 매운 소스",
+  "ex": "Can I have some hot sauce, please?",
+  "exKo": "핫소스 좀 주시겠어요?",
+  "order": [
+   "받을 수 있을까요",
+   "약간의 [핫소스]를",
+   "부탁해요"
+  ],
+  "set": "daily",
+  "rank": 363,
+  "tag": "food"
+ },
+ {
+  "id": "dl0364",
+  "w": "chili pepper",
+  "pos": "n.",
+  "ko": "고추",
+  "ex": "This dish has a lot of chili pepper.",
+  "exKo": "이 요리에는 고추가 많이 들어갔다.",
+  "order": [
+   "이 요리는",
+   "가지고 있다",
+   "많은 [고추]를"
+  ],
+  "set": "daily",
+  "rank": 364,
+  "tag": "food"
+ },
+ {
+  "id": "dl0365",
+  "w": "red pepper paste",
+  "pos": "n.",
+  "ko": "고추장",
+  "ex": "Mix the rice with red pepper paste.",
+  "exKo": "밥을 고추장에 비벼.",
+  "order": [
+   "섞어",
+   "밥을",
+   "[고추장]과"
+  ],
+  "set": "daily",
+  "rank": 365,
+  "tag": "food",
+  "note": "gochujang으로도 통함"
+ },
+ {
+  "id": "dl0366",
+  "w": "soybean paste",
+  "pos": "n.",
+  "ko": "된장",
+  "ex": "Soybean paste stew is my favorite food.",
+  "exKo": "된장찌개는 내가 제일 좋아하는 음식이다.",
+  "order": [
+   "[된장]찌개는",
+   "내가 제일 좋아하는 음식이다"
+  ],
+  "set": "daily",
+  "rank": 366,
+  "tag": "food"
+ },
+ {
+  "id": "dl0367",
+  "w": "sesame seeds",
+  "pos": "n.",
+  "ko": "깨; 참깨",
+  "ex": "Sprinkle sesame seeds on the spinach.",
+  "exKo": "시금치에 깨를 뿌려.",
+  "order": [
+   "뿌려",
+   "[깨]를",
+   "시금치 위에"
+  ],
+  "set": "daily",
+  "rank": 367,
+  "tag": "food"
+ },
+ {
+  "id": "dl0368",
+  "w": "seafood",
+  "pos": "n.",
+  "ko": "해산물",
+  "ex": "I'm allergic to some seafood.",
+  "exKo": "나는 일부 해산물에 알레르기가 있다.",
+  "order": [
+   "나는",
+   "알레르기가 있다",
+   "일부 [해산물]에"
+  ],
+  "set": "daily",
+  "rank": 368,
+  "tag": "food"
+ },
+ {
+  "id": "dl0369",
+  "w": "shrimp",
+  "pos": "n.",
+  "ko": "새우",
+  "ex": "I ordered fried rice with shrimp.",
+  "exKo": "새우볶음밥을 주문했다.",
+  "order": [
+   "나는",
+   "주문했다",
+   "볶음밥을",
+   "[새우]가 들어간"
+  ],
+  "set": "daily",
+  "rank": 369,
+  "tag": "food",
+  "note": "영국은 큰 새우를 prawn이라고 함"
+ },
+ {
+  "id": "dl0370",
+  "w": "squid",
+  "pos": "n.",
+  "ko": "오징어",
+  "ex": "Dried squid is a popular snack with beer.",
+  "exKo": "마른오징어는 맥주 안주로 인기 있다.",
+  "order": [
+   "말린 [오징어]는",
+   "인기 있는 간식이다",
+   "맥주와 함께"
+  ],
+  "set": "daily",
+  "rank": 370,
+  "tag": "food"
+ },
+ {
+  "id": "dl0371",
+  "w": "octopus",
+  "pos": "n.",
+  "ko": "문어; 낙지",
+  "ex": "Have you ever tried raw octopus?",
+  "exKo": "산낙지 먹어 본 적 있어?",
+  "order": [
+   "너는",
+   "먹어 본 적 있니",
+   "날 [낙지]를"
+  ],
+  "set": "daily",
+  "rank": 371,
+  "tag": "food"
+ },
+ {
+  "id": "dl0372",
+  "w": "clam",
+  "pos": "n.",
+  "ko": "조개",
+  "ex": "Clam soup is good for a hangover.",
+  "exKo": "조개탕은 해장에 좋다.",
+  "order": [
+   "[조개]탕은",
+   "좋다",
+   "숙취에"
+  ],
+  "set": "daily",
+  "rank": 372,
+  "tag": "food"
+ },
+ {
+  "id": "dl0373",
+  "w": "oyster",
+  "pos": "n.",
+  "ko": "굴",
+  "ex": "Oysters are best in winter.",
+  "f": "Oysters",
+  "exKo": "굴은 겨울에 제일 맛있다.",
+  "order": [
+   "[굴]은",
+   "가장 좋다",
+   "겨울에"
+  ],
+  "set": "daily",
+  "rank": 373,
+  "tag": "food"
+ },
+ {
+  "id": "dl0374",
+  "w": "crab",
+  "pos": "n.",
+  "ko": "게",
+  "ex": "We ate steamed crab at the beach.",
+  "exKo": "해변에서 찐 게를 먹었다.",
+  "order": [
+   "우리는",
+   "먹었다",
+   "찐 [게]를",
+   "해변에서"
+  ],
+  "set": "daily",
+  "rank": 374,
+  "tag": "food"
+ },
+ {
+  "id": "dl0375",
+  "w": "salmon",
+  "pos": "n.",
+  "ko": "연어",
+  "ex": "I had grilled salmon for dinner.",
+  "exKo": "저녁으로 연어구이를 먹었다.",
+  "order": [
+   "나는",
+   "먹었다",
+   "구운 [연어]를",
+   "저녁으로"
+  ],
+  "set": "daily",
+  "rank": 375,
+  "tag": "food",
+  "note": "l은 묵음: 새먼"
+ },
+ {
+  "id": "dl0376",
+  "w": "tuna",
+  "pos": "n.",
+  "ko": "참치",
+  "ex": "I made a tuna sandwich for lunch.",
+  "exKo": "점심으로 참치 샌드위치를 만들었다.",
+  "order": [
+   "나는",
+   "만들었다",
+   "[참치] 샌드위치를",
+   "점심으로"
+  ],
+  "set": "daily",
+  "rank": 376,
+  "tag": "food"
+ },
+ {
+  "id": "dl0377",
+  "w": "mackerel",
+  "pos": "n.",
+  "ko": "고등어",
+  "ex": "Grilled mackerel goes well with rice.",
+  "exKo": "고등어구이는 밥과 잘 어울린다.",
+  "order": [
+   "구운 [고등어]는",
+   "잘 어울린다",
+   "밥과"
+  ],
+  "set": "daily",
+  "rank": 377,
+  "tag": "food"
+ },
+ {
+  "id": "dl0378",
+  "w": "anchovy",
+  "pos": "n.",
+  "ko": "멸치",
+  "ex": "Mom makes soup stock with dried anchovies.",
+  "f": "anchovies",
+  "exKo": "엄마는 마른 멸치로 육수를 내신다.",
+  "order": [
+   "엄마는",
+   "만든다",
+   "육수를",
+   "말린 [멸치]로"
+  ],
+  "set": "daily",
+  "rank": 378,
+  "tag": "food"
+ },
+ {
+  "id": "dl0379",
+  "w": "seaweed",
+  "pos": "n.",
+  "ko": "김; 미역; 해초",
+  "ex": "Koreans eat seaweed soup on their birthdays.",
+  "exKo": "한국인은 생일에 미역국을 먹는다.",
+  "order": [
+   "한국인들은",
+   "먹는다",
+   "[미역]국을",
+   "그들의 생일에"
+  ],
+  "set": "daily",
+  "rank": 379,
+  "tag": "food",
+  "note": "김은 dried seaweed, laver"
+ },
+ {
+  "id": "dl0380",
+  "w": "fish cake",
+  "pos": "n.",
+  "ko": "어묵",
+  "ex": "Fish cake soup is perfect on a cold day.",
+  "exKo": "추운 날엔 어묵탕이 딱이다.",
+  "order": [
+   "[어묵]탕은",
+   "완벽하다",
+   "추운 날에"
+  ],
+  "set": "daily",
+  "rank": 380,
+  "tag": "food"
+ },
+ {
+  "id": "dl0381",
+  "w": "ham",
+  "pos": "n.",
+  "ko": "햄",
+  "ex": "I made a ham and cheese sandwich.",
+  "exKo": "햄치즈 샌드위치를 만들었다.",
+  "order": [
+   "나는",
+   "만들었다",
+   "[햄]치즈 샌드위치를"
+  ],
+  "set": "daily",
+  "rank": 381,
+  "tag": "food"
+ },
+ {
+  "id": "dl0382",
+  "w": "bacon",
+  "pos": "n.",
+  "ko": "베이컨",
+  "ex": "We had bacon and eggs for breakfast.",
+  "exKo": "아침으로 베이컨과 달걀을 먹었다.",
+  "order": [
+   "우리는",
+   "먹었다",
+   "[베이컨]과 달걀을",
+   "아침으로"
+  ],
+  "set": "daily",
+  "rank": 382,
+  "tag": "food"
+ },
+ {
+  "id": "dl0383",
+  "w": "sausage",
+  "pos": "n.",
+  "ko": "소시지",
+  "ex": "The kids grilled sausages at the campsite.",
+  "f": "sausages",
+  "exKo": "아이들이 캠핑장에서 소시지를 구웠다.",
+  "order": [
+   "아이들은",
+   "구웠다",
+   "[소시지]를",
+   "캠핑장에서"
+  ],
+  "set": "daily",
+  "rank": 383,
+  "tag": "food"
+ },
+ {
+  "id": "dl0384",
+  "w": "steak",
+  "pos": "n.",
+  "ko": "스테이크",
+  "ex": "How would you like your steak?",
+  "exKo": "스테이크는 어떻게 구워 드릴까요?",
+  "order": [
+   "어떻게",
+   "원하시나요",
+   "당신의 [스테이크]를"
+  ],
+  "set": "daily",
+  "rank": 384,
+  "tag": "food"
+ },
+ {
+  "id": "dl0385",
+  "w": "ribs",
+  "pos": "n.",
+  "ko": "갈비",
+  "ex": "Grilled beef ribs are expensive but delicious.",
+  "exKo": "소갈비구이는 비싸지만 맛있다.",
+  "order": [
+   "구운 소[갈비]는",
+   "비싸다",
+   "하지만 맛있다"
+  ],
+  "set": "daily",
+  "rank": 385,
+  "tag": "food"
+ },
+ {
+  "id": "dl0386",
+  "w": "pork belly",
+  "pos": "n.",
+  "ko": "삼겹살",
+  "ex": "Let's have grilled pork belly and soju tonight.",
+  "exKo": "오늘 밤 삼겹살에 소주 한잔하자.",
+  "order": [
+   "먹자",
+   "구운 [삼겹살]과 소주를",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 386,
+  "tag": "food"
+ },
+ {
+  "id": "dl0387",
+  "w": "chicken breast",
+  "pos": "n.",
+  "ko": "닭가슴살",
+  "ex": "I eat chicken breast after my workout.",
+  "exKo": "운동 후에 닭가슴살을 먹는다.",
+  "order": [
+   "나는",
+   "먹는다",
+   "[닭가슴살]을",
+   "내 운동 후에"
+  ],
+  "set": "daily",
+  "rank": 387,
+  "tag": "food"
+ },
+ {
+  "id": "dl0388",
+  "w": "ground beef",
+  "pos": "n.",
+  "ko": "다진 소고기",
+  "ex": "I need ground beef for the meatballs.",
+  "exKo": "미트볼을 만들려면 다진 소고기가 필요하다.",
+  "order": [
+   "나는",
+   "필요하다",
+   "[다진 소고기]가",
+   "미트볼을 위해"
+  ],
+  "set": "daily",
+  "rank": 388,
+  "tag": "food",
+  "note": "영국: minced beef"
+ },
+ {
+  "id": "dl0389",
+  "w": "strawberry",
+  "pos": "n.",
+  "ko": "딸기",
+  "ex": "Strawberries are cheap in spring.",
+  "f": "Strawberries",
+  "exKo": "봄에는 딸기가 싸다.",
+  "order": [
+   "[딸기]는",
+   "싸다",
+   "봄에"
+  ],
+  "set": "daily",
+  "rank": 389,
+  "tag": "food"
+ },
+ {
+  "id": "dl0390",
+  "w": "watermelon",
+  "pos": "n.",
+  "ko": "수박",
+  "ex": "We ate cold watermelon on a hot day.",
+  "exKo": "더운 날 시원한 수박을 먹었다.",
+  "order": [
+   "우리는",
+   "먹었다",
+   "시원한 [수박]을",
+   "더운 날에"
+  ],
+  "set": "daily",
+  "rank": 390,
+  "tag": "food"
+ },
+ {
+  "id": "dl0391",
+  "w": "peach",
+  "pos": "n.",
+  "ko": "복숭아",
+  "ex": "This peach is soft and sweet.",
+  "exKo": "이 복숭아는 말랑하고 달다.",
+  "order": [
+   "이 [복숭아]는",
+   "말랑하고",
+   "달다"
+  ],
+  "set": "daily",
+  "rank": 391,
+  "tag": "food"
+ },
+ {
+  "id": "dl0392",
+  "w": "tangerine",
+  "pos": "n.",
+  "ko": "귤",
+  "ex": "Jeju is famous for its tangerines.",
+  "f": "tangerines",
+  "exKo": "제주는 귤로 유명하다.",
+  "order": [
+   "제주는",
+   "유명하다",
+   "그곳의 [귤]로"
+  ],
+  "set": "daily",
+  "rank": 392,
+  "tag": "food",
+  "note": "mandarin이라고도 함"
+ },
+ {
+  "id": "dl0393",
+  "w": "persimmon",
+  "pos": "n.",
+  "ko": "감",
+  "ex": "Dried persimmons are a traditional Korean snack.",
+  "f": "persimmons",
+  "exKo": "곶감은 한국 전통 간식이다.",
+  "order": [
+   "말린 [감]은",
+   "한국 전통 간식이다"
+  ],
+  "set": "daily",
+  "rank": 393,
+  "tag": "food"
+ },
+ {
+  "id": "dl0394",
+  "w": "pear",
+  "pos": "n.",
+  "ko": "배",
+  "ex": "Korean pears are big and juicy.",
+  "f": "pears",
+  "exKo": "한국 배는 크고 즙이 많다.",
+  "order": [
+   "한국 [배]는",
+   "크고",
+   "즙이 많다"
+  ],
+  "set": "daily",
+  "rank": 394,
+  "tag": "food"
+ },
+ {
+  "id": "dl0395",
+  "w": "pineapple",
+  "pos": "n.",
+  "ko": "파인애플",
+  "ex": "Do you like pineapple on pizza?",
+  "exKo": "피자에 파인애플 올린 거 좋아해?",
+  "order": [
+   "너는 좋아하니",
+   "[파인애플]을",
+   "피자 위의"
+  ],
+  "set": "daily",
+  "rank": 395,
+  "tag": "food"
+ },
+ {
+  "id": "dl0396",
+  "w": "avocado",
+  "pos": "n.",
+  "ko": "아보카도",
+  "ex": "I put avocado on my toast.",
+  "exKo": "토스트에 아보카도를 올린다.",
+  "order": [
+   "나는",
+   "올린다",
+   "[아보카도]를",
+   "내 토스트 위에"
+  ],
+  "set": "daily",
+  "rank": 396,
+  "tag": "food"
+ },
+ {
+  "id": "dl0397",
+  "w": "blueberry",
+  "pos": "n.",
+  "ko": "블루베리",
+  "ex": "I add blueberries to my yogurt.",
+  "f": "blueberries",
+  "exKo": "요거트에 블루베리를 넣어 먹는다.",
+  "order": [
+   "나는",
+   "넣는다",
+   "[블루베리]를",
+   "내 요거트에"
+  ],
+  "set": "daily",
+  "rank": 397,
+  "tag": "food"
+ },
+ {
+  "id": "dl0398",
+  "w": "peanut",
+  "pos": "n.",
+  "ko": "땅콩",
+  "ex": "My son is allergic to peanuts.",
+  "f": "peanuts",
+  "exKo": "아들은 땅콩 알레르기가 있다.",
+  "order": [
+   "내 아들은",
+   "알레르기가 있다",
+   "[땅콩]에"
+  ],
+  "set": "daily",
+  "rank": 398,
+  "tag": "food"
+ },
+ {
+  "id": "dl0399",
+  "w": "walnut",
+  "pos": "n.",
+  "ko": "호두",
+  "ex": "Walnuts are good for your brain.",
+  "f": "Walnuts",
+  "exKo": "호두는 두뇌에 좋다.",
+  "order": [
+   "[호두]는",
+   "좋다",
+   "네 두뇌에"
+  ],
+  "set": "daily",
+  "rank": 399,
+  "tag": "food"
+ },
+ {
+  "id": "dl0400",
+  "w": "chestnut",
+  "pos": "n.",
+  "ko": "밤",
+  "ex": "We roasted chestnuts in winter.",
+  "f": "chestnuts",
+  "exKo": "겨울에 밤을 구워 먹었다.",
+  "order": [
+   "우리는",
+   "구웠다",
+   "[밤]을",
+   "겨울에"
+  ],
+  "set": "daily",
+  "rank": 400,
+  "tag": "food"
+ },
+ {
+  "id": "dl0401",
+  "w": "nuts",
+  "pos": "n.",
+  "ko": "견과류",
+  "ex": "I eat a handful of nuts every day.",
+  "exKo": "매일 견과류를 한 줌씩 먹는다.",
+  "order": [
+   "나는",
+   "먹는다",
+   "한 줌의 [견과류]를",
+   "매일"
+  ],
+  "set": "daily",
+  "rank": 401,
+  "tag": "food",
+  "note": "구어로 '미친'의 뜻도"
+ },
+ {
+  "id": "dl0402",
+  "w": "snack",
+  "pos": "n. / v.",
+  "ko": "간식; 군것질하다",
+  "ex": "I'm hungry. Do we have any snacks?",
+  "f": "snacks",
+  "exKo": "배고파. 간식 있어?",
+  "order": [
+   "나는 배고프다",
+   "우리 가지고 있니",
+   "[간식]을"
+  ],
+  "set": "daily",
+  "rank": 402,
+  "tag": "food"
+ },
+ {
+  "id": "dl0403",
+  "w": "dumpling",
+  "pos": "n.",
+  "ko": "만두",
+  "ex": "We made dumplings together for the holiday.",
+  "f": "dumplings",
+  "exKo": "명절에 다 같이 만두를 빚었다.",
+  "order": [
+   "우리는",
+   "만들었다",
+   "[만두]를",
+   "함께",
+   "명절을 위해"
+  ],
+  "set": "daily",
+  "rank": 403,
+  "tag": "food"
+ },
+ {
+  "id": "dl0404",
+  "w": "rice cake",
+  "pos": "n.",
+  "ko": "떡",
+  "ex": "We eat rice cake soup on New Year's Day.",
+  "exKo": "설날에는 떡국을 먹는다.",
+  "order": [
+   "우리는",
+   "먹는다",
+   "[떡]국을",
+   "설날에"
+  ],
+  "set": "daily",
+  "rank": 404,
+  "tag": "food"
+ },
+ {
+  "id": "dl0405",
+  "w": "porridge",
+  "pos": "n.",
+  "ko": "죽",
+  "ex": "I ate rice porridge because I was sick.",
+  "exKo": "아파서 죽을 먹었다.",
+  "order": [
+   "나는",
+   "먹었다",
+   "쌀 [죽]을",
+   "내가 아팠기 때문에"
+  ],
+  "set": "daily",
+  "rank": 405,
+  "tag": "food"
+ },
+ {
+  "id": "dl0406",
+  "w": "cereal",
+  "pos": "n.",
+  "ko": "시리얼",
+  "ex": "The kids eat cereal with milk every morning.",
+  "exKo": "아이들은 매일 아침 시리얼에 우유를 먹는다.",
+  "order": [
+   "아이들은",
+   "먹는다",
+   "[시리얼]을",
+   "우유와",
+   "매일 아침"
+  ],
+  "set": "daily",
+  "rank": 406,
+  "tag": "food",
+  "note": "곡물(grain)의 뜻도"
+ },
+ {
+  "id": "dl0407",
+  "w": "oatmeal",
+  "pos": "n.",
+  "ko": "오트밀",
+  "ex": "Oatmeal keeps me full until lunch.",
+  "exKo": "오트밀을 먹으면 점심까지 배가 든든하다.",
+  "order": [
+   "[오트밀]은",
+   "유지한다",
+   "나를 배부르게",
+   "점심까지"
+  ],
+  "set": "daily",
+  "rank": 407,
+  "tag": "food"
+ },
+ {
+  "id": "dl0408",
+  "w": "pancake",
+  "pos": "n.",
+  "ko": "팬케이크; 전",
+  "ex": "Green onion pancakes are great on rainy days.",
+  "f": "pancakes",
+  "exKo": "비 오는 날엔 파전이 최고다.",
+  "order": [
+   "파 [전]은",
+   "최고다",
+   "비 오는 날에"
+  ],
+  "set": "daily",
+  "rank": 408,
+  "tag": "food"
+ },
+ {
+  "id": "dl0409",
+  "w": "muffin",
+  "pos": "n.",
+  "ko": "머핀",
+  "ex": "I'll have a blueberry muffin and a coffee.",
+  "exKo": "블루베리 머핀이랑 커피 하나 주세요.",
+  "order": [
+   "나는 먹겠다",
+   "블루베리 [머핀]과",
+   "커피 하나를"
+  ],
+  "set": "daily",
+  "rank": 409,
+  "tag": "food"
+ },
+ {
+  "id": "dl0410",
+  "w": "donut",
+  "pos": "n.",
+  "ko": "도넛",
+  "ex": "Someone brought donuts to the office.",
+  "f": "donuts",
+  "exKo": "누가 사무실에 도넛을 사 왔다.",
+  "order": [
+   "누군가가",
+   "가져왔다",
+   "[도넛]을",
+   "사무실에"
+  ],
+  "set": "daily",
+  "rank": 410,
+  "tag": "food",
+  "note": "doughnut으로도 씀"
+ },
+ {
+  "id": "dl0411",
+  "w": "popcorn",
+  "pos": "n.",
+  "ko": "팝콘",
+  "ex": "Let's get popcorn before the movie starts.",
+  "exKo": "영화 시작하기 전에 팝콘 사자.",
+  "order": [
+   "사자",
+   "[팝콘]을",
+   "영화가 시작하기 전에"
+  ],
+  "set": "daily",
+  "rank": 411,
+  "tag": "food"
+ },
+ {
+  "id": "dl0412",
+  "w": "chips",
+  "pos": "n.",
+  "ko": "감자칩; (영국) 감자튀김",
+  "ex": "We ate chips and watched the game.",
+  "exKo": "감자칩 먹으면서 경기를 봤다.",
+  "order": [
+   "우리는",
+   "먹었다",
+   "[감자칩]을",
+   "그리고 경기를 봤다"
+  ],
+  "set": "daily",
+  "rank": 412,
+  "tag": "food",
+  "note": "영국은 crisps, chips=감자튀김"
+ },
+ {
+  "id": "dl0413",
+  "w": "fries",
+  "pos": "n.",
+  "ko": "감자튀김",
+  "ex": "Can I get a burger with fries?",
+  "exKo": "버거랑 감자튀김 주세요.",
+  "order": [
+   "받을 수 있나요",
+   "버거를",
+   "[감자튀김]과 함께"
+  ],
+  "set": "daily",
+  "rank": 413,
+  "tag": "food",
+  "note": "French fries; 영국: chips"
+ },
+ {
+  "id": "dl0414",
+  "w": "crackers",
+  "pos": "n.",
+  "ko": "크래커",
+  "ex": "The baby likes rice crackers.",
+  "exKo": "아기는 쌀과자를 좋아한다.",
+  "order": [
+   "아기는",
+   "좋아한다",
+   "쌀 [과자]를"
+  ],
+  "set": "daily",
+  "rank": 414,
+  "tag": "food"
+ },
+ {
+  "id": "dl0415",
+  "w": "syrup",
+  "pos": "n.",
+  "ko": "시럽",
+  "ex": "No syrup in my coffee, please.",
+  "exKo": "커피에 시럽은 빼 주세요.",
+  "order": [
+   "빼 주세요",
+   "[시럽]을",
+   "내 커피에서"
+  ],
+  "set": "daily",
+  "rank": 415,
+  "tag": "food"
+ },
+ {
+  "id": "dl0416",
+  "w": "cutlet",
+  "pos": "n.",
+  "ko": "커틀릿; 돈가스",
+  "ex": "Pork cutlet is a popular lunch menu in Korea.",
+  "exKo": "돈가스는 한국에서 인기 있는 점심 메뉴다.",
+  "order": [
+   "돼지고기 [커틀릿]은",
+   "인기 있는 점심 메뉴다",
+   "한국에서"
+  ],
+  "set": "daily",
+  "rank": 416,
+  "tag": "food",
+  "note": "돈가스 = pork cutlet"
+ },
+ {
+  "id": "dl0417",
+  "w": "curry",
+  "pos": "n.",
+  "ko": "카레",
+  "ex": "I made curry with lots of vegetables.",
+  "exKo": "채소를 많이 넣고 카레를 만들었다.",
+  "order": [
+   "나는",
+   "만들었다",
+   "[카레]를",
+   "많은 채소로"
+  ],
+  "set": "daily",
+  "rank": 417,
+  "tag": "food"
+ },
+ {
+  "id": "dl0418",
+  "w": "broth",
+  "pos": "n.",
+  "ko": "국물; 육수",
+  "ex": "The broth is rich and tasty.",
+  "exKo": "국물이 진하고 맛있다.",
+  "order": [
+   "[국물]이",
+   "진하고",
+   "맛있다"
+  ],
+  "set": "daily",
+  "rank": 418,
+  "tag": "food"
+ },
+ {
+  "id": "dl0419",
+  "w": "dressing",
+  "pos": "n.",
+  "ko": "드레싱",
+  "ex": "What kind of dressing would you like on your salad?",
+  "exKo": "샐러드 드레싱은 어떤 걸로 하시겠어요?",
+  "order": [
+   "어떤 종류의 [드레싱]을",
+   "원하시나요",
+   "당신의 샐러드에"
+  ],
+  "set": "daily",
+  "rank": 419,
+  "tag": "food",
+  "note": "옷 입기(dressing)와 같은 철자"
+ },
+ {
+  "id": "dl0420",
+  "w": "topping",
+  "pos": "n.",
+  "ko": "토핑",
+  "ex": "What toppings do you want on your pizza?",
+  "f": "toppings",
+  "exKo": "피자에 어떤 토핑 올릴래?",
+  "order": [
+   "어떤 [토핑]을",
+   "너는 원하니",
+   "네 피자에"
+  ],
+  "set": "daily",
+  "rank": 420,
+  "tag": "food"
+ },
+ {
+  "id": "dl0421",
+  "w": "spice",
+  "pos": "n.",
+  "ko": "향신료",
+  "ex": "This curry uses many different spices.",
+  "f": "spices",
+  "exKo": "이 카레에는 다양한 향신료가 들어간다.",
+  "order": [
+   "이 카레는",
+   "사용한다",
+   "많은 다양한 [향신료]를"
+  ],
+  "set": "daily",
+  "rank": 421,
+  "tag": "food",
+  "note": "spicy(매운)의 명사"
+ },
+ {
+  "id": "dl0422",
+  "w": "herb",
+  "pos": "n.",
+  "ko": "허브; 향초",
+  "ex": "Fresh herbs make the dish smell great.",
+  "f": "herbs",
+  "exKo": "신선한 허브가 요리 향을 좋게 해 준다.",
+  "order": [
+   "신선한 [허브]는",
+   "만든다",
+   "요리가",
+   "좋은 냄새가 나게"
+  ],
+  "set": "daily",
+  "rank": 422,
+  "tag": "food",
+  "note": "미국 발음: 어브"
+ },
+ {
+  "id": "dl0423",
+  "w": "cinnamon",
+  "pos": "n.",
+  "ko": "계피; 시나몬",
+  "ex": "I like a little cinnamon on my latte.",
+  "exKo": "라테에 시나몬을 조금 뿌린 게 좋다.",
+  "order": [
+   "나는",
+   "좋아한다",
+   "약간의 [시나몬]을",
+   "내 라테 위에"
+  ],
+  "set": "daily",
+  "rank": 423,
+  "tag": "food"
+ },
+ {
+  "id": "dl0424",
+  "w": "cilantro",
+  "pos": "n.",
+  "ko": "고수",
+  "ex": "No cilantro, please. I don't like it.",
+  "exKo": "고수는 빼 주세요. 안 좋아해요.",
+  "order": [
+   "빼 주세요",
+   "[고수]는",
+   "나는 그것을 좋아하지 않는다"
+  ],
+  "set": "daily",
+  "rank": 424,
+  "tag": "food",
+  "note": "영국: coriander"
+ },
+ {
+  "id": "dl0425",
+  "w": "garnish",
+  "pos": "n. / v.",
+  "ko": "고명; 장식하다",
+  "ex": "Garnish the soup with chopped green onion.",
+  "exKo": "다진 파로 국에 고명을 올려.",
+  "order": [
+   "[고명을 올려]",
+   "국에",
+   "다진 파로"
+  ],
+  "set": "daily",
+  "rank": 425,
+  "tag": "food"
+ },
+ {
+  "id": "dl0426",
+  "w": "sweetener",
+  "pos": "n.",
+  "ko": "감미료",
+  "ex": "I use sweetener instead of sugar.",
+  "exKo": "설탕 대신 감미료를 쓴다.",
+  "order": [
+   "나는",
+   "사용한다",
+   "[감미료]를",
+   "설탕 대신"
+  ],
+  "set": "daily",
+  "rank": 426,
+  "tag": "food"
+ },
+ {
+  "id": "dl0427",
+  "w": "caffeine",
+  "pos": "n.",
+  "ko": "카페인",
+  "ex": "I can't sleep if I have caffeine after 3 p.m.",
+  "exKo": "오후 3시 넘어서 카페인을 먹으면 잠을 못 잔다.",
+  "order": [
+   "나는",
+   "잘 수 없다",
+   "만약 내가 [카페인]을 먹으면",
+   "오후 3시 이후에"
+  ],
+  "set": "daily",
+  "rank": 427,
+  "tag": "food"
+ },
+ {
+  "id": "dl0428",
+  "w": "decaf",
+  "pos": "n. / adj.",
+  "ko": "디카페인 커피",
+  "ex": "Can I get a decaf latte?",
+  "exKo": "디카페인 라테 주실 수 있나요?",
+  "order": [
+   "받을 수 있나요",
+   "[디카페인] 라테를"
+  ],
+  "set": "daily",
+  "rank": 428,
+  "tag": "food",
+  "note": "decaffeinated의 줄임말"
+ },
+ {
+  "id": "dl0429",
+  "w": "oat milk",
+  "pos": "n.",
+  "ko": "귀리 우유",
+  "ex": "Can you make it with oat milk?",
+  "exKo": "귀리 우유로 만들어 주실 수 있나요?",
+  "order": [
+   "만들어 줄 수 있나요",
+   "그것을",
+   "[귀리 우유]로"
+  ],
+  "set": "daily",
+  "rank": 429,
+  "tag": "food"
+ },
+ {
+  "id": "dl0430",
+  "w": "soy milk",
+  "pos": "n.",
+  "ko": "두유",
+  "ex": "I drink soy milk because of my stomach.",
+  "exKo": "배 때문에 두유를 마신다.",
+  "order": [
+   "나는",
+   "마신다",
+   "[두유]를",
+   "내 배 때문에"
+  ],
+  "set": "daily",
+  "rank": 430,
+  "tag": "food"
+ },
+ {
+  "id": "dl0431",
+  "w": "skim milk",
+  "pos": "n.",
+  "ko": "무지방 우유",
+  "ex": "I'd like a latte with skim milk.",
+  "exKo": "무지방 우유로 라테 주세요.",
+  "order": [
+   "나는 원한다",
+   "라테를",
+   "[무지방 우유]로"
+  ],
+  "set": "daily",
+  "rank": 431,
+  "tag": "food",
+  "note": "영국: skimmed milk"
+ },
+ {
+  "id": "dl0432",
+  "w": "vegetarian",
+  "pos": "n. / adj.",
+  "ko": "채식주의자; 채식의",
+  "ex": "Do you have any vegetarian dishes?",
+  "exKo": "채식 메뉴 있나요?",
+  "order": [
+   "가지고 있나요",
+   "어떤 [채식] 요리를"
+  ],
+  "set": "daily",
+  "rank": 432,
+  "tag": "food"
+ },
+ {
+  "id": "dl0433",
+  "w": "vegan",
+  "pos": "n. / adj.",
+  "ko": "비건; 완전 채식(의)",
+  "ex": "She's vegan, so she doesn't eat eggs or cheese.",
+  "exKo": "그녀는 비건이라 달걀이나 치즈도 안 먹는다.",
+  "order": [
+   "그녀는",
+   "[비건]이다",
+   "그래서 먹지 않는다",
+   "달걀이나 치즈를"
+  ],
+  "set": "daily",
+  "rank": 433,
+  "tag": "food"
+ },
+ {
+  "id": "dl0434",
+  "w": "gluten-free",
+  "pos": "adj.",
+  "ko": "글루텐이 없는",
+  "ex": "Do you have gluten-free bread?",
+  "exKo": "글루텐 프리 빵 있나요?",
+  "order": [
+   "가지고 있나요",
+   "[글루텐이 없는] 빵을"
+  ],
+  "set": "daily",
+  "rank": 434,
+  "tag": "food"
+ },
+ {
+  "id": "dl0435",
+  "w": "lactose intolerant",
+  "pos": "adj.",
+  "ko": "유당 불내증이 있는",
+  "ex": "I'm lactose intolerant, so milk upsets my stomach.",
+  "exKo": "나는 유당 불내증이 있어서 우유를 마시면 배탈이 난다.",
+  "order": [
+   "나는",
+   "[유당 불내증이 있다]",
+   "그래서 우유가",
+   "내 배를 탈 나게 한다"
+  ],
+  "set": "daily",
+  "rank": 435,
+  "tag": "food"
+ },
+ {
+  "id": "dl0436",
+  "w": "sugar-free",
+  "pos": "adj.",
+  "ko": "무설탕의",
+  "ex": "I chew sugar-free gum after meals.",
+  "exKo": "식후에 무설탕 껌을 씹는다.",
+  "order": [
+   "나는",
+   "씹는다",
+   "[무설탕] 껌을",
+   "식사 후에"
+  ],
+  "set": "daily",
+  "rank": 436,
+  "tag": "food"
+ },
+ {
+  "id": "dl0437",
+  "w": "low-fat",
+  "pos": "adj.",
+  "ko": "저지방의",
+  "ex": "I always buy low-fat yogurt for my wife.",
+  "exKo": "나는 아내를 위해 항상 저지방 요거트를 산다.",
+  "order": [
+   "나는",
+   "항상",
+   "산다",
+   "[저지방] 요거트를",
+   "내 아내를 위해"
+  ],
+  "set": "daily",
+  "rank": 437,
+  "tag": "food"
+ },
+ {
+  "id": "dl0438",
+  "w": "expiration date",
+  "pos": "n.",
+  "ko": "유통기한",
+  "ex": "Check the expiration date before you buy it.",
+  "exKo": "사기 전에 유통기한을 확인해.",
+  "order": [
+   "확인해",
+   "[유통기한]을",
+   "네가 그것을 사기 전에"
+  ],
+  "set": "daily",
+  "rank": 438,
+  "tag": "food",
+  "note": "영국: expiry date"
+ },
+ {
+  "id": "dl0439",
+  "w": "best before",
+  "pos": "expr.",
+  "ko": "품질 유지 기한",
+  "ex": "It says best before May 10.",
+  "exKo": "5월 10일까지 드시는 게 좋다고 써 있다.",
+  "order": [
+   "그것은 말한다",
+   "[품질 유지 기한]",
+   "5월 10일"
+  ],
+  "set": "daily",
+  "rank": 439,
+  "tag": "food",
+  "note": "지나도 먹을 수는 있지만 맛이 떨어짐"
+ },
+ {
+  "id": "dl0440",
+  "w": "frozen food",
+  "pos": "n.",
+  "ko": "냉동식품",
+  "ex": "I keep some frozen food for busy days.",
+  "exKo": "바쁜 날을 위해 냉동식품을 조금 사 둔다.",
+  "order": [
+   "나는",
+   "보관한다",
+   "약간의 [냉동식품]을",
+   "바쁜 날들을 위해"
+  ],
+  "set": "daily",
+  "rank": 440,
+  "tag": "food"
+ },
+ {
+  "id": "dl0441",
+  "w": "canned food",
+  "pos": "n.",
+  "ko": "통조림 식품",
+  "ex": "We keep canned food in case of an emergency.",
+  "exKo": "비상시를 대비해 통조림을 둔다.",
+  "order": [
+   "우리는",
+   "보관한다",
+   "[통조림 식품]을",
+   "비상시를 대비해"
+  ],
+  "set": "daily",
+  "rank": 441,
+  "tag": "food",
+  "note": "영국: tinned food"
+ },
+ {
+  "id": "dl0442",
+  "w": "brown rice",
+  "pos": "n.",
+  "ko": "현미",
+  "ex": "I mix brown rice with white rice.",
+  "exKo": "나는 현미를 백미와 섞는다.",
+  "order": [
+   "나는",
+   "섞는다",
+   "[현미]를",
+   "백미와"
+  ],
+  "set": "daily",
+  "rank": 442,
+  "tag": "food"
+ },
+ {
+  "id": "dl0443",
+  "w": "fried rice",
+  "pos": "n.",
+  "ko": "볶음밥",
+  "ex": "I made fried rice with the leftover rice.",
+  "exKo": "남은 밥으로 볶음밥을 만들었다.",
+  "order": [
+   "나는",
+   "만들었다",
+   "[볶음밥]을",
+   "남은 밥으로"
+  ],
+  "set": "daily",
+  "rank": 443,
+  "tag": "food"
+ },
+ {
+  "id": "dl0444",
+  "w": "boiled egg",
+  "pos": "n.",
+  "ko": "삶은 달걀",
+  "ex": "I eat two boiled eggs every morning.",
+  "f": "boiled eggs",
+  "exKo": "매일 아침 삶은 달걀 두 개를 먹는다.",
+  "order": [
+   "나는",
+   "먹는다",
+   "두 개의 [삶은 달걀]을",
+   "매일 아침"
+  ],
+  "set": "daily",
+  "rank": 444,
+  "tag": "food",
+  "note": "hard-boiled: 완숙, soft-boiled: 반숙"
+ },
+ {
+  "id": "dl0445",
+  "w": "fried egg",
+  "pos": "n.",
+  "ko": "계란 프라이",
+  "ex": "Put a fried egg on top of the rice.",
+  "exKo": "밥 위에 계란 프라이를 올려.",
+  "order": [
+   "올려",
+   "[계란 프라이]를",
+   "밥 위에"
+  ],
+  "set": "daily",
+  "rank": 445,
+  "tag": "food"
+ },
+ {
+  "id": "dl0446",
+  "w": "scrambled eggs",
+  "pos": "n.",
+  "ko": "스크램블드에그",
+  "ex": "I'll have scrambled eggs and toast.",
+  "exKo": "스크램블드에그와 토스트로 할게요.",
+  "order": [
+   "나는 먹겠다",
+   "[스크램블드에그]와 토스트를"
+  ],
+  "set": "daily",
+  "rank": 446,
+  "tag": "food"
+ },
+ {
+  "id": "dl0447",
+  "w": "sunny side up",
+  "pos": "expr.",
+  "ko": "(계란을) 한쪽만 익힌",
+  "ex": "How do you want your eggs? Sunny side up?",
+  "exKo": "계란은 어떻게 해 줄까? 한쪽만 익힐까?",
+  "order": [
+   "어떻게",
+   "너는 원하니",
+   "네 계란을",
+   "[한쪽만 익힌] 걸로"
+  ],
+  "set": "daily",
+  "rank": 447,
+  "tag": "food",
+  "note": "노른자가 위로 보이게"
+ },
+ {
+  "id": "dl0448",
+  "w": "hot pot",
+  "pos": "n.",
+  "ko": "전골; 훠궈",
+  "ex": "Hot pot is perfect for a cold winter night.",
+  "exKo": "추운 겨울밤엔 전골이 딱이다.",
+  "order": [
+   "[전골]은",
+   "완벽하다",
+   "추운 겨울밤에"
+  ],
+  "set": "daily",
+  "rank": 448,
+  "tag": "food"
+ },
+ {
+  "id": "dl0449",
+  "w": "barbecue",
+  "pos": "n.",
+  "ko": "바비큐; 고기 구이",
+  "ex": "We had a barbecue in the backyard.",
+  "exKo": "뒷마당에서 바비큐 파티를 했다.",
+  "order": [
+   "우리는",
+   "했다",
+   "[바비큐]를",
+   "뒷마당에서"
+  ],
+  "set": "daily",
+  "rank": 449,
+  "tag": "food",
+  "note": "줄여서 BBQ"
+ },
+ {
+  "id": "dl0450",
+  "w": "sparkling water",
+  "pos": "n.",
+  "ko": "탄산수",
+  "ex": "Would you like still or sparkling water?",
+  "exKo": "일반 생수로 드릴까요, 탄산수로 드릴까요?",
+  "order": [
+   "원하시나요",
+   "일반 생수",
+   "아니면 [탄산수]를"
+  ],
+  "set": "daily",
+  "rank": 450,
+  "tag": "food",
+  "note": "still water: 탄산 없는 물"
+ },
+ {
+  "id": "dl0451",
+  "w": "tap water",
+  "pos": "n.",
+  "ko": "수돗물",
+  "ex": "Is it safe to drink the tap water here?",
+  "exKo": "여기 수돗물 마셔도 안전해요?",
+  "order": [
+   "안전한가요",
+   "마시는 것이",
+   "[수돗물]을",
+   "여기서"
+  ],
+  "set": "daily",
+  "rank": 451,
+  "tag": "food"
+ },
+ {
+  "id": "dl0452",
+  "w": "bottled water",
+  "pos": "n.",
+  "ko": "생수",
+  "ex": "I always carry a small bottled water.",
+  "exKo": "나는 항상 작은 생수병을 들고 다닌다.",
+  "order": [
+   "나는",
+   "항상",
+   "가지고 다닌다",
+   "작은 [생수]를"
+  ],
+  "set": "daily",
+  "rank": 452,
+  "tag": "food"
+ },
+ {
+  "id": "dl0453",
+  "w": "soda",
+  "pos": "n.",
+  "ko": "탄산음료",
+  "ex": "Too much soda is bad for your teeth.",
+  "exKo": "탄산음료를 너무 많이 마시면 이에 나쁘다.",
+  "order": [
+   "너무 많은 [탄산음료]는",
+   "나쁘다",
+   "네 이에"
+  ],
+  "set": "daily",
+  "rank": 453,
+  "tag": "food",
+  "note": "지역에 따라 pop, soft drink"
+ },
+ {
+  "id": "dl0454",
+  "w": "soft drink",
+  "pos": "n.",
+  "ko": "청량음료",
+  "ex": "The set comes with a soft drink.",
+  "exKo": "세트에는 음료가 하나 포함된다.",
+  "order": [
+   "그 세트는",
+   "함께 나온다",
+   "[청량음료]와"
+  ],
+  "set": "daily",
+  "rank": 454,
+  "tag": "food",
+  "note": "사이다는 콩글리시: lemon-lime soda"
+ },
+ {
+  "id": "dl0455",
+  "w": "lemonade",
+  "pos": "n.",
+  "ko": "레모네이드",
+  "ex": "The kids sold lemonade in front of the house.",
+  "exKo": "아이들이 집 앞에서 레모네이드를 팔았다.",
+  "order": [
+   "아이들은",
+   "팔았다",
+   "[레모네이드]를",
+   "집 앞에서"
+  ],
+  "set": "daily",
+  "rank": 455,
+  "tag": "food",
+  "note": "영국에서는 사이다 같은 탄산음료"
+ },
+ {
+  "id": "dl0456",
+  "w": "iced tea",
+  "pos": "n.",
+  "ko": "아이스티",
+  "ex": "I'll have an iced tea with lemon.",
+  "exKo": "레몬 넣은 아이스티로 할게요.",
+  "order": [
+   "나는 먹겠다",
+   "[아이스티]를",
+   "레몬과 함께"
+  ],
+  "set": "daily",
+  "rank": 456,
+  "tag": "food"
+ },
+ {
+  "id": "dl0457",
+  "w": "green tea",
+  "pos": "n.",
+  "ko": "녹차",
+  "ex": "I drink green tea after lunch.",
+  "exKo": "점심 후에 녹차를 마신다.",
+  "order": [
+   "나는",
+   "마신다",
+   "[녹차]를",
+   "점심 후에"
+  ],
+  "set": "daily",
+  "rank": 457,
+  "tag": "food"
+ },
+ {
+  "id": "dl0458",
+  "w": "herbal tea",
+  "pos": "n.",
+  "ko": "허브차",
+  "ex": "Herbal tea helps me sleep.",
+  "exKo": "허브차를 마시면 잠이 잘 온다.",
+  "order": [
+   "[허브차]는",
+   "돕는다",
+   "내가 잠들도록"
+  ],
+  "set": "daily",
+  "rank": 458,
+  "tag": "food"
+ },
+ {
+  "id": "dl0459",
+  "w": "americano",
+  "pos": "n.",
+  "ko": "아메리카노",
+  "ex": "Can I get one iced americano, please?",
+  "exKo": "아이스 아메리카노 한 잔 주시겠어요?",
+  "order": [
+   "받을 수 있나요",
+   "아이스 [아메리카노] 한 잔을",
+   "부탁해요"
+  ],
+  "set": "daily",
+  "rank": 459,
+  "tag": "food"
+ },
+ {
+  "id": "dl0460",
+  "w": "latte",
+  "pos": "n.",
+  "ko": "라테",
+  "ex": "I'll have a hot latte with less sugar.",
+  "exKo": "설탕 적게 해서 따뜻한 라테로 주세요.",
+  "order": [
+   "나는 먹겠다",
+   "따뜻한 [라테]를",
+   "더 적은 설탕으로"
+  ],
+  "set": "daily",
+  "rank": 460,
+  "tag": "food"
+ },
+ {
+  "id": "dl0461",
+  "w": "espresso",
+  "pos": "n.",
+  "ko": "에스프레소",
+  "ex": "Can I get an extra shot of espresso?",
+  "exKo": "에스프레소 샷 추가해 주실 수 있나요?",
+  "order": [
+   "받을 수 있나요",
+   "추가 샷을",
+   "[에스프레소]의"
+  ],
+  "set": "daily",
+  "rank": 461,
+  "tag": "food",
+  "note": "extra shot: 샷 추가"
+ },
+ {
+  "id": "dl0462",
+  "w": "iced coffee",
+  "pos": "n.",
+  "ko": "아이스커피",
+  "ex": "I drink iced coffee even in winter.",
+  "exKo": "나는 겨울에도 아이스커피를 마신다.",
+  "order": [
+   "나는",
+   "마신다",
+   "[아이스커피]를",
+   "겨울에도"
+  ],
+  "set": "daily",
+  "rank": 462,
+  "tag": "food"
+ },
+ {
+  "id": "dl0463",
+  "w": "hot chocolate",
+  "pos": "n.",
+  "ko": "핫초코",
+  "ex": "The kids want hot chocolate with marshmallows.",
+  "exKo": "아이들은 마시멜로 넣은 핫초코를 원한다.",
+  "order": [
+   "아이들은",
+   "원한다",
+   "[핫초코]를",
+   "마시멜로와 함께"
+  ],
+  "set": "daily",
+  "rank": 463,
+  "tag": "food"
+ },
+ {
+  "id": "dl0464",
+  "w": "smoothie",
+  "pos": "n.",
+  "ko": "스무디",
+  "ex": "I'll have a strawberry banana smoothie.",
+  "exKo": "딸기 바나나 스무디로 할게요.",
+  "order": [
+   "나는 먹겠다",
+   "딸기 바나나 [스무디]를"
+  ],
+  "set": "daily",
+  "rank": 464,
+  "tag": "food"
+ },
+ {
+  "id": "dl0465",
+  "w": "milkshake",
+  "pos": "n.",
+  "ko": "밀크셰이크",
+  "ex": "This milkshake is too thick to drink with a straw.",
+  "exKo": "이 밀크셰이크는 너무 걸쭉해서 빨대로 마시기 힘들다.",
+  "order": [
+   "이 [밀크셰이크]는",
+   "너무 걸쭉하다",
+   "빨대로 마시기에"
+  ],
+  "set": "daily",
+  "rank": 465,
+  "tag": "food"
+ },
+ {
+  "id": "dl0466",
+  "w": "draft beer",
+  "pos": "n.",
+  "ko": "생맥주",
+  "ex": "We'd like two draft beers, please.",
+  "f": "draft beers",
+  "exKo": "생맥주 두 잔 주세요.",
+  "order": [
+   "우리는 원한다",
+   "두 잔의 [생맥주]를",
+   "부탁해요"
+  ],
+  "set": "daily",
+  "rank": 466,
+  "tag": "food",
+  "note": "영국: draught beer"
+ },
+ {
+  "id": "dl0467",
+  "w": "red wine",
+  "pos": "n.",
+  "ko": "레드 와인",
+  "ex": "Red wine goes well with steak.",
+  "exKo": "레드 와인은 스테이크와 잘 어울린다.",
+  "order": [
+   "[레드 와인]은",
+   "잘 어울린다",
+   "스테이크와"
+  ],
+  "set": "daily",
+  "rank": 467,
+  "tag": "food"
+ },
+ {
+  "id": "dl0468",
+  "w": "cocktail",
+  "pos": "n.",
+  "ko": "칵테일",
+  "ex": "She ordered a fruit cocktail at the bar.",
+  "exKo": "그녀는 바에서 과일 칵테일을 주문했다.",
+  "order": [
+   "그녀는",
+   "주문했다",
+   "과일 [칵테일]을",
+   "바에서"
+  ],
+  "set": "daily",
+  "rank": 468,
+  "tag": "food"
+ },
+ {
+  "id": "dl0469",
+  "w": "non-alcoholic",
+  "pos": "adj.",
+  "ko": "무알코올의",
+  "ex": "I'm driving, so I'll have a non-alcoholic beer.",
+  "exKo": "운전해야 해서 무알코올 맥주로 할게.",
+  "order": [
+   "나는 운전한다",
+   "그래서 나는 마시겠다",
+   "[무알코올] 맥주를"
+  ],
+  "set": "daily",
+  "rank": 469,
+  "tag": "food"
+ },
+ {
+  "id": "dl0470",
+  "w": "ice cube",
+  "pos": "n.",
+  "ko": "각얼음",
+  "ex": "Put a few ice cubes in my drink, please.",
+  "f": "ice cubes",
+  "exKo": "음료에 얼음 몇 개 넣어 주세요.",
+  "order": [
+   "넣어 주세요",
+   "몇 개의 [각얼음]을",
+   "내 음료에"
+  ],
+  "set": "daily",
+  "rank": 470,
+  "tag": "food"
+ },
+ {
+  "id": "dl0471",
+  "w": "a pinch of",
+  "pos": "expr.",
+  "ko": "한 꼬집의",
+  "ex": "Add a pinch of salt to the water.",
+  "exKo": "물에 소금 한 꼬집을 넣어.",
+  "order": [
+   "넣어",
+   "[한 꼬집의] 소금을",
+   "물에"
+  ],
+  "set": "daily",
+  "rank": 471,
+  "tag": "food"
+ },
+ {
+  "id": "dl0472",
+  "w": "loaf",
+  "pos": "n.",
+  "ko": "(빵) 한 덩어리",
+  "ex": "I bought a loaf of bread.",
+  "exKo": "빵 한 덩어리를 샀다.",
+  "order": [
+   "나는",
+   "샀다",
+   "[한 덩어리]의 빵을"
+  ],
+  "set": "daily",
+  "rank": 472,
+  "tag": "food",
+  "note": "복수형: loaves"
+ },
+ {
+  "id": "dl0473",
+  "w": "carton",
+  "pos": "n.",
+  "ko": "(우유·달걀) 팩; 곽",
+  "ex": "Could you buy a carton of milk?",
+  "exKo": "우유 한 팩 사다 줄래?",
+  "order": [
+   "사 줄 수 있니",
+   "한 [팩]의 우유를"
+  ],
+  "set": "daily",
+  "rank": 473,
+  "tag": "food"
+ },
+ {
+  "id": "dl0474",
+  "w": "clove",
+  "pos": "n.",
+  "ko": "(마늘) 쪽",
+  "ex": "Add two cloves of garlic.",
+  "f": "cloves",
+  "exKo": "마늘 두 쪽을 넣어.",
+  "order": [
+   "넣어",
+   "두 [쪽]의 마늘을"
+  ],
+  "set": "daily",
+  "rank": 474,
+  "tag": "food",
+  "note": "향신료 '정향'의 뜻도"
+ },
+ {
+  "id": "dl0475",
+  "w": "mouthful",
+  "pos": "n.",
+  "ko": "한 입 가득",
+  "ex": "Don't talk with a mouthful of food.",
+  "exKo": "음식을 입에 가득 넣고 말하지 마.",
+  "order": [
+   "말하지 마",
+   "[한 입 가득] 음식을 물고"
+  ],
+  "set": "daily",
+  "rank": 475,
+  "tag": "food"
+ },
+ {
+  "id": "dl0476",
+  "w": "second helping",
+  "pos": "n.",
+  "ko": "한 그릇 더",
+  "ex": "Can I have a second helping? It's so good.",
+  "exKo": "한 그릇 더 먹어도 돼요? 너무 맛있어요.",
+  "order": [
+   "먹어도 되나요",
+   "[한 그릇 더]",
+   "그것은 아주 맛있다"
+  ],
+  "set": "daily",
+  "rank": 476,
+  "tag": "food",
+  "note": "seconds라고도 함"
+ },
+ {
+  "id": "dl0477",
+  "w": "bite-sized",
+  "pos": "adj.",
+  "ko": "한 입 크기의",
+  "ex": "Cut the fruit into bite-sized pieces.",
+  "exKo": "과일을 한 입 크기로 잘라.",
+  "order": [
+   "잘라",
+   "과일을",
+   "[한 입 크기의] 조각으로"
+  ],
+  "set": "daily",
+  "rank": 477,
+  "tag": "food"
+ },
+ {
+  "id": "dl0478",
+  "w": "pay separately",
+  "pos": "expr.",
+  "ko": "따로 계산하다",
+  "ex": "Excuse me, can we pay separately?",
+  "exKo": "저기요, 따로 계산해도 될까요?",
+  "order": [
+   "실례합니다",
+   "우리가",
+   "[따로 계산할] 수 있나요"
+  ],
+  "set": "daily",
+  "rank": 478,
+  "tag": "food",
+  "note": "split the bill(나눠 내다)과 비슷"
+ },
+ {
+  "id": "dl0479",
+  "w": "home-cooked",
+  "pos": "adj.",
+  "ko": "집에서 만든; 집밥의",
+  "ex": "I miss my mom's home-cooked meals.",
+  "exKo": "엄마가 해 준 집밥이 그립다.",
+  "order": [
+   "나는",
+   "그립다",
+   "내 엄마의 [집에서 만든] 식사가"
+  ],
+  "set": "daily",
+  "rank": 479,
+  "tag": "food"
+ },
+ {
+  "id": "dl0480",
+  "w": "homemade",
+  "pos": "adj.",
+  "ko": "수제의; 집에서 만든",
+  "ex": "This homemade kimchi is from my mother-in-law.",
+  "exKo": "이 직접 담근 김치는 장모님이 주셨다.",
+  "order": [
+   "이 [집에서 만든] 김치는",
+   "온 것이다",
+   "내 장모님에게서"
+  ],
+  "set": "daily",
+  "rank": 480,
+  "tag": "food"
+ },
+ {
+  "id": "dl0481",
+  "w": "brunch",
+  "pos": "n.",
+  "ko": "브런치; 아점",
+  "ex": "Let's have brunch on Sunday.",
+  "exKo": "일요일에 브런치 먹자.",
+  "order": [
+   "먹자",
+   "[브런치]를",
+   "일요일에"
+  ],
+  "set": "daily",
+  "rank": 481,
+  "tag": "food",
+  "note": "breakfast + lunch"
+ },
+ {
+  "id": "dl0482",
+  "w": "late-night snack",
+  "pos": "n.",
+  "ko": "야식",
+  "ex": "Fried chicken is my favorite late-night snack.",
+  "exKo": "치킨은 내가 제일 좋아하는 야식이다.",
+  "order": [
+   "프라이드치킨은",
+   "내가 가장 좋아하는 [야식]이다"
+  ],
+  "set": "daily",
+  "rank": 482,
+  "tag": "food",
+  "note": "midnight snack이라고도 함"
+ },
+ {
+  "id": "dl0483",
+  "w": "meal kit",
+  "pos": "n.",
+  "ko": "밀키트",
+  "ex": "I cooked dinner with a meal kit.",
+  "exKo": "밀키트로 저녁을 만들었다.",
+  "order": [
+   "나는",
+   "요리했다",
+   "저녁을",
+   "[밀키트]로"
+  ],
+  "set": "daily",
+  "rank": 483,
+  "tag": "food"
+ },
+ {
+  "id": "dl0484",
+  "w": "dine in",
+  "pos": "v.",
+  "ko": "매장에서 먹다",
+  "ex": "Are you going to dine in or take it out?",
+  "exKo": "매장에서 드실 건가요, 가져가실 건가요?",
+  "order": [
+   "당신은",
+   "[매장에서 드실] 건가요",
+   "아니면 가져가실 건가요"
+  ],
+  "set": "daily",
+  "rank": 484,
+  "tag": "food",
+  "note": "패스트푸드점 직원이 자주 하는 말"
+ },
+ {
+  "id": "dl0485",
+  "w": "picky eater",
+  "pos": "n.",
+  "ko": "편식하는 사람",
+  "ex": "My daughter is a picky eater and hates vegetables.",
+  "exKo": "딸은 편식이 심해서 채소를 싫어한다.",
+  "order": [
+   "내 딸은",
+   "[편식하는 사람]이다",
+   "그리고 싫어한다",
+   "채소를"
+  ],
+  "set": "daily",
+  "rank": 485,
+  "tag": "food"
+ },
+ {
+  "id": "dl0486",
+  "w": "tangy",
+  "pos": "adj.",
+  "ko": "톡 쏘는; 새콤한",
+  "ex": "This sauce is sweet and tangy.",
+  "exKo": "이 소스는 달콤하고 새콤하다.",
+  "order": [
+   "이 소스는",
+   "달콤하고",
+   "[새콤하다]"
+  ],
+  "set": "daily",
+  "rank": 486,
+  "tag": "food"
+ },
+ {
+  "id": "dl0487",
+  "w": "fishy",
+  "pos": "adj.",
+  "ko": "비린; 수상한",
+  "ex": "This fish smells a bit fishy.",
+  "exKo": "이 생선 좀 비린내가 난다.",
+  "order": [
+   "이 생선은",
+   "냄새가 난다",
+   "약간 [비린]"
+  ],
+  "set": "daily",
+  "rank": 487,
+  "tag": "food",
+  "note": "구어로 '수상한'의 뜻도"
+ },
+ {
+  "id": "dl0488",
+  "w": "smoky",
+  "pos": "adj.",
+  "ko": "훈제 향이 나는; 연기가 자욱한",
+  "ex": "I love the smoky taste of grilled meat.",
+  "exKo": "고기 구이의 불맛이 정말 좋다.",
+  "order": [
+   "나는",
+   "정말 좋아한다",
+   "[훈제 향이 나는] 맛을",
+   "구운 고기의"
+  ],
+  "set": "daily",
+  "rank": 488,
+  "tag": "food",
+  "note": "불맛을 표현할 때"
+ },
+ {
+  "id": "dl0489",
+  "w": "nutty",
+  "pos": "adj.",
+  "ko": "고소한",
+  "ex": "Sesame oil has a nutty flavor.",
+  "exKo": "참기름은 고소한 맛이 난다.",
+  "order": [
+   "참기름은",
+   "가지고 있다",
+   "[고소한] 맛을"
+  ],
+  "set": "daily",
+  "rank": 489,
+  "tag": "food",
+  "note": "'고소하다'에 가까운 말"
+ },
+ {
+  "id": "dl0490",
+  "w": "hearty",
+  "pos": "adj.",
+  "ko": "푸짐한; 든든한",
+  "ex": "We had a hearty breakfast before the hike.",
+  "exKo": "등산 전에 든든하게 아침을 먹었다.",
+  "order": [
+   "우리는",
+   "먹었다",
+   "[든든한] 아침을",
+   "등산 전에"
+  ],
+  "set": "daily",
+  "rank": 490,
+  "tag": "food"
+ },
+ {
+  "id": "dl0491",
+  "w": "sticky",
+  "pos": "adj.",
+  "ko": "끈적한; 찰진",
+  "ex": "Sticky rice is used for many Korean desserts.",
+  "exKo": "찹쌀은 여러 한국 디저트에 쓰인다.",
+  "order": [
+   "[찰진] 쌀은",
+   "쓰인다",
+   "많은 한국 디저트에"
+  ],
+  "set": "daily",
+  "rank": 491,
+  "tag": "food",
+  "note": "날씨가 '후덥지근한'에도 씀"
+ },
+ {
+  "id": "dl0492",
+  "w": "soggy",
+  "pos": "adj.",
+  "ko": "눅눅한; 축축한",
+  "ex": "The fries got soggy on the way home.",
+  "exKo": "집에 오는 길에 감자튀김이 눅눅해졌다.",
+  "order": [
+   "감자튀김이",
+   "[눅눅해졌다]",
+   "집에 오는 길에"
+  ],
+  "set": "daily",
+  "rank": 492,
+  "tag": "food"
+ },
+ {
+  "id": "dl0493",
+  "w": "lukewarm",
+  "pos": "adj.",
+  "ko": "미지근한",
+  "ex": "The coffee is lukewarm. Can you heat it up?",
+  "exKo": "커피가 미지근해요. 데워 주실 수 있나요?",
+  "order": [
+   "커피가",
+   "[미지근하다]",
+   "데워 줄 수 있나요",
+   "그것을"
+  ],
+  "set": "daily",
+  "rank": 493,
+  "tag": "food"
+ },
+ {
+  "id": "dl0494",
+  "w": "piping hot",
+  "pos": "expr.",
+  "ko": "아주 뜨거운; 김이 펄펄 나는",
+  "ex": "The stew was served piping hot.",
+  "exKo": "찌개가 펄펄 끓는 채로 나왔다.",
+  "order": [
+   "찌개는",
+   "나왔다",
+   "[펄펄 끓는 채로]"
+  ],
+  "set": "daily",
+  "rank": 494,
+  "tag": "food"
+ },
+ {
+  "id": "dl0495",
+  "w": "ice-cold",
+  "pos": "adj.",
+  "ko": "얼음처럼 차가운",
+  "ex": "Nothing beats an ice-cold beer in summer.",
+  "exKo": "여름엔 시원한 맥주가 최고다.",
+  "order": [
+   "아무것도 이기지 못한다",
+   "[얼음처럼 차가운] 맥주를",
+   "여름에"
+  ],
+  "set": "daily",
+  "rank": 495,
+  "tag": "food"
+ },
+ {
+  "id": "dl0496",
+  "w": "room temperature",
+  "pos": "n.",
+  "ko": "상온; 실온",
+  "ex": "Keep the butter at room temperature for an hour.",
+  "exKo": "버터를 상온에 한 시간 두어라.",
+  "order": [
+   "두어라",
+   "버터를",
+   "[상온]에",
+   "한 시간 동안"
+  ],
+  "set": "daily",
+  "rank": 496,
+  "tag": "food"
+ },
+ {
+  "id": "dl0497",
+  "w": "flavorful",
+  "pos": "adj.",
+  "ko": "풍미 있는; 맛이 깊은",
+  "ex": "The soup is simple but very flavorful.",
+  "exKo": "국이 단순하지만 아주 맛이 깊다.",
+  "order": [
+   "국은",
+   "단순하다",
+   "하지만 아주",
+   "[풍미가 있다]"
+  ],
+  "set": "daily",
+  "rank": 497,
+  "tag": "food"
+ },
+ {
+  "id": "dl0498",
+  "w": "aroma",
+  "pos": "n.",
+  "ko": "향; 향기",
+  "ex": "I love the aroma of fresh coffee.",
+  "exKo": "갓 내린 커피 향이 정말 좋다.",
+  "order": [
+   "나는",
+   "정말 좋아한다",
+   "[향]을",
+   "신선한 커피의"
+  ],
+  "set": "daily",
+  "rank": 498,
+  "tag": "food"
+ },
+ {
+  "id": "dl0499",
+  "w": "slurp",
+  "pos": "v.",
+  "ko": "후루룩 먹다",
+  "ex": "It's OK to slurp noodles in Korea.",
+  "exKo": "한국에서는 면을 후루룩 먹어도 괜찮다.",
+  "order": [
+   "괜찮다",
+   "[후루룩 먹는 것은]",
+   "면을",
+   "한국에서"
+  ],
+  "set": "daily",
+  "rank": 499,
+  "tag": "food",
+  "note": "서양에서는 무례하게 보일 수 있음"
+ },
+ {
+  "id": "dl0500",
+  "w": "gulp",
+  "pos": "v.",
+  "ko": "꿀꺽꿀꺽 마시다",
+  "ex": "He gulped down a glass of water.",
+  "f": "gulped",
+  "exKo": "그는 물 한 컵을 꿀꺽꿀꺽 들이켰다.",
+  "order": [
+   "그는",
+   "[꿀꺽꿀꺽 마셨다]",
+   "물 한 컵을"
+  ],
+  "set": "daily",
+  "rank": 500,
+  "tag": "food"
+ }
+]

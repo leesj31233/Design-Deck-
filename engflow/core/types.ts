@@ -122,6 +122,8 @@ export interface Question {
   difficulty: number;
   /** Grammar skill ids; the first is the primary target skill. */
   skills: string[];
+  /** Sentence pattern this question practises (engflow/content/patterns), if any. */
+  pattern?: string;
   /** One-line situation in Korean (who is talking, in which meeting). */
   contextKo?: string;
   /** Natural Korean of the whole prompt. */

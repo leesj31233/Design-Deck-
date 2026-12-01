@@ -1,23 +1,6 @@
 [
  {
   "id": "dl1001",
-  "w": "refund",
-  "pos": "n. / v.",
-  "ko": "환불(하다)",
-  "ex": "Can I get a refund for these shoes?",
-  "exKo": "이 신발 환불받을 수 있나요?",
-  "order": [
-   "받을 수 있나요",
-   "[환불]을",
-   "이 신발에 대해"
-  ],
-  "set": "daily",
-  "rank": 1001,
-  "tag": "shopping",
-  "note": "full refund = 전액 환불"
- },
- {
-  "id": "dl1002",
   "w": "credit card",
   "pos": "n.",
   "ko": "신용카드",
@@ -28,12 +11,12 @@
    "[신용카드]로"
   ],
   "set": "daily",
-  "rank": 1002,
+  "rank": 1001,
   "tag": "shopping",
   "note": "pay by card = 카드로 내다"
  },
  {
-  "id": "dl1003",
+  "id": "dl1002",
   "w": "debit card",
   "pos": "n.",
   "ko": "체크카드; 직불카드",
@@ -46,12 +29,12 @@
    "작은 것들에"
   ],
   "set": "daily",
-  "rank": 1003,
+  "rank": 1002,
   "tag": "shopping",
   "note": "'체크카드'는 콩글리시"
  },
  {
-  "id": "dl1004",
+  "id": "dl1003",
   "w": "cashier",
   "pos": "n.",
   "ko": "계산원",
@@ -64,11 +47,11 @@
    "잘못된 거스름돈을"
   ],
   "set": "daily",
-  "rank": 1004,
+  "rank": 1003,
   "tag": "shopping"
  },
  {
-  "id": "dl1005",
+  "id": "dl1004",
   "w": "checkout",
   "pos": "n.",
   "ko": "계산대; 결제",
@@ -80,12 +63,12 @@
    "[계산대]에"
   ],
   "set": "daily",
-  "rank": 1005,
+  "rank": 1004,
   "tag": "shopping",
   "note": "온라인 '결제하기' 버튼도 checkout"
  },
  {
-  "id": "dl1006",
+  "id": "dl1005",
   "w": "coupon",
   "pos": "n.",
   "ko": "쿠폰; 할인권",
@@ -98,11 +81,11 @@
    "10% 할인의"
   ],
   "set": "daily",
-  "rank": 1006,
+  "rank": 1005,
   "tag": "shopping"
  },
  {
-  "id": "dl1007",
+  "id": "dl1006",
   "w": "voucher",
   "pos": "n.",
   "ko": "상품권; 쿠폰",
@@ -116,11 +99,11 @@
    "저녁 식사를 위한"
   ],
   "set": "daily",
-  "rank": 1007,
+  "rank": 1006,
   "tag": "shopping"
  },
  {
-  "id": "dl1008",
+  "id": "dl1007",
   "w": "gift card",
   "pos": "n.",
   "ko": "기프트 카드; 상품권",
@@ -133,11 +116,11 @@
    "내 생일에"
   ],
   "set": "daily",
-  "rank": 1008,
+  "rank": 1007,
   "tag": "shopping"
  },
  {
-  "id": "dl1009",
+  "id": "dl1008",
   "w": "price tag",
   "pos": "n.",
   "ko": "가격표",
@@ -149,11 +132,11 @@
    "네가 주기 전에"
   ],
   "set": "daily",
-  "rank": 1009,
+  "rank": 1008,
   "tag": "shopping"
  },
  {
-  "id": "dl1010",
+  "id": "dl1009",
   "w": "good deal",
   "pos": "n.",
   "ko": "좋은 거래; 싸게 잘 산 것",
@@ -165,12 +148,12 @@
    "[좋은 거래]다"
   ],
   "set": "daily",
-  "rank": 1010,
+  "rank": 1009,
   "tag": "shopping",
   "note": "It's a steal! = 거저다!"
  },
  {
-  "id": "dl1011",
+  "id": "dl1010",
   "w": "overpriced",
   "pos": "adj.",
   "ko": "너무 비싼; 바가지인",
@@ -182,11 +165,11 @@
    "[너무 비싸다]"
   ],
   "set": "daily",
-  "rank": 1011,
+  "rank": 1010,
   "tag": "shopping"
  },
  {
-  "id": "dl1012",
+  "id": "dl1011",
   "w": "worth it",
   "pos": "expr.",
   "ko": "그만한 가치가 있는",
@@ -198,12 +181,12 @@
    "[그만한 가치가 있었다]"
   ],
   "set": "daily",
-  "rank": 1012,
+  "rank": 1011,
   "tag": "shopping",
   "note": "be worth + 금액/동사ing"
  },
  {
-  "id": "dl1013",
+  "id": "dl1012",
   "w": "affordable",
   "pos": "adj.",
   "ko": "(가격이) 적당한; 감당할 수 있는",
@@ -215,12 +198,12 @@
    "[가격이 적당하다]"
   ],
   "set": "daily",
-  "rank": 1013,
+  "rank": 1012,
   "tag": "shopping",
   "note": "cheap보다 긍정적인 말"
  },
  {
-  "id": "dl1014",
+  "id": "dl1013",
   "w": "pricey",
   "pos": "adj.",
   "ko": "값비싼",
@@ -231,12 +214,12 @@
    "조금 [비싸다]"
   ],
   "set": "daily",
-  "rank": 1014,
+  "rank": 1013,
   "tag": "shopping",
   "note": "expensive의 구어체"
  },
  {
-  "id": "dl1015",
+  "id": "dl1014",
   "w": "rip-off",
   "pos": "n.",
   "ko": "바가지",
@@ -248,12 +231,12 @@
    "정말 [바가지]다"
   ],
   "set": "daily",
-  "rank": 1015,
+  "rank": 1014,
   "tag": "shopping",
   "note": "rip someone off = 바가지 씌우다"
  },
  {
-  "id": "dl1016",
+  "id": "dl1015",
   "w": "haggle",
   "pos": "v.",
   "ko": "값을 깎다; 흥정하다",
@@ -265,11 +248,11 @@
    "야시장에서"
   ],
   "set": "daily",
-  "rank": 1016,
+  "rank": 1015,
   "tag": "shopping"
  },
  {
-  "id": "dl1017",
+  "id": "dl1016",
   "w": "half price",
   "pos": "n. / adj.",
   "ko": "반값",
@@ -281,11 +264,11 @@
    "이번 주"
   ],
   "set": "daily",
-  "rank": 1017,
+  "rank": 1016,
   "tag": "shopping"
  },
  {
-  "id": "dl1018",
+  "id": "dl1017",
   "w": "clearance sale",
   "pos": "n.",
   "ko": "재고 정리 세일",
@@ -298,11 +281,11 @@
    "[재고 정리 세일]에서"
   ],
   "set": "daily",
-  "rank": 1018,
+  "rank": 1017,
   "tag": "shopping"
  },
  {
-  "id": "dl1019",
+  "id": "dl1018",
   "w": "buy one get one free",
   "pos": "expr.",
   "ko": "1+1 (하나 사면 하나 공짜)",
@@ -313,12 +296,12 @@
    "[하나 사면 하나 공짜]다"
   ],
   "set": "daily",
-  "rank": 1019,
+  "rank": 1018,
   "tag": "shopping",
   "note": "줄여서 BOGO"
  },
  {
-  "id": "dl1020",
+  "id": "dl1019",
   "w": "markdown",
   "pos": "n.",
   "ko": "가격 인하",
@@ -330,11 +313,11 @@
    "이 신발에"
   ],
   "set": "daily",
-  "rank": 1020,
+  "rank": 1019,
   "tag": "shopping"
  },
  {
-  "id": "dl1021",
+  "id": "dl1020",
   "w": "in stock",
   "pos": "adj.",
   "ko": "재고가 있는",
@@ -347,12 +330,12 @@
    "더 큰 사이즈로"
   ],
   "set": "daily",
-  "rank": 1021,
+  "rank": 1020,
   "tag": "shopping",
   "note": "품절 = out of stock"
  },
  {
-  "id": "dl1022",
+  "id": "dl1021",
   "w": "restock",
   "pos": "v.",
   "ko": "재입고하다; 다시 채우다",
@@ -364,11 +347,11 @@
    "이 상품을"
   ],
   "set": "daily",
-  "rank": 1022,
+  "rank": 1021,
   "tag": "shopping"
  },
  {
-  "id": "dl1023",
+  "id": "dl1022",
   "w": "shopping cart",
   "pos": "n.",
   "ko": "쇼핑 카트; 장바구니",
@@ -380,12 +363,12 @@
    "[쇼핑 카트]에"
   ],
   "set": "daily",
-  "rank": 1023,
+  "rank": 1022,
   "tag": "shopping",
   "note": "온라인 장바구니도 cart"
  },
  {
-  "id": "dl1024",
+  "id": "dl1023",
   "w": "shopping bag",
   "pos": "n.",
   "ko": "쇼핑백; 장바구니",
@@ -397,11 +380,11 @@
    "나의 [장바구니]를"
   ],
   "set": "daily",
-  "rank": 1024,
+  "rank": 1023,
   "tag": "shopping"
  },
  {
-  "id": "dl1025",
+  "id": "dl1024",
   "w": "plastic bag",
   "pos": "n.",
   "ko": "비닐봉지",
@@ -412,12 +395,12 @@
    "[비닐봉지]가"
   ],
   "set": "daily",
-  "rank": 1025,
+  "rank": 1024,
   "tag": "shopping",
   "note": "'비닐'은 콩글리시"
  },
  {
-  "id": "dl1026",
+  "id": "dl1025",
   "w": "shopping list",
   "pos": "n.",
   "ko": "쇼핑 목록",
@@ -428,11 +411,11 @@
    "나의 [쇼핑 목록]을"
   ],
   "set": "daily",
-  "rank": 1026,
+  "rank": 1025,
   "tag": "shopping"
  },
  {
-  "id": "dl1027",
+  "id": "dl1026",
   "w": "fitting room",
   "pos": "n.",
   "ko": "탈의실 (옷 가게)",
@@ -443,12 +426,12 @@
    "[탈의실]은"
   ],
   "set": "daily",
-  "rank": 1027,
+  "rank": 1026,
   "tag": "shopping",
   "note": "changing room도 같은 뜻"
  },
  {
-  "id": "dl1028",
+  "id": "dl1027",
   "w": "salesperson",
   "pos": "n.",
   "ko": "판매원; 영업 사원",
@@ -459,11 +442,11 @@
    "아주 친절했다"
   ],
   "set": "daily",
-  "rank": 1028,
+  "rank": 1027,
   "tag": "shopping"
  },
  {
-  "id": "dl1029",
+  "id": "dl1028",
   "w": "regular customer",
   "pos": "n.",
   "ko": "단골손님",
@@ -475,63 +458,12 @@
    "이 카페의"
   ],
   "set": "daily",
-  "rank": 1029,
+  "rank": 1028,
   "tag": "shopping",
   "note": "regular라고만 해도 됨"
  },
  {
-  "id": "dl1030",
-  "w": "customer service",
-  "pos": "n.",
-  "ko": "고객 서비스; 고객센터",
-  "ex": "I called customer service about my order.",
-  "exKo": "내 주문 때문에 고객센터에 전화했다.",
-  "order": [
-   "나는",
-   "전화했다",
-   "[고객센터]에",
-   "내 주문에 대해"
-  ],
-  "set": "daily",
-  "rank": 1030,
-  "tag": "shopping"
- },
- {
-  "id": "dl1031",
-  "w": "complaint",
-  "pos": "n.",
-  "ko": "불만; 항의",
-  "ex": "I want to make a complaint about the delivery.",
-  "exKo": "배송에 대해 항의하고 싶어요.",
-  "order": [
-   "나는",
-   "원한다",
-   "하기를",
-   "[항의]를",
-   "배송에 대해"
-  ],
-  "set": "daily",
-  "rank": 1031,
-  "tag": "shopping",
-  "note": "동사는 complain"
- },
- {
-  "id": "dl1032",
-  "w": "return policy",
-  "pos": "n.",
-  "ko": "반품 규정",
-  "ex": "What is your return policy?",
-  "exKo": "반품 규정이 어떻게 되나요?",
-  "order": [
-   "무엇인가요",
-   "당신의 [반품 규정]은"
-  ],
-  "set": "daily",
-  "rank": 1032,
-  "tag": "shopping"
- },
- {
-  "id": "dl1033",
+  "id": "dl1029",
   "w": "exchange policy",
   "pos": "n.",
   "ko": "교환 규정",
@@ -543,11 +475,11 @@
    "네가 사기 전에"
   ],
   "set": "daily",
-  "rank": 1033,
+  "rank": 1029,
   "tag": "shopping"
  },
  {
-  "id": "dl1034",
+  "id": "dl1030",
   "w": "store credit",
   "pos": "n.",
   "ko": "적립금 (환불 대신 주는)",
@@ -561,11 +493,11 @@
    "현금이 아니라"
   ],
   "set": "daily",
-  "rank": 1034,
+  "rank": 1030,
   "tag": "shopping"
  },
  {
-  "id": "dl1035",
+  "id": "dl1031",
   "w": "points",
   "pos": "n.",
   "ko": "포인트; 적립금",
@@ -578,11 +510,11 @@
    "점심값을 내려고"
   ],
   "set": "daily",
-  "rank": 1035,
+  "rank": 1031,
   "tag": "shopping"
  },
  {
-  "id": "dl1036",
+  "id": "dl1032",
   "w": "membership card",
   "pos": "n.",
   "ko": "회원 카드; 멤버십 카드",
@@ -593,11 +525,11 @@
    "[멤버십 카드]가"
   ],
   "set": "daily",
-  "rank": 1036,
+  "rank": 1032,
   "tag": "shopping"
  },
  {
-  "id": "dl1037",
+  "id": "dl1033",
   "w": "loyalty card",
   "pos": "n.",
   "ko": "적립 카드; 포인트 카드",
@@ -609,11 +541,11 @@
    "당신의 [적립 카드]에"
   ],
   "set": "daily",
-  "rank": 1037,
+  "rank": 1033,
   "tag": "shopping"
  },
  {
-  "id": "dl1038",
+  "id": "dl1034",
   "w": "cashback",
   "pos": "n.",
   "ko": "캐시백 (돈 일부 돌려받기)",
@@ -625,29 +557,11 @@
    "2% [캐시백]을"
   ],
   "set": "daily",
-  "rank": 1038,
+  "rank": 1034,
   "tag": "shopping"
  },
  {
-  "id": "dl1039",
-  "w": "installment",
-  "pos": "n.",
-  "ko": "할부; 분할 납부",
-  "ex": "I paid for the TV in twelve installments.",
-  "f": "installments",
-  "exKo": "TV를 12개월 할부로 샀다.",
-  "order": [
-   "나는",
-   "냈다",
-   "TV값을",
-   "12번의 [할부]로"
-  ],
-  "set": "daily",
-  "rank": 1039,
-  "tag": "shopping"
- },
- {
-  "id": "dl1040",
+  "id": "dl1035",
   "w": "interest-free",
   "pos": "adj.",
   "ko": "무이자의",
@@ -659,11 +573,11 @@
    "3번의 [무이자] 할부로"
   ],
   "set": "daily",
-  "rank": 1040,
+  "rank": 1035,
   "tag": "shopping"
  },
  {
-  "id": "dl1041",
+  "id": "dl1036",
   "w": "contactless",
   "pos": "adj.",
   "ko": "비접촉식의",
@@ -676,12 +590,12 @@
    "여기서"
   ],
   "set": "daily",
-  "rank": 1041,
+  "rank": 1036,
   "tag": "shopping",
   "note": "tap to pay = 대서 결제하기"
  },
  {
-  "id": "dl1042",
+  "id": "dl1037",
   "w": "mobile payment",
   "pos": "n.",
   "ko": "모바일 결제",
@@ -694,11 +608,11 @@
    "이제"
   ],
   "set": "daily",
-  "rank": 1042,
+  "rank": 1037,
   "tag": "shopping"
  },
  {
-  "id": "dl1043",
+  "id": "dl1038",
   "w": "pay in cash",
   "pos": "expr.",
   "ko": "현금으로 내다",
@@ -709,12 +623,12 @@
    "내가 [현금으로 내면]"
   ],
   "set": "daily",
-  "rank": 1043,
+  "rank": 1038,
   "tag": "shopping",
   "note": "pay by card = 카드로 내다"
  },
  {
-  "id": "dl1044",
+  "id": "dl1039",
   "w": "coins",
   "pos": "n.",
   "ko": "동전",
@@ -727,11 +641,11 @@
    "내 주머니에"
   ],
   "set": "daily",
-  "rank": 1044,
+  "rank": 1039,
   "tag": "shopping"
  },
  {
-  "id": "dl1045",
+  "id": "dl1040",
   "w": "bills",
   "pos": "n.",
   "ko": "지폐; 청구서들",
@@ -743,12 +657,12 @@
    "작은 [지폐]만"
   ],
   "set": "daily",
-  "rank": 1045,
+  "rank": 1040,
   "tag": "shopping",
   "note": "영국에서는 지폐 = notes"
  },
  {
-  "id": "dl1046",
+  "id": "dl1041",
   "w": "declined",
   "pos": "adj.",
   "ko": "(카드 결제가) 거절된",
@@ -760,11 +674,11 @@
    "[거절됐습니다]"
   ],
   "set": "daily",
-  "rank": 1046,
+  "rank": 1041,
   "tag": "shopping"
  },
  {
-  "id": "dl1047",
+  "id": "dl1042",
   "w": "card reader",
   "pos": "n.",
   "ko": "카드 단말기",
@@ -776,11 +690,11 @@
    "[카드 단말기]에"
   ],
   "set": "daily",
-  "rank": 1047,
+  "rank": 1042,
   "tag": "shopping"
  },
  {
-  "id": "dl1048",
+  "id": "dl1043",
   "w": "cash register",
   "pos": "n.",
   "ko": "금전 등록기; 계산대",
@@ -791,11 +705,11 @@
    "[계산대]에서"
   ],
   "set": "daily",
-  "rank": 1048,
+  "rank": 1043,
   "tag": "shopping"
  },
  {
-  "id": "dl1049",
+  "id": "dl1044",
   "w": "self-checkout",
   "pos": "n.",
   "ko": "셀프 계산대",
@@ -808,11 +722,11 @@
    "시간을 아끼려고"
   ],
   "set": "daily",
-  "rank": 1049,
+  "rank": 1044,
   "tag": "shopping"
  },
  {
-  "id": "dl1050",
+  "id": "dl1045",
   "w": "barcode",
   "pos": "n.",
   "ko": "바코드",
@@ -824,11 +738,11 @@
    "뒷면의"
   ],
   "set": "daily",
-  "rank": 1050,
+  "rank": 1045,
   "tag": "shopping"
  },
  {
-  "id": "dl1051",
+  "id": "dl1046",
   "w": "QR code",
   "pos": "n.",
   "ko": "QR 코드",
@@ -841,11 +755,11 @@
    "메뉴를"
   ],
   "set": "daily",
-  "rank": 1051,
+  "rank": 1046,
   "tag": "shopping"
  },
  {
-  "id": "dl1052",
+  "id": "dl1047",
   "w": "split the bill",
   "pos": "expr.",
   "ko": "나눠서 계산하다; 더치페이하다",
@@ -856,12 +770,12 @@
    "세 방향으로"
   ],
   "set": "daily",
-  "rank": 1052,
+  "rank": 1047,
   "tag": "shopping",
   "note": "'더치페이'는 콩글리시"
  },
  {
-  "id": "dl1053",
+  "id": "dl1048",
   "w": "go Dutch",
   "pos": "expr.",
   "ko": "각자 내다",
@@ -872,45 +786,12 @@
    "이번에는"
   ],
   "set": "daily",
-  "rank": 1053,
+  "rank": 1048,
   "tag": "shopping",
   "note": "split the bill이 더 흔함"
  },
  {
-  "id": "dl1054",
-  "w": "signature",
-  "pos": "n.",
-  "ko": "서명; 사인",
-  "ex": "I need your signature here, please.",
-  "exKo": "여기에 서명해 주세요.",
-  "order": [
-   "나는 필요하다",
-   "당신의 [서명]이",
-   "여기에"
-  ],
-  "set": "daily",
-  "rank": 1054,
-  "tag": "shopping",
-  "note": "연예인 '사인'은 autograph"
- },
- {
-  "id": "dl1055",
-  "w": "invoice",
-  "pos": "n.",
-  "ko": "청구서; 송장",
-  "ex": "Please send the invoice by email.",
-  "exKo": "청구서를 이메일로 보내 주세요.",
-  "order": [
-   "보내 주세요",
-   "[청구서]를",
-   "이메일로"
-  ],
-  "set": "daily",
-  "rank": 1055,
-  "tag": "shopping"
- },
- {
-  "id": "dl1056",
+  "id": "dl1049",
   "w": "price range",
   "pos": "n.",
   "ko": "가격대",
@@ -922,11 +803,11 @@
    "새 차에 대한"
   ],
   "set": "daily",
-  "rank": 1056,
+  "rank": 1049,
   "tag": "shopping"
  },
  {
-  "id": "dl1057",
+  "id": "dl1050",
   "w": "knockoff",
   "pos": "n.",
   "ko": "짝퉁; 모조품",
@@ -937,12 +818,12 @@
    "싸구려 [짝퉁]이다"
   ],
   "set": "daily",
-  "rank": 1057,
+  "rank": 1050,
   "tag": "shopping",
   "note": "fake도 같은 뜻"
  },
  {
-  "id": "dl1058",
+  "id": "dl1051",
   "w": "impulse buy",
   "pos": "n.",
   "ko": "충동구매",
@@ -953,11 +834,11 @@
    "[충동구매]였다"
   ],
   "set": "daily",
-  "rank": 1058,
+  "rank": 1051,
   "tag": "shopping"
  },
  {
-  "id": "dl1059",
+  "id": "dl1052",
   "w": "splurge",
   "pos": "v. / n.",
   "ko": "돈을 펑펑 쓰다; 큰맘 먹고 사다",
@@ -971,12 +852,12 @@
    "내 생일을 위해"
   ],
   "set": "daily",
-  "rank": 1059,
+  "rank": 1052,
   "tag": "shopping",
   "note": "splurge on + 물건"
  },
  {
-  "id": "dl1060",
+  "id": "dl1053",
   "w": "window shopping",
   "pos": "n.",
   "ko": "아이쇼핑",
@@ -989,12 +870,12 @@
    "우리는 아무것도 사지 않았다"
   ],
   "set": "daily",
-  "rank": 1060,
+  "rank": 1053,
   "tag": "shopping",
   "note": "'아이쇼핑'은 콩글리시"
  },
  {
-  "id": "dl1061",
+  "id": "dl1054",
   "w": "shopaholic",
   "pos": "n.",
   "ko": "쇼핑 중독자",
@@ -1005,11 +886,11 @@
    "진짜 [쇼핑 중독자]다"
   ],
   "set": "daily",
-  "rank": 1061,
+  "rank": 1054,
   "tag": "shopping"
  },
  {
-  "id": "dl1062",
+  "id": "dl1055",
   "w": "wish list",
   "pos": "n.",
   "ko": "위시리스트; 갖고 싶은 것 목록",
@@ -1021,11 +902,11 @@
    "나의 [위시리스트]에"
   ],
   "set": "daily",
-  "rank": 1062,
+  "rank": 1055,
   "tag": "shopping"
  },
  {
-  "id": "dl1063",
+  "id": "dl1056",
   "w": "second-hand",
   "pos": "adj.",
   "ko": "중고의",
@@ -1038,12 +919,12 @@
    "내 아들을 위해"
   ],
   "set": "daily",
-  "rank": 1063,
+  "rank": 1056,
   "tag": "shopping",
   "note": "used도 같은 뜻"
  },
  {
-  "id": "dl1064",
+  "id": "dl1057",
   "w": "brand-new",
   "pos": "adj.",
   "ko": "아주 새것인; 신품의",
@@ -1055,11 +936,11 @@
    "아직 박스 안에 있는"
   ],
   "set": "daily",
-  "rank": 1064,
+  "rank": 1057,
   "tag": "shopping"
  },
  {
-  "id": "dl1065",
+  "id": "dl1058",
   "w": "vintage",
   "pos": "adj. / n.",
   "ko": "빈티지의; 오래되고 멋진",
@@ -1072,11 +953,11 @@
    "70년대의"
   ],
   "set": "daily",
-  "rank": 1065,
+  "rank": 1058,
   "tag": "shopping"
  },
  {
-  "id": "dl1066",
+  "id": "dl1059",
   "w": "flea market",
   "pos": "n.",
   "ko": "벼룩시장",
@@ -1089,11 +970,11 @@
    "[벼룩시장]에서"
   ],
   "set": "daily",
-  "rank": 1066,
+  "rank": 1059,
   "tag": "shopping"
  },
  {
-  "id": "dl1067",
+  "id": "dl1060",
   "w": "garage sale",
   "pos": "n.",
   "ko": "차고 세일 (집 앞 중고 판매)",
@@ -1105,12 +986,12 @@
    "[차고 세일]을"
   ],
   "set": "daily",
-  "rank": 1067,
+  "rank": 1060,
   "tag": "shopping",
   "note": "yard sale도 같은 뜻"
  },
  {
-  "id": "dl1068",
+  "id": "dl1061",
   "w": "limited edition",
   "pos": "n.",
   "ko": "한정판",
@@ -1121,11 +1002,11 @@
    "[한정판]이다"
   ],
   "set": "daily",
-  "rank": 1068,
+  "rank": 1061,
   "tag": "shopping"
  },
  {
-  "id": "dl1069",
+  "id": "dl1062",
   "w": "pre-order",
   "pos": "v. / n.",
   "ko": "사전 주문(하다); 예약 구매",
@@ -1139,11 +1020,11 @@
    "온라인으로"
   ],
   "set": "daily",
-  "rank": 1069,
+  "rank": 1062,
   "tag": "shopping"
  },
  {
-  "id": "dl1070",
+  "id": "dl1063",
   "w": "best seller",
   "pos": "n.",
   "ko": "베스트셀러; 가장 잘 팔리는 상품",
@@ -1154,11 +1035,11 @@
    "우리의 [베스트셀러]다"
   ],
   "set": "daily",
-  "rank": 1070,
+  "rank": 1063,
   "tag": "shopping"
  },
  {
-  "id": "dl1071",
+  "id": "dl1064",
   "w": "customer review",
   "pos": "n.",
   "ko": "고객 후기; 리뷰",
@@ -1172,11 +1053,11 @@
    "내가 사기 전에"
   ],
   "set": "daily",
-  "rank": 1071,
+  "rank": 1064,
   "tag": "shopping"
  },
  {
-  "id": "dl1072",
+  "id": "dl1065",
   "w": "rating",
   "pos": "n.",
   "ko": "평점; 등급",
@@ -1188,11 +1069,11 @@
    "4.5개 별의 [평점]을"
   ],
   "set": "daily",
-  "rank": 1072,
+  "rank": 1065,
   "tag": "shopping"
  },
  {
-  "id": "dl1073",
+  "id": "dl1066",
   "w": "cosmetics",
   "pos": "n.",
   "ko": "화장품",
@@ -1204,11 +1085,11 @@
    "아시아에서"
   ],
   "set": "daily",
-  "rank": 1073,
+  "rank": 1066,
   "tag": "shopping"
  },
  {
-  "id": "dl1074",
+  "id": "dl1067",
   "w": "shopping mall",
   "pos": "n.",
   "ko": "쇼핑몰",
@@ -1220,11 +1101,11 @@
    "2시에"
   ],
   "set": "daily",
-  "rank": 1074,
+  "rank": 1067,
   "tag": "shopping"
  },
  {
-  "id": "dl1075",
+  "id": "dl1068",
   "w": "outlet mall",
   "pos": "n.",
   "ko": "아웃렛",
@@ -1236,11 +1117,11 @@
    "[아웃렛]에서"
   ],
   "set": "daily",
-  "rank": 1075,
+  "rank": 1068,
   "tag": "shopping"
  },
  {
-  "id": "dl1076",
+  "id": "dl1069",
   "w": "department store",
   "pos": "n.",
   "ko": "백화점",
@@ -1253,11 +1134,11 @@
    "[백화점]에서"
   ],
   "set": "daily",
-  "rank": 1076,
+  "rank": 1069,
   "tag": "shopping"
  },
  {
-  "id": "dl1077",
+  "id": "dl1070",
   "w": "convenience store",
   "pos": "n.",
   "ko": "편의점",
@@ -1270,11 +1151,11 @@
    "[편의점]에서"
   ],
   "set": "daily",
-  "rank": 1077,
+  "rank": 1070,
   "tag": "shopping"
  },
  {
-  "id": "dl1078",
+  "id": "dl1071",
   "w": "mannequin",
   "pos": "n.",
   "ko": "마네킹",
@@ -1287,11 +1168,11 @@
    "저 [마네킹] 위의"
   ],
   "set": "daily",
-  "rank": 1078,
+  "rank": 1071,
   "tag": "shopping"
  },
  {
-  "id": "dl1079",
+  "id": "dl1072",
   "w": "sales clerk",
   "pos": "n.",
   "ko": "점원",
@@ -1304,11 +1185,11 @@
    "내 사이즈를 찾는 걸"
   ],
   "set": "daily",
-  "rank": 1079,
+  "rank": 1072,
   "tag": "shopping"
  },
  {
-  "id": "dl1080",
+  "id": "dl1073",
   "w": "gift wrapping",
   "pos": "n.",
   "ko": "선물 포장",
@@ -1319,12 +1200,12 @@
    "[선물 포장]을"
   ],
   "set": "daily",
-  "rank": 1080,
+  "rank": 1073,
   "tag": "shopping",
   "note": "Can you gift-wrap it? 도 씀"
  },
  {
-  "id": "dl1081",
+  "id": "dl1074",
   "w": "gift box",
   "pos": "n.",
   "ko": "선물 상자",
@@ -1336,11 +1217,11 @@
    "[선물 상자]에"
   ],
   "set": "daily",
-  "rank": 1081,
+  "rank": 1074,
   "tag": "shopping"
  },
  {
-  "id": "dl1082",
+  "id": "dl1075",
   "w": "online shopping",
   "pos": "n.",
   "ko": "온라인 쇼핑",
@@ -1353,27 +1234,11 @@
    "많은 시간을"
   ],
   "set": "daily",
-  "rank": 1082,
+  "rank": 1075,
   "tag": "shopping"
  },
  {
-  "id": "dl1083",
-  "w": "delivery",
-  "pos": "n.",
-  "ko": "배달; 배송",
-  "ex": "The delivery will arrive tomorrow morning.",
-  "exKo": "배송은 내일 아침에 도착한다.",
-  "order": [
-   "[배송]은",
-   "도착할 것이다",
-   "내일 아침"
-  ],
-  "set": "daily",
-  "rank": 1083,
-  "tag": "shopping"
- },
- {
-  "id": "dl1084",
+  "id": "dl1076",
   "w": "shipping",
   "pos": "n.",
   "ko": "배송; 운송",
@@ -1385,12 +1250,12 @@
    "한국까지"
   ],
   "set": "daily",
-  "rank": 1084,
+  "rank": 1076,
   "tag": "shopping",
   "note": "shipping fee = 배송비"
  },
  {
-  "id": "dl1085",
+  "id": "dl1077",
   "w": "free shipping",
   "pos": "n.",
   "ko": "무료 배송",
@@ -1403,45 +1268,11 @@
    "[무료 배송]을"
   ],
   "set": "daily",
-  "rank": 1085,
+  "rank": 1077,
   "tag": "shopping"
  },
  {
-  "id": "dl1086",
-  "w": "tracking number",
-  "pos": "n.",
-  "ko": "운송장 번호; 배송 추적 번호",
-  "ex": "Can you send me the tracking number?",
-  "exKo": "운송장 번호를 보내 주시겠어요?",
-  "order": [
-   "보내 주시겠어요",
-   "나에게",
-   "[운송장 번호]를"
-  ],
-  "set": "daily",
-  "rank": 1086,
-  "tag": "shopping"
- },
- {
-  "id": "dl1087",
-  "w": "courier",
-  "pos": "n.",
-  "ko": "택배 회사; 택배 기사",
-  "ex": "The courier left the box at my door.",
-  "exKo": "택배 기사가 상자를 문 앞에 두고 갔다.",
-  "order": [
-   "[택배 기사]가",
-   "두었다",
-   "상자를",
-   "내 문 앞에"
-  ],
-  "set": "daily",
-  "rank": 1087,
-  "tag": "shopping",
-  "note": "'택배'는 delivery, courier"
- },
- {
-  "id": "dl1088",
+  "id": "dl1078",
   "w": "post office",
   "pos": "n.",
   "ko": "우체국",
@@ -1454,11 +1285,11 @@
    "[우체국]에서"
   ],
   "set": "daily",
-  "rank": 1088,
+  "rank": 1078,
   "tag": "shopping"
  },
  {
-  "id": "dl1089",
+  "id": "dl1079",
   "w": "registered mail",
   "pos": "n.",
   "ko": "등기 우편",
@@ -1470,11 +1301,11 @@
    "[등기 우편]으로"
   ],
   "set": "daily",
-  "rank": 1089,
+  "rank": 1079,
   "tag": "shopping"
  },
  {
-  "id": "dl1090",
+  "id": "dl1080",
   "w": "express mail",
   "pos": "n.",
   "ko": "빠른우편; 특급 우편",
@@ -1486,11 +1317,11 @@
    "이틀 안에"
   ],
   "set": "daily",
-  "rank": 1090,
+  "rank": 1080,
   "tag": "shopping"
  },
  {
-  "id": "dl1091",
+  "id": "dl1081",
   "w": "zip code",
   "pos": "n.",
   "ko": "우편번호",
@@ -1502,12 +1333,12 @@
    "여기에"
   ],
   "set": "daily",
-  "rank": 1091,
+  "rank": 1081,
   "tag": "shopping",
   "note": "영국식 postcode"
  },
  {
-  "id": "dl1092",
+  "id": "dl1082",
   "w": "sender",
   "pos": "n.",
   "ko": "보내는 사람; 발신인",
@@ -1519,12 +1350,12 @@
    "뒷면에"
   ],
   "set": "daily",
-  "rank": 1092,
+  "rank": 1082,
   "tag": "shopping",
   "note": "받는 사람 = recipient"
  },
  {
-  "id": "dl1093",
+  "id": "dl1083",
   "w": "postcard",
   "pos": "n.",
   "ko": "엽서",
@@ -1538,29 +1369,11 @@
    "파리에서"
   ],
   "set": "daily",
-  "rank": 1093,
+  "rank": 1083,
   "tag": "shopping"
  },
  {
-  "id": "dl1094",
-  "w": "bank account",
-  "pos": "n.",
-  "ko": "은행 계좌",
-  "ex": "I opened a new bank account today.",
-  "exKo": "오늘 새 은행 계좌를 만들었다.",
-  "order": [
-   "나는",
-   "열었다",
-   "새 [은행 계좌]를",
-   "오늘"
-  ],
-  "set": "daily",
-  "rank": 1094,
-  "tag": "shopping",
-  "note": "open an account = 계좌를 개설하다"
- },
- {
-  "id": "dl1095",
+  "id": "dl1084",
   "w": "account number",
   "pos": "n.",
   "ko": "계좌 번호",
@@ -1572,11 +1385,11 @@
    "너의 [계좌 번호]를"
   ],
   "set": "daily",
-  "rank": 1095,
+  "rank": 1084,
   "tag": "shopping"
  },
  {
-  "id": "dl1096",
+  "id": "dl1085",
   "w": "savings account",
   "pos": "n.",
   "ko": "저축 예금 계좌; 적금 통장",
@@ -1590,11 +1403,11 @@
    "매달"
   ],
   "set": "daily",
-  "rank": 1096,
+  "rank": 1085,
   "tag": "shopping"
  },
  {
-  "id": "dl1097",
+  "id": "dl1086",
   "w": "checking account",
   "pos": "n.",
   "ko": "입출금 계좌",
@@ -1606,46 +1419,12 @@
    "나의 [입출금 계좌]로"
   ],
   "set": "daily",
-  "rank": 1097,
+  "rank": 1086,
   "tag": "shopping",
   "note": "영국식 current account"
  },
  {
-  "id": "dl1098",
-  "w": "bank transfer",
-  "pos": "n.",
-  "ko": "계좌 이체",
-  "ex": "You can pay by bank transfer.",
-  "exKo": "계좌 이체로 내셔도 됩니다.",
-  "order": [
-   "당신은",
-   "낼 수 있다",
-   "[계좌 이체]로"
-  ],
-  "set": "daily",
-  "rank": 1098,
-  "tag": "shopping"
- },
- {
-  "id": "dl1099",
-  "w": "wire transfer",
-  "pos": "n.",
-  "ko": "송금; 전신 송금",
-  "ex": "I sent the money by wire transfer.",
-  "exKo": "그 돈을 송금으로 보냈다.",
-  "order": [
-   "나는",
-   "보냈다",
-   "돈을",
-   "[송금]으로"
-  ],
-  "set": "daily",
-  "rank": 1099,
-  "tag": "shopping",
-  "note": "해외 송금에 자주 씀"
- },
- {
-  "id": "dl1100",
+  "id": "dl1087",
   "w": "withdrawal",
   "pos": "n.",
   "ko": "인출; 출금",
@@ -1658,12 +1437,12 @@
    "하루 500달러다"
   ],
   "set": "daily",
-  "rank": 1100,
+  "rank": 1087,
   "tag": "shopping",
   "note": "동사는 withdraw"
  },
  {
-  "id": "dl1101",
+  "id": "dl1088",
   "w": "bank statement",
   "pos": "n.",
   "ko": "은행 거래 내역서",
@@ -1675,11 +1454,11 @@
    "나의 [은행 거래 내역서]를"
   ],
   "set": "daily",
-  "rank": 1101,
+  "rank": 1088,
   "tag": "shopping"
  },
  {
-  "id": "dl1102",
+  "id": "dl1089",
   "w": "bank teller",
   "pos": "n.",
   "ko": "은행 창구 직원",
@@ -1692,46 +1471,11 @@
    "서류를 작성하는 것을"
   ],
   "set": "daily",
-  "rank": 1102,
+  "rank": 1089,
   "tag": "shopping"
  },
  {
-  "id": "dl1103",
-  "w": "interest rate",
-  "pos": "n.",
-  "ko": "금리; 이자율",
-  "ex": "Interest rates went up again this year.",
-  "f": "Interest rates",
-  "exKo": "올해 금리가 또 올랐다.",
-  "order": [
-   "[금리]가",
-   "올랐다",
-   "또",
-   "올해"
-  ],
-  "set": "daily",
-  "rank": 1103,
-  "tag": "shopping"
- },
- {
-  "id": "dl1104",
-  "w": "credit limit",
-  "pos": "n.",
-  "ko": "카드 한도",
-  "ex": "I reached my credit limit this month.",
-  "exKo": "이번 달 카드 한도가 찼다.",
-  "order": [
-   "나는",
-   "도달했다",
-   "나의 [카드 한도]에",
-   "이번 달"
-  ],
-  "set": "daily",
-  "rank": 1104,
-  "tag": "shopping"
- },
- {
-  "id": "dl1105",
+  "id": "dl1090",
   "w": "credit score",
   "pos": "n.",
   "ko": "신용 점수",
@@ -1743,11 +1487,11 @@
    "네가 대출받는 것을"
   ],
   "set": "daily",
-  "rank": 1105,
+  "rank": 1090,
   "tag": "shopping"
  },
  {
-  "id": "dl1106",
+  "id": "dl1091",
   "w": "annual fee",
   "pos": "n.",
   "ko": "연회비",
@@ -1759,11 +1503,11 @@
    "[연회비]가"
   ],
   "set": "daily",
-  "rank": 1106,
+  "rank": 1091,
   "tag": "shopping"
  },
  {
-  "id": "dl1107",
+  "id": "dl1092",
   "w": "minimum payment",
   "pos": "n.",
   "ko": "최소 결제 금액",
@@ -1775,11 +1519,11 @@
    "매달"
   ],
   "set": "daily",
-  "rank": 1107,
+  "rank": 1092,
   "tag": "shopping"
  },
  {
-  "id": "dl1108",
+  "id": "dl1093",
   "w": "auto-pay",
   "pos": "n.",
   "ko": "자동 이체; 자동 결제",
@@ -1792,11 +1536,11 @@
    "내 휴대폰 요금에"
   ],
   "set": "daily",
-  "rank": 1108,
+  "rank": 1093,
   "tag": "shopping"
  },
  {
-  "id": "dl1109",
+  "id": "dl1094",
   "w": "direct debit",
   "pos": "n.",
   "ko": "자동 이체 (계좌 출금)",
@@ -1808,12 +1552,12 @@
    "[자동 이체]로"
   ],
   "set": "daily",
-  "rank": 1109,
+  "rank": 1094,
   "tag": "shopping",
   "note": "주로 영국에서 씀"
  },
  {
-  "id": "dl1110",
+  "id": "dl1095",
   "w": "overdraft",
   "pos": "n.",
   "ko": "마이너스 통장; 초과 인출",
@@ -1826,11 +1570,11 @@
    "월급날까지"
   ],
   "set": "daily",
-  "rank": 1110,
+  "rank": 1095,
   "tag": "shopping"
  },
  {
-  "id": "dl1111",
+  "id": "dl1096",
   "w": "insufficient funds",
   "pos": "n.",
   "ko": "잔액 부족",
@@ -1842,11 +1586,11 @@
    "[잔액 부족] 때문에"
   ],
   "set": "daily",
-  "rank": 1111,
+  "rank": 1096,
   "tag": "shopping"
  },
  {
-  "id": "dl1112",
+  "id": "dl1097",
   "w": "service charge",
   "pos": "n.",
   "ko": "봉사료; 수수료",
@@ -1858,11 +1602,11 @@
    "10% [봉사료]를"
   ],
   "set": "daily",
-  "rank": 1112,
+  "rank": 1097,
   "tag": "shopping"
  },
  {
-  "id": "dl1113",
+  "id": "dl1098",
   "w": "savings",
   "pos": "n.",
   "ko": "저축; 예금",
@@ -1875,11 +1619,11 @@
    "차를 사려고"
   ],
   "set": "daily",
-  "rank": 1113,
+  "rank": 1098,
   "tag": "shopping"
  },
  {
-  "id": "dl1114",
+  "id": "dl1099",
   "w": "spending",
   "pos": "n.",
   "ko": "지출; 소비",
@@ -1893,11 +1637,11 @@
    "이번 달"
   ],
   "set": "daily",
-  "rank": 1114,
+  "rank": 1099,
   "tag": "shopping"
  },
  {
-  "id": "dl1115",
+  "id": "dl1100",
   "w": "monthly budget",
   "pos": "n.",
   "ko": "한 달 예산",
@@ -1910,11 +1654,11 @@
    "음식과 기름을 위한"
   ],
   "set": "daily",
-  "rank": 1115,
+  "rank": 1100,
   "tag": "shopping"
  },
  {
-  "id": "dl1116",
+  "id": "dl1101",
   "w": "save money",
   "pos": "expr.",
   "ko": "돈을 아끼다; 저축하다",
@@ -1927,11 +1671,11 @@
    "[돈을 아끼려고]"
   ],
   "set": "daily",
-  "rank": 1116,
+  "rank": 1101,
   "tag": "shopping"
  },
  {
-  "id": "dl1117",
+  "id": "dl1102",
   "w": "waste money",
   "pos": "expr.",
   "ko": "돈을 낭비하다",
@@ -1943,62 +1687,11 @@
    "네가 필요하지 않은"
   ],
   "set": "daily",
-  "rank": 1117,
+  "rank": 1102,
   "tag": "shopping"
  },
  {
-  "id": "dl1118",
-  "w": "allowance",
-  "pos": "n.",
-  "ko": "용돈; 수당",
-  "ex": "My kids get a small allowance every week.",
-  "exKo": "우리 애들은 매주 용돈을 조금 받는다.",
-  "order": [
-   "내 아이들은",
-   "받는다",
-   "작은 [용돈]을",
-   "매주"
-  ],
-  "set": "daily",
-  "rank": 1118,
-  "tag": "shopping",
-  "note": "회사 '출장비·수당'에도 씀"
- },
- {
-  "id": "dl1119",
-  "w": "utility bill",
-  "pos": "n.",
-  "ko": "공과금 고지서",
-  "ex": "The utility bill was high this winter.",
-  "exKo": "이번 겨울 공과금이 많이 나왔다.",
-  "order": [
-   "[공과금 고지서]가",
-   "높았다",
-   "이번 겨울"
-  ],
-  "set": "daily",
-  "rank": 1119,
-  "tag": "shopping",
-  "note": "전기·가스·수도 요금"
- },
- {
-  "id": "dl1120",
-  "w": "electricity bill",
-  "pos": "n.",
-  "ko": "전기 요금",
-  "ex": "Our electricity bill doubled in summer.",
-  "exKo": "여름에 전기 요금이 두 배가 됐다.",
-  "order": [
-   "우리의 [전기 요금]이",
-   "두 배가 됐다",
-   "여름에"
-  ],
-  "set": "daily",
-  "rank": 1120,
-  "tag": "shopping"
- },
- {
-  "id": "dl1121",
+  "id": "dl1103",
   "w": "water bill",
   "pos": "n.",
   "ko": "수도 요금",
@@ -2009,11 +1702,11 @@
    "[수도 요금]을"
   ],
   "set": "daily",
-  "rank": 1121,
+  "rank": 1103,
   "tag": "shopping"
  },
  {
-  "id": "dl1122",
+  "id": "dl1104",
   "w": "gas bill",
   "pos": "n.",
   "ko": "가스 요금",
@@ -2025,11 +1718,11 @@
    "다음 주"
   ],
   "set": "daily",
-  "rank": 1122,
+  "rank": 1104,
   "tag": "shopping"
  },
  {
-  "id": "dl1123",
+  "id": "dl1105",
   "w": "phone bill",
   "pos": "n.",
   "ko": "휴대폰 요금",
@@ -2041,28 +1734,11 @@
    "지난달"
   ],
   "set": "daily",
-  "rank": 1123,
+  "rank": 1105,
   "tag": "shopping"
  },
  {
-  "id": "dl1124",
-  "w": "late fee",
-  "pos": "n.",
-  "ko": "연체료",
-  "ex": "Pay on time to avoid a late fee.",
-  "exKo": "연체료를 피하려면 제때 내.",
-  "order": [
-   "내",
-   "제때",
-   "피하려면",
-   "[연체료]를"
-  ],
-  "set": "daily",
-  "rank": 1124,
-  "tag": "shopping"
- },
- {
-  "id": "dl1125",
+  "id": "dl1106",
   "w": "utilities",
   "pos": "n.",
   "ko": "공과금; (전기·수도 등) 공공 서비스",
@@ -2074,61 +1750,12 @@
    "더하기 [공과금]"
   ],
   "set": "daily",
-  "rank": 1125,
+  "rank": 1106,
   "tag": "shopping",
   "note": "utilities included = 공과금 포함"
  },
  {
-  "id": "dl1126",
-  "w": "monthly rent",
-  "pos": "n.",
-  "ko": "월세",
-  "ex": "The monthly rent is due on the first.",
-  "exKo": "월세는 1일에 내야 한다.",
-  "order": [
-   "[월세]는",
-   "기한이다",
-   "1일에"
-  ],
-  "set": "daily",
-  "rank": 1126,
-  "tag": "shopping"
- },
- {
-  "id": "dl1127",
-  "w": "security deposit",
-  "pos": "n.",
-  "ko": "보증금",
-  "ex": "We got our security deposit back when we moved out.",
-  "exKo": "이사 나갈 때 보증금을 돌려받았다.",
-  "order": [
-   "우리는",
-   "돌려받았다",
-   "우리 [보증금]을",
-   "우리가 이사 나갈 때"
-  ],
-  "set": "daily",
-  "rank": 1127,
-  "tag": "shopping"
- },
- {
-  "id": "dl1128",
-  "w": "maintenance fee",
-  "pos": "n.",
-  "ko": "관리비; 유지비",
-  "ex": "The apartment maintenance fee is high in winter.",
-  "exKo": "겨울에는 아파트 관리비가 많이 나온다.",
-  "order": [
-   "아파트 [관리비]는",
-   "높다",
-   "겨울에"
-  ],
-  "set": "daily",
-  "rank": 1128,
-  "tag": "shopping"
- },
- {
-  "id": "dl1129",
+  "id": "dl1107",
   "w": "real estate agent",
   "pos": "n.",
   "ko": "부동산 중개인",
@@ -2141,46 +1768,11 @@
    "세 아파트를"
   ],
   "set": "daily",
-  "rank": 1129,
+  "rank": 1107,
   "tag": "shopping"
  },
  {
-  "id": "dl1130",
-  "w": "moving company",
-  "pos": "n.",
-  "ko": "이삿짐센터",
-  "ex": "We hired a moving company for Saturday.",
-  "exKo": "토요일로 이삿짐센터를 불렀다.",
-  "order": [
-   "우리는",
-   "고용했다",
-   "[이삿짐센터]를",
-   "토요일로"
-  ],
-  "set": "daily",
-  "rank": 1130,
-  "tag": "shopping"
- },
- {
-  "id": "dl1131",
-  "w": "furnished",
-  "pos": "adj.",
-  "ko": "가구가 딸린",
-  "ex": "We rented a furnished apartment for six months.",
-  "exKo": "가구가 딸린 아파트를 6개월 동안 빌렸다.",
-  "order": [
-   "우리는",
-   "빌렸다",
-   "[가구가 딸린] 아파트를",
-   "6개월 동안"
-  ],
-  "set": "daily",
-  "rank": 1131,
-  "tag": "shopping",
-  "note": "가구 없는 = unfurnished"
- },
- {
-  "id": "dl1132",
+  "id": "dl1108",
   "w": "subscription",
   "pos": "n.",
   "ko": "구독; 정기 결제",
@@ -2192,11 +1784,11 @@
    "나의 음악 [구독]을"
   ],
   "set": "daily",
-  "rank": 1132,
+  "rank": 1108,
   "tag": "shopping"
  },
  {
-  "id": "dl1133",
+  "id": "dl1109",
   "w": "membership",
   "pos": "n.",
   "ko": "회원 자격; 회원권",
@@ -2208,11 +1800,11 @@
    "다음 달"
   ],
   "set": "daily",
-  "rank": 1133,
+  "rank": 1109,
   "tag": "shopping"
  },
  {
-  "id": "dl1134",
+  "id": "dl1110",
   "w": "renew",
   "pos": "v.",
   "ko": "갱신하다; 연장하다",
@@ -2225,12 +1817,12 @@
    "올해"
   ],
   "set": "daily",
-  "rank": 1134,
+  "rank": 1110,
   "tag": "shopping",
   "note": "renewal = 갱신"
  },
  {
-  "id": "dl1135",
+  "id": "dl1111",
   "w": "phone plan",
   "pos": "n.",
   "ko": "휴대폰 요금제",
@@ -2242,11 +1834,11 @@
    "더 싼 [휴대폰 요금제]로"
   ],
   "set": "daily",
-  "rank": 1135,
+  "rank": 1111,
   "tag": "shopping"
  },
  {
-  "id": "dl1136",
+  "id": "dl1112",
   "w": "data plan",
   "pos": "n.",
   "ko": "데이터 요금제",
@@ -2259,11 +1851,11 @@
    "한 달에 10GB를"
   ],
   "set": "daily",
-  "rank": 1136,
+  "rank": 1112,
   "tag": "shopping"
  },
  {
-  "id": "dl1137",
+  "id": "dl1113",
   "w": "unlimited data",
   "pos": "n.",
   "ko": "데이터 무제한",
@@ -2276,11 +1868,11 @@
    "내 일을 위해"
   ],
   "set": "daily",
-  "rank": 1137,
+  "rank": 1113,
   "tag": "shopping"
  },
  {
-  "id": "dl1138",
+  "id": "dl1114",
   "w": "prepaid",
   "pos": "adj.",
   "ko": "선불의",
@@ -2293,12 +1885,12 @@
    "공항에서"
   ],
   "set": "daily",
-  "rank": 1138,
+  "rank": 1114,
   "tag": "shopping",
   "note": "후불 = postpaid"
  },
  {
-  "id": "dl1139",
+  "id": "dl1115",
   "w": "SIM card",
   "pos": "n.",
   "ko": "유심 카드",
@@ -2310,12 +1902,12 @@
    "너의 휴대폰에"
   ],
   "set": "daily",
-  "rank": 1139,
+  "rank": 1115,
   "tag": "shopping",
   "note": "'유심'은 USIM, 영어로는 보통 SIM"
  },
  {
-  "id": "dl1140",
+  "id": "dl1116",
   "w": "roaming",
   "pos": "n.",
   "ko": "로밍",
@@ -2328,11 +1920,11 @@
    "높은 요금을"
   ],
   "set": "daily",
-  "rank": 1140,
+  "rank": 1116,
   "tag": "shopping"
  },
  {
-  "id": "dl1141",
+  "id": "dl1117",
   "w": "mobile carrier",
   "pos": "n.",
   "ko": "이동 통신사",
@@ -2343,12 +1935,12 @@
    "너는 쓰니"
   ],
   "set": "daily",
-  "rank": 1141,
+  "rank": 1117,
   "tag": "shopping",
   "note": "carrier라고만 해도 됨"
  },
  {
-  "id": "dl1142",
+  "id": "dl1118",
   "w": "signal",
   "pos": "n.",
   "ko": "신호; (휴대폰) 수신",
@@ -2361,11 +1953,11 @@
    "엘리베이터 안에서"
   ],
   "set": "daily",
-  "rank": 1142,
+  "rank": 1118,
   "tag": "shopping"
  },
  {
-  "id": "dl1143",
+  "id": "dl1119",
   "w": "trade-in",
   "pos": "n.",
   "ko": "보상 판매",
@@ -2379,11 +1971,11 @@
    "[보상 판매]로"
   ],
   "set": "daily",
-  "rank": 1143,
+  "rank": 1119,
   "tag": "shopping"
  },
  {
-  "id": "dl1144",
+  "id": "dl1120",
   "w": "unlock",
   "pos": "v.",
   "ko": "(잠금을) 풀다",
@@ -2395,11 +1987,11 @@
    "다른 통신사를 위해"
   ],
   "set": "daily",
-  "rank": 1144,
+  "rank": 1120,
   "tag": "shopping"
  },
  {
-  "id": "dl1145",
+  "id": "dl1121",
   "w": "screen protector",
   "pos": "n.",
   "ko": "액정 보호 필름",
@@ -2411,11 +2003,11 @@
    "너의 새 폰을 위해"
   ],
   "set": "daily",
-  "rank": 1145,
+  "rank": 1121,
   "tag": "shopping"
  },
  {
-  "id": "dl1146",
+  "id": "dl1122",
   "w": "phone case",
   "pos": "n.",
   "ko": "휴대폰 케이스",
@@ -2430,11 +2022,11 @@
    "그것을"
   ],
   "set": "daily",
-  "rank": 1146,
+  "rank": 1122,
   "tag": "shopping"
  },
  {
-  "id": "dl1147",
+  "id": "dl1123",
   "w": "cracked screen",
   "pos": "n.",
   "ko": "깨진 액정",
@@ -2446,11 +2038,11 @@
    "[깨진 액정]을"
   ],
   "set": "daily",
-  "rank": 1147,
+  "rank": 1123,
   "tag": "shopping"
  },
  {
-  "id": "dl1148",
+  "id": "dl1124",
   "w": "power bank",
   "pos": "n.",
   "ko": "보조 배터리",
@@ -2462,11 +2054,11 @@
    "내 폰이 죽어 가고 있다"
   ],
   "set": "daily",
-  "rank": 1148,
+  "rank": 1124,
   "tag": "shopping"
  },
  {
-  "id": "dl1149",
+  "id": "dl1125",
   "w": "dead battery",
   "pos": "n.",
   "ko": "방전된 배터리",
@@ -2479,11 +2071,11 @@
    "또"
   ],
   "set": "daily",
-  "rank": 1149,
+  "rank": 1125,
   "tag": "shopping"
  },
  {
-  "id": "dl1150",
+  "id": "dl1126",
   "w": "earphones",
   "pos": "n.",
   "ko": "이어폰",
@@ -2496,27 +2088,28 @@
    "나의 무선 [이어폰] 중"
   ],
   "set": "daily",
-  "rank": 1150,
+  "rank": 1126,
   "tag": "shopping",
   "note": "earbuds도 씀"
  },
  {
-  "id": "dl1151",
+  "id": "dl1127",
   "w": "wireless",
   "pos": "adj.",
   "ko": "무선의",
-  "ex": "Is this mouse wireless?",
-  "exKo": "이 마우스 무선인가요?",
+  "ex": "Is this mouse wireless or does it need a cable?",
+  "exKo": "이 마우스 무선인가요, 아니면 선이 필요한가요?",
   "order": [
    "이 마우스는",
-   "[무선]인가요"
+   "[무선]인가요",
+   "아니면 선이 필요한가요"
   ],
   "set": "daily",
-  "rank": 1151,
+  "rank": 1127,
   "tag": "shopping"
  },
  {
-  "id": "dl1152",
+  "id": "dl1128",
   "w": "smartwatch",
   "pos": "n.",
   "ko": "스마트워치",
@@ -2528,11 +2121,11 @@
    "내 걸음을"
   ],
   "set": "daily",
-  "rank": 1152,
+  "rank": 1128,
   "tag": "shopping"
  },
  {
-  "id": "dl1153",
+  "id": "dl1129",
   "w": "factory reset",
   "pos": "n.",
   "ko": "공장 초기화",
@@ -2544,45 +2137,11 @@
    "[공장 초기화] 전에"
   ],
   "set": "daily",
-  "rank": 1153,
+  "rank": 1129,
   "tag": "shopping"
  },
  {
-  "id": "dl1154",
-  "w": "backup",
-  "pos": "n.",
-  "ko": "백업; 예비",
-  "ex": "Always keep a backup of your files.",
-  "exKo": "파일은 항상 백업해 둬.",
-  "order": [
-   "항상 둬",
-   "[백업]을",
-   "너의 파일들의"
-  ],
-  "set": "daily",
-  "rank": 1154,
-  "tag": "shopping",
-  "note": "동사는 back up"
- },
- {
-  "id": "dl1155",
-  "w": "warranty",
-  "pos": "n.",
-  "ko": "품질 보증(서)",
-  "ex": "The TV is still under warranty.",
-  "exKo": "그 TV는 아직 보증 기간이다.",
-  "order": [
-   "그 TV는",
-   "아직 있다",
-   "[품질 보증] 아래에"
-  ],
-  "set": "daily",
-  "rank": 1155,
-  "tag": "shopping",
-  "note": "under warranty = 보증 기간 중인"
- },
- {
-  "id": "dl1156",
+  "id": "dl1130",
   "w": "repair shop",
   "pos": "n.",
   "ko": "수리점",
@@ -2595,11 +2154,11 @@
    "[수리점]에"
   ],
   "set": "daily",
-  "rank": 1156,
+  "rank": 1130,
   "tag": "shopping"
  },
  {
-  "id": "dl1157",
+  "id": "dl1131",
   "w": "technician",
   "pos": "n.",
   "ko": "기사; 기술자",
@@ -2612,11 +2171,11 @@
    "인터넷을"
   ],
   "set": "daily",
-  "rank": 1157,
+  "rank": 1131,
   "tag": "shopping"
  },
  {
-  "id": "dl1158",
+  "id": "dl1132",
   "w": "spare part",
   "pos": "n.",
   "ko": "예비 부품",
@@ -2629,11 +2188,11 @@
    "일본에서"
   ],
   "set": "daily",
-  "rank": 1158,
+  "rank": 1132,
   "tag": "shopping"
  },
  {
-  "id": "dl1159",
+  "id": "dl1133",
   "w": "repairman",
   "pos": "n.",
   "ko": "수리공",
@@ -2645,11 +2204,11 @@
    "우리 세탁기를"
   ],
   "set": "daily",
-  "rank": 1159,
+  "rank": 1133,
   "tag": "shopping"
  },
  {
-  "id": "dl1160",
+  "id": "dl1134",
   "w": "size up",
   "pos": "expr.",
   "ko": "한 치수 큰 것으로 사다",
@@ -2661,12 +2220,12 @@
    "나는 [한 치수 크게 사야겠다]"
   ],
   "set": "daily",
-  "rank": 1160,
+  "rank": 1134,
   "tag": "shopping",
   "note": "작게 = size down"
  },
  {
-  "id": "dl1161",
+  "id": "dl1135",
   "w": "one size fits all",
   "pos": "expr.",
   "ko": "프리 사이즈",
@@ -2677,12 +2236,12 @@
    "[프리 사이즈]다"
   ],
   "set": "daily",
-  "rank": 1161,
+  "rank": 1135,
   "tag": "shopping",
   "note": "'프리 사이즈'는 콩글리시"
  },
  {
-  "id": "dl1162",
+  "id": "dl1136",
   "w": "plus size",
   "pos": "adj. / n.",
   "ko": "빅 사이즈의",
@@ -2694,11 +2253,11 @@
    "[빅 사이즈] 코너를"
   ],
   "set": "daily",
-  "rank": 1162,
+  "rank": 1136,
   "tag": "shopping"
  },
  {
-  "id": "dl1163",
+  "id": "dl1137",
   "w": "size chart",
   "pos": "n.",
   "ko": "사이즈 표",
@@ -2710,11 +2269,11 @@
    "네가 주문하기 전에"
   ],
   "set": "daily",
-  "rank": 1163,
+  "rank": 1137,
   "tag": "shopping"
  },
  {
-  "id": "dl1164",
+  "id": "dl1138",
   "w": "extra large",
   "pos": "adj. / n.",
   "ko": "엑스라지 (XL)",
@@ -2726,12 +2285,12 @@
    "[엑스라지]로"
   ],
   "set": "daily",
-  "rank": 1164,
+  "rank": 1138,
   "tag": "shopping",
   "note": "줄여서 XL"
  },
  {
-  "id": "dl1165",
+  "id": "dl1139",
   "w": "baggy",
   "pos": "adj.",
   "ko": "헐렁한",
@@ -2743,11 +2302,11 @@
    "나에게"
   ],
   "set": "daily",
-  "rank": 1165,
+  "rank": 1139,
   "tag": "shopping"
  },
  {
-  "id": "dl1166",
+  "id": "dl1140",
   "w": "oversized",
   "pos": "adj.",
   "ko": "오버사이즈의; 넉넉하게 큰",
@@ -2760,11 +2319,11 @@
    "올해"
   ],
   "set": "daily",
-  "rank": 1166,
+  "rank": 1140,
   "tag": "shopping"
  },
  {
-  "id": "dl1167",
+  "id": "dl1141",
   "w": "fitted",
   "pos": "adj.",
   "ko": "몸에 딱 맞는",
@@ -2777,11 +2336,11 @@
    "일할 때"
   ],
   "set": "daily",
-  "rank": 1167,
+  "rank": 1141,
   "tag": "shopping"
  },
  {
-  "id": "dl1168",
+  "id": "dl1142",
   "w": "hem",
   "pos": "n. / v.",
   "ko": "(옷의) 단; 단을 줄이다",
@@ -2793,11 +2352,11 @@
    "이 바지의"
   ],
   "set": "daily",
-  "rank": 1168,
+  "rank": 1142,
   "tag": "shopping"
  },
  {
-  "id": "dl1169",
+  "id": "dl1143",
   "w": "alteration",
   "pos": "n.",
   "ko": "옷 수선",
@@ -2809,12 +2368,12 @@
    "3일"
   ],
   "set": "daily",
-  "rank": 1169,
+  "rank": 1143,
   "tag": "shopping",
   "note": "수선집 = alterations shop, tailor"
  },
  {
-  "id": "dl1170",
+  "id": "dl1144",
   "w": "dry cleaning",
   "pos": "n.",
   "ko": "드라이클리닝",
@@ -2826,29 +2385,12 @@
    "나의 [드라이클리닝]을"
   ],
   "set": "daily",
-  "rank": 1170,
+  "rank": 1144,
   "tag": "shopping",
   "note": "dry cleaner's = 세탁소"
  },
  {
-  "id": "dl1171",
-  "w": "laundromat",
-  "pos": "n.",
-  "ko": "빨래방",
-  "ex": "I wash my clothes at the laundromat.",
-  "exKo": "나는 빨래방에서 옷을 빤다.",
-  "order": [
-   "나는",
-   "빤다",
-   "내 옷을",
-   "[빨래방]에서"
-  ],
-  "set": "daily",
-  "rank": 1171,
-  "tag": "shopping"
- },
- {
-  "id": "dl1172",
+  "id": "dl1145",
   "w": "wrinkle-free",
   "pos": "adj.",
   "ko": "구김이 안 가는",
@@ -2860,62 +2402,11 @@
    "출장에"
   ],
   "set": "daily",
-  "rank": 1172,
+  "rank": 1145,
   "tag": "shopping"
  },
  {
-  "id": "dl1173",
-  "w": "outfit",
-  "pos": "n.",
-  "ko": "(한 벌의) 옷차림",
-  "ex": "I love your outfit today!",
-  "exKo": "오늘 옷 정말 예쁘다!",
-  "order": [
-   "나는",
-   "아주 좋아한다",
-   "너의 [옷차림]을",
-   "오늘"
-  ],
-  "set": "daily",
-  "rank": 1173,
-  "tag": "shopping"
- },
- {
-  "id": "dl1174",
-  "w": "dress code",
-  "pos": "n.",
-  "ko": "복장 규정",
-  "ex": "What's the dress code for the party?",
-  "exKo": "파티 복장 규정이 뭐예요?",
-  "order": [
-   "무엇인가요",
-   "[복장 규정]은",
-   "파티의"
-  ],
-  "set": "daily",
-  "rank": 1174,
-  "tag": "shopping",
-  "note": "business casual = 비즈니스 캐주얼"
- },
- {
-  "id": "dl1175",
-  "w": "casual",
-  "pos": "adj.",
-  "ko": "평상복의; 격식 없는",
-  "ex": "We can wear casual clothes on Fridays.",
-  "exKo": "금요일엔 평상복을 입어도 된다.",
-  "order": [
-   "우리는",
-   "입을 수 있다",
-   "[평상복]을",
-   "금요일마다"
-  ],
-  "set": "daily",
-  "rank": 1175,
-  "tag": "shopping"
- },
- {
-  "id": "dl1176",
+  "id": "dl1146",
   "w": "trendy",
   "pos": "adj.",
   "ko": "최신 유행의",
@@ -2927,11 +2418,11 @@
    "[유행하는] 옷을"
   ],
   "set": "daily",
-  "rank": 1176,
+  "rank": 1146,
   "tag": "shopping"
  },
  {
-  "id": "dl1177",
+  "id": "dl1147",
   "w": "fashionable",
   "pos": "adj.",
   "ko": "유행하는; 멋진",
@@ -2943,11 +2434,11 @@
    "이번 겨울"
   ],
   "set": "daily",
-  "rank": 1177,
+  "rank": 1147,
   "tag": "shopping"
  },
  {
-  "id": "dl1178",
+  "id": "dl1148",
   "w": "out of style",
   "pos": "adj.",
   "ko": "유행이 지난",
@@ -2959,12 +2450,12 @@
    "이제"
   ],
   "set": "daily",
-  "rank": 1178,
+  "rank": 1148,
   "tag": "shopping",
   "note": "out of fashion도 같은 뜻"
  },
  {
-  "id": "dl1179",
+  "id": "dl1149",
   "w": "look good on",
   "pos": "expr.",
   "ko": "~에게 잘 어울리다",
@@ -2977,12 +2468,12 @@
    "너에게"
   ],
   "set": "daily",
-  "rank": 1179,
+  "rank": 1149,
   "tag": "shopping",
   "note": "suit도 같은 뜻: It suits you."
  },
  {
-  "id": "dl1180",
+  "id": "dl1150",
   "w": "T-shirt",
   "pos": "n.",
   "ko": "티셔츠",
@@ -2995,11 +2486,11 @@
    "세 장의 흰 [티셔츠]를"
   ],
   "set": "daily",
-  "rank": 1180,
+  "rank": 1150,
   "tag": "shopping"
  },
  {
-  "id": "dl1181",
+  "id": "dl1151",
   "w": "hoodie",
   "pos": "n.",
   "ko": "후드티",
@@ -3012,11 +2503,11 @@
    "매일"
   ],
   "set": "daily",
-  "rank": 1181,
+  "rank": 1151,
   "tag": "shopping"
  },
  {
-  "id": "dl1182",
+  "id": "dl1152",
   "w": "sweater",
   "pos": "n.",
   "ko": "스웨터",
@@ -3028,12 +2519,12 @@
    "밤에 추워진다"
   ],
   "set": "daily",
-  "rank": 1182,
+  "rank": 1152,
   "tag": "shopping",
   "note": "영국은 jumper"
  },
  {
-  "id": "dl1183",
+  "id": "dl1153",
   "w": "cardigan",
   "pos": "n.",
   "ko": "카디건",
@@ -3046,11 +2537,11 @@
    "그녀의 원피스 위에"
   ],
   "set": "daily",
-  "rank": 1183,
+  "rank": 1153,
   "tag": "shopping"
  },
  {
-  "id": "dl1184",
+  "id": "dl1154",
   "w": "padded jacket",
   "pos": "n.",
   "ko": "패딩 점퍼",
@@ -3063,12 +2554,12 @@
    "겨울을 위해"
   ],
   "set": "daily",
-  "rank": 1184,
+  "rank": 1154,
   "tag": "shopping",
   "note": "'패딩'은 콩글리시, puffer jacket도 씀"
  },
  {
-  "id": "dl1185",
+  "id": "dl1155",
   "w": "vest",
   "pos": "n.",
   "ko": "조끼",
@@ -3081,12 +2572,12 @@
    "그의 정장 아래에"
   ],
   "set": "daily",
-  "rank": 1185,
+  "rank": 1155,
   "tag": "shopping",
   "note": "영국에서는 '러닝셔츠'"
  },
  {
-  "id": "dl1186",
+  "id": "dl1156",
   "w": "blazer",
   "pos": "n.",
   "ko": "블레이저; 재킷",
@@ -3098,15 +2589,16 @@
    "모든 것과"
   ],
   "set": "daily",
-  "rank": 1186,
+  "rank": 1156,
   "tag": "shopping"
  },
  {
-  "id": "dl1187",
+  "id": "dl1157",
   "w": "dress shirt",
   "pos": "n.",
   "ko": "와이셔츠",
   "ex": "I iron five dress shirts every Sunday.",
+  "f": "dress shirts",
   "exKo": "일요일마다 와이셔츠 다섯 벌을 다린다.",
   "order": [
    "나는",
@@ -3115,12 +2607,12 @@
    "일요일마다"
   ],
   "set": "daily",
-  "rank": 1187,
+  "rank": 1157,
   "tag": "shopping",
   "note": "'와이셔츠'는 white shirt에서 온 말"
  },
  {
-  "id": "dl1188",
+  "id": "dl1158",
   "w": "polo shirt",
   "pos": "n.",
   "ko": "폴로셔츠; 카라티",
@@ -3131,11 +2623,11 @@
    "파란 [카라티]다"
   ],
   "set": "daily",
-  "rank": 1188,
+  "rank": 1158,
   "tag": "shopping"
  },
  {
-  "id": "dl1189",
+  "id": "dl1159",
   "w": "blouse",
   "pos": "n.",
   "ko": "블라우스",
@@ -3148,11 +2640,11 @@
    "직장용으로"
   ],
   "set": "daily",
-  "rank": 1189,
+  "rank": 1159,
   "tag": "shopping"
  },
  {
-  "id": "dl1190",
+  "id": "dl1160",
   "w": "turtleneck",
   "pos": "n.",
   "ko": "터틀넥; 목폴라",
@@ -3165,12 +2657,12 @@
    "추울 때"
   ],
   "set": "daily",
-  "rank": 1190,
+  "rank": 1160,
   "tag": "shopping",
   "note": "'폴라티'는 콩글리시"
  },
  {
-  "id": "dl1191",
+  "id": "dl1161",
   "w": "tank top",
   "pos": "n.",
   "ko": "민소매 티; 나시",
@@ -3182,12 +2674,12 @@
    "[민소매 티]를"
   ],
   "set": "daily",
-  "rank": 1191,
+  "rank": 1161,
   "tag": "shopping",
   "note": "'나시'는 일본어에서 온 말"
  },
  {
-  "id": "dl1192",
+  "id": "dl1162",
   "w": "sleeveless",
   "pos": "adj.",
   "ko": "민소매의",
@@ -3200,11 +2692,11 @@
    "파티에"
   ],
   "set": "daily",
-  "rank": 1192,
+  "rank": 1162,
   "tag": "shopping"
  },
  {
-  "id": "dl1193",
+  "id": "dl1163",
   "w": "long-sleeved",
   "pos": "adj.",
   "ko": "긴소매의",
@@ -3216,12 +2708,12 @@
    "산을 위해"
   ],
   "set": "daily",
-  "rank": 1193,
+  "rank": 1163,
   "tag": "shopping",
   "note": "반팔 = short-sleeved"
  },
  {
-  "id": "dl1194",
+  "id": "dl1164",
   "w": "short-sleeved",
   "pos": "adj.",
   "ko": "반소매의; 반팔의",
@@ -3234,11 +2726,11 @@
    "여름에"
   ],
   "set": "daily",
-  "rank": 1194,
+  "rank": 1164,
   "tag": "shopping"
  },
  {
-  "id": "dl1195",
+  "id": "dl1165",
   "w": "jeans",
   "pos": "n.",
   "ko": "청바지",
@@ -3249,12 +2741,12 @@
    "조금 낀다"
   ],
   "set": "daily",
-  "rank": 1195,
+  "rank": 1165,
   "tag": "shopping",
   "note": "늘 복수형 jeans"
  },
  {
-  "id": "dl1196",
+  "id": "dl1166",
   "w": "pants",
   "pos": "n.",
   "ko": "바지",
@@ -3267,12 +2759,12 @@
    "내 [바지]에"
   ],
   "set": "daily",
-  "rank": 1196,
+  "rank": 1166,
   "tag": "shopping",
   "note": "영국에서는 '속옷', 바지는 trousers"
  },
  {
-  "id": "dl1197",
+  "id": "dl1167",
   "w": "shorts",
   "pos": "n.",
   "ko": "반바지",
@@ -3285,11 +2777,11 @@
    "여름 내내"
   ],
   "set": "daily",
-  "rank": 1197,
+  "rank": 1167,
   "tag": "shopping"
  },
  {
-  "id": "dl1198",
+  "id": "dl1168",
   "w": "leggings",
   "pos": "n.",
   "ko": "레깅스",
@@ -3302,11 +2794,11 @@
    "요가 수업에"
   ],
   "set": "daily",
-  "rank": 1198,
+  "rank": 1168,
   "tag": "shopping"
  },
  {
-  "id": "dl1199",
+  "id": "dl1169",
   "w": "sweatpants",
   "pos": "n.",
   "ko": "운동복 바지; 츄리닝 바지",
@@ -3320,11 +2812,11 @@
    "주말에"
   ],
   "set": "daily",
-  "rank": 1199,
+  "rank": 1169,
   "tag": "shopping"
  },
  {
-  "id": "dl1200",
+  "id": "dl1170",
   "w": "tracksuit",
   "pos": "n.",
   "ko": "트레이닝복 (상하 한 벌)",
@@ -3336,12 +2828,12 @@
    "검은 [트레이닝복]을 입고"
   ],
   "set": "daily",
-  "rank": 1200,
+  "rank": 1170,
   "tag": "shopping",
   "note": "'추리닝'은 training에서 온 콩글리시"
  },
  {
-  "id": "dl1201",
+  "id": "dl1171",
   "w": "raincoat",
   "pos": "n.",
   "ko": "비옷",
@@ -3353,11 +2845,11 @@
    "비가 쏟아진다"
   ],
   "set": "daily",
-  "rank": 1201,
+  "rank": 1171,
   "tag": "shopping"
  },
  {
-  "id": "dl1202",
+  "id": "dl1172",
   "w": "windbreaker",
   "pos": "n.",
   "ko": "바람막이",
@@ -3369,11 +2861,11 @@
    "등산에"
   ],
   "set": "daily",
-  "rank": 1202,
+  "rank": 1172,
   "tag": "shopping"
  },
  {
-  "id": "dl1203",
+  "id": "dl1173",
   "w": "swimsuit",
   "pos": "n.",
   "ko": "수영복",
@@ -3385,11 +2877,11 @@
    "호텔 수영장을 위해"
   ],
   "set": "daily",
-  "rank": 1203,
+  "rank": 1173,
   "tag": "shopping"
  },
  {
-  "id": "dl1204",
+  "id": "dl1174",
   "w": "swim trunks",
   "pos": "n.",
   "ko": "(남성) 수영 바지",
@@ -3402,11 +2894,11 @@
    "집에"
   ],
   "set": "daily",
-  "rank": 1204,
+  "rank": 1174,
   "tag": "shopping"
  },
  {
-  "id": "dl1205",
+  "id": "dl1175",
   "w": "pajamas",
   "pos": "n.",
   "ko": "잠옷",
@@ -3418,12 +2910,12 @@
    "그들의 [잠옷] 차림으로"
   ],
   "set": "daily",
-  "rank": 1205,
+  "rank": 1175,
   "tag": "shopping",
   "note": "영국식 pyjamas"
  },
  {
-  "id": "dl1206",
+  "id": "dl1176",
   "w": "underwear",
   "pos": "n.",
   "ko": "속옷",
@@ -3435,12 +2927,12 @@
    "일주일 동안"
   ],
   "set": "daily",
-  "rank": 1206,
+  "rank": 1176,
   "tag": "shopping",
   "note": "셀 수 없는 명사"
  },
  {
-  "id": "dl1207",
+  "id": "dl1177",
   "w": "bra",
   "pos": "n.",
   "ko": "브래지어",
@@ -3452,11 +2944,11 @@
    "새 스포츠 [브래지어]를"
   ],
   "set": "daily",
-  "rank": 1207,
+  "rank": 1177,
   "tag": "shopping"
  },
  {
-  "id": "dl1208",
+  "id": "dl1178",
   "w": "socks",
   "pos": "n.",
   "ko": "양말",
@@ -3468,12 +2960,12 @@
    "맞는 한 켤레의 [양말]을"
   ],
   "set": "daily",
-  "rank": 1208,
+  "rank": 1178,
   "tag": "shopping",
   "note": "a pair of socks = 양말 한 켤레"
  },
  {
-  "id": "dl1209",
+  "id": "dl1179",
   "w": "tights",
   "pos": "n.",
   "ko": "스타킹; 타이츠",
@@ -3486,11 +2978,11 @@
    "겨울에"
   ],
   "set": "daily",
-  "rank": 1209,
+  "rank": 1179,
   "tag": "shopping"
  },
  {
-  "id": "dl1210",
+  "id": "dl1180",
   "w": "sneakers",
   "pos": "n.",
   "ko": "운동화",
@@ -3504,12 +2996,12 @@
    "금요일마다"
   ],
   "set": "daily",
-  "rank": 1210,
+  "rank": 1180,
   "tag": "shopping",
   "note": "영국식 trainers"
  },
  {
-  "id": "dl1211",
+  "id": "dl1181",
   "w": "running shoes",
   "pos": "n.",
   "ko": "러닝화",
@@ -3522,11 +3014,11 @@
    "마라톤을 위해"
   ],
   "set": "daily",
-  "rank": 1211,
+  "rank": 1181,
   "tag": "shopping"
  },
  {
-  "id": "dl1212",
+  "id": "dl1182",
   "w": "boots",
   "pos": "n.",
   "ko": "부츠; 장화",
@@ -3538,12 +3030,12 @@
    "눈이 오고 있다"
   ],
   "set": "daily",
-  "rank": 1212,
+  "rank": 1182,
   "tag": "shopping",
   "note": "rain boots = 장화"
  },
  {
-  "id": "dl1213",
+  "id": "dl1183",
   "w": "sandals",
   "pos": "n.",
   "ko": "샌들",
@@ -3556,11 +3048,11 @@
    "해변에서"
   ],
   "set": "daily",
-  "rank": 1213,
+  "rank": 1183,
   "tag": "shopping"
  },
  {
-  "id": "dl1214",
+  "id": "dl1184",
   "w": "flip-flops",
   "pos": "n.",
   "ko": "쪼리; 고무 슬리퍼",
@@ -3572,11 +3064,11 @@
    "사무실에"
   ],
   "set": "daily",
-  "rank": 1214,
+  "rank": 1184,
   "tag": "shopping"
  },
  {
-  "id": "dl1215",
+  "id": "dl1185",
   "w": "high heels",
   "pos": "n.",
   "ko": "하이힐",
@@ -3589,12 +3081,12 @@
    "[하이힐]을 신은"
   ],
   "set": "daily",
-  "rank": 1215,
+  "rank": 1185,
   "tag": "shopping",
   "note": "heels라고만 해도 됨"
  },
  {
-  "id": "dl1216",
+  "id": "dl1186",
   "w": "loafers",
   "pos": "n.",
   "ko": "로퍼",
@@ -3607,27 +3099,28 @@
    "청바지와 함께"
   ],
   "set": "daily",
-  "rank": 1216,
+  "rank": 1186,
   "tag": "shopping"
  },
  {
-  "id": "dl1217",
+  "id": "dl1187",
   "w": "shoelace",
   "pos": "n.",
   "ko": "신발 끈",
-  "ex": "Your shoelace is untied.",
-  "exKo": "신발 끈 풀렸어.",
+  "ex": "Your shoelace is untied; be careful.",
+  "exKo": "신발 끈 풀렸어, 조심해.",
   "order": [
    "너의 [신발 끈]이",
-   "풀렸다"
+   "풀렸다",
+   "조심해"
   ],
   "set": "daily",
-  "rank": 1217,
+  "rank": 1187,
   "tag": "shopping",
   "note": "tie your shoelaces = 신발 끈을 묶다"
  },
  {
-  "id": "dl1218",
+  "id": "dl1188",
   "w": "insole",
   "pos": "n.",
   "ko": "깔창",
@@ -3641,11 +3134,11 @@
    "더 편하게"
   ],
   "set": "daily",
-  "rank": 1218,
+  "rank": 1188,
   "tag": "shopping"
  },
  {
-  "id": "dl1219",
+  "id": "dl1189",
   "w": "baseball cap",
   "pos": "n.",
   "ko": "야구 모자",
@@ -3657,11 +3150,11 @@
    "[야구 모자]를"
   ],
   "set": "daily",
-  "rank": 1219,
+  "rank": 1189,
   "tag": "shopping"
  },
  {
-  "id": "dl1220",
+  "id": "dl1190",
   "w": "beanie",
   "pos": "n.",
   "ko": "비니 (털모자)",
@@ -3673,11 +3166,11 @@
    "머리를 따뜻하게 하려고"
   ],
   "set": "daily",
-  "rank": 1220,
+  "rank": 1190,
   "tag": "shopping"
  },
  {
-  "id": "dl1221",
+  "id": "dl1191",
   "w": "scarf",
   "pos": "n.",
   "ko": "목도리; 스카프",
@@ -3689,11 +3182,11 @@
    "너의 [목도리]를"
   ],
   "set": "daily",
-  "rank": 1221,
+  "rank": 1191,
   "tag": "shopping"
  },
  {
-  "id": "dl1222",
+  "id": "dl1192",
   "w": "gloves",
   "pos": "n.",
   "ko": "장갑",
@@ -3706,12 +3199,12 @@
    "나의 [장갑] 중"
   ],
   "set": "daily",
-  "rank": 1222,
+  "rank": 1192,
   "tag": "shopping",
   "note": "벙어리장갑 = mittens"
  },
  {
-  "id": "dl1223",
+  "id": "dl1193",
   "w": "mittens",
   "pos": "n.",
   "ko": "벙어리장갑",
@@ -3724,11 +3217,11 @@
    "그들이 긁지 않도록"
   ],
   "set": "daily",
-  "rank": 1223,
+  "rank": 1193,
   "tag": "shopping"
  },
  {
-  "id": "dl1224",
+  "id": "dl1194",
   "w": "sunglasses",
   "pos": "n.",
   "ko": "선글라스",
@@ -3741,11 +3234,11 @@
    "차에"
   ],
   "set": "daily",
-  "rank": 1224,
+  "rank": 1194,
   "tag": "shopping"
  },
  {
-  "id": "dl1225",
+  "id": "dl1195",
   "w": "wallet",
   "pos": "n.",
   "ko": "지갑",
@@ -3758,12 +3251,12 @@
    "어디에서도"
   ],
   "set": "daily",
-  "rank": 1225,
+  "rank": 1195,
   "tag": "shopping",
   "note": "여성용 핸드백은 purse"
  },
  {
-  "id": "dl1226",
+  "id": "dl1196",
   "w": "handbag",
   "pos": "n.",
   "ko": "핸드백",
@@ -3775,11 +3268,11 @@
    "새 [핸드백]을"
   ],
   "set": "daily",
-  "rank": 1226,
+  "rank": 1196,
   "tag": "shopping"
  },
  {
-  "id": "dl1227",
+  "id": "dl1197",
   "w": "tote bag",
   "pos": "n.",
   "ko": "토트백; 에코백",
@@ -3792,12 +3285,12 @@
    "[토트백]에"
   ],
   "set": "daily",
-  "rank": 1227,
+  "rank": 1197,
   "tag": "shopping",
   "note": "'에코백'은 콩글리시"
  },
  {
-  "id": "dl1228",
+  "id": "dl1198",
   "w": "briefcase",
   "pos": "n.",
   "ko": "서류 가방",
@@ -3810,11 +3303,11 @@
    "그의 [서류 가방]에서"
   ],
   "set": "daily",
-  "rank": 1228,
+  "rank": 1198,
   "tag": "shopping"
  },
  {
-  "id": "dl1229",
+  "id": "dl1199",
   "w": "backpack",
   "pos": "n.",
   "ko": "배낭; 백팩",
@@ -3826,11 +3319,11 @@
    "나의 [백팩]에"
   ],
   "set": "daily",
-  "rank": 1229,
+  "rank": 1199,
   "tag": "shopping"
  },
  {
-  "id": "dl1230",
+  "id": "dl1200",
   "w": "necklace",
   "pos": "n.",
   "ko": "목걸이",
@@ -3843,11 +3336,11 @@
    "금 [목걸이]를"
   ],
   "set": "daily",
-  "rank": 1230,
+  "rank": 1200,
   "tag": "shopping"
  },
  {
-  "id": "dl1231",
+  "id": "dl1201",
   "w": "earrings",
   "pos": "n.",
   "ko": "귀걸이",
@@ -3859,11 +3352,11 @@
    "너에게"
   ],
   "set": "daily",
-  "rank": 1231,
+  "rank": 1201,
   "tag": "shopping"
  },
  {
-  "id": "dl1232",
+  "id": "dl1202",
   "w": "bracelet",
   "pos": "n.",
   "ko": "팔찌",
@@ -3876,11 +3369,11 @@
    "[팔찌]를"
   ],
   "set": "daily",
-  "rank": 1232,
+  "rank": 1202,
   "tag": "shopping"
  },
  {
-  "id": "dl1233",
+  "id": "dl1203",
   "w": "keychain",
   "pos": "n.",
   "ko": "열쇠고리",
@@ -3893,11 +3386,11 @@
    "기념품으로"
   ],
   "set": "daily",
-  "rank": 1233,
+  "rank": 1203,
   "tag": "shopping"
  },
  {
-  "id": "dl1234",
+  "id": "dl1204",
   "w": "hair tie",
   "pos": "n.",
   "ko": "머리끈",
@@ -3909,11 +3402,11 @@
    "내가 쓸 수 있는"
   ],
   "set": "daily",
-  "rank": 1234,
+  "rank": 1204,
   "tag": "shopping"
  },
  {
-  "id": "dl1235",
+  "id": "dl1205",
   "w": "cufflinks",
   "pos": "n.",
   "ko": "커프스 단추",
@@ -3926,11 +3419,11 @@
    "결혼식에"
   ],
   "set": "daily",
-  "rank": 1235,
+  "rank": 1205,
   "tag": "shopping"
  },
  {
-  "id": "dl1236",
+  "id": "dl1206",
   "w": "zipper",
   "pos": "n.",
   "ko": "지퍼",
@@ -3942,12 +3435,12 @@
    "걸렸다"
   ],
   "set": "daily",
-  "rank": 1236,
+  "rank": 1206,
   "tag": "shopping",
   "note": "영국식 zip"
  },
  {
-  "id": "dl1237",
+  "id": "dl1207",
   "w": "designer",
   "pos": "adj. / n.",
   "ko": "명품의; 디자이너",
@@ -3959,12 +3452,12 @@
    "[명품] 가방만"
   ],
   "set": "daily",
-  "rank": 1237,
+  "rank": 1207,
   "tag": "shopping",
   "note": "'명품'은 보통 designer, luxury"
  },
  {
-  "id": "dl1238",
+  "id": "dl1208",
   "w": "logo",
   "pos": "n.",
   "ko": "로고; 상표",
@@ -3978,11 +3471,11 @@
    "큰 [로고]가 있는"
   ],
   "set": "daily",
-  "rank": 1238,
+  "rank": 1208,
   "tag": "shopping"
  },
  {
-  "id": "dl1239",
+  "id": "dl1209",
   "w": "striped",
   "pos": "adj.",
   "ko": "줄무늬의",
@@ -3994,11 +3487,11 @@
    "파란 [줄무늬] 넥타이를"
   ],
   "set": "daily",
-  "rank": 1239,
+  "rank": 1209,
   "tag": "shopping"
  },
  {
-  "id": "dl1240",
+  "id": "dl1210",
   "w": "checked",
   "pos": "adj.",
   "ko": "체크무늬의",
@@ -4010,12 +3503,12 @@
    "저 빨간 [체크무늬] 셔츠를"
   ],
   "set": "daily",
-  "rank": 1240,
+  "rank": 1210,
   "tag": "shopping",
   "note": "plaid도 같은 뜻 (미국)"
  },
  {
-  "id": "dl1241",
+  "id": "dl1211",
   "w": "floral",
   "pos": "adj.",
   "ko": "꽃무늬의",
@@ -4028,11 +3521,11 @@
    "봄에"
   ],
   "set": "daily",
-  "rank": 1241,
+  "rank": 1211,
   "tag": "shopping"
  },
  {
-  "id": "dl1242",
+  "id": "dl1212",
   "w": "denim",
   "pos": "n.",
   "ko": "데님; 청",
@@ -4044,11 +3537,11 @@
    "이 [데님] 재킷을"
   ],
   "set": "daily",
-  "rank": 1242,
+  "rank": 1212,
   "tag": "shopping"
  },
  {
-  "id": "dl1243",
+  "id": "dl1213",
   "w": "polyester",
   "pos": "n.",
   "ko": "폴리에스테르",
@@ -4059,7 +3552,623 @@
    "100% [폴리에스테르]다"
   ],
   "set": "daily",
+  "rank": 1213,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1214",
+  "w": "sales tax",
+  "pos": "n.",
+  "ko": "판매세; 부가세",
+  "ex": "The price doesn't include sales tax.",
+  "exKo": "가격에 판매세가 포함돼 있지 않다.",
+  "order": [
+   "가격은",
+   "포함하지 않는다",
+   "[판매세]를"
+  ],
+  "set": "daily",
+  "rank": 1214,
+  "tag": "shopping",
+  "note": "미국은 가격표에 세금이 빠져 있음"
+ },
+ {
+  "id": "dl1215",
+  "w": "tax-free",
+  "pos": "adj.",
+  "ko": "면세의",
+  "ex": "You can shop tax-free with your passport.",
+  "exKo": "여권이 있으면 면세로 쇼핑할 수 있다.",
+  "order": [
+   "당신은",
+   "쇼핑할 수 있다",
+   "[면세로]",
+   "당신의 여권으로"
+  ],
+  "set": "daily",
+  "rank": 1215,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1216",
+  "w": "gift receipt",
+  "pos": "n.",
+  "ko": "선물용 영수증 (가격 없는)",
+  "ex": "Could I get a gift receipt, please?",
+  "exKo": "선물용 영수증 받을 수 있을까요?",
+  "order": [
+   "받을 수 있을까요",
+   "[선물용 영수증]을"
+  ],
+  "set": "daily",
+  "rank": 1216,
+  "tag": "shopping",
+  "note": "받는 사람이 교환할 수 있게 줌"
+ },
+ {
+  "id": "dl1217",
+  "w": "small change",
+  "pos": "n.",
+  "ko": "잔돈",
+  "ex": "Do you have any small change for the bus?",
+  "exKo": "버스 탈 잔돈 있어?",
+  "order": [
+   "너 있니",
+   "[잔돈]이",
+   "버스를 위한"
+  ],
+  "set": "daily",
+  "rank": 1217,
+  "tag": "shopping",
+  "note": "Keep the change. = 잔돈은 가지세요."
+ },
+ {
+  "id": "dl1218",
+  "w": "promo code",
+  "pos": "n.",
+  "ko": "할인 코드; 프로모션 코드",
+  "ex": "Enter the promo code at checkout.",
+  "exKo": "결제할 때 할인 코드를 입력하세요.",
+  "order": [
+   "입력하세요",
+   "[할인 코드]를",
+   "결제할 때"
+  ],
+  "set": "daily",
+  "rank": 1218,
+  "tag": "shopping",
+  "note": "discount code도 같은 뜻"
+ },
+ {
+  "id": "dl1219",
+  "w": "sale price",
+  "pos": "n.",
+  "ko": "할인가",
+  "ex": "The sale price is only $30.",
+  "exKo": "할인가는 겨우 30달러다.",
+  "order": [
+   "[할인가]는",
+   "겨우 30달러다"
+  ],
+  "set": "daily",
+  "rank": 1219,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1220",
+  "w": "regular price",
+  "pos": "n.",
+  "ko": "정가",
+  "ex": "The regular price of this bag is $120.",
+  "exKo": "이 가방의 정가는 120달러다.",
+  "order": [
+   "[정가]는",
+   "이 가방의",
+   "120달러다"
+  ],
+  "set": "daily",
+  "rank": 1220,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1221",
+  "w": "original price",
+  "pos": "n.",
+  "ko": "원래 가격",
+  "ex": "I bought it at half the original price.",
+  "exKo": "원래 가격의 반값에 샀다.",
+  "order": [
+   "나는",
+   "샀다",
+   "그것을",
+   "반값에",
+   "[원래 가격]의"
+  ],
+  "set": "daily",
+  "rank": 1221,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1222",
+  "w": "refurbished",
+  "pos": "adj.",
+  "ko": "리퍼의; 수리해서 새것처럼 만든",
+  "ex": "I bought a refurbished laptop to save money.",
+  "exKo": "돈을 아끼려고 리퍼 노트북을 샀다.",
+  "order": [
+   "나는",
+   "샀다",
+   "[리퍼] 노트북을",
+   "돈을 아끼려고"
+  ],
+  "set": "daily",
+  "rank": 1222,
+  "tag": "shopping",
+  "note": "'리퍼'는 refurbished의 줄임말"
+ },
+ {
+  "id": "dl1223",
+  "w": "same-day delivery",
+  "pos": "n.",
+  "ko": "당일 배송",
+  "ex": "Same-day delivery costs five dollars more.",
+  "exKo": "당일 배송은 5달러가 더 든다.",
+  "order": [
+   "[당일 배송]은",
+   "비용이 든다",
+   "5달러 더"
+  ],
+  "set": "daily",
+  "rank": 1223,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1224",
+  "w": "estimated delivery",
+  "pos": "n.",
+  "ko": "배송 예정일",
+  "ex": "The estimated delivery date is Friday.",
+  "exKo": "배송 예정일은 금요일이다.",
+  "order": [
+   "[배송 예정]일은",
+   "금요일이다"
+  ],
+  "set": "daily",
+  "rank": 1224,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1225",
+  "w": "in-store pickup",
+  "pos": "n.",
+  "ko": "매장 픽업",
+  "ex": "I chose in-store pickup to save on shipping.",
+  "exKo": "배송비를 아끼려고 매장 픽업을 골랐다.",
+  "order": [
+   "나는",
+   "골랐다",
+   "[매장 픽업]을",
+   "배송비를 아끼려고"
+  ],
+  "set": "daily",
+  "rank": 1225,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1226",
+  "w": "return label",
+  "pos": "n.",
+  "ko": "반품 라벨",
+  "ex": "Print the return label and put it on the box.",
+  "exKo": "반품 라벨을 출력해서 상자에 붙여.",
+  "order": [
+   "출력해",
+   "[반품 라벨]을",
+   "그리고 붙여",
+   "상자에"
+  ],
+  "set": "daily",
+  "rank": 1226,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1227",
+  "w": "bubble wrap",
+  "pos": "n.",
+  "ko": "뽁뽁이; 에어캡",
+  "ex": "Wrap the glasses in bubble wrap.",
+  "exKo": "유리컵을 뽁뽁이로 싸.",
+  "order": [
+   "싸",
+   "유리컵들을",
+   "[뽁뽁이]로"
+  ],
+  "set": "daily",
+  "rank": 1227,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1228",
+  "w": "P.O. box",
+  "pos": "n.",
+  "ko": "사서함",
+  "ex": "Please send it to my P.O. box.",
+  "exKo": "제 사서함으로 보내 주세요.",
+  "order": [
+   "보내 주세요",
+   "그것을",
+   "나의 [사서함]으로"
+  ],
+  "set": "daily",
+  "rank": 1228,
+  "tag": "shopping",
+  "note": "post office box"
+ },
+ {
+  "id": "dl1229",
+  "w": "internet bill",
+  "pos": "n.",
+  "ko": "인터넷 요금",
+  "ex": "The internet bill comes on the 15th.",
+  "exKo": "인터넷 요금은 15일에 나온다.",
+  "order": [
+   "[인터넷 요금]은",
+   "나온다",
+   "15일에"
+  ],
+  "set": "daily",
+  "rank": 1229,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1230",
+  "w": "broadband",
+  "pos": "n.",
+  "ko": "초고속 인터넷",
+  "ex": "We signed up for faster broadband.",
+  "exKo": "더 빠른 초고속 인터넷에 가입했다.",
+  "order": [
+   "우리는",
+   "가입했다",
+   "더 빠른 [초고속 인터넷]에"
+  ],
+  "set": "daily",
+  "rank": 1230,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1231",
+  "w": "modem",
+  "pos": "n.",
+  "ko": "모뎀",
+  "ex": "Try turning the modem off and on again.",
+  "exKo": "모뎀을 껐다가 다시 켜 봐.",
+  "order": [
+   "해 봐",
+   "끄는 것을",
+   "[모뎀]을",
+   "그리고 다시 켜기"
+  ],
+  "set": "daily",
+  "rank": 1231,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1232",
+  "w": "streaming service",
+  "pos": "n.",
+  "ko": "스트리밍 서비스; OTT",
+  "ex": "We pay for two streaming services.",
+  "f": "streaming services",
+  "exKo": "우리는 스트리밍 서비스 두 개를 결제한다.",
+  "order": [
+   "우리는",
+   "돈을 낸다",
+   "두 개의 [스트리밍 서비스]에"
+  ],
+  "set": "daily",
+  "rank": 1232,
+  "tag": "shopping",
+  "note": "'OTT'는 영어 대화에서 잘 안 씀"
+ },
+ {
+  "id": "dl1233",
+  "w": "early termination fee",
+  "pos": "n.",
+  "ko": "위약금 (중도 해지 수수료)",
+  "ex": "Canceling the contract has an early termination fee.",
+  "exKo": "계약을 해지하면 위약금이 있다.",
+  "order": [
+   "계약을 취소하는 것은",
+   "있다",
+   "[위약금]이"
+  ],
+  "set": "daily",
+  "rank": 1233,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1234",
+  "w": "cologne",
+  "pos": "n.",
+  "ko": "(남성용) 향수",
+  "ex": "He wears too much cologne.",
+  "exKo": "그는 향수를 너무 많이 뿌린다.",
+  "order": [
+   "그는",
+   "뿌린다",
+   "너무 많은 [향수]를"
+  ],
+  "set": "daily",
+  "rank": 1234,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1235",
+  "w": "headphones",
+  "pos": "n.",
+  "ko": "헤드폰",
+  "ex": "I wear headphones on the subway.",
+  "exKo": "지하철에서 헤드폰을 쓴다.",
+  "order": [
+   "나는",
+   "쓴다",
+   "[헤드폰]을",
+   "지하철에서"
+  ],
+  "set": "daily",
+  "rank": 1235,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1236",
+  "w": "car insurance",
+  "pos": "n.",
+  "ko": "자동차 보험",
+  "ex": "My car insurance went up this year.",
+  "exKo": "올해 자동차 보험료가 올랐다.",
+  "order": [
+   "나의 [자동차 보험]이",
+   "올랐다",
+   "올해"
+  ],
+  "set": "daily",
+  "rank": 1236,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1237",
+  "w": "insurance premium",
+  "pos": "n.",
+  "ko": "보험료",
+  "ex": "We pay the insurance premium every month.",
+  "exKo": "우리는 매달 보험료를 낸다.",
+  "order": [
+   "우리는",
+   "낸다",
+   "[보험료]를",
+   "매달"
+  ],
+  "set": "daily",
+  "rank": 1237,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1238",
+  "w": "discount code",
+  "pos": "n.",
+  "ko": "할인 코드",
+  "ex": "Use this discount code for 20% off.",
+  "exKo": "20% 할인받으려면 이 할인 코드를 써.",
+  "order": [
+   "써",
+   "이 [할인 코드]를",
+   "20% 할인을 위해"
+  ],
+  "set": "daily",
+  "rank": 1238,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1239",
+  "w": "ID card",
+  "pos": "n.",
+  "ko": "신분증",
+  "ex": "Please show your ID card at the front desk.",
+  "exKo": "프런트에서 신분증을 보여 주세요.",
+  "order": [
+   "보여 주세요",
+   "당신의 [신분증]을",
+   "프런트에서"
+  ],
+  "set": "daily",
+  "rank": 1239,
+  "tag": "shopping",
+  "note": "ID라고만 해도 됨"
+ },
+ {
+  "id": "dl1240",
+  "w": "delivery fee",
+  "pos": "n.",
+  "ko": "배달비; 배송비",
+  "ex": "The delivery fee is free over $30.",
+  "exKo": "30달러 이상이면 배달비가 무료다.",
+  "order": [
+   "[배달비]는",
+   "무료다",
+   "30달러 이상이면"
+  ],
+  "set": "daily",
+  "rank": 1240,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1241",
+  "w": "delivery driver",
+  "pos": "n.",
+  "ko": "배달 기사; 택배 기사",
+  "ex": "The delivery driver called me from the lobby.",
+  "exKo": "배달 기사가 로비에서 전화했다.",
+  "order": [
+   "[배달 기사]가",
+   "전화했다",
+   "나에게",
+   "로비에서"
+  ],
+  "set": "daily",
+  "rank": 1241,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1242",
+  "w": "out for delivery",
+  "pos": "expr.",
+  "ko": "배송 출발한; 배송 중인",
+  "ex": "My package is out for delivery today.",
+  "exKo": "내 택배가 오늘 배송 출발했다.",
+  "order": [
+   "내 택배가",
+   "[배송 출발했다]",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 1242,
+  "tag": "shopping",
+  "note": "배송 조회 화면에 자주 나옴"
+ },
+ {
+  "id": "dl1243",
+  "w": "postage",
+  "pos": "n.",
+  "ko": "우편 요금",
+  "ex": "How much is the postage for this letter?",
+  "exKo": "이 편지 우편 요금이 얼마예요?",
+  "order": [
+   "얼마인가요",
+   "[우편 요금]은",
+   "이 편지의"
+  ],
+  "set": "daily",
   "rank": 1243,
   "tag": "shopping"
+ },
+ {
+  "id": "dl1244",
+  "w": "exact change",
+  "pos": "n.",
+  "ko": "딱 맞는 잔돈",
+  "ex": "The bus driver needs exact change.",
+  "exKo": "버스 기사는 딱 맞는 돈을 받는다.",
+  "order": [
+   "버스 기사는",
+   "필요하다",
+   "[딱 맞는 잔돈]이"
+  ],
+  "set": "daily",
+  "rank": 1244,
+  "tag": "shopping",
+  "note": "거스름돈을 안 줄 때 씀"
+ },
+ {
+  "id": "dl1245",
+  "w": "cash only",
+  "pos": "expr.",
+  "ko": "현금만 받음",
+  "ex": "Sorry, this shop is cash only.",
+  "exKo": "죄송하지만 이 가게는 현금만 받아요.",
+  "order": [
+   "죄송합니다",
+   "이 가게는",
+   "[현금만 받는다]"
+  ],
+  "set": "daily",
+  "rank": 1245,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1246",
+  "w": "thrift store",
+  "pos": "n.",
+  "ko": "중고품 가게",
+  "ex": "I found this jacket at a thrift store.",
+  "exKo": "이 재킷은 중고품 가게에서 찾았다.",
+  "order": [
+   "나는",
+   "찾았다",
+   "이 재킷을",
+   "[중고품 가게]에서"
+  ],
+  "set": "daily",
+  "rank": 1246,
+  "tag": "shopping",
+  "note": "영국식 charity shop"
+ },
+ {
+  "id": "dl1247",
+  "w": "shopping spree",
+  "pos": "n.",
+  "ko": "마구 쇼핑하기",
+  "ex": "She went on a shopping spree after payday.",
+  "exKo": "그녀는 월급날 후에 쇼핑을 마구 했다.",
+  "order": [
+   "그녀는",
+   "했다",
+   "[마구 쇼핑하기]를",
+   "월급날 후에"
+  ],
+  "set": "daily",
+  "rank": 1247,
+  "tag": "shopping",
+  "note": "go on a shopping spree"
+ },
+ {
+  "id": "dl1248",
+  "w": "data usage",
+  "pos": "n.",
+  "ko": "데이터 사용량",
+  "ex": "Check your data usage in the app.",
+  "exKo": "앱에서 데이터 사용량을 확인해.",
+  "order": [
+   "확인해",
+   "너의 [데이터 사용량]을",
+   "앱에서"
+  ],
+  "set": "daily",
+  "rank": 1248,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1249",
+  "w": "optician",
+  "pos": "n.",
+  "ko": "안경사; 안경점",
+  "ex": "I got new glasses at the optician.",
+  "exKo": "안경점에서 새 안경을 맞췄다.",
+  "order": [
+   "나는",
+   "맞췄다",
+   "새 안경을",
+   "[안경점]에서"
+  ],
+  "set": "daily",
+  "rank": 1249,
+  "tag": "shopping"
+ },
+ {
+  "id": "dl1250",
+  "w": "watch battery",
+  "pos": "n.",
+  "ko": "시계 배터리",
+  "ex": "My watch stopped; I need a new watch battery.",
+  "exKo": "시계가 멈췄다, 새 시계 약이 필요하다.",
+  "order": [
+   "내 시계가 멈췄다",
+   "나는 필요하다",
+   "새 [시계 배터리]가"
+  ],
+  "set": "daily",
+  "rank": 1250,
+  "tag": "shopping",
+  "note": "'시계 약'은 watch battery"
  }
 ]

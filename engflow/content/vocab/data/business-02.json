@@ -1,0 +1,4990 @@
+[
+ {
+  "id": "bz0301",
+  "w": "meeting room",
+  "pos": "n.",
+  "ko": "회의실",
+  "ex": "I booked a meeting room for two o'clock.",
+  "exKo": "2시로 회의실을 예약했다.",
+  "order": [
+   "나는",
+   "예약했다",
+   "[회의실]을",
+   "2시로"
+  ],
+  "set": "business",
+  "rank": 301,
+  "tag": "office"
+ },
+ {
+  "id": "bz0302",
+  "w": "meeting notes",
+  "pos": "n.",
+  "ko": "회의 메모; 회의록",
+  "ex": "I'll share the meeting notes after lunch.",
+  "exKo": "점심 후에 회의록을 공유할게요.",
+  "order": [
+   "제가",
+   "공유할게요",
+   "[회의록]을",
+   "점심 후에"
+  ],
+  "set": "business",
+  "rank": 302,
+  "tag": "meeting",
+  "note": "minutes보다 가벼운 말"
+ },
+ {
+  "id": "bz0303",
+  "w": "agenda item",
+  "pos": "n.",
+  "ko": "안건",
+  "ex": "Let's move to the next agenda item.",
+  "exKo": "다음 안건으로 넘어갑시다.",
+  "order": [
+   "넘어갑시다",
+   "다음 [안건]으로"
+  ],
+  "set": "business",
+  "rank": 303,
+  "tag": "meeting"
+ },
+ {
+  "id": "bz0304",
+  "w": "follow-up meeting",
+  "pos": "n.",
+  "ko": "후속 회의",
+  "ex": "Let's set up a follow-up meeting next week.",
+  "exKo": "다음 주에 후속 회의를 잡읍시다.",
+  "order": [
+   "잡읍시다",
+   "[후속 회의]를",
+   "다음 주에"
+  ],
+  "set": "business",
+  "rank": 304,
+  "tag": "meeting"
+ },
+ {
+  "id": "bz0305",
+  "w": "all-hands meeting",
+  "pos": "n.",
+  "ko": "전 직원 회의",
+  "ex": "The CEO spoke at the all-hands meeting.",
+  "exKo": "대표가 전 직원 회의에서 연설했다.",
+  "order": [
+   "대표가",
+   "연설했다",
+   "[전 직원 회의]에서"
+  ],
+  "set": "business",
+  "rank": 305,
+  "tag": "meeting",
+  "note": "town hall이라고도 함"
+ },
+ {
+  "id": "bz0306",
+  "w": "teleconference",
+  "pos": "n.",
+  "ko": "원격 회의; 화상·전화 회의",
+  "ex": "The teleconference starts at 9 p.m. Korean time.",
+  "exKo": "원격 회의는 한국 시간 밤 9시에 시작한다.",
+  "order": [
+   "[원격 회의]는",
+   "시작한다",
+   "밤 9시에",
+   "한국 시간"
+  ],
+  "set": "business",
+  "rank": 306,
+  "tag": "meeting"
+ },
+ {
+  "id": "bz0307",
+  "w": "facilitator",
+  "pos": "n.",
+  "ko": "진행자; 퍼실리테이터",
+  "ex": "The facilitator kept the meeting on time.",
+  "exKo": "진행자가 회의를 시간 안에 끝냈다.",
+  "order": [
+   "[진행자]가",
+   "유지했다",
+   "회의를",
+   "시간 안에"
+  ],
+  "set": "business",
+  "rank": 307,
+  "tag": "meeting"
+ },
+ {
+  "id": "bz0308",
+  "w": "moderator",
+  "pos": "n.",
+  "ko": "사회자; 진행자",
+  "ex": "The moderator introduced each speaker.",
+  "exKo": "사회자가 연사를 한 명씩 소개했다.",
+  "order": [
+   "[사회자]가",
+   "소개했다",
+   "각 연사를"
+  ],
+  "set": "business",
+  "rank": 308,
+  "tag": "meeting"
+ },
+ {
+  "id": "bz0309",
+  "w": "speaker",
+  "pos": "n.",
+  "ko": "연사; 발표자",
+  "ex": "Our first speaker is from the R&D team.",
+  "exKo": "첫 번째 연사는 연구개발팀에서 오셨습니다.",
+  "order": [
+   "우리의 첫 번째 [연사]는",
+   "왔다",
+   "연구개발팀에서"
+  ],
+  "set": "business",
+  "rank": 309,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0310",
+  "w": "webinar",
+  "pos": "n.",
+  "ko": "웨비나; 온라인 세미나",
+  "ex": "I joined a webinar on new safety rules.",
+  "exKo": "새 안전 규정에 관한 웨비나에 참여했다.",
+  "order": [
+   "나는",
+   "참여했다",
+   "[웨비나]에",
+   "새 안전 규정에 관한"
+  ],
+  "set": "business",
+  "rank": 310,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0311",
+  "w": "slide deck",
+  "pos": "n.",
+  "ko": "발표 자료; 슬라이드 묶음",
+  "ex": "Can you send me the slide deck after the meeting?",
+  "exKo": "회의 후에 발표 자료 좀 보내 주실래요?",
+  "order": [
+   "보내 주실래요",
+   "나에게",
+   "[발표 자료]를",
+   "회의 후에"
+  ],
+  "set": "business",
+  "rank": 311,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0312",
+  "w": "bullet point",
+  "pos": "n.",
+  "ko": "글머리 기호; 요점",
+  "ex": "Keep each bullet point short.",
+  "exKo": "각 요점은 짧게 쓰세요.",
+  "order": [
+   "유지하세요",
+   "각 [요점]을",
+   "짧게"
+  ],
+  "set": "business",
+  "rank": 312,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0313",
+  "w": "executive summary",
+  "pos": "n.",
+  "ko": "요약문; 개요",
+  "ex": "Start the report with a one-page executive summary.",
+  "exKo": "보고서는 한 페이지 요약으로 시작하세요.",
+  "order": [
+   "시작하세요",
+   "보고서를",
+   "한 페이지 [요약]으로"
+  ],
+  "set": "business",
+  "rank": 313,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0314",
+  "w": "key message",
+  "pos": "n.",
+  "ko": "핵심 메시지",
+  "ex": "What is the key message of your presentation?",
+  "exKo": "발표의 핵심 메시지가 뭔가요?",
+  "order": [
+   "무엇인가요",
+   "[핵심 메시지]는",
+   "당신 발표의"
+  ],
+  "set": "business",
+  "rank": 314,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0315",
+  "w": "takeaway",
+  "pos": "n.",
+  "ko": "핵심 요점; 시사점",
+  "ex": "The main takeaway is that we need more testers.",
+  "exKo": "핵심은 시험 인력이 더 필요하다는 것이다.",
+  "order": [
+   "주요 [핵심 요점]은",
+   "~라는 것이다",
+   "우리가 더 많은 시험 인력이 필요하다"
+  ],
+  "set": "business",
+  "rank": 315,
+  "tag": "presentation",
+  "note": "포장 음식이라는 뜻도 있음(영국)"
+ },
+ {
+  "id": "bz0316",
+  "w": "pie chart",
+  "pos": "n.",
+  "ko": "원그래프",
+  "ex": "This pie chart shows our sales by region.",
+  "exKo": "이 원그래프는 지역별 매출을 보여 준다.",
+  "order": [
+   "이 [원그래프]는",
+   "보여 준다",
+   "우리 매출을",
+   "지역별로"
+  ],
+  "set": "business",
+  "rank": 316,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0317",
+  "w": "bar chart",
+  "pos": "n.",
+  "ko": "막대그래프",
+  "ex": "The bar chart compares the three plants.",
+  "exKo": "막대그래프는 세 공장을 비교한다.",
+  "order": [
+   "[막대그래프]는",
+   "비교한다",
+   "세 공장을"
+  ],
+  "set": "business",
+  "rank": 317,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0318",
+  "w": "line graph",
+  "pos": "n.",
+  "ko": "꺾은선 그래프",
+  "ex": "The line graph shows the trend over five years.",
+  "exKo": "꺾은선 그래프는 5년간의 추세를 보여 준다.",
+  "order": [
+   "[꺾은선 그래프]는",
+   "보여 준다",
+   "추세를",
+   "5년 동안의"
+  ],
+  "set": "business",
+  "rank": 318,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0319",
+  "w": "visual aid",
+  "pos": "n.",
+  "ko": "시각 자료",
+  "ex": "Use visual aids to make your point clear.",
+  "f": "visual aids",
+  "exKo": "요점을 분명하게 하려면 시각 자료를 쓰세요.",
+  "order": [
+   "사용하세요",
+   "[시각 자료]를",
+   "분명하게 하려고",
+   "당신의 요점을"
+  ],
+  "set": "business",
+  "rank": 319,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0320",
+  "w": "weekly report",
+  "pos": "n.",
+  "ko": "주간 보고서",
+  "ex": "I write a weekly report every Friday.",
+  "exKo": "매주 금요일에 주간 보고서를 쓴다.",
+  "order": [
+   "나는",
+   "쓴다",
+   "[주간 보고서]를",
+   "매주 금요일"
+  ],
+  "set": "business",
+  "rank": 320,
+  "tag": "kpi"
+ },
+ {
+  "id": "bz0321",
+  "w": "daily report",
+  "pos": "n.",
+  "ko": "일일 보고서; 일보",
+  "ex": "The shift leader sends a daily report.",
+  "exKo": "반장이 일일 보고서를 보낸다.",
+  "order": [
+   "반장이",
+   "보낸다",
+   "[일일 보고서]를"
+  ],
+  "set": "business",
+  "rank": 321,
+  "tag": "kpi"
+ },
+ {
+  "id": "bz0322",
+  "w": "quarterly report",
+  "pos": "n.",
+  "ko": "분기 보고서",
+  "ex": "The quarterly report is due next week.",
+  "exKo": "분기 보고서 마감이 다음 주다.",
+  "order": [
+   "[분기 보고서]는",
+   "마감이다",
+   "다음 주"
+  ],
+  "set": "business",
+  "rank": 322,
+  "tag": "kpi"
+ },
+ {
+  "id": "bz0323",
+  "w": "sales target",
+  "pos": "n.",
+  "ko": "판매 목표; 매출 목표",
+  "ex": "We didn't hit our sales target this month.",
+  "exKo": "이번 달 매출 목표를 달성하지 못했다.",
+  "order": [
+   "우리는",
+   "달성하지 못했다",
+   "우리 [매출 목표]를",
+   "이번 달"
+  ],
+  "set": "business",
+  "rank": 323,
+  "tag": "sales",
+  "note": "hit a target: 목표를 달성하다"
+ },
+ {
+  "id": "bz0324",
+  "w": "sales report",
+  "pos": "n.",
+  "ko": "판매 보고서; 영업 보고서",
+  "ex": "The sales report shows a drop in March.",
+  "exKo": "영업 보고서를 보면 3월에 매출이 줄었다.",
+  "order": [
+   "[영업 보고서]는",
+   "보여 준다",
+   "감소를",
+   "3월에"
+  ],
+  "set": "business",
+  "rank": 324,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0325",
+  "w": "sales forecast",
+  "pos": "n.",
+  "ko": "판매 예측; 매출 전망",
+  "ex": "We updated the sales forecast for next quarter.",
+  "exKo": "다음 분기 매출 전망을 업데이트했다.",
+  "order": [
+   "우리는",
+   "업데이트했다",
+   "[매출 전망]을",
+   "다음 분기의"
+  ],
+  "set": "business",
+  "rank": 325,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0326",
+  "w": "sales volume",
+  "pos": "n.",
+  "ko": "판매량",
+  "ex": "Sales volume went up, but prices went down.",
+  "exKo": "판매량은 늘었지만 가격은 내렸다.",
+  "order": [
+   "[판매량]은",
+   "늘었다",
+   "하지만 가격은 내렸다"
+  ],
+  "set": "business",
+  "rank": 326,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0327",
+  "w": "sales meeting",
+  "pos": "n.",
+  "ko": "영업 회의",
+  "ex": "We have a sales meeting every Monday.",
+  "exKo": "매주 월요일 영업 회의가 있다.",
+  "order": [
+   "우리는",
+   "있다",
+   "[영업 회의]가",
+   "매주 월요일"
+  ],
+  "set": "business",
+  "rank": 327,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0328",
+  "w": "sales channel",
+  "pos": "n.",
+  "ko": "판매 채널; 유통 경로",
+  "ex": "Online is now our main sales channel.",
+  "exKo": "이제 온라인이 우리 주요 판매 채널이다.",
+  "order": [
+   "온라인이",
+   "이제",
+   "우리 주요 [판매 채널]이다"
+  ],
+  "set": "business",
+  "rank": 328,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0329",
+  "w": "sales pipeline",
+  "pos": "n.",
+  "ko": "영업 파이프라인; 진행 중인 영업 건",
+  "ex": "Our sales pipeline looks strong this quarter.",
+  "exKo": "이번 분기 영업 파이프라인이 탄탄해 보인다.",
+  "order": [
+   "우리 [영업 파이프라인]이",
+   "탄탄해 보인다",
+   "이번 분기"
+  ],
+  "set": "business",
+  "rank": 329,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0330",
+  "w": "new customer",
+  "pos": "n.",
+  "ko": "신규 고객",
+  "ex": "We got three new customers this month.",
+  "f": "new customers",
+  "exKo": "이번 달 신규 고객이 세 곳 생겼다.",
+  "order": [
+   "우리는",
+   "얻었다",
+   "세 [신규 고객]을",
+   "이번 달"
+  ],
+  "set": "business",
+  "rank": 330,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0331",
+  "w": "loyal customer",
+  "pos": "n.",
+  "ko": "충성 고객; 단골",
+  "ex": "She has been a loyal customer for ten years.",
+  "exKo": "그녀는 10년 동안 단골 고객이었다.",
+  "order": [
+   "그녀는",
+   "되어 왔다",
+   "[단골 고객]이",
+   "10년 동안"
+  ],
+  "set": "business",
+  "rank": 331,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0332",
+  "w": "customer complaint",
+  "pos": "n.",
+  "ko": "고객 불만",
+  "ex": "We answer every customer complaint within a day.",
+  "exKo": "모든 고객 불만에 하루 안에 답변한다.",
+  "order": [
+   "우리는",
+   "답한다",
+   "모든 [고객 불만]에",
+   "하루 안에"
+  ],
+  "set": "business",
+  "rank": 332,
+  "tag": "quality"
+ },
+ {
+  "id": "bz0333",
+  "w": "customer feedback",
+  "pos": "n.",
+  "ko": "고객 의견; 고객 피드백",
+  "ex": "We changed the design based on customer feedback.",
+  "exKo": "고객 의견을 바탕으로 디자인을 바꿨다.",
+  "order": [
+   "우리는",
+   "바꿨다",
+   "디자인을",
+   "[고객 의견]을 바탕으로"
+  ],
+  "set": "business",
+  "rank": 333,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0334",
+  "w": "cold call",
+  "pos": "n. / v.",
+  "ko": "(모르는 고객에게 하는) 영업 전화",
+  "ex": "I made twenty cold calls today.",
+  "f": "cold calls",
+  "exKo": "오늘 영업 전화를 20통 돌렸다.",
+  "order": [
+   "나는",
+   "했다",
+   "20통의 [영업 전화]를",
+   "오늘"
+  ],
+  "set": "business",
+  "rank": 334,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0335",
+  "w": "quote request",
+  "pos": "n.",
+  "ko": "견적 요청",
+  "ex": "We received a quote request from a new client.",
+  "exKo": "신규 고객사로부터 견적 요청을 받았다.",
+  "order": [
+   "우리는",
+   "받았다",
+   "[견적 요청]을",
+   "신규 고객사로부터"
+  ],
+  "set": "business",
+  "rank": 335,
+  "tag": "sales",
+  "note": "RFQ와 비슷"
+ },
+ {
+  "id": "bz0336",
+  "w": "price quote",
+  "pos": "n.",
+  "ko": "가격 견적",
+  "ex": "Could you give me a price quote for 500 units?",
+  "exKo": "500개에 대한 가격 견적을 주시겠어요?",
+  "order": [
+   "주시겠어요",
+   "나에게",
+   "[가격 견적]을",
+   "500개에 대한"
+  ],
+  "set": "business",
+  "rank": 336,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0337",
+  "w": "pro forma invoice",
+  "pos": "n.",
+  "ko": "견적 송장; 프로포마 인보이스",
+  "ex": "Please send a pro forma invoice so we can pay in advance.",
+  "exKo": "선불 결제할 수 있게 견적 송장을 보내 주세요.",
+  "order": [
+   "보내 주세요",
+   "[견적 송장]을",
+   "우리가 미리 결제할 수 있게"
+  ],
+  "set": "business",
+  "rank": 337,
+  "tag": "finance",
+  "note": "PI로 줄여 씀"
+ },
+ {
+  "id": "bz0338",
+  "w": "past due",
+  "pos": "adj.",
+  "ko": "기한이 지난; 연체된",
+  "ex": "Your account is thirty days past due.",
+  "exKo": "귀하의 계정은 30일 연체되었습니다.",
+  "order": [
+   "당신의 계정은",
+   "30일",
+   "[연체되었다]"
+  ],
+  "set": "business",
+  "rank": 338,
+  "tag": "finance",
+  "note": "overdue와 같은 뜻"
+ },
+ {
+  "id": "bz0339",
+  "w": "grace period",
+  "pos": "n.",
+  "ko": "유예 기간",
+  "ex": "There is a ten-day grace period for payment.",
+  "exKo": "결제에는 10일의 유예 기간이 있다.",
+  "order": [
+   "있다",
+   "10일의 [유예 기간]이",
+   "결제에"
+  ],
+  "set": "business",
+  "rank": 339,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0340",
+  "w": "payment reminder",
+  "pos": "n.",
+  "ko": "지급 독촉장; 결제 안내",
+  "ex": "We sent a payment reminder last week.",
+  "exKo": "지난주에 결제 독촉 메일을 보냈다.",
+  "order": [
+   "우리는",
+   "보냈다",
+   "[결제 독촉장]을",
+   "지난주에"
+  ],
+  "set": "business",
+  "rank": 340,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0341",
+  "w": "payment confirmation",
+  "pos": "n.",
+  "ko": "결제 확인; 입금 확인",
+  "ex": "Please send us the payment confirmation.",
+  "exKo": "입금 확인서를 보내 주세요.",
+  "order": [
+   "보내 주세요",
+   "우리에게",
+   "[입금 확인서]를"
+  ],
+  "set": "business",
+  "rank": 341,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0342",
+  "w": "final payment",
+  "pos": "n.",
+  "ko": "잔금; 최종 결제",
+  "ex": "The final payment is due after installation.",
+  "exKo": "잔금은 설치 후에 지급한다.",
+  "order": [
+   "[잔금]은",
+   "지급 기한이다",
+   "설치 후에"
+  ],
+  "set": "business",
+  "rank": 342,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0343",
+  "w": "milestone payment",
+  "pos": "n.",
+  "ko": "단계별 지급(금)",
+  "ex": "The contract has three milestone payments.",
+  "f": "milestone payments",
+  "exKo": "계약에는 단계별 지급이 세 번 있다.",
+  "order": [
+   "계약은",
+   "가지고 있다",
+   "세 번의 [단계별 지급]을"
+  ],
+  "set": "business",
+  "rank": 343,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0344",
+  "w": "credit terms",
+  "pos": "n.",
+  "ko": "외상 조건; 신용 거래 조건",
+  "ex": "Can you offer us better credit terms?",
+  "exKo": "더 나은 외상 조건을 주실 수 있나요?",
+  "order": [
+   "제공해 주실 수 있나요",
+   "우리에게",
+   "더 나은 [외상 조건]을"
+  ],
+  "set": "business",
+  "rank": 344,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0345",
+  "w": "letter of credit",
+  "pos": "n.",
+  "ko": "신용장",
+  "ex": "The buyer will pay by letter of credit.",
+  "exKo": "구매자는 신용장으로 결제할 것이다.",
+  "order": [
+   "구매자는",
+   "결제할 것이다",
+   "[신용장]으로"
+  ],
+  "set": "business",
+  "rank": 345,
+  "tag": "finance",
+  "note": "L/C로 줄여 씀"
+ },
+ {
+  "id": "bz0346",
+  "w": "T/T",
+  "pos": "abbr.",
+  "ko": "전신환 송금",
+  "ex": "Payment is by T/T within thirty days.",
+  "exKo": "결제는 30일 이내 전신환 송금으로 한다.",
+  "order": [
+   "결제는",
+   "[전신환 송금]으로",
+   "30일 이내에"
+  ],
+  "set": "business",
+  "rank": 346,
+  "tag": "finance",
+  "note": "telegraphic transfer"
+ },
+ {
+  "id": "bz0347",
+  "w": "SWIFT code",
+  "pos": "n.",
+  "ko": "스위프트 코드 (국제 은행 식별 코드)",
+  "ex": "Please include the SWIFT code for the bank.",
+  "exKo": "은행의 스위프트 코드를 포함해 주세요.",
+  "order": [
+   "포함해 주세요",
+   "[스위프트 코드]를",
+   "은행의"
+  ],
+  "set": "business",
+  "rank": 347,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0348",
+  "w": "unit cost",
+  "pos": "n.",
+  "ko": "단위 원가",
+  "ex": "The unit cost goes down with larger orders.",
+  "exKo": "주문량이 많을수록 단위 원가가 내려간다.",
+  "order": [
+   "[단위 원가]는",
+   "내려간다",
+   "더 큰 주문으로"
+  ],
+  "set": "business",
+  "rank": 348,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0349",
+  "w": "variable cost",
+  "pos": "n.",
+  "ko": "변동비",
+  "ex": "Materials are our biggest variable cost.",
+  "exKo": "재료비가 가장 큰 변동비다.",
+  "order": [
+   "재료가",
+   "우리의 가장 큰 [변동비]다"
+  ],
+  "set": "business",
+  "rank": 349,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0350",
+  "w": "material cost",
+  "pos": "n.",
+  "ko": "재료비",
+  "ex": "Material costs went up twenty percent.",
+  "f": "Material costs",
+  "exKo": "재료비가 20퍼센트 올랐다.",
+  "order": [
+   "[재료비]가",
+   "올랐다",
+   "20퍼센트"
+  ],
+  "set": "business",
+  "rank": 350,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0351",
+  "w": "cost breakdown",
+  "pos": "n.",
+  "ko": "비용 내역; 원가 명세",
+  "ex": "Could you send a cost breakdown with the quote?",
+  "exKo": "견적과 함께 비용 내역을 보내 주시겠어요?",
+  "order": [
+   "보내 주시겠어요",
+   "[비용 내역]을",
+   "견적과 함께"
+  ],
+  "set": "business",
+  "rank": 351,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0352",
+  "w": "cost saving",
+  "pos": "n.",
+  "ko": "비용 절감(액)",
+  "ex": "This change gives us a big cost saving.",
+  "exKo": "이 변경으로 비용이 크게 절감된다.",
+  "order": [
+   "이 변경은",
+   "준다",
+   "우리에게",
+   "큰 [비용 절감]을"
+  ],
+  "set": "business",
+  "rank": 352,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0353",
+  "w": "budget cut",
+  "pos": "n.",
+  "ko": "예산 삭감",
+  "ex": "Budget cuts delayed the new project.",
+  "f": "Budget cuts",
+  "exKo": "예산 삭감으로 새 프로젝트가 늦어졌다.",
+  "order": [
+   "[예산 삭감]이",
+   "늦췄다",
+   "새 프로젝트를"
+  ],
+  "set": "business",
+  "rank": 353,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0354",
+  "w": "budget approval",
+  "pos": "n.",
+  "ko": "예산 승인",
+  "ex": "We're still waiting for budget approval.",
+  "exKo": "아직 예산 승인을 기다리고 있다.",
+  "order": [
+   "우리는",
+   "아직",
+   "기다리고 있다",
+   "[예산 승인]을"
+  ],
+  "set": "business",
+  "rank": 354,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0355",
+  "w": "under budget",
+  "pos": "adj.",
+  "ko": "예산 이하인; 예산 내로",
+  "ex": "We finished the project under budget.",
+  "exKo": "우리는 예산보다 적게 들여 프로젝트를 마쳤다.",
+  "order": [
+   "우리는",
+   "마쳤다",
+   "프로젝트를",
+   "[예산보다 적게]"
+  ],
+  "set": "business",
+  "rank": 355,
+  "tag": "finance",
+  "note": "over budget: 예산 초과인"
+ },
+ {
+  "id": "bz0356",
+  "w": "CAPEX",
+  "pos": "abbr.",
+  "ko": "자본적 지출; 설비 투자비",
+  "ex": "The new reactor is a big CAPEX item.",
+  "exKo": "새 반응기는 큰 설비 투자 항목이다.",
+  "order": [
+   "새 반응기는",
+   "큰 [설비 투자] 항목이다"
+  ],
+  "set": "business",
+  "rank": 356,
+  "tag": "finance",
+  "note": "capital expenditure"
+ },
+ {
+  "id": "bz0357",
+  "w": "OPEX",
+  "pos": "abbr.",
+  "ko": "운영비",
+  "ex": "Energy is a large part of our OPEX.",
+  "exKo": "에너지가 운영비의 큰 부분을 차지한다.",
+  "order": [
+   "에너지가",
+   "큰 부분이다",
+   "우리 [운영비]의"
+  ],
+  "set": "business",
+  "rank": 357,
+  "tag": "finance",
+  "note": "operating expenses"
+ },
+ {
+  "id": "bz0358",
+  "w": "operating expenses",
+  "pos": "n.",
+  "ko": "영업 비용; 운영비",
+  "ex": "We need to reduce operating expenses.",
+  "exKo": "운영비를 줄여야 한다.",
+  "order": [
+   "우리는",
+   "줄여야 한다",
+   "[운영비]를"
+  ],
+  "set": "business",
+  "rank": 358,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0359",
+  "w": "break-even point",
+  "pos": "n.",
+  "ko": "손익분기점",
+  "ex": "We will reach the break-even point next year.",
+  "exKo": "내년에 손익분기점에 도달할 것이다.",
+  "order": [
+   "우리는",
+   "도달할 것이다",
+   "[손익분기점]에",
+   "내년에"
+  ],
+  "set": "business",
+  "rank": 359,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0360",
+  "w": "payback period",
+  "pos": "n.",
+  "ko": "투자 회수 기간",
+  "ex": "The payback period for this machine is two years.",
+  "exKo": "이 기계의 투자 회수 기간은 2년이다.",
+  "order": [
+   "[투자 회수 기간]은",
+   "이 기계의",
+   "2년이다"
+  ],
+  "set": "business",
+  "rank": 360,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0361",
+  "w": "cost center",
+  "pos": "n.",
+  "ko": "비용 부서; 코스트 센터",
+  "ex": "Charge this to the maintenance cost center.",
+  "exKo": "이건 정비팀 비용 코드로 처리하세요.",
+  "order": [
+   "청구하세요",
+   "이것을",
+   "정비 [코스트 센터]로"
+  ],
+  "set": "business",
+  "rank": 361,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0362",
+  "w": "P&L",
+  "pos": "abbr.",
+  "ko": "손익; 손익계산서",
+  "ex": "The new plant will help our P&L next year.",
+  "exKo": "새 공장은 내년 손익에 도움이 될 것이다.",
+  "order": [
+   "새 공장은",
+   "도움이 될 것이다",
+   "우리 [손익]에",
+   "내년에"
+  ],
+  "set": "business",
+  "rank": 362,
+  "tag": "finance",
+  "note": "profit and loss"
+ },
+ {
+  "id": "bz0363",
+  "w": "YoY",
+  "pos": "abbr.",
+  "ko": "전년 대비",
+  "ex": "Sales grew 8% YoY.",
+  "exKo": "매출이 전년 대비 8퍼센트 늘었다.",
+  "order": [
+   "매출이",
+   "늘었다",
+   "8퍼센트",
+   "[전년 대비]"
+  ],
+  "set": "business",
+  "rank": 363,
+  "tag": "kpi",
+  "note": "year over year"
+ },
+ {
+  "id": "bz0364",
+  "w": "YTD",
+  "pos": "abbr.",
+  "ko": "연초 대비 누계; 올해 누적",
+  "ex": "YTD sales are ahead of plan.",
+  "exKo": "올해 누적 매출이 계획보다 앞서 있다.",
+  "order": [
+   "[올해 누적] 매출이",
+   "앞서 있다",
+   "계획보다"
+  ],
+  "set": "business",
+  "rank": 364,
+  "tag": "kpi",
+  "note": "year to date"
+ },
+ {
+  "id": "bz0365",
+  "w": "month-end closing",
+  "pos": "n.",
+  "ko": "월말 결산; 월 마감",
+  "ex": "Finance is busy with month-end closing.",
+  "exKo": "재무팀은 월말 결산으로 바쁘다.",
+  "order": [
+   "재무팀은",
+   "바쁘다",
+   "[월말 결산]으로"
+  ],
+  "set": "business",
+  "rank": 365,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0366",
+  "w": "journal entry",
+  "pos": "n.",
+  "ko": "분개; 회계 전표",
+  "ex": "The accountant made a journal entry for the refund.",
+  "exKo": "회계 담당자가 환불 건을 전표로 처리했다.",
+  "order": [
+   "회계 담당자가",
+   "만들었다",
+   "[회계 전표]를",
+   "환불에 대해"
+  ],
+  "set": "business",
+  "rank": 366,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0367",
+  "w": "general ledger",
+  "pos": "n.",
+  "ko": "총계정 원장",
+  "ex": "All transactions go into the general ledger.",
+  "exKo": "모든 거래는 총계정 원장에 기록된다.",
+  "order": [
+   "모든 거래는",
+   "들어간다",
+   "[총계정 원장]에"
+  ],
+  "set": "business",
+  "rank": 367,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0368",
+  "w": "CPA",
+  "pos": "abbr.",
+  "ko": "공인 회계사",
+  "ex": "We hired a CPA to check our taxes.",
+  "exKo": "세금을 점검하려고 공인 회계사를 고용했다.",
+  "order": [
+   "우리는",
+   "고용했다",
+   "[공인 회계사]를",
+   "점검하려고",
+   "우리 세금을"
+  ],
+  "set": "business",
+  "rank": 368,
+  "tag": "finance",
+  "note": "certified public accountant"
+ },
+ {
+  "id": "bz0369",
+  "w": "tax return",
+  "pos": "n.",
+  "ko": "세금 신고(서)",
+  "ex": "I need to file my tax return by May.",
+  "exKo": "5월까지 세금 신고를 해야 한다.",
+  "order": [
+   "나는",
+   "제출해야 한다",
+   "내 [세금 신고서]를",
+   "5월까지"
+  ],
+  "set": "business",
+  "rank": 369,
+  "tag": "finance",
+  "note": "file a tax return: 세금 신고를 하다"
+ },
+ {
+  "id": "bz0370",
+  "w": "tax deduction",
+  "pos": "n.",
+  "ko": "세금 공제",
+  "ex": "You can get a tax deduction for this training.",
+  "exKo": "이 교육비는 세금 공제를 받을 수 있다.",
+  "order": [
+   "당신은",
+   "받을 수 있다",
+   "[세금 공제]를",
+   "이 교육에 대해"
+  ],
+  "set": "business",
+  "rank": 370,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0371",
+  "w": "income tax",
+  "pos": "n.",
+  "ko": "소득세",
+  "ex": "Income tax is taken from your salary every month.",
+  "exKo": "소득세는 매달 월급에서 공제된다.",
+  "order": [
+   "[소득세]는",
+   "떼어진다",
+   "당신의 월급에서",
+   "매달"
+  ],
+  "set": "business",
+  "rank": 371,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0372",
+  "w": "corporate tax",
+  "pos": "n.",
+  "ko": "법인세",
+  "ex": "The government lowered the corporate tax rate.",
+  "exKo": "정부가 법인세율을 낮췄다.",
+  "order": [
+   "정부가",
+   "낮췄다",
+   "[법인세]율을"
+  ],
+  "set": "business",
+  "rank": 372,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0373",
+  "w": "withholding tax",
+  "pos": "n.",
+  "ko": "원천 징수세",
+  "ex": "Withholding tax is deducted from the payment.",
+  "exKo": "지급액에서 원천 징수세가 공제된다.",
+  "order": [
+   "[원천 징수세]가",
+   "공제된다",
+   "지급액에서"
+  ],
+  "set": "business",
+  "rank": 373,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0374",
+  "w": "gross salary",
+  "pos": "n.",
+  "ko": "세전 급여; 총급여",
+  "ex": "My gross salary is higher than my take-home pay.",
+  "exKo": "세전 급여는 실수령액보다 많다.",
+  "order": [
+   "내 [세전 급여]는",
+   "더 많다",
+   "실수령액보다"
+  ],
+  "set": "business",
+  "rank": 374,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0375",
+  "w": "severance pay",
+  "pos": "n.",
+  "ko": "퇴직금; 해고 수당",
+  "ex": "He received six months of severance pay.",
+  "exKo": "그는 6개월 치 퇴직 수당을 받았다.",
+  "order": [
+   "그는",
+   "받았다",
+   "6개월 치 [퇴직 수당]을"
+  ],
+  "set": "business",
+  "rank": 375,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0376",
+  "w": "maternity leave",
+  "pos": "n.",
+  "ko": "출산 휴가",
+  "ex": "She is on maternity leave until June.",
+  "exKo": "그녀는 6월까지 출산 휴가 중이다.",
+  "order": [
+   "그녀는",
+   "[출산 휴가] 중이다",
+   "6월까지"
+  ],
+  "set": "business",
+  "rank": 376,
+  "tag": "hr",
+  "note": "paternity leave: 남성 출산 휴가"
+ },
+ {
+  "id": "bz0377",
+  "w": "paid leave",
+  "pos": "n.",
+  "ko": "유급 휴가",
+  "ex": "We get fifteen days of paid leave a year.",
+  "exKo": "우리는 1년에 15일의 유급 휴가가 있다.",
+  "order": [
+   "우리는",
+   "받는다",
+   "15일의 [유급 휴가]를",
+   "1년에"
+  ],
+  "set": "business",
+  "rank": 377,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0378",
+  "w": "leave of absence",
+  "pos": "n.",
+  "ko": "휴직",
+  "ex": "He took a leave of absence for six months.",
+  "exKo": "그는 6개월 동안 휴직했다.",
+  "order": [
+   "그는",
+   "냈다",
+   "[휴직]을",
+   "6개월 동안"
+  ],
+  "set": "business",
+  "rank": 378,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0379",
+  "w": "flextime",
+  "pos": "n.",
+  "ko": "유연 근무제; 시차 출퇴근제",
+  "ex": "With flextime, I can start work at ten.",
+  "exKo": "유연 근무제 덕분에 10시에 출근할 수 있다.",
+  "order": [
+   "[유연 근무제]로",
+   "나는",
+   "시작할 수 있다",
+   "일을",
+   "10시에"
+  ],
+  "set": "business",
+  "rank": 379,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0380",
+  "w": "hybrid work",
+  "pos": "n.",
+  "ko": "하이브리드 근무 (사무실+재택)",
+  "ex": "Our team does hybrid work, three days in the office.",
+  "exKo": "우리 팀은 하이브리드 근무로 사무실에 사흘 나간다.",
+  "order": [
+   "우리 팀은",
+   "한다",
+   "[하이브리드 근무]를",
+   "사흘은 사무실에서"
+  ],
+  "set": "business",
+  "rank": 380,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0381",
+  "w": "attrition",
+  "pos": "n.",
+  "ko": "(인력) 자연 감소; 이직",
+  "ex": "High attrition is a big problem for us.",
+  "exKo": "높은 이직률이 우리에게 큰 문제다.",
+  "order": [
+   "높은 [이직]이",
+   "큰 문제다",
+   "우리에게"
+  ],
+  "set": "business",
+  "rank": 381,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0382",
+  "w": "turnover rate",
+  "pos": "n.",
+  "ko": "이직률",
+  "ex": "The turnover rate in this team is very low.",
+  "exKo": "이 팀의 이직률은 매우 낮다.",
+  "order": [
+   "[이직률]은",
+   "이 팀의",
+   "매우 낮다"
+  ],
+  "set": "business",
+  "rank": 382,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0383",
+  "w": "retention",
+  "pos": "n.",
+  "ko": "(인력) 유지; 보유",
+  "ex": "Good training helps employee retention.",
+  "exKo": "좋은 교육은 직원 유지에 도움이 된다.",
+  "order": [
+   "좋은 교육은",
+   "돕는다",
+   "직원 [유지]를"
+  ],
+  "set": "business",
+  "rank": 383,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0384",
+  "w": "team building",
+  "pos": "n.",
+  "ko": "팀워크 다지기; 팀 빌딩",
+  "ex": "We went hiking for team building.",
+  "exKo": "팀워크를 다지려고 등산을 갔다.",
+  "order": [
+   "우리는",
+   "갔다",
+   "등산을",
+   "[팀 빌딩]을 위해"
+  ],
+  "set": "business",
+  "rank": 384,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0385",
+  "w": "company dinner",
+  "pos": "n.",
+  "ko": "회식",
+  "ex": "We have a company dinner on Friday.",
+  "exKo": "금요일에 회식이 있다.",
+  "order": [
+   "우리는",
+   "있다",
+   "[회식]이",
+   "금요일에"
+  ],
+  "set": "business",
+  "rank": 385,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0386",
+  "w": "year-end party",
+  "pos": "n.",
+  "ko": "송년회; 연말 파티",
+  "ex": "The year-end party is at a hotel this year.",
+  "exKo": "올해 송년회는 호텔에서 한다.",
+  "order": [
+   "[송년회]는",
+   "호텔에서 한다",
+   "올해"
+  ],
+  "set": "business",
+  "rank": 386,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0387",
+  "w": "offsite",
+  "pos": "n. / adj.",
+  "ko": "외부 워크숍; 사외의",
+  "ex": "Our team has an offsite meeting next month.",
+  "exKo": "다음 달에 팀 외부 회의가 있다.",
+  "order": [
+   "우리 팀은",
+   "있다",
+   "[사외] 회의가",
+   "다음 달에"
+  ],
+  "set": "business",
+  "rank": 387,
+  "tag": "meeting"
+ },
+ {
+  "id": "bz0388",
+  "w": "job posting",
+  "pos": "n.",
+  "ko": "채용 공고",
+  "ex": "I saw the job posting on LinkedIn.",
+  "exKo": "링크드인에서 채용 공고를 봤다.",
+  "order": [
+   "나는",
+   "봤다",
+   "[채용 공고]를",
+   "링크드인에서"
+  ],
+  "set": "business",
+  "rank": 388,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0389",
+  "w": "job fair",
+  "pos": "n.",
+  "ko": "채용 박람회",
+  "ex": "Many students came to the job fair.",
+  "exKo": "많은 학생들이 채용 박람회에 왔다.",
+  "order": [
+   "많은 학생들이",
+   "왔다",
+   "[채용 박람회]에"
+  ],
+  "set": "business",
+  "rank": 389,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0390",
+  "w": "CV",
+  "pos": "abbr.",
+  "ko": "이력서",
+  "ex": "Please send your CV to our HR team.",
+  "exKo": "이력서를 인사팀으로 보내 주세요.",
+  "order": [
+   "보내 주세요",
+   "당신의 [이력서]를",
+   "우리 인사팀으로"
+  ],
+  "set": "business",
+  "rank": 390,
+  "tag": "hr",
+  "note": "curriculum vitae; 미국은 resume을 주로 씀"
+ },
+ {
+  "id": "bz0391",
+  "w": "shortlist",
+  "pos": "n. / v.",
+  "ko": "최종 후보 명단; 후보로 선정하다",
+  "ex": "You are on the shortlist for the job.",
+  "exKo": "당신은 그 자리의 최종 후보 명단에 있습니다.",
+  "order": [
+   "당신은",
+   "있다",
+   "[최종 후보 명단]에",
+   "그 일자리의"
+  ],
+  "set": "business",
+  "rank": 391,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0392",
+  "w": "second interview",
+  "pos": "n.",
+  "ko": "2차 면접",
+  "ex": "They invited me to a second interview.",
+  "exKo": "2차 면접에 오라고 연락받았다.",
+  "order": [
+   "그들은",
+   "초대했다",
+   "나를",
+   "[2차 면접]에"
+  ],
+  "set": "business",
+  "rank": 392,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0393",
+  "w": "offer letter",
+  "pos": "n.",
+  "ko": "채용 제안서; 입사 제안 편지",
+  "ex": "I signed the offer letter yesterday.",
+  "exKo": "어제 입사 제안서에 서명했다.",
+  "order": [
+   "나는",
+   "서명했다",
+   "[채용 제안서]에",
+   "어제"
+  ],
+  "set": "business",
+  "rank": 393,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0394",
+  "w": "background check",
+  "pos": "n.",
+  "ko": "신원 조회",
+  "ex": "All new hires go through a background check.",
+  "exKo": "모든 신규 입사자는 신원 조회를 거친다.",
+  "order": [
+   "모든 신규 입사자는",
+   "거친다",
+   "[신원 조회]를"
+  ],
+  "set": "business",
+  "rank": 394,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0395",
+  "w": "salary negotiation",
+  "pos": "n.",
+  "ko": "연봉 협상",
+  "ex": "The salary negotiation went well.",
+  "exKo": "연봉 협상이 잘 됐다.",
+  "order": [
+   "[연봉 협상]이",
+   "잘 됐다"
+  ],
+  "set": "business",
+  "rank": 395,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0396",
+  "w": "counteroffer",
+  "pos": "n.",
+  "ko": "역제안; 대안 제시",
+  "ex": "My boss made a counteroffer to keep me.",
+  "exKo": "상사가 나를 붙잡으려고 역제안을 했다.",
+  "order": [
+   "내 상사가",
+   "했다",
+   "[역제안]을",
+   "나를 붙잡으려고"
+  ],
+  "set": "business",
+  "rank": 396,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0397",
+  "w": "headhunter",
+  "pos": "n.",
+  "ko": "헤드헌터; 인재 스카우트 담당자",
+  "ex": "A headhunter called me about a new job.",
+  "exKo": "헤드헌터가 새 일자리 건으로 전화했다.",
+  "order": [
+   "[헤드헌터]가",
+   "전화했다",
+   "나에게",
+   "새 일자리에 대해"
+  ],
+  "set": "business",
+  "rank": 397,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0398",
+  "w": "career path",
+  "pos": "n.",
+  "ko": "진로; 경력 경로",
+  "ex": "Let's talk about your career path here.",
+  "exKo": "여기서의 경력 경로에 대해 얘기해 봅시다.",
+  "order": [
+   "얘기해 봅시다",
+   "당신의 [경력 경로]에 대해",
+   "여기서의"
+  ],
+  "set": "business",
+  "rank": 398,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0399",
+  "w": "certification",
+  "pos": "n.",
+  "ko": "자격증; 인증",
+  "ex": "He has a safety manager certification.",
+  "exKo": "그는 안전 관리자 자격증이 있다.",
+  "order": [
+   "그는",
+   "가지고 있다",
+   "안전 관리자 [자격증]을"
+  ],
+  "set": "business",
+  "rank": 399,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0400",
+  "w": "upskilling",
+  "pos": "n.",
+  "ko": "역량 강화; 재교육",
+  "ex": "The company pays for upskilling courses.",
+  "exKo": "회사가 역량 강화 강좌 비용을 낸다.",
+  "order": [
+   "회사가",
+   "지불한다",
+   "[역량 강화] 강좌 비용을"
+  ],
+  "set": "business",
+  "rank": 400,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0401",
+  "w": "mentoring",
+  "pos": "n.",
+  "ko": "멘토링; 지도",
+  "ex": "New engineers get one year of mentoring.",
+  "exKo": "신입 엔지니어는 1년 동안 멘토링을 받는다.",
+  "order": [
+   "신입 엔지니어는",
+   "받는다",
+   "1년의 [멘토링]을"
+  ],
+  "set": "business",
+  "rank": 401,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0402",
+  "w": "harassment",
+  "pos": "n.",
+  "ko": "괴롭힘; 희롱",
+  "ex": "The company has zero tolerance for harassment.",
+  "exKo": "회사는 괴롭힘을 절대 용납하지 않는다.",
+  "order": [
+   "회사는",
+   "가지고 있다",
+   "무관용을",
+   "[괴롭힘]에 대해"
+  ],
+  "set": "business",
+  "rank": 402,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0403",
+  "w": "grievance",
+  "pos": "n.",
+  "ko": "고충; 불만 제기",
+  "ex": "You can file a grievance with HR.",
+  "exKo": "인사팀에 고충을 제기할 수 있다.",
+  "order": [
+   "당신은",
+   "제기할 수 있다",
+   "[고충]을",
+   "인사팀에"
+  ],
+  "set": "business",
+  "rank": 403,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0404",
+  "w": "disciplinary action",
+  "pos": "n.",
+  "ko": "징계 (조치)",
+  "ex": "Breaking safety rules can lead to disciplinary action.",
+  "exKo": "안전 규칙을 어기면 징계를 받을 수 있다.",
+  "order": [
+   "안전 규칙을 어기는 것은",
+   "이어질 수 있다",
+   "[징계]로"
+  ],
+  "set": "business",
+  "rank": 404,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0405",
+  "w": "warning letter",
+  "pos": "n.",
+  "ko": "경고장",
+  "ex": "He got a warning letter for being late.",
+  "exKo": "그는 지각으로 경고장을 받았다.",
+  "order": [
+   "그는",
+   "받았다",
+   "[경고장]을",
+   "지각 때문에"
+  ],
+  "set": "business",
+  "rank": 405,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0406",
+  "w": "contract renewal",
+  "pos": "n.",
+  "ko": "계약 갱신",
+  "ex": "The contract renewal is due next month.",
+  "exKo": "다음 달에 계약 갱신 기한이 돌아온다.",
+  "order": [
+   "[계약 갱신]은",
+   "기한이다",
+   "다음 달에"
+  ],
+  "set": "business",
+  "rank": 406,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0407",
+  "w": "expiration",
+  "pos": "n.",
+  "ko": "만료; 만기",
+  "ex": "Check the expiration date on the certificate.",
+  "exKo": "인증서의 만료일을 확인하세요.",
+  "order": [
+   "확인하세요",
+   "[만료]일을",
+   "인증서의"
+  ],
+  "set": "business",
+  "rank": 407,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0408",
+  "w": "expiry date",
+  "pos": "n.",
+  "ko": "만료일; 유효 기한",
+  "ex": "The expiry date of this quote is June 30.",
+  "exKo": "이 견적의 유효 기한은 6월 30일이다.",
+  "order": [
+   "[유효 기한]은",
+   "이 견적의",
+   "6월 30일이다"
+  ],
+  "set": "business",
+  "rank": 408,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0409",
+  "w": "effective date",
+  "pos": "n.",
+  "ko": "발효일; 시행일",
+  "ex": "The effective date of the contract is July 1.",
+  "exKo": "계약 발효일은 7월 1일이다.",
+  "order": [
+   "[발효일]은",
+   "계약의",
+   "7월 1일이다"
+  ],
+  "set": "business",
+  "rank": 409,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0410",
+  "w": "amendment",
+  "pos": "n.",
+  "ko": "(계약) 수정; 개정",
+  "ex": "We need to sign an amendment to the contract.",
+  "exKo": "계약 수정안에 서명해야 한다.",
+  "order": [
+   "우리는",
+   "서명해야 한다",
+   "[수정안]에",
+   "계약에 대한"
+  ],
+  "set": "business",
+  "rank": 410,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0411",
+  "w": "addendum",
+  "pos": "n.",
+  "ko": "부록; 추가 조항",
+  "ex": "The new prices are in the addendum.",
+  "exKo": "새 가격은 추가 조항에 있다.",
+  "order": [
+   "새 가격은",
+   "있다",
+   "[추가 조항]에"
+  ],
+  "set": "business",
+  "rank": 411,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0412",
+  "w": "annex",
+  "pos": "n.",
+  "ko": "부속서; 별첨",
+  "ex": "See Annex A for the technical details.",
+  "exKo": "기술 세부 사항은 별첨 A를 참조하세요.",
+  "order": [
+   "보세요",
+   "[별첨] A를",
+   "기술 세부 사항을 위해"
+  ],
+  "set": "business",
+  "rank": 412,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0413",
+  "w": "signatory",
+  "pos": "n.",
+  "ko": "서명인; 서명 당사자",
+  "ex": "Both signatories must sign every page.",
+  "f": "signatories",
+  "exKo": "양측 서명인은 모든 페이지에 서명해야 한다.",
+  "order": [
+   "양측 [서명인]은",
+   "서명해야 한다",
+   "모든 페이지에"
+  ],
+  "set": "business",
+  "rank": 413,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0414",
+  "w": "counterparty",
+  "pos": "n.",
+  "ko": "(계약) 상대방",
+  "ex": "The counterparty asked for more time.",
+  "exKo": "계약 상대방이 시간을 더 요청했다.",
+  "order": [
+   "[계약 상대방]이",
+   "요청했다",
+   "더 많은 시간을"
+  ],
+  "set": "business",
+  "rank": 414,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0415",
+  "w": "termination clause",
+  "pos": "n.",
+  "ko": "해지 조항",
+  "ex": "Read the termination clause before you sign.",
+  "exKo": "서명하기 전에 해지 조항을 읽어 보세요.",
+  "order": [
+   "읽으세요",
+   "[해지 조항]을",
+   "서명하기 전에"
+  ],
+  "set": "business",
+  "rank": 415,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0416",
+  "w": "force majeure",
+  "pos": "n.",
+  "ko": "불가항력",
+  "ex": "The flood was a force majeure event.",
+  "exKo": "그 홍수는 불가항력 사태였다.",
+  "order": [
+   "그 홍수는",
+   "[불가항력] 사태였다"
+  ],
+  "set": "business",
+  "rank": 416,
+  "tag": "legal",
+  "note": "천재지변 등으로 계약 이행이 불가능한 경우"
+ },
+ {
+  "id": "bz0417",
+  "w": "indemnity",
+  "pos": "n.",
+  "ko": "배상; 손해 보상",
+  "ex": "The contract includes an indemnity clause.",
+  "exKo": "계약서에 손해 배상 조항이 있다.",
+  "order": [
+   "계약서는",
+   "포함한다",
+   "[손해 배상] 조항을"
+  ],
+  "set": "business",
+  "rank": 417,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0418",
+  "w": "lawsuit",
+  "pos": "n.",
+  "ko": "소송",
+  "ex": "The customer threatened a lawsuit.",
+  "exKo": "고객이 소송을 하겠다고 위협했다.",
+  "order": [
+   "고객이",
+   "위협했다",
+   "[소송]을"
+  ],
+  "set": "business",
+  "rank": 418,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0419",
+  "w": "legal review",
+  "pos": "n.",
+  "ko": "법무 검토",
+  "ex": "The contract is under legal review.",
+  "exKo": "계약서는 법무 검토 중이다.",
+  "order": [
+   "계약서는",
+   "[법무 검토] 중이다"
+  ],
+  "set": "business",
+  "rank": 419,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0420",
+  "w": "legal team",
+  "pos": "n.",
+  "ko": "법무팀",
+  "ex": "Please send the draft to our legal team.",
+  "exKo": "초안을 저희 법무팀에 보내 주세요.",
+  "order": [
+   "보내 주세요",
+   "초안을",
+   "저희 [법무팀]에"
+  ],
+  "set": "business",
+  "rank": 420,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0421",
+  "w": "governing law",
+  "pos": "n.",
+  "ko": "준거법",
+  "ex": "The governing law of this contract is Korean law.",
+  "exKo": "이 계약의 준거법은 한국법이다.",
+  "order": [
+   "[준거법]은",
+   "이 계약의",
+   "한국법이다"
+  ],
+  "set": "business",
+  "rank": 421,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0422",
+  "w": "jurisdiction",
+  "pos": "n.",
+  "ko": "관할권; 관할 구역",
+  "ex": "Which court has jurisdiction over this case?",
+  "exKo": "이 사건은 어느 법원 관할인가요?",
+  "order": [
+   "어느 법원이",
+   "가지고 있나요",
+   "[관할권]을",
+   "이 사건에 대해"
+  ],
+  "set": "business",
+  "rank": 422,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0423",
+  "w": "liquidated damages",
+  "pos": "n.",
+  "ko": "지체 상환금; 손해 배상 예정액",
+  "ex": "Late delivery will result in liquidated damages.",
+  "exKo": "납기 지연 시 지체 상환금이 부과된다.",
+  "order": [
+   "늦은 납품은",
+   "초래할 것이다",
+   "[지체 상환금]을"
+  ],
+  "set": "business",
+  "rank": 423,
+  "tag": "legal",
+  "note": "LD로 줄여 씀"
+ },
+ {
+  "id": "bz0424",
+  "w": "warranty period",
+  "pos": "n.",
+  "ko": "보증 기간",
+  "ex": "The warranty period is twelve months.",
+  "exKo": "보증 기간은 12개월이다.",
+  "order": [
+   "[보증 기간]은",
+   "12개월이다"
+  ],
+  "set": "business",
+  "rank": 424,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0425",
+  "w": "service agreement",
+  "pos": "n.",
+  "ko": "서비스 계약",
+  "ex": "We signed a two-year service agreement.",
+  "exKo": "2년짜리 서비스 계약을 맺었다.",
+  "order": [
+   "우리는",
+   "서명했다",
+   "2년 [서비스 계약]에"
+  ],
+  "set": "business",
+  "rank": 425,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0426",
+  "w": "supply agreement",
+  "pos": "n.",
+  "ko": "공급 계약",
+  "ex": "The supply agreement covers five years.",
+  "exKo": "공급 계약 기간은 5년이다.",
+  "order": [
+   "[공급 계약]은",
+   "다룬다",
+   "5년을"
+  ],
+  "set": "business",
+  "rank": 426,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0427",
+  "w": "framework agreement",
+  "pos": "n.",
+  "ko": "기본 계약",
+  "ex": "We have a framework agreement with this vendor.",
+  "exKo": "이 업체와는 기본 계약이 체결되어 있다.",
+  "order": [
+   "우리는",
+   "가지고 있다",
+   "[기본 계약]을",
+   "이 업체와"
+  ],
+  "set": "business",
+  "rank": 427,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0428",
+  "w": "purchase agreement",
+  "pos": "n.",
+  "ko": "구매 계약(서)",
+  "ex": "Both sides signed the purchase agreement.",
+  "exKo": "양측이 구매 계약서에 서명했다.",
+  "order": [
+   "양측이",
+   "서명했다",
+   "[구매 계약서]에"
+  ],
+  "set": "business",
+  "rank": 428,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0429",
+  "w": "sales contract",
+  "pos": "n.",
+  "ko": "판매 계약(서)",
+  "ex": "Please check the delivery terms in the sales contract.",
+  "exKo": "판매 계약서의 인도 조건을 확인해 주세요.",
+  "order": [
+   "확인해 주세요",
+   "인도 조건을",
+   "[판매 계약서]의"
+  ],
+  "set": "business",
+  "rank": 429,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0430",
+  "w": "letter of intent",
+  "pos": "n.",
+  "ko": "의향서",
+  "ex": "They sent us a letter of intent to buy.",
+  "exKo": "그들이 구매 의향서를 보냈다.",
+  "order": [
+   "그들이",
+   "보냈다",
+   "우리에게",
+   "[의향서]를",
+   "구매하겠다는"
+  ],
+  "set": "business",
+  "rank": 430,
+  "tag": "legal",
+  "note": "LOI로 줄여 씀"
+ },
+ {
+  "id": "bz0431",
+  "w": "term sheet",
+  "pos": "n.",
+  "ko": "주요 조건서",
+  "ex": "We agreed on the term sheet first.",
+  "exKo": "먼저 주요 조건서에 합의했다.",
+  "order": [
+   "우리는",
+   "합의했다",
+   "[주요 조건서]에",
+   "먼저"
+  ],
+  "set": "business",
+  "rank": 431,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0432",
+  "w": "confidentiality",
+  "pos": "n.",
+  "ko": "기밀 유지; 비밀",
+  "ex": "Please keep confidentiality about this project.",
+  "exKo": "이 프로젝트에 대해 비밀을 지켜 주세요.",
+  "order": [
+   "지켜 주세요",
+   "[기밀 유지]를",
+   "이 프로젝트에 대해"
+  ],
+  "set": "business",
+  "rank": 432,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0433",
+  "w": "intellectual property",
+  "pos": "n.",
+  "ko": "지식 재산(권)",
+  "ex": "The design is our intellectual property.",
+  "exKo": "그 설계는 우리 지식 재산이다.",
+  "order": [
+   "그 설계는",
+   "우리 [지식 재산]이다"
+  ],
+  "set": "business",
+  "rank": 433,
+  "tag": "legal",
+  "note": "IP로 줄여 씀"
+ },
+ {
+  "id": "bz0434",
+  "w": "trademark",
+  "pos": "n.",
+  "ko": "상표",
+  "ex": "The logo is a registered trademark.",
+  "exKo": "그 로고는 등록 상표다.",
+  "order": [
+   "그 로고는",
+   "등록된 [상표]다"
+  ],
+  "set": "business",
+  "rank": 434,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0435",
+  "w": "copyright",
+  "pos": "n.",
+  "ko": "저작권",
+  "ex": "Don't use these photos. They have copyright.",
+  "exKo": "이 사진들 쓰지 마세요. 저작권이 있어요.",
+  "order": [
+   "쓰지 마세요",
+   "이 사진들을",
+   "그것들은 가지고 있다",
+   "[저작권]을"
+  ],
+  "set": "business",
+  "rank": 435,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0436",
+  "w": "licensing",
+  "pos": "n.",
+  "ko": "라이선스 (계약); 허가",
+  "ex": "We pay licensing fees for the software.",
+  "f": "licensing fees",
+  "exKo": "소프트웨어에 라이선스 비용을 낸다.",
+  "order": [
+   "우리는",
+   "낸다",
+   "[라이선스] 비용을",
+   "소프트웨어에 대해"
+  ],
+  "set": "business",
+  "rank": 436,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0437",
+  "w": "royalty",
+  "pos": "n.",
+  "ko": "로열티; 사용료",
+  "ex": "We pay a royalty for each unit we sell.",
+  "exKo": "판매 대수마다 로열티를 낸다.",
+  "order": [
+   "우리는",
+   "낸다",
+   "[로열티]를",
+   "우리가 파는 각 대수마다"
+  ],
+  "set": "business",
+  "rank": 437,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0438",
+  "w": "conflict of interest",
+  "pos": "n.",
+  "ko": "이해 충돌",
+  "ex": "Tell your manager about any conflict of interest.",
+  "exKo": "이해 충돌이 있으면 상사에게 알리세요.",
+  "order": [
+   "알리세요",
+   "당신의 상사에게",
+   "어떤 [이해 충돌]이든"
+  ],
+  "set": "business",
+  "rank": 438,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0439",
+  "w": "data privacy",
+  "pos": "n.",
+  "ko": "개인 정보 보호",
+  "ex": "Data privacy rules are very strict now.",
+  "exKo": "요즘은 개인 정보 보호 규정이 매우 엄격하다.",
+  "order": [
+   "[개인 정보 보호] 규정이",
+   "매우 엄격하다",
+   "지금은"
+  ],
+  "set": "business",
+  "rank": 439,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0440",
+  "w": "compliance training",
+  "pos": "n.",
+  "ko": "준법 교육; 컴플라이언스 교육",
+  "ex": "Everyone must finish compliance training this month.",
+  "exKo": "모두 이번 달에 준법 교육을 이수해야 한다.",
+  "order": [
+   "모두가",
+   "마쳐야 한다",
+   "[준법 교육]을",
+   "이번 달에"
+  ],
+  "set": "business",
+  "rank": 440,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0441",
+  "w": "auto-renewal",
+  "pos": "n.",
+  "ko": "자동 갱신",
+  "ex": "Turn off auto-renewal if you don't need it.",
+  "exKo": "필요 없으면 자동 갱신을 끄세요.",
+  "order": [
+   "끄세요",
+   "[자동 갱신]을",
+   "당신이 필요 없으면"
+  ],
+  "set": "business",
+  "rank": 441,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0442",
+  "w": "statement of work",
+  "pos": "n.",
+  "ko": "작업 명세서; 업무 범위 기술서",
+  "ex": "The statement of work lists all the tasks.",
+  "exKo": "작업 명세서에 모든 작업이 나와 있다.",
+  "order": [
+   "[작업 명세서]는",
+   "나열한다",
+   "모든 작업을"
+  ],
+  "set": "business",
+  "rank": 442,
+  "tag": "project",
+  "note": "SOW로 줄여 씀"
+ },
+ {
+  "id": "bz0443",
+  "w": "work order",
+  "pos": "n.",
+  "ko": "작업 지시서",
+  "ex": "Please create a work order for the pump repair.",
+  "exKo": "펌프 수리 작업 지시서를 만들어 주세요.",
+  "order": [
+   "만들어 주세요",
+   "[작업 지시서]를",
+   "펌프 수리를 위한"
+  ],
+  "set": "business",
+  "rank": 443,
+  "tag": "project"
+ },
+ {
+  "id": "bz0444",
+  "w": "change order",
+  "pos": "n.",
+  "ko": "변경 지시서; 설계 변경 계약",
+  "ex": "The change order added two weeks to the schedule.",
+  "exKo": "변경 지시로 일정이 2주 늘어났다.",
+  "order": [
+   "[변경 지시]가",
+   "더했다",
+   "2주를",
+   "일정에"
+  ],
+  "set": "business",
+  "rank": 444,
+  "tag": "project"
+ },
+ {
+  "id": "bz0445",
+  "w": "scope creep",
+  "pos": "n.",
+  "ko": "범위 확장; 업무 범위가 슬금슬금 늘어남",
+  "ex": "Scope creep made the project late.",
+  "exKo": "업무 범위가 계속 늘어서 프로젝트가 늦어졌다.",
+  "order": [
+   "[범위 확장]이",
+   "만들었다",
+   "프로젝트를",
+   "늦게"
+  ],
+  "set": "business",
+  "rank": 445,
+  "tag": "project"
+ },
+ {
+  "id": "bz0446",
+  "w": "Gantt chart",
+  "pos": "n.",
+  "ko": "간트 차트; 일정 막대 도표",
+  "ex": "The Gantt chart shows each task and its dates.",
+  "exKo": "간트 차트는 각 작업과 날짜를 보여 준다.",
+  "order": [
+   "[간트 차트]는",
+   "보여 준다",
+   "각 작업과 그 날짜를"
+  ],
+  "set": "business",
+  "rank": 446,
+  "tag": "project"
+ },
+ {
+  "id": "bz0447",
+  "w": "critical path",
+  "pos": "n.",
+  "ko": "주 공정; 크리티컬 패스",
+  "ex": "This task is on the critical path.",
+  "exKo": "이 작업은 주 공정상에 있다.",
+  "order": [
+   "이 작업은",
+   "있다",
+   "[주 공정] 위에"
+  ],
+  "set": "business",
+  "rank": 447,
+  "tag": "project",
+  "note": "여기가 늦으면 전체 일정이 늦어짐"
+ },
+ {
+  "id": "bz0448",
+  "w": "master schedule",
+  "pos": "n.",
+  "ko": "기준 일정; 마스터 일정표",
+  "ex": "Please update the master schedule.",
+  "exKo": "마스터 일정표를 업데이트해 주세요.",
+  "order": [
+   "업데이트해 주세요",
+   "[마스터 일정표]를"
+  ],
+  "set": "business",
+  "rank": 448,
+  "tag": "project"
+ },
+ {
+  "id": "bz0449",
+  "w": "go-live",
+  "pos": "n.",
+  "ko": "(시스템) 가동 개시; 오픈",
+  "ex": "The go-live date for the new system is May 1.",
+  "exKo": "새 시스템 오픈일은 5월 1일이다.",
+  "order": [
+   "[가동 개시]일은",
+   "새 시스템의",
+   "5월 1일이다"
+  ],
+  "set": "business",
+  "rank": 449,
+  "tag": "project",
+  "note": "go live (v.): 가동을 시작하다"
+ },
+ {
+  "id": "bz0450",
+  "w": "punch list",
+  "pos": "n.",
+  "ko": "미결 사항 목록; 잔여 작업 목록",
+  "ex": "We still have ten items on the punch list.",
+  "exKo": "잔여 작업 목록에 아직 10개가 남아 있다.",
+  "order": [
+   "우리는",
+   "아직",
+   "가지고 있다",
+   "10개 항목을",
+   "[잔여 작업 목록]에"
+  ],
+  "set": "business",
+  "rank": 450,
+  "tag": "project"
+ },
+ {
+  "id": "bz0451",
+  "w": "steering committee",
+  "pos": "n.",
+  "ko": "운영 위원회; 조정 위원회",
+  "ex": "The steering committee meets once a month.",
+  "exKo": "운영 위원회는 한 달에 한 번 모인다.",
+  "order": [
+   "[운영 위원회]는",
+   "모인다",
+   "한 달에 한 번"
+  ],
+  "set": "business",
+  "rank": 451,
+  "tag": "project"
+ },
+ {
+  "id": "bz0452",
+  "w": "task force",
+  "pos": "n.",
+  "ko": "태스크포스; 특별 전담팀",
+  "ex": "They set up a task force to fix the quality problem.",
+  "exKo": "품질 문제를 해결하려고 전담팀을 꾸렸다.",
+  "order": [
+   "그들은",
+   "꾸렸다",
+   "[전담팀]을",
+   "해결하려고",
+   "품질 문제를"
+  ],
+  "set": "business",
+  "rank": 452,
+  "tag": "project",
+  "note": "TF라고 줄여 말함"
+ },
+ {
+  "id": "bz0453",
+  "w": "working group",
+  "pos": "n.",
+  "ko": "실무 그룹; 실무단",
+  "ex": "A small working group will write the new rules.",
+  "exKo": "작은 실무 그룹이 새 규정을 작성할 것이다.",
+  "order": [
+   "작은 [실무 그룹]이",
+   "작성할 것이다",
+   "새 규정을"
+  ],
+  "set": "business",
+  "rank": 453,
+  "tag": "project"
+ },
+ {
+  "id": "bz0454",
+  "w": "cross-functional team",
+  "pos": "n.",
+  "ko": "부서 간 협업 팀",
+  "ex": "We made a cross-functional team for the launch.",
+  "exKo": "출시를 위해 부서 간 협업 팀을 만들었다.",
+  "order": [
+   "우리는",
+   "만들었다",
+   "[부서 간 협업 팀]을",
+   "출시를 위해"
+  ],
+  "set": "business",
+  "rank": 454,
+  "tag": "project"
+ },
+ {
+  "id": "bz0455",
+  "w": "project owner",
+  "pos": "n.",
+  "ko": "프로젝트 책임자; 과제 오너",
+  "ex": "Who is the project owner?",
+  "exKo": "프로젝트 책임자가 누구예요?",
+  "order": [
+   "누구인가요",
+   "[프로젝트 책임자]는"
+  ],
+  "set": "business",
+  "rank": 455,
+  "tag": "project"
+ },
+ {
+  "id": "bz0456",
+  "w": "liaison",
+  "pos": "n.",
+  "ko": "연락 담당; 연락책",
+  "ex": "She works as a liaison between the two teams.",
+  "exKo": "그녀는 두 팀 사이의 연락 담당으로 일한다.",
+  "order": [
+   "그녀는",
+   "일한다",
+   "[연락 담당]으로",
+   "두 팀 사이의"
+  ],
+  "set": "business",
+  "rank": 456,
+  "tag": "project"
+ },
+ {
+  "id": "bz0457",
+  "w": "end user",
+  "pos": "n.",
+  "ko": "최종 사용자",
+  "ex": "We must think about the end user.",
+  "exKo": "최종 사용자를 생각해야 한다.",
+  "order": [
+   "우리는",
+   "생각해야 한다",
+   "[최종 사용자]에 대해"
+  ],
+  "set": "business",
+  "rank": 457,
+  "tag": "project"
+ },
+ {
+  "id": "bz0458",
+  "w": "gap analysis",
+  "pos": "n.",
+  "ko": "차이 분석; 갭 분석",
+  "ex": "We did a gap analysis before the audit.",
+  "exKo": "감사 전에 갭 분석을 했다.",
+  "order": [
+   "우리는",
+   "했다",
+   "[갭 분석]을",
+   "감사 전에"
+  ],
+  "set": "business",
+  "rank": 458,
+  "tag": "project"
+ },
+ {
+  "id": "bz0459",
+  "w": "root cause analysis",
+  "pos": "n.",
+  "ko": "근본 원인 분석",
+  "ex": "We'll do a root cause analysis of the leak.",
+  "exKo": "누출의 근본 원인 분석을 할 것이다.",
+  "order": [
+   "우리는",
+   "할 것이다",
+   "[근본 원인 분석]을",
+   "누출의"
+  ],
+  "set": "business",
+  "rank": 459,
+  "tag": "quality",
+  "note": "RCA로 줄여 씀"
+ },
+ {
+  "id": "bz0460",
+  "w": "post-mortem",
+  "pos": "n.",
+  "ko": "사후 검토; 사후 분석",
+  "ex": "Let's hold a post-mortem on the failed launch.",
+  "exKo": "실패한 출시에 대해 사후 검토 회의를 합시다.",
+  "order": [
+   "엽시다",
+   "[사후 검토]를",
+   "실패한 출시에 대해"
+  ],
+  "set": "business",
+  "rank": 460,
+  "tag": "project",
+  "note": "원래 '부검'이라는 뜻"
+ },
+ {
+  "id": "bz0461",
+  "w": "SWOT",
+  "pos": "abbr.",
+  "ko": "스왓 분석 (강점·약점·기회·위협)",
+  "ex": "Let's do a SWOT analysis of our new product.",
+  "exKo": "신제품에 대해 SWOT 분석을 해 봅시다.",
+  "order": [
+   "해 봅시다",
+   "[SWOT] 분석을",
+   "우리 신제품의"
+  ],
+  "set": "business",
+  "rank": 461,
+  "tag": "project",
+  "note": "strengths, weaknesses, opportunities, threats"
+ },
+ {
+  "id": "bz0462",
+  "w": "know-how",
+  "pos": "n.",
+  "ko": "노하우; 실무 지식",
+  "ex": "He has a lot of know-how about pumps.",
+  "exKo": "그는 펌프에 대한 노하우가 많다.",
+  "order": [
+   "그는",
+   "가지고 있다",
+   "많은 [노하우]를",
+   "펌프에 대해"
+  ],
+  "set": "business",
+  "rank": 462,
+  "tag": "company"
+ },
+ {
+  "id": "bz0463",
+  "w": "deviation",
+  "pos": "n.",
+  "ko": "편차; 이탈",
+  "ex": "Report any deviation from the procedure.",
+  "exKo": "절차에서 벗어난 것은 모두 보고하세요.",
+  "order": [
+   "보고하세요",
+   "어떤 [이탈]이든",
+   "절차로부터의"
+  ],
+  "set": "business",
+  "rank": 463,
+  "tag": "quality"
+ },
+ {
+  "id": "bz0464",
+  "w": "scorecard",
+  "pos": "n.",
+  "ko": "성과표; 평가표",
+  "ex": "The supplier scorecard shows quality and delivery.",
+  "exKo": "공급업체 평가표에 품질과 납기가 나온다.",
+  "order": [
+   "공급업체 [평가표]는",
+   "보여 준다",
+   "품질과 납기를"
+  ],
+  "set": "business",
+  "rank": 464,
+  "tag": "kpi"
+ },
+ {
+  "id": "bz0465",
+  "w": "achievement rate",
+  "pos": "n.",
+  "ko": "달성률",
+  "ex": "Our achievement rate this month is 92 percent.",
+  "exKo": "이번 달 달성률은 92퍼센트다.",
+  "order": [
+   "우리 [달성률]은",
+   "이번 달",
+   "92퍼센트다"
+  ],
+  "set": "business",
+  "rank": 465,
+  "tag": "kpi"
+ },
+ {
+  "id": "bz0466",
+  "w": "OEE",
+  "pos": "abbr.",
+  "ko": "설비 종합 효율",
+  "ex": "Our OEE improved from 70 to 78 percent.",
+  "exKo": "설비 종합 효율이 70에서 78퍼센트로 올랐다.",
+  "order": [
+   "우리 [설비 종합 효율]이",
+   "올랐다",
+   "70에서 78퍼센트로"
+  ],
+  "set": "business",
+  "rank": 466,
+  "tag": "kpi",
+  "note": "overall equipment effectiveness"
+ },
+ {
+  "id": "bz0467",
+  "w": "uptime",
+  "pos": "n.",
+  "ko": "가동 시간; 정상 가동률",
+  "ex": "The system had 99 percent uptime last month.",
+  "exKo": "지난달 시스템 가동률은 99퍼센트였다.",
+  "order": [
+   "시스템은",
+   "가졌다",
+   "99퍼센트 [가동률]을",
+   "지난달"
+  ],
+  "set": "business",
+  "rank": 467,
+  "tag": "kpi",
+  "note": "downtime: 가동 중지 시간"
+ },
+ {
+  "id": "bz0468",
+  "w": "takt time",
+  "pos": "n.",
+  "ko": "택트 타임; 생산 속도 기준 시간",
+  "ex": "Our takt time is sixty seconds per unit.",
+  "exKo": "택트 타임은 대당 60초다.",
+  "order": [
+   "우리 [택트 타임]은",
+   "60초다",
+   "대당"
+  ],
+  "set": "business",
+  "rank": 468,
+  "tag": "kpi"
+ },
+ {
+  "id": "bz0469",
+  "w": "fill rate",
+  "pos": "n.",
+  "ko": "주문 충족률",
+  "ex": "Our fill rate was 98 percent last month.",
+  "exKo": "지난달 주문 충족률은 98퍼센트였다.",
+  "order": [
+   "우리 [주문 충족률]은",
+   "98퍼센트였다",
+   "지난달"
+  ],
+  "set": "business",
+  "rank": 469,
+  "tag": "kpi"
+ },
+ {
+  "id": "bz0470",
+  "w": "kaizen",
+  "pos": "n.",
+  "ko": "카이젠; 지속적 개선 활동",
+  "ex": "Each team does one kaizen project a month.",
+  "exKo": "각 팀은 한 달에 한 건 개선 활동을 한다.",
+  "order": [
+   "각 팀은",
+   "한다",
+   "한 건의 [개선 활동] 프로젝트를",
+   "한 달에"
+  ],
+  "set": "business",
+  "rank": 470,
+  "tag": "quality"
+ },
+ {
+  "id": "bz0471",
+  "w": "5S",
+  "pos": "abbr.",
+  "ko": "5S (정리·정돈·청소·청결·습관화)",
+  "ex": "We do a 5S check of the workshop every Friday.",
+  "exKo": "매주 금요일 작업장 5S 점검을 한다.",
+  "order": [
+   "우리는",
+   "한다",
+   "[5S] 점검을",
+   "작업장의",
+   "매주 금요일"
+  ],
+  "set": "business",
+  "rank": 471,
+  "tag": "quality",
+  "note": "sort, set in order, shine, standardize, sustain"
+ },
+ {
+  "id": "bz0472",
+  "w": "Six Sigma",
+  "pos": "n.",
+  "ko": "식스 시그마 (품질 경영 기법)",
+  "ex": "He has a Six Sigma green belt.",
+  "exKo": "그는 식스 시그마 그린벨트 자격이 있다.",
+  "order": [
+   "그는",
+   "가지고 있다",
+   "[식스 시그마] 그린벨트를"
+  ],
+  "set": "business",
+  "rank": 472,
+  "tag": "quality"
+ },
+ {
+  "id": "bz0473",
+  "w": "PDCA",
+  "pos": "abbr.",
+  "ko": "계획-실행-점검-조치 사이클",
+  "ex": "We follow the PDCA cycle for improvement.",
+  "exKo": "개선에는 PDCA 사이클을 따른다.",
+  "order": [
+   "우리는",
+   "따른다",
+   "[PDCA] 사이클을",
+   "개선을 위해"
+  ],
+  "set": "business",
+  "rank": 473,
+  "tag": "quality",
+  "note": "plan, do, check, act"
+ },
+ {
+  "id": "bz0474",
+  "w": "8D report",
+  "pos": "n.",
+  "ko": "8D 보고서 (품질 문제 해결 보고서)",
+  "ex": "The customer asked for an 8D report.",
+  "exKo": "고객이 8D 보고서를 요청했다.",
+  "order": [
+   "고객이",
+   "요청했다",
+   "[8D 보고서]를"
+  ],
+  "set": "business",
+  "rank": 474,
+  "tag": "quality"
+ },
+ {
+  "id": "bz0475",
+  "w": "CAPA",
+  "pos": "abbr.",
+  "ko": "시정 및 예방 조치",
+  "ex": "Please close the CAPA by the end of the month.",
+  "exKo": "월말까지 시정 예방 조치를 종결해 주세요.",
+  "order": [
+   "종결해 주세요",
+   "[시정 예방 조치]를",
+   "월말까지"
+  ],
+  "set": "business",
+  "rank": 475,
+  "tag": "quality",
+  "note": "corrective and preventive action"
+ },
+ {
+  "id": "bz0476",
+  "w": "FMEA",
+  "pos": "abbr.",
+  "ko": "고장 모드 영향 분석",
+  "ex": "We updated the FMEA after the failure.",
+  "exKo": "고장 후에 FMEA를 업데이트했다.",
+  "order": [
+   "우리는",
+   "업데이트했다",
+   "[고장 모드 영향 분석]을",
+   "고장 후에"
+  ],
+  "set": "business",
+  "rank": 476,
+  "tag": "quality",
+  "note": "failure mode and effects analysis"
+ },
+ {
+  "id": "bz0477",
+  "w": "SPC",
+  "pos": "abbr.",
+  "ko": "통계적 공정 관리",
+  "ex": "We use SPC charts to watch the process.",
+  "exKo": "공정을 감시하려고 SPC 차트를 쓴다.",
+  "order": [
+   "우리는",
+   "쓴다",
+   "[SPC] 차트를",
+   "감시하려고",
+   "공정을"
+  ],
+  "set": "business",
+  "rank": 477,
+  "tag": "quality",
+  "note": "statistical process control"
+ },
+ {
+  "id": "bz0478",
+  "w": "supplier audit",
+  "pos": "n.",
+  "ko": "공급업체 감사",
+  "ex": "We do a supplier audit every year.",
+  "exKo": "매년 공급업체 감사를 한다.",
+  "order": [
+   "우리는",
+   "한다",
+   "[공급업체 감사]를",
+   "매년"
+  ],
+  "set": "business",
+  "rank": 478,
+  "tag": "quality"
+ },
+ {
+  "id": "bz0479",
+  "w": "factory audit",
+  "pos": "n.",
+  "ko": "공장 실사; 공장 감사",
+  "ex": "The client's factory audit is next Tuesday.",
+  "exKo": "고객사 공장 실사가 다음 주 화요일이다.",
+  "order": [
+   "고객사의 [공장 실사]는",
+   "다음 주 화요일이다"
+  ],
+  "set": "business",
+  "rank": 479,
+  "tag": "quality"
+ },
+ {
+  "id": "bz0480",
+  "w": "vendor evaluation",
+  "pos": "n.",
+  "ko": "협력사 평가; 업체 평가",
+  "ex": "The vendor evaluation looks at price, quality, and delivery.",
+  "exKo": "업체 평가는 가격, 품질, 납기를 본다.",
+  "order": [
+   "[업체 평가]는",
+   "본다",
+   "가격, 품질, 납기를"
+  ],
+  "set": "business",
+  "rank": 480,
+  "tag": "purchasing"
+ },
+ {
+  "id": "bz0481",
+  "w": "second source",
+  "pos": "n.",
+  "ko": "이원화 공급처; 보조 공급원",
+  "ex": "We need a second source for this part.",
+  "exKo": "이 부품의 보조 공급처가 필요하다.",
+  "order": [
+   "우리는",
+   "필요하다",
+   "[보조 공급처]가",
+   "이 부품의"
+  ],
+  "set": "business",
+  "rank": 481,
+  "tag": "purchasing"
+ },
+ {
+  "id": "bz0482",
+  "w": "dual sourcing",
+  "pos": "n.",
+  "ko": "공급처 이원화",
+  "ex": "Dual sourcing reduces supply risk.",
+  "exKo": "공급처 이원화는 공급 위험을 줄인다.",
+  "order": [
+   "[공급처 이원화]는",
+   "줄인다",
+   "공급 위험을"
+  ],
+  "set": "business",
+  "rank": 482,
+  "tag": "purchasing"
+ },
+ {
+  "id": "bz0483",
+  "w": "bidding",
+  "pos": "n.",
+  "ko": "입찰",
+  "ex": "Five companies joined the bidding.",
+  "exKo": "다섯 개 회사가 입찰에 참여했다.",
+  "order": [
+   "다섯 개 회사가",
+   "참여했다",
+   "[입찰]에"
+  ],
+  "set": "business",
+  "rank": 483,
+  "tag": "purchasing"
+ },
+ {
+  "id": "bz0484",
+  "w": "purchase requisition",
+  "pos": "n.",
+  "ko": "구매 요청서",
+  "ex": "Fill out a purchase requisition for the new tools.",
+  "exKo": "새 공구에 대한 구매 요청서를 작성하세요.",
+  "order": [
+   "작성하세요",
+   "[구매 요청서]를",
+   "새 공구에 대한"
+  ],
+  "set": "business",
+  "rank": 484,
+  "tag": "purchasing",
+  "note": "PR로 줄여 씀"
+ },
+ {
+  "id": "bz0485",
+  "w": "approval line",
+  "pos": "n.",
+  "ko": "결재 라인",
+  "ex": "The document is still in the approval line.",
+  "exKo": "문서가 아직 결재 라인에 있다.",
+  "order": [
+   "문서가",
+   "아직",
+   "있다",
+   "[결재 라인]에"
+  ],
+  "set": "business",
+  "rank": 485,
+  "tag": "company"
+ },
+ {
+  "id": "bz0486",
+  "w": "goods receipt",
+  "pos": "n.",
+  "ko": "입고; 입고 처리",
+  "ex": "Do the goods receipt in the system when the parts arrive.",
+  "exKo": "부품이 도착하면 시스템에서 입고 처리하세요.",
+  "order": [
+   "하세요",
+   "[입고 처리]를",
+   "시스템에서",
+   "부품이 도착하면"
+  ],
+  "set": "business",
+  "rank": 486,
+  "tag": "logistics",
+  "note": "GR로 줄여 씀"
+ },
+ {
+  "id": "bz0487",
+  "w": "stocktaking",
+  "pos": "n.",
+  "ko": "재고 조사",
+  "ex": "We do stocktaking at the end of every year.",
+  "exKo": "매년 말에 재고 조사를 한다.",
+  "order": [
+   "우리는",
+   "한다",
+   "[재고 조사]를",
+   "매년 말에"
+  ],
+  "set": "business",
+  "rank": 487,
+  "tag": "logistics"
+ },
+ {
+  "id": "bz0488",
+  "w": "FIFO",
+  "pos": "abbr.",
+  "ko": "선입선출",
+  "ex": "We use FIFO for all raw materials.",
+  "exKo": "모든 원자재에 선입선출을 적용한다.",
+  "order": [
+   "우리는",
+   "쓴다",
+   "[선입선출]을",
+   "모든 원자재에"
+  ],
+  "set": "business",
+  "rank": 488,
+  "tag": "logistics",
+  "note": "first in, first out"
+ },
+ {
+  "id": "bz0489",
+  "w": "just-in-time",
+  "pos": "adj.",
+  "ko": "적시 생산의; 저스트 인 타임의",
+  "ex": "We use a just-in-time system for parts.",
+  "exKo": "부품에 적시 공급 방식을 쓴다.",
+  "order": [
+   "우리는",
+   "쓴다",
+   "[적시 공급] 방식을",
+   "부품에"
+  ],
+  "set": "business",
+  "rank": 489,
+  "tag": "logistics",
+  "note": "JIT로 줄여 씀"
+ },
+ {
+  "id": "bz0490",
+  "w": "SKU",
+  "pos": "abbr.",
+  "ko": "재고 관리 단위; 품목 코드",
+  "ex": "We have over 2,000 SKUs in the warehouse.",
+  "f": "SKUs",
+  "exKo": "창고에 품목이 2,000개가 넘는다.",
+  "order": [
+   "우리는",
+   "가지고 있다",
+   "2,000개가 넘는 [품목]을",
+   "창고에"
+  ],
+  "set": "business",
+  "rank": 490,
+  "tag": "logistics",
+  "note": "stock keeping unit"
+ },
+ {
+  "id": "bz0491",
+  "w": "RMA",
+  "pos": "abbr.",
+  "ko": "반품 승인 (번호)",
+  "ex": "Please get an RMA number before you return the part.",
+  "exKo": "부품을 반품하기 전에 반품 승인 번호를 받으세요.",
+  "order": [
+   "받으세요",
+   "[반품 승인] 번호를",
+   "부품을 반품하기 전에"
+  ],
+  "set": "business",
+  "rank": 491,
+  "tag": "logistics",
+  "note": "return merchandise authorization"
+ },
+ {
+  "id": "bz0492",
+  "w": "FOB",
+  "pos": "abbr.",
+  "ko": "본선 인도 조건",
+  "ex": "The price is FOB Busan.",
+  "exKo": "가격은 부산항 본선 인도 조건이다.",
+  "order": [
+   "가격은",
+   "[본선 인도 조건]이다",
+   "부산항"
+  ],
+  "set": "business",
+  "rank": 492,
+  "tag": "logistics",
+  "note": "Free On Board: 선적항에서 배에 실을 때까지 판매자 책임"
+ },
+ {
+  "id": "bz0493",
+  "w": "CIF",
+  "pos": "abbr.",
+  "ko": "운임·보험료 포함 인도 조건",
+  "ex": "The price is CIF Rotterdam.",
+  "exKo": "가격은 로테르담까지 운임·보험료 포함 조건이다.",
+  "order": [
+   "가격은",
+   "[운임·보험료 포함 조건]이다",
+   "로테르담까지"
+  ],
+  "set": "business",
+  "rank": 493,
+  "tag": "logistics",
+  "note": "Cost, Insurance and Freight"
+ },
+ {
+  "id": "bz0494",
+  "w": "EXW",
+  "pos": "abbr.",
+  "ko": "공장 인도 조건",
+  "ex": "The quote is EXW, so we pay for shipping.",
+  "exKo": "견적이 공장 인도 조건이라 운송비는 우리가 낸다.",
+  "order": [
+   "견적이",
+   "[공장 인도 조건]이다",
+   "그래서 우리가 운송비를 낸다"
+  ],
+  "set": "business",
+  "rank": 494,
+  "tag": "logistics",
+  "note": "Ex Works"
+ },
+ {
+  "id": "bz0495",
+  "w": "DDP",
+  "pos": "abbr.",
+  "ko": "관세 지급 인도 조건",
+  "ex": "With DDP, the seller pays the import duty.",
+  "exKo": "관세 지급 인도 조건에서는 판매자가 수입 관세를 낸다.",
+  "order": [
+   "[관세 지급 인도 조건]에서는",
+   "판매자가",
+   "낸다",
+   "수입 관세를"
+  ],
+  "set": "business",
+  "rank": 495,
+  "tag": "logistics",
+  "note": "Delivered Duty Paid"
+ },
+ {
+  "id": "bz0496",
+  "w": "DAP",
+  "pos": "abbr.",
+  "ko": "도착지 인도 조건",
+  "ex": "Under DAP, the buyer pays the import tax.",
+  "exKo": "도착지 인도 조건에서는 구매자가 수입세를 낸다.",
+  "order": [
+   "[도착지 인도 조건]에서는",
+   "구매자가",
+   "낸다",
+   "수입세를"
+  ],
+  "set": "business",
+  "rank": 496,
+  "tag": "logistics",
+  "note": "Delivered At Place"
+ },
+ {
+  "id": "bz0497",
+  "w": "Incoterms",
+  "pos": "n.",
+  "ko": "인코텀즈 (국제 무역 거래 조건)",
+  "ex": "Which Incoterms do you want to use?",
+  "exKo": "어떤 인코텀즈 조건을 쓰고 싶으세요?",
+  "order": [
+   "어떤 [인코텀즈]를",
+   "당신은 쓰고 싶나요"
+  ],
+  "set": "business",
+  "rank": 497,
+  "tag": "logistics",
+  "note": "FOB, CIF, EXW 등"
+ },
+ {
+  "id": "bz0498",
+  "w": "HS code",
+  "pos": "n.",
+  "ko": "HS 코드; 품목 분류 번호",
+  "ex": "Please check the HS code for customs.",
+  "exKo": "통관을 위해 HS 코드를 확인해 주세요.",
+  "order": [
+   "확인해 주세요",
+   "[HS 코드]를",
+   "통관을 위해"
+  ],
+  "set": "business",
+  "rank": 498,
+  "tag": "logistics"
+ },
+ {
+  "id": "bz0499",
+  "w": "import duty",
+  "pos": "n.",
+  "ko": "수입 관세",
+  "ex": "The import duty on this part is eight percent.",
+  "exKo": "이 부품의 수입 관세는 8퍼센트다.",
+  "order": [
+   "[수입 관세]는",
+   "이 부품의",
+   "8퍼센트다"
+  ],
+  "set": "business",
+  "rank": 499,
+  "tag": "logistics"
+ },
+ {
+  "id": "bz0500",
+  "w": "customs declaration",
+  "pos": "n.",
+  "ko": "세관 신고(서)",
+  "ex": "The broker filed the customs declaration.",
+  "exKo": "관세사가 세관 신고를 했다.",
+  "order": [
+   "관세사가",
+   "제출했다",
+   "[세관 신고서]를"
+  ],
+  "set": "business",
+  "rank": 500,
+  "tag": "logistics"
+ },
+ {
+  "id": "bz0501",
+  "w": "customs broker",
+  "pos": "n.",
+  "ko": "관세사; 통관 대행업자",
+  "ex": "Our customs broker will handle the paperwork.",
+  "exKo": "통관 대행업자가 서류 작업을 처리할 것이다.",
+  "order": [
+   "우리 [통관 대행업자]가",
+   "처리할 것이다",
+   "서류 작업을"
+  ],
+  "set": "business",
+  "rank": 501,
+  "tag": "logistics"
+ },
+ {
+  "id": "bz0502",
+  "w": "consignee",
+  "pos": "n.",
+  "ko": "수하인; 화물 수령인",
+  "ex": "Write the consignee's name on the label.",
+  "exKo": "라벨에 수하인 이름을 쓰세요.",
+  "order": [
+   "쓰세요",
+   "[수하인]의 이름을",
+   "라벨에"
+  ],
+  "set": "business",
+  "rank": 502,
+  "tag": "logistics",
+  "note": "shipper: 송하인"
+ },
+ {
+  "id": "bz0503",
+  "w": "shipper",
+  "pos": "n.",
+  "ko": "화주; 송하인",
+  "ex": "The shipper must pack the goods safely.",
+  "exKo": "송하인은 물품을 안전하게 포장해야 한다.",
+  "order": [
+   "[송하인]은",
+   "포장해야 한다",
+   "물품을",
+   "안전하게"
+  ],
+  "set": "business",
+  "rank": 503,
+  "tag": "logistics"
+ },
+ {
+  "id": "bz0504",
+  "w": "port of loading",
+  "pos": "n.",
+  "ko": "선적항",
+  "ex": "The port of loading is Incheon.",
+  "exKo": "선적항은 인천이다.",
+  "order": [
+   "[선적항]은",
+   "인천이다"
+  ],
+  "set": "business",
+  "rank": 504,
+  "tag": "logistics",
+  "note": "POL로 줄여 씀"
+ },
+ {
+  "id": "bz0505",
+  "w": "port of discharge",
+  "pos": "n.",
+  "ko": "양하항; 도착항",
+  "ex": "The port of discharge is Ho Chi Minh City.",
+  "exKo": "양하항은 호찌민이다.",
+  "order": [
+   "[양하항]은",
+   "호찌민이다"
+  ],
+  "set": "business",
+  "rank": 505,
+  "tag": "logistics",
+  "note": "POD로 줄여 씀"
+ },
+ {
+  "id": "bz0506",
+  "w": "shipping schedule",
+  "pos": "n.",
+  "ko": "선적 일정; 배 스케줄",
+  "ex": "Can you send me the latest shipping schedule?",
+  "exKo": "최신 선적 일정 좀 보내 주시겠어요?",
+  "order": [
+   "보내 주시겠어요",
+   "나에게",
+   "최신 [선적 일정]을"
+  ],
+  "set": "business",
+  "rank": 506,
+  "tag": "logistics"
+ },
+ {
+  "id": "bz0507",
+  "w": "delivery terms",
+  "pos": "n.",
+  "ko": "인도 조건; 납품 조건",
+  "ex": "What are your delivery terms?",
+  "exKo": "납품 조건이 어떻게 되나요?",
+  "order": [
+   "무엇인가요",
+   "당신의 [인도 조건]은"
+  ],
+  "set": "business",
+  "rank": 507,
+  "tag": "logistics"
+ },
+ {
+  "id": "bz0508",
+  "w": "bank guarantee",
+  "pos": "n.",
+  "ko": "은행 보증(서)",
+  "ex": "The buyer asked for a bank guarantee.",
+  "exKo": "구매자가 은행 보증서를 요구했다.",
+  "order": [
+   "구매자가",
+   "요구했다",
+   "[은행 보증서]를"
+  ],
+  "set": "business",
+  "rank": 508,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0509",
+  "w": "performance bond",
+  "pos": "n.",
+  "ko": "이행 보증(금)",
+  "ex": "We submitted a performance bond of ten percent.",
+  "exKo": "10퍼센트 이행 보증서를 제출했다.",
+  "order": [
+   "우리는",
+   "제출했다",
+   "10퍼센트 [이행 보증서]를"
+  ],
+  "set": "business",
+  "rank": 509,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0510",
+  "w": "EBITDA",
+  "pos": "abbr.",
+  "ko": "상각 전 영업이익",
+  "ex": "EBITDA rose by 12 percent this year.",
+  "exKo": "올해 상각 전 영업이익이 12퍼센트 늘었다.",
+  "order": [
+   "[상각 전 영업이익]이",
+   "늘었다",
+   "12퍼센트",
+   "올해"
+  ],
+  "set": "business",
+  "rank": 510,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0511",
+  "w": "accrual",
+  "pos": "n.",
+  "ko": "발생액; 미지급 비용 계상",
+  "ex": "Please make an accrual for this month's electricity.",
+  "exKo": "이번 달 전기료를 미지급 비용으로 잡아 주세요.",
+  "order": [
+   "잡아 주세요",
+   "[미지급 비용]을",
+   "이번 달 전기료에 대해"
+  ],
+  "set": "business",
+  "rank": 511,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0512",
+  "w": "year-end closing",
+  "pos": "n.",
+  "ko": "연말 결산",
+  "ex": "Year-end closing keeps finance busy in January.",
+  "exKo": "연말 결산 때문에 재무팀은 1월에 바쁘다.",
+  "order": [
+   "[연말 결산]은",
+   "바쁘게 한다",
+   "재무팀을",
+   "1월에"
+  ],
+  "set": "business",
+  "rank": 512,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0513",
+  "w": "profit center",
+  "pos": "n.",
+  "ko": "이익 부서; 수익 센터",
+  "ex": "Each plant is a separate profit center.",
+  "exKo": "각 공장은 별도의 수익 센터다.",
+  "order": [
+   "각 공장은",
+   "별도의 [수익 센터]다"
+  ],
+  "set": "business",
+  "rank": 513,
+  "tag": "finance",
+  "note": "cost center: 비용 부서"
+ },
+ {
+  "id": "bz0514",
+  "w": "capital expenditure",
+  "pos": "n.",
+  "ko": "설비 투자; 자본적 지출",
+  "ex": "We plan a big capital expenditure next year.",
+  "exKo": "내년에 대규모 설비 투자를 계획하고 있다.",
+  "order": [
+   "우리는",
+   "계획한다",
+   "큰 [설비 투자]를",
+   "내년에"
+  ],
+  "set": "business",
+  "rank": 514,
+  "tag": "finance",
+  "note": "CAPEX로 줄여 씀"
+ },
+ {
+  "id": "bz0515",
+  "w": "entertainment expenses",
+  "pos": "n.",
+  "ko": "접대비",
+  "ex": "Entertainment expenses need a manager's approval.",
+  "exKo": "접대비는 관리자 승인이 필요하다.",
+  "order": [
+   "[접대비]는",
+   "필요하다",
+   "관리자의 승인이"
+  ],
+  "set": "business",
+  "rank": 515,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0516",
+  "w": "travel expenses",
+  "pos": "n.",
+  "ko": "출장비; 여비",
+  "ex": "The company pays all travel expenses.",
+  "exKo": "회사가 출장비를 모두 부담한다.",
+  "order": [
+   "회사가",
+   "낸다",
+   "모든 [출장비]를"
+  ],
+  "set": "business",
+  "rank": 516,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0517",
+  "w": "per diem",
+  "pos": "n.",
+  "ko": "일비; 일당",
+  "ex": "You get a per diem of fifty dollars on trips.",
+  "exKo": "출장 시 하루 50달러 일비가 나온다.",
+  "order": [
+   "당신은",
+   "받는다",
+   "50달러의 [일비]를",
+   "출장에서"
+  ],
+  "set": "business",
+  "rank": 517,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0518",
+  "w": "corporate card",
+  "pos": "n.",
+  "ko": "법인 카드",
+  "ex": "Use your corporate card for business meals.",
+  "exKo": "업무 식사는 법인 카드로 결제하세요.",
+  "order": [
+   "사용하세요",
+   "당신의 [법인 카드]를",
+   "업무 식사에"
+  ],
+  "set": "business",
+  "rank": 518,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0519",
+  "w": "expense claim",
+  "pos": "n.",
+  "ko": "경비 청구",
+  "ex": "I submitted an expense claim for the hotel.",
+  "exKo": "호텔비 경비 청구를 올렸다.",
+  "order": [
+   "나는",
+   "제출했다",
+   "[경비 청구]를",
+   "호텔에 대한"
+  ],
+  "set": "business",
+  "rank": 519,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0520",
+  "w": "outstanding invoice",
+  "pos": "n.",
+  "ko": "미결제 송장",
+  "ex": "We have three outstanding invoices from May.",
+  "f": "outstanding invoices",
+  "exKo": "5월 미결제 송장이 세 건 있다.",
+  "order": [
+   "우리는",
+   "가지고 있다",
+   "세 건의 [미결제 송장]을",
+   "5월부터의"
+  ],
+  "set": "business",
+  "rank": 520,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0521",
+  "w": "statement of account",
+  "pos": "n.",
+  "ko": "거래 내역서; 계정 명세서",
+  "ex": "Please send us a statement of account for this year.",
+  "exKo": "올해 거래 내역서를 보내 주세요.",
+  "order": [
+   "보내 주세요",
+   "우리에게",
+   "[거래 내역서]를",
+   "올해의"
+  ],
+  "set": "business",
+  "rank": 521,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0522",
+  "w": "invoice date",
+  "pos": "n.",
+  "ko": "송장 발행일",
+  "ex": "Payment is due 30 days from the invoice date.",
+  "exKo": "결제는 송장 발행일로부터 30일 이내다.",
+  "order": [
+   "결제는",
+   "기한이다",
+   "30일",
+   "[송장 발행일]로부터"
+  ],
+  "set": "business",
+  "rank": 522,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0523",
+  "w": "volume discount",
+  "pos": "n.",
+  "ko": "수량 할인; 대량 구매 할인",
+  "ex": "We can give a volume discount for 1,000 units.",
+  "exKo": "1,000개면 수량 할인을 해 드릴 수 있어요.",
+  "order": [
+   "우리는",
+   "줄 수 있다",
+   "[수량 할인]을",
+   "1,000개에 대해"
+  ],
+  "set": "business",
+  "rank": 523,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0524",
+  "w": "early payment discount",
+  "pos": "n.",
+  "ko": "조기 결제 할인",
+  "ex": "They offer a two percent early payment discount.",
+  "exKo": "그들은 2퍼센트 조기 결제 할인을 제공한다.",
+  "order": [
+   "그들은",
+   "제공한다",
+   "2퍼센트 [조기 결제 할인]을"
+  ],
+  "set": "business",
+  "rank": 524,
+  "tag": "finance"
+ },
+ {
+  "id": "bz0525",
+  "w": "purchase price",
+  "pos": "n.",
+  "ko": "구매가; 매입 가격",
+  "ex": "The purchase price includes installation.",
+  "exKo": "구매가에는 설치비가 포함되어 있다.",
+  "order": [
+   "[구매가]는",
+   "포함한다",
+   "설치를"
+  ],
+  "set": "business",
+  "rank": 525,
+  "tag": "purchasing"
+ },
+ {
+  "id": "bz0526",
+  "w": "quoted price",
+  "pos": "n.",
+  "ko": "견적가; 제시 가격",
+  "ex": "The quoted price is valid for thirty days.",
+  "exKo": "견적가는 30일 동안 유효하다.",
+  "order": [
+   "[견적가]는",
+   "유효하다",
+   "30일 동안"
+  ],
+  "set": "business",
+  "rank": 526,
+  "tag": "purchasing"
+ },
+ {
+  "id": "bz0527",
+  "w": "trial order",
+  "pos": "n.",
+  "ko": "시험 주문; 샘플 주문",
+  "ex": "We'd like to place a small trial order first.",
+  "exKo": "먼저 소량 시험 주문을 하고 싶습니다.",
+  "order": [
+   "우리는",
+   "하고 싶다",
+   "작은 [시험 주문]을",
+   "먼저"
+  ],
+  "set": "business",
+  "rank": 527,
+  "tag": "purchasing"
+ },
+ {
+  "id": "bz0528",
+  "w": "sample request",
+  "pos": "n.",
+  "ko": "샘플 요청",
+  "ex": "We got a sample request from a German company.",
+  "exKo": "독일 회사로부터 샘플 요청을 받았다.",
+  "order": [
+   "우리는",
+   "받았다",
+   "[샘플 요청]을",
+   "독일 회사로부터"
+  ],
+  "set": "business",
+  "rank": 528,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0529",
+  "w": "spare parts",
+  "pos": "n.",
+  "ko": "예비 부품; 스페어 파츠",
+  "ex": "Do you keep spare parts for this model?",
+  "exKo": "이 모델 예비 부품을 보유하고 계신가요?",
+  "order": [
+   "당신은",
+   "보유하나요",
+   "[예비 부품]을",
+   "이 모델의"
+  ],
+  "set": "business",
+  "rank": 529,
+  "tag": "purchasing"
+ },
+ {
+  "id": "bz0530",
+  "w": "first article inspection",
+  "pos": "n.",
+  "ko": "초도품 검사",
+  "ex": "The first article inspection passed yesterday.",
+  "exKo": "어제 초도품 검사를 통과했다.",
+  "order": [
+   "[초도품 검사]가",
+   "통과했다",
+   "어제"
+  ],
+  "set": "business",
+  "rank": 530,
+  "tag": "quality",
+  "note": "FAI로 줄여 씀"
+ },
+ {
+  "id": "bz0531",
+  "w": "acceptance test",
+  "pos": "n.",
+  "ko": "인수 시험; 승인 시험",
+  "ex": "The customer will join the acceptance test.",
+  "exKo": "고객이 인수 시험에 참석할 것이다.",
+  "order": [
+   "고객이",
+   "참석할 것이다",
+   "[인수 시험]에"
+  ],
+  "set": "business",
+  "rank": 531,
+  "tag": "quality",
+  "note": "FAT: 공장 인수 시험"
+ },
+ {
+  "id": "bz0532",
+  "w": "product demo",
+  "pos": "n.",
+  "ko": "제품 시연",
+  "ex": "We gave a product demo at their office.",
+  "exKo": "그들 사무실에서 제품 시연을 했다.",
+  "order": [
+   "우리는",
+   "했다",
+   "[제품 시연]을",
+   "그들의 사무실에서"
+  ],
+  "set": "business",
+  "rank": 532,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0533",
+  "w": "plant tour",
+  "pos": "n.",
+  "ko": "공장 견학",
+  "ex": "We'll start with a short plant tour.",
+  "exKo": "짧은 공장 견학으로 시작하겠습니다.",
+  "order": [
+   "우리는",
+   "시작할 것이다",
+   "짧은 [공장 견학]으로"
+  ],
+  "set": "business",
+  "rank": 533,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0534",
+  "w": "business lunch",
+  "pos": "n.",
+  "ko": "업무상 점심 식사",
+  "ex": "I have a business lunch with a client today.",
+  "exKo": "오늘 고객과 업무 점심이 있다.",
+  "order": [
+   "나는",
+   "있다",
+   "[업무 점심]이",
+   "고객과",
+   "오늘"
+  ],
+  "set": "business",
+  "rank": 534,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0535",
+  "w": "business dinner",
+  "pos": "n.",
+  "ko": "업무상 저녁 식사; 접대 저녁",
+  "ex": "We took the buyers to a business dinner.",
+  "exKo": "구매 담당자들을 저녁 접대 자리에 모셨다.",
+  "order": [
+   "우리는",
+   "데려갔다",
+   "구매 담당자들을",
+   "[업무 저녁 식사]에"
+  ],
+  "set": "business",
+  "rank": 535,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0536",
+  "w": "gift policy",
+  "pos": "n.",
+  "ko": "선물 수수 규정",
+  "ex": "Our gift policy doesn't allow expensive gifts.",
+  "exKo": "선물 규정상 비싼 선물은 받을 수 없다.",
+  "order": [
+   "우리 [선물 규정]은",
+   "허용하지 않는다",
+   "비싼 선물을"
+  ],
+  "set": "business",
+  "rank": 536,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0537",
+  "w": "value proposition",
+  "pos": "n.",
+  "ko": "가치 제안; 고객에게 주는 핵심 가치",
+  "ex": "What is the value proposition of this product?",
+  "exKo": "이 제품의 핵심 가치는 무엇인가요?",
+  "order": [
+   "무엇인가요",
+   "[가치 제안]은",
+   "이 제품의"
+  ],
+  "set": "business",
+  "rank": 537,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0538",
+  "w": "selling point",
+  "pos": "n.",
+  "ko": "판매 포인트; 장점",
+  "ex": "Low energy use is the main selling point.",
+  "exKo": "낮은 에너지 사용이 주요 판매 포인트다.",
+  "order": [
+   "낮은 에너지 사용이",
+   "주요 [판매 포인트]다"
+  ],
+  "set": "business",
+  "rank": 538,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0539",
+  "w": "USP",
+  "pos": "abbr.",
+  "ko": "고유 판매 강점",
+  "ex": "Our USP is fast delivery.",
+  "exKo": "우리의 차별화된 강점은 빠른 배송이다.",
+  "order": [
+   "우리의 [고유 강점]은",
+   "빠른 배송이다"
+  ],
+  "set": "business",
+  "rank": 539,
+  "tag": "sales",
+  "note": "unique selling point"
+ },
+ {
+  "id": "bz0540",
+  "w": "market size",
+  "pos": "n.",
+  "ko": "시장 규모",
+  "ex": "The market size is about two billion dollars.",
+  "exKo": "시장 규모는 약 20억 달러다.",
+  "order": [
+   "[시장 규모]는",
+   "약 20억 달러다"
+  ],
+  "set": "business",
+  "rank": 540,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0541",
+  "w": "target market",
+  "pos": "n.",
+  "ko": "목표 시장",
+  "ex": "Our target market is Southeast Asia.",
+  "exKo": "우리 목표 시장은 동남아시아다.",
+  "order": [
+   "우리 [목표 시장]은",
+   "동남아시아다"
+  ],
+  "set": "business",
+  "rank": 541,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0542",
+  "w": "niche",
+  "pos": "n. / adj.",
+  "ko": "틈새 (시장); 틈새의",
+  "ex": "We sell to a small niche market.",
+  "exKo": "우리는 작은 틈새시장에 판매한다.",
+  "order": [
+   "우리는",
+   "판다",
+   "작은 [틈새]시장에"
+  ],
+  "set": "business",
+  "rank": 542,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0543",
+  "w": "market trend",
+  "pos": "n.",
+  "ko": "시장 동향",
+  "ex": "We watch market trends closely.",
+  "f": "market trends",
+  "exKo": "시장 동향을 면밀히 지켜본다.",
+  "order": [
+   "우리는",
+   "지켜본다",
+   "[시장 동향]을",
+   "면밀히"
+  ],
+  "set": "business",
+  "rank": 543,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0544",
+  "w": "demand forecast",
+  "pos": "n.",
+  "ko": "수요 예측",
+  "ex": "The demand forecast for next year is up.",
+  "exKo": "내년 수요 예측치가 올랐다.",
+  "order": [
+   "[수요 예측]이",
+   "내년의",
+   "올랐다"
+  ],
+  "set": "business",
+  "rank": 544,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0545",
+  "w": "order intake",
+  "pos": "n.",
+  "ko": "수주(액)",
+  "ex": "Order intake was strong in the first quarter.",
+  "exKo": "1분기 수주가 좋았다.",
+  "order": [
+   "[수주]가",
+   "좋았다",
+   "1분기에"
+  ],
+  "set": "business",
+  "rank": 545,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0546",
+  "w": "backlog",
+  "pos": "n.",
+  "ko": "밀린 일; 수주 잔고",
+  "ex": "We have a big backlog of orders.",
+  "exKo": "밀린 주문이 많다.",
+  "order": [
+   "우리는",
+   "가지고 있다",
+   "큰 [밀린 물량]을",
+   "주문의"
+  ],
+  "set": "business",
+  "rank": 546,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0547",
+  "w": "upsell",
+  "pos": "v.",
+  "ko": "추가 판매하다; 상위 제품을 권하다",
+  "ex": "Try to upsell the premium model.",
+  "exKo": "고급 모델을 권해서 추가 판매해 보세요.",
+  "order": [
+   "해 보세요",
+   "[상위 제품으로 판매하는 것을]",
+   "고급 모델을"
+  ],
+  "set": "business",
+  "rank": 547,
+  "tag": "sales",
+  "note": "cross-sell: 관련 상품을 함께 팔다"
+ },
+ {
+  "id": "bz0548",
+  "w": "cross-sell",
+  "pos": "v.",
+  "ko": "교차 판매하다",
+  "ex": "We can cross-sell filters with the pumps.",
+  "exKo": "펌프와 함께 필터도 교차 판매할 수 있다.",
+  "order": [
+   "우리는",
+   "[교차 판매할] 수 있다",
+   "필터를",
+   "펌프와 함께"
+  ],
+  "set": "business",
+  "rank": 548,
+  "tag": "sales"
+ },
+ {
+  "id": "bz0549",
+  "w": "NPS",
+  "pos": "abbr.",
+  "ko": "순추천지수",
+  "ex": "Our NPS went up to 45 this year.",
+  "exKo": "올해 순추천지수가 45로 올랐다.",
+  "order": [
+   "우리 [순추천지수]가",
+   "올랐다",
+   "45로",
+   "올해"
+  ],
+  "set": "business",
+  "rank": 549,
+  "tag": "kpi",
+  "note": "net promoter score"
+ },
+ {
+  "id": "bz0550",
+  "w": "merger",
+  "pos": "n.",
+  "ko": "합병",
+  "ex": "The merger will create a bigger company.",
+  "exKo": "합병으로 더 큰 회사가 생길 것이다.",
+  "order": [
+   "[합병]은",
+   "만들 것이다",
+   "더 큰 회사를"
+  ],
+  "set": "business",
+  "rank": 550,
+  "tag": "company",
+  "note": "M&A: 인수 합병"
+ },
+ {
+  "id": "bz0551",
+  "w": "acquisition",
+  "pos": "n.",
+  "ko": "인수; 획득",
+  "ex": "The acquisition was completed last month.",
+  "exKo": "인수가 지난달에 완료됐다.",
+  "order": [
+   "[인수]가",
+   "완료됐다",
+   "지난달에"
+  ],
+  "set": "business",
+  "rank": 551,
+  "tag": "company"
+ },
+ {
+  "id": "bz0552",
+  "w": "joint venture",
+  "pos": "n.",
+  "ko": "합작 투자 (회사)",
+  "ex": "We started a joint venture in India.",
+  "exKo": "인도에 합작 회사를 세웠다.",
+  "order": [
+   "우리는",
+   "시작했다",
+   "[합작 회사]를",
+   "인도에"
+  ],
+  "set": "business",
+  "rank": 552,
+  "tag": "company",
+  "note": "JV로 줄여 씀"
+ },
+ {
+  "id": "bz0553",
+  "w": "startup",
+  "pos": "n.",
+  "ko": "스타트업; 신생 기업",
+  "ex": "She left to join a startup.",
+  "exKo": "그녀는 스타트업에 들어가려고 퇴사했다.",
+  "order": [
+   "그녀는",
+   "떠났다",
+   "들어가려고",
+   "[스타트업]에"
+  ],
+  "set": "business",
+  "rank": 553,
+  "tag": "company",
+  "note": "start-up이라고도 씀"
+ },
+ {
+  "id": "bz0554",
+  "w": "subcontractor",
+  "pos": "n.",
+  "ko": "하청 업체; 협력 업체",
+  "ex": "The subcontractor will do the electrical work.",
+  "exKo": "하청 업체가 전기 공사를 할 것이다.",
+  "order": [
+   "[하청 업체]가",
+   "할 것이다",
+   "전기 공사를"
+  ],
+  "set": "business",
+  "rank": 554,
+  "tag": "project"
+ },
+ {
+  "id": "bz0555",
+  "w": "receptionist",
+  "pos": "n.",
+  "ko": "안내원; 접수원",
+  "ex": "Please give your name to the receptionist.",
+  "exKo": "안내 데스크 직원에게 이름을 말씀해 주세요.",
+  "order": [
+   "말씀해 주세요",
+   "당신의 이름을",
+   "[안내원]에게"
+  ],
+  "set": "business",
+  "rank": 555,
+  "tag": "office"
+ },
+ {
+  "id": "bz0556",
+  "w": "security badge",
+  "pos": "n.",
+  "ko": "보안 출입증",
+  "ex": "Wear your security badge at all times.",
+  "exKo": "보안 출입증을 항상 착용하세요.",
+  "order": [
+   "착용하세요",
+   "당신의 [보안 출입증]을",
+   "항상"
+  ],
+  "set": "business",
+  "rank": 556,
+  "tag": "office"
+ },
+ {
+  "id": "bz0557",
+  "w": "cubicle",
+  "pos": "n.",
+  "ko": "칸막이 자리",
+  "ex": "My cubicle is next to the window.",
+  "exKo": "내 칸막이 자리는 창가 옆이다.",
+  "order": [
+   "내 [칸막이 자리]는",
+   "있다",
+   "창가 옆에"
+  ],
+  "set": "business",
+  "rank": 557,
+  "tag": "office"
+ },
+ {
+  "id": "bz0558",
+  "w": "open office",
+  "pos": "n.",
+  "ko": "개방형 사무실",
+  "ex": "It's noisy in our open office.",
+  "exKo": "우리 개방형 사무실은 시끄럽다.",
+  "order": [
+   "시끄럽다",
+   "우리 [개방형 사무실]은"
+  ],
+  "set": "business",
+  "rank": 558,
+  "tag": "office"
+ },
+ {
+  "id": "bz0559",
+  "w": "hot desk",
+  "pos": "n.",
+  "ko": "공용 좌석; 자율 좌석",
+  "ex": "There are no fixed seats. We use hot desks.",
+  "f": "hot desks",
+  "exKo": "고정 좌석이 없고 자율 좌석을 쓴다.",
+  "order": [
+   "없다",
+   "고정 좌석이",
+   "우리는 쓴다",
+   "[자율 좌석]을"
+  ],
+  "set": "business",
+  "rank": 559,
+  "tag": "office"
+ },
+ {
+  "id": "bz0560",
+  "w": "facilities",
+  "pos": "n.",
+  "ko": "시설; 시설 관리팀",
+  "ex": "Call facilities if the air conditioner breaks.",
+  "exKo": "에어컨이 고장 나면 시설팀에 전화하세요.",
+  "order": [
+   "전화하세요",
+   "[시설팀]에",
+   "에어컨이 고장 나면"
+  ],
+  "set": "business",
+  "rank": 560,
+  "tag": "office"
+ },
+ {
+  "id": "bz0561",
+  "w": "copier",
+  "pos": "n.",
+  "ko": "복사기",
+  "ex": "The copier on the second floor is broken.",
+  "exKo": "2층 복사기가 고장 났다.",
+  "order": [
+   "[복사기]가",
+   "2층의",
+   "고장 났다"
+  ],
+  "set": "business",
+  "rank": 561,
+  "tag": "office"
+ },
+ {
+  "id": "bz0562",
+  "w": "projector",
+  "pos": "n.",
+  "ko": "프로젝터; 영사기",
+  "ex": "Can you turn on the projector?",
+  "exKo": "프로젝터 좀 켜 주실래요?",
+  "order": [
+   "켜 주실래요",
+   "[프로젝터]를"
+  ],
+  "set": "business",
+  "rank": 562,
+  "tag": "office"
+ },
+ {
+  "id": "bz0563",
+  "w": "extension",
+  "pos": "n.",
+  "ko": "내선 번호; 연장",
+  "ex": "You can reach me at extension 204.",
+  "exKo": "내선 204번으로 연락하시면 됩니다.",
+  "order": [
+   "당신은",
+   "연락할 수 있다",
+   "나에게",
+   "[내선] 204번으로"
+  ],
+  "set": "business",
+  "rank": 563,
+  "tag": "office",
+  "note": "deadline extension: 마감 연장"
+ },
+ {
+  "id": "bz0564",
+  "w": "voicemail",
+  "pos": "n.",
+  "ko": "음성 메시지; 음성 사서함",
+  "ex": "I left a voicemail for him this morning.",
+  "exKo": "오늘 아침에 그에게 음성 메시지를 남겼다.",
+  "order": [
+   "나는",
+   "남겼다",
+   "[음성 메시지]를",
+   "그에게",
+   "오늘 아침"
+  ],
+  "set": "business",
+  "rank": 564,
+  "tag": "office"
+ },
+ {
+  "id": "bz0565",
+  "w": "helpdesk",
+  "pos": "n.",
+  "ko": "헬프데스크; 전산 지원 창구",
+  "ex": "Call the helpdesk if you can't log in.",
+  "exKo": "로그인이 안 되면 헬프데스크에 전화하세요.",
+  "order": [
+   "전화하세요",
+   "[헬프데스크]에",
+   "로그인이 안 되면"
+  ],
+  "set": "business",
+  "rank": 565,
+  "tag": "it"
+ },
+ {
+  "id": "bz0566",
+  "w": "IT support",
+  "pos": "n.",
+  "ko": "전산 지원; IT 지원팀",
+  "ex": "IT support fixed my laptop in ten minutes.",
+  "exKo": "IT 지원팀이 10분 만에 노트북을 고쳤다.",
+  "order": [
+   "[IT 지원팀]이",
+   "고쳤다",
+   "내 노트북을",
+   "10분 만에"
+  ],
+  "set": "business",
+  "rank": 566,
+  "tag": "it"
+ },
+ {
+  "id": "bz0567",
+  "w": "shared drive",
+  "pos": "n.",
+  "ko": "공유 드라이브",
+  "ex": "I saved the file on the shared drive.",
+  "exKo": "파일을 공유 드라이브에 저장했다.",
+  "order": [
+   "나는",
+   "저장했다",
+   "파일을",
+   "[공유 드라이브]에"
+  ],
+  "set": "business",
+  "rank": 567,
+  "tag": "it"
+ },
+ {
+  "id": "bz0568",
+  "w": "latest version",
+  "pos": "n.",
+  "ko": "최신 버전",
+  "ex": "Please use the latest version of the form.",
+  "exKo": "양식의 최신 버전을 사용해 주세요.",
+  "order": [
+   "사용해 주세요",
+   "[최신 버전]을",
+   "양식의"
+  ],
+  "set": "business",
+  "rank": 568,
+  "tag": "email"
+ },
+ {
+  "id": "bz0569",
+  "w": "track changes",
+  "pos": "n.",
+  "ko": "변경 내용 추적 (기능)",
+  "ex": "Please turn on track changes when you edit.",
+  "exKo": "수정할 때 변경 내용 추적을 켜 주세요.",
+  "order": [
+   "켜 주세요",
+   "[변경 내용 추적]을",
+   "수정할 때"
+  ],
+  "set": "business",
+  "rank": 569,
+  "tag": "email"
+ },
+ {
+  "id": "bz0570",
+  "w": "redline",
+  "pos": "n. / v.",
+  "ko": "수정 표시본; 수정 표시를 하다",
+  "ex": "Please send me the redline of the contract.",
+  "exKo": "계약서 수정 표시본을 보내 주세요.",
+  "order": [
+   "보내 주세요",
+   "나에게",
+   "[수정 표시본]을",
+   "계약서의"
+  ],
+  "set": "business",
+  "rank": 570,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0571",
+  "w": "e-signature",
+  "pos": "n.",
+  "ko": "전자 서명",
+  "ex": "You can sign the contract by e-signature.",
+  "exKo": "계약서는 전자 서명으로 하셔도 됩니다.",
+  "order": [
+   "당신은",
+   "서명할 수 있다",
+   "계약서를",
+   "[전자 서명]으로"
+  ],
+  "set": "business",
+  "rank": 571,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0572",
+  "w": "company seal",
+  "pos": "n.",
+  "ko": "회사 직인; 법인 인감",
+  "ex": "The contract needs the company seal.",
+  "exKo": "계약서에 회사 직인이 필요하다.",
+  "order": [
+   "계약서는",
+   "필요하다",
+   "[회사 직인]이"
+  ],
+  "set": "business",
+  "rank": 572,
+  "tag": "legal"
+ },
+ {
+  "id": "bz0573",
+  "w": "letterhead",
+  "pos": "n.",
+  "ko": "회사명이 인쇄된 편지지; 레터헤드",
+  "ex": "Please print the letter on company letterhead.",
+  "exKo": "회사 레터헤드 용지에 편지를 인쇄해 주세요.",
+  "order": [
+   "인쇄해 주세요",
+   "편지를",
+   "회사 [레터헤드]에"
+  ],
+  "set": "business",
+  "rank": 573,
+  "tag": "office"
+ },
+ {
+  "id": "bz0574",
+  "w": "mailing list",
+  "pos": "n.",
+  "ko": "메일링 리스트; 수신자 명단",
+  "ex": "Please add me to the mailing list.",
+  "exKo": "메일링 리스트에 저를 추가해 주세요.",
+  "order": [
+   "추가해 주세요",
+   "저를",
+   "[메일링 리스트]에"
+  ],
+  "set": "business",
+  "rank": 574,
+  "tag": "email"
+ },
+ {
+  "id": "bz0575",
+  "w": "distribution list",
+  "pos": "n.",
+  "ko": "배포 목록; 메일 수신 그룹",
+  "ex": "Send it to the QC distribution list.",
+  "exKo": "QC팀 메일 수신 그룹으로 보내세요.",
+  "order": [
+   "보내세요",
+   "그것을",
+   "QC [메일 수신 그룹]으로"
+  ],
+  "set": "business",
+  "rank": 575,
+  "tag": "email"
+ },
+ {
+  "id": "bz0576",
+  "w": "auto-reply",
+  "pos": "n.",
+  "ko": "자동 응답",
+  "ex": "I got an auto-reply saying he's on vacation.",
+  "exKo": "그가 휴가 중이라는 자동 응답을 받았다.",
+  "order": [
+   "나는",
+   "받았다",
+   "[자동 응답]을",
+   "그가 휴가 중이라는"
+  ],
+  "set": "business",
+  "rank": 576,
+  "tag": "email"
+ },
+ {
+  "id": "bz0577",
+  "w": "email address",
+  "pos": "n.",
+  "ko": "이메일 주소",
+  "ex": "Can I have your email address?",
+  "exKo": "이메일 주소 좀 알려 주실래요?",
+  "order": [
+   "제가 받을 수 있을까요",
+   "당신의 [이메일 주소]를"
+  ],
+  "set": "business",
+  "rank": 577,
+  "tag": "email"
+ },
+ {
+  "id": "bz0578",
+  "w": "ahead of schedule",
+  "pos": "adj.",
+  "ko": "일정보다 앞선",
+  "ex": "We finished the job two days ahead of schedule.",
+  "exKo": "예정보다 이틀 일찍 작업을 마쳤다.",
+  "order": [
+   "우리는",
+   "마쳤다",
+   "작업을",
+   "이틀",
+   "[일정보다 앞서]"
+  ],
+  "set": "business",
+  "rank": 578,
+  "tag": "schedule"
+ },
+ {
+  "id": "bz0579",
+  "w": "overrun",
+  "pos": "n.",
+  "ko": "초과; (비용·시간) 초과분",
+  "ex": "We had a cost overrun of fifteen percent.",
+  "exKo": "비용이 15퍼센트 초과됐다.",
+  "order": [
+   "우리는",
+   "가졌다",
+   "15퍼센트의 비용 [초과]를"
+  ],
+  "set": "business",
+  "rank": 579,
+  "tag": "project"
+ },
+ {
+  "id": "bz0580",
+  "w": "handoff",
+  "pos": "n.",
+  "ko": "인계; 업무 전달",
+  "ex": "The handoff between shifts must be clear.",
+  "exKo": "교대 간 인계는 명확해야 한다.",
+  "order": [
+   "[인계]는",
+   "교대 간의",
+   "명확해야 한다"
+  ],
+  "set": "business",
+  "rank": 580,
+  "tag": "project"
+ },
+ {
+  "id": "bz0581",
+  "w": "escalation",
+  "pos": "n.",
+  "ko": "(상부) 보고; 상향 처리",
+  "ex": "This issue needs escalation to the plant manager.",
+  "exKo": "이 문제는 공장장에게 보고해야 한다.",
+  "order": [
+   "이 문제는",
+   "필요하다",
+   "[상부 보고]가",
+   "공장장에게"
+  ],
+  "set": "business",
+  "rank": 581,
+  "tag": "project"
+ },
+ {
+  "id": "bz0582",
+  "w": "outsourcing",
+  "pos": "n.",
+  "ko": "외주; 아웃소싱",
+  "ex": "Outsourcing helped us cut costs.",
+  "exKo": "외주 덕분에 비용을 줄였다.",
+  "order": [
+   "[외주]가",
+   "도왔다",
+   "우리가 비용을 줄이도록"
+  ],
+  "set": "business",
+  "rank": 582,
+  "tag": "company"
+ },
+ {
+  "id": "bz0583",
+  "w": "chairperson",
+  "pos": "n.",
+  "ko": "의장; 회장",
+  "ex": "The chairperson opened the meeting at nine.",
+  "exKo": "의장이 9시에 회의를 시작했다.",
+  "order": [
+   "[의장]이",
+   "시작했다",
+   "회의를",
+   "9시에"
+  ],
+  "set": "business",
+  "rank": 583,
+  "tag": "meeting",
+  "note": "chair라고도 함"
+ },
+ {
+  "id": "bz0584",
+  "w": "keynote",
+  "pos": "n.",
+  "ko": "기조연설",
+  "ex": "The CEO gave the keynote at the conference.",
+  "exKo": "대표가 학회에서 기조연설을 했다.",
+  "order": [
+   "대표가",
+   "했다",
+   "[기조연설]을",
+   "학회에서"
+  ],
+  "set": "business",
+  "rank": 584,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0585",
+  "w": "breakout session",
+  "pos": "n.",
+  "ko": "분과 세션; 소그룹 회의",
+  "ex": "After lunch, we'll split into breakout sessions.",
+  "f": "breakout sessions",
+  "exKo": "점심 후에 소그룹 세션으로 나뉠 거예요.",
+  "order": [
+   "점심 후에",
+   "우리는 나뉠 것이다",
+   "[소그룹 세션]으로"
+  ],
+  "set": "business",
+  "rank": 585,
+  "tag": "meeting"
+ },
+ {
+  "id": "bz0586",
+  "w": "quorum",
+  "pos": "n.",
+  "ko": "정족수",
+  "ex": "We can't vote without a quorum.",
+  "exKo": "정족수가 없으면 표결할 수 없다.",
+  "order": [
+   "우리는",
+   "표결할 수 없다",
+   "[정족수] 없이"
+  ],
+  "set": "business",
+  "rank": 586,
+  "tag": "meeting"
+ },
+ {
+  "id": "bz0587",
+  "w": "Q&A session",
+  "pos": "n.",
+  "ko": "질의응답 시간",
+  "ex": "There will be a Q&A session after the talk.",
+  "exKo": "발표 후에 질의응답 시간이 있습니다.",
+  "order": [
+   "있을 것이다",
+   "[질의응답 시간]이",
+   "발표 후에"
+  ],
+  "set": "business",
+  "rank": 587,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0588",
+  "w": "speaker notes",
+  "pos": "n.",
+  "ko": "발표자 메모",
+  "ex": "I keep my speaker notes on my phone.",
+  "exKo": "발표자 메모를 휴대폰에 넣어 둔다.",
+  "order": [
+   "나는",
+   "둔다",
+   "내 [발표자 메모]를",
+   "휴대폰에"
+  ],
+  "set": "business",
+  "rank": 588,
+  "tag": "presentation"
+ },
+ {
+  "id": "bz0589",
+  "w": "internal memo",
+  "pos": "n.",
+  "ko": "사내 메모; 내부 공문",
+  "ex": "HR sent an internal memo about the holiday.",
+  "exKo": "인사팀이 휴일에 관한 사내 공문을 보냈다.",
+  "order": [
+   "인사팀이",
+   "보냈다",
+   "[사내 공문]을",
+   "휴일에 관한"
+  ],
+  "set": "business",
+  "rank": 589,
+  "tag": "office"
+ },
+ {
+  "id": "bz0590",
+  "w": "e-approval",
+  "pos": "n.",
+  "ko": "전자 결재",
+  "ex": "Please submit the request through e-approval.",
+  "exKo": "요청은 전자 결재로 올려 주세요.",
+  "order": [
+   "올려 주세요",
+   "요청을",
+   "[전자 결재]를 통해"
+  ],
+  "set": "business",
+  "rank": 590,
+  "tag": "company"
+ },
+ {
+  "id": "bz0591",
+  "w": "approval request",
+  "pos": "n.",
+  "ko": "결재 요청; 승인 요청",
+  "ex": "I sent an approval request to my manager.",
+  "exKo": "팀장님께 결재 요청을 보냈다.",
+  "order": [
+   "나는",
+   "보냈다",
+   "[결재 요청]을",
+   "팀장님께"
+  ],
+  "set": "business",
+  "rank": 591,
+  "tag": "company"
+ },
+ {
+  "id": "bz0592",
+  "w": "deadline extension",
+  "pos": "n.",
+  "ko": "마감 연장",
+  "ex": "Can we get a deadline extension of one week?",
+  "exKo": "마감을 일주일 연장받을 수 있을까요?",
+  "order": [
+   "우리가",
+   "받을 수 있을까요",
+   "일주일의 [마감 연장]을"
+  ],
+  "set": "business",
+  "rank": 592,
+  "tag": "schedule"
+ },
+ {
+  "id": "bz0593",
+  "w": "time frame",
+  "pos": "n.",
+  "ko": "기간; 시간 범위",
+  "ex": "What is the time frame for this project?",
+  "exKo": "이 프로젝트 기간은 어떻게 되나요?",
+  "order": [
+   "무엇인가요",
+   "[기간]은",
+   "이 프로젝트의"
+  ],
+  "set": "business",
+  "rank": 593,
+  "tag": "schedule"
+ },
+ {
+  "id": "bz0594",
+  "w": "buyer",
+  "pos": "n.",
+  "ko": "구매 담당자; 바이어",
+  "ex": "The buyer asked for a lower price.",
+  "exKo": "구매 담당자가 더 낮은 가격을 요청했다.",
+  "order": [
+   "[구매 담당자]가",
+   "요청했다",
+   "더 낮은 가격을"
+  ],
+  "set": "business",
+  "rank": 594,
+  "tag": "purchasing"
+ },
+ {
+  "id": "bz0595",
+  "w": "purchasing manager",
+  "pos": "n.",
+  "ko": "구매 부장; 구매 담당 관리자",
+  "ex": "I'll ask our purchasing manager to call you.",
+  "exKo": "구매 담당 관리자에게 전화드리라고 할게요.",
+  "order": [
+   "제가",
+   "요청할게요",
+   "우리 [구매 부장]에게",
+   "당신에게 전화하도록"
+  ],
+  "set": "business",
+  "rank": 595,
+  "tag": "purchasing"
+ },
+ {
+  "id": "bz0596",
+  "w": "plant manager",
+  "pos": "n.",
+  "ko": "공장장",
+  "ex": "The plant manager walks the floor every morning.",
+  "exKo": "공장장은 매일 아침 현장을 돈다.",
+  "order": [
+   "[공장장]은",
+   "돈다",
+   "현장을",
+   "매일 아침"
+  ],
+  "set": "business",
+  "rank": 596,
+  "tag": "company"
+ },
+ {
+  "id": "bz0597",
+  "w": "shift leader",
+  "pos": "n.",
+  "ko": "교대 근무 조장; 반장",
+  "ex": "Tell the shift leader if the machine stops.",
+  "exKo": "기계가 멈추면 조장에게 말하세요.",
+  "order": [
+   "말하세요",
+   "[조장]에게",
+   "기계가 멈추면"
+  ],
+  "set": "business",
+  "rank": 597,
+  "tag": "company"
+ },
+ {
+  "id": "bz0598",
+  "w": "night shift",
+  "pos": "n.",
+  "ko": "야간 근무; 야간조",
+  "ex": "I'm on the night shift this week.",
+  "exKo": "이번 주에 야간 근무다.",
+  "order": [
+   "나는",
+   "[야간 근무]에 있다",
+   "이번 주에"
+  ],
+  "set": "business",
+  "rank": 598,
+  "tag": "hr",
+  "note": "day shift: 주간 근무"
+ },
+ {
+  "id": "bz0599",
+  "w": "public holiday",
+  "pos": "n.",
+  "ko": "공휴일",
+  "ex": "The office is closed on public holidays.",
+  "f": "public holidays",
+  "exKo": "사무실은 공휴일에 문을 닫는다.",
+  "order": [
+   "사무실은",
+   "닫혀 있다",
+   "[공휴일]에"
+  ],
+  "set": "business",
+  "rank": 599,
+  "tag": "hr"
+ },
+ {
+  "id": "bz0600",
+  "w": "year-end bonus",
+  "pos": "n.",
+  "ko": "연말 보너스; 성과급",
+  "ex": "Everyone got a year-end bonus this year.",
+  "exKo": "올해 모두 연말 보너스를 받았다.",
+  "order": [
+   "모두가",
+   "받았다",
+   "[연말 보너스]를",
+   "올해"
+  ],
+  "set": "business",
+  "rank": 600,
+  "tag": "hr"
+ }
+]

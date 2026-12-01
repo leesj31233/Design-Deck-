@@ -17,7 +17,8 @@ import { PHRASES } from "../engflow/content/bank/phrases";
 import { VARIATIONS } from "../engflow/content/bank/variations";
 import { DIAGNOSTIC_ITEMS } from "../engflow/content/bank/diagnostic";
 import { GUIDE } from "../engflow/content/guide";
-import { MIXED_BANKS, TALK_BANKS, sceneOfBank, withDialogue } from "../engflow/content";
+import { MIXED_BANKS, PATTERN_BANKS, TALK_BANKS, sceneOfBank, withDialogue } from "../engflow/content";
+import { PATTERNS } from "../engflow/content/patterns";
 import { DIALOGUE_OVERLAY } from "../engflow/content/bank/dialogue-overlay";
 import { SITUATIONS } from "../engflow/core/types";
 import type { Question } from "../engflow/core/types";
@@ -32,7 +33,7 @@ const seedIds = new Set(SEEDS.map((s) => s.id));
 const ctx = { skillIds, seedIds };
 const issues: QcIssue[] = [];
 
-const banks: Record<string, Question[]> = { "sentences-a": SENTENCES_A, "sentences-b": SENTENCES_B, phrases: PHRASES, variations: VARIATIONS, ...TALK_BANKS, ...MIXED_BANKS };
+const banks: Record<string, Question[]> = { "sentences-a": SENTENCES_A, "sentences-b": SENTENCES_B, phrases: PHRASES, variations: VARIATIONS, ...TALK_BANKS, ...MIXED_BANKS, ...PATTERN_BANKS };
 const selected = Object.entries(banks).filter(([k]) => !only || only === k || (only === "overlay" && !k.startsWith("talk-") && !k.startsWith("roleplay-")));
 // Dialogue overlays are validated together with the questions they belong to.
 const all = selected.flatMap(([, v]) => v).map(withDialogue);
@@ -150,6 +151,27 @@ if (!only || only === "guide") {
       if (joined.replace(/[.?!]$/, "") !== a.sentence.replace(/[.?!]$/, "")) e(`anatomy parts do not join to the sentence: "${joined}" vs "${a.sentence}"`);
     }
   }
+}
+
+// Sentence patterns: examples mark the pattern's part, practice questions point at real patterns, every pattern has practice.
+if (!only || only.startsWith("pattern")) {
+  const ids = new Set<string>();
+  const drills = Object.values(PATTERN_BANKS).flat();
+  for (const p of PATTERNS) {
+    if (only && only !== `pattern-${p.group}`) continue;
+    const e = (message: string) => issues.push({ level: "error", questionId: p.id, message });
+    if (ids.has(p.id)) e("duplicate pattern id");
+    ids.add(p.id);
+    if (p.examples.length < 6) e(`needs ≥6 examples (has ${p.examples.length})`);
+    for (const x of p.examples) {
+      if (x.order.filter((c) => /\[[^\]]+\]/.test(c)).length !== 1) e(`example "${x.en}": order needs exactly one [ ] chunk`);
+      if (x.en.split(/\s+/).length > 22) e(`example "${x.en}" is longer than 22 words`);
+    }
+    if (!p.mistakes.length) e("needs ≥1 typical mistake");
+    const n = drills.filter((q) => q.pattern === p.id).length;
+    if (n < 4) e(`needs ≥4 practice questions (has ${n})`);
+  }
+  for (const q of drills) if (!q.pattern || !PATTERNS.some((p) => p.id === q.pattern)) issues.push({ level: "error", questionId: q.id, message: `pattern "${q.pattern}" is not a known pattern` });
 }
 
 // Summary.

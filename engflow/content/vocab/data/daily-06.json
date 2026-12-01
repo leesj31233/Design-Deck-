@@ -1,0 +1,4226 @@
+[
+ {
+  "id": "dl1251",
+  "w": "weekend",
+  "pos": "n.",
+  "ko": "주말",
+  "ex": "What did you do on the weekend?",
+  "exKo": "주말에 뭐 했어?",
+  "order": [
+   "무엇을",
+   "너는 했니",
+   "[주말]에"
+  ],
+  "set": "daily",
+  "rank": 1251,
+  "tag": "life",
+  "note": "영국은 at the weekend"
+ },
+ {
+  "id": "dl1252",
+  "w": "weekday",
+  "pos": "n.",
+  "ko": "평일",
+  "ex": "The park is quiet on weekdays.",
+  "f": "weekdays",
+  "exKo": "공원은 평일에 조용하다.",
+  "order": [
+   "공원은",
+   "조용하다",
+   "[평일]에"
+  ],
+  "set": "daily",
+  "rank": 1252,
+  "tag": "life"
+ },
+ {
+  "id": "dl1253",
+  "w": "long weekend",
+  "pos": "n.",
+  "ko": "연휴 (긴 주말)",
+  "ex": "Are you going anywhere this long weekend?",
+  "exKo": "이번 연휴에 어디 가?",
+  "order": [
+   "너는 가니",
+   "어디든",
+   "이번 [연휴]에"
+  ],
+  "set": "daily",
+  "rank": 1253,
+  "tag": "life"
+ },
+ {
+  "id": "dl1254",
+  "w": "the day after tomorrow",
+  "pos": "n.",
+  "ko": "모레",
+  "ex": "The package will arrive the day after tomorrow.",
+  "exKo": "택배는 모레 도착한다.",
+  "order": [
+   "택배는",
+   "도착할 것이다",
+   "[모레]"
+  ],
+  "set": "daily",
+  "rank": 1254,
+  "tag": "life"
+ },
+ {
+  "id": "dl1255",
+  "w": "the day before yesterday",
+  "pos": "n.",
+  "ko": "그저께",
+  "ex": "I met him the day before yesterday.",
+  "exKo": "그저께 그를 만났다.",
+  "order": [
+   "나는",
+   "만났다",
+   "그를",
+   "[그저께]"
+  ],
+  "set": "daily",
+  "rank": 1255,
+  "tag": "life"
+ },
+ {
+  "id": "dl1256",
+  "w": "the other day",
+  "pos": "adv.",
+  "ko": "며칠 전에; 일전에",
+  "ex": "I saw your brother the other day.",
+  "exKo": "며칠 전에 네 동생을 봤어.",
+  "order": [
+   "나는",
+   "봤다",
+   "너의 동생을",
+   "[며칠 전에]"
+  ],
+  "set": "daily",
+  "rank": 1256,
+  "tag": "life",
+  "note": "정확한 날짜 없이 '최근에 언젠가'"
+ },
+ {
+  "id": "dl1257",
+  "w": "these days",
+  "pos": "adv.",
+  "ko": "요즘",
+  "ex": "Everyone is so busy these days.",
+  "exKo": "요즘 다들 너무 바쁘다.",
+  "order": [
+   "모두가",
+   "너무 바쁘다",
+   "[요즘]"
+  ],
+  "set": "daily",
+  "rank": 1257,
+  "tag": "life",
+  "note": "nowadays와 비슷함"
+ },
+ {
+  "id": "dl1258",
+  "w": "lately",
+  "pos": "adv.",
+  "ko": "최근에; 요즘",
+  "ex": "I haven't slept well lately.",
+  "exKo": "요즘 잠을 잘 못 잤다.",
+  "order": [
+   "나는",
+   "잘 못 잤다",
+   "[최근에]"
+  ],
+  "set": "daily",
+  "rank": 1258,
+  "tag": "life",
+  "note": "주로 현재완료와 함께 씀"
+ },
+ {
+  "id": "dl1259",
+  "w": "lunchtime",
+  "pos": "n.",
+  "ko": "점심시간",
+  "ex": "Let's talk about it at lunchtime.",
+  "exKo": "점심시간에 얘기하자.",
+  "order": [
+   "얘기하자",
+   "그것에 대해",
+   "[점심시간]에"
+  ],
+  "set": "daily",
+  "rank": 1259,
+  "tag": "life"
+ },
+ {
+  "id": "dl1260",
+  "w": "midnight",
+  "pos": "n.",
+  "ko": "자정; 밤 12시",
+  "ex": "The store is open until midnight.",
+  "exKo": "그 가게는 자정까지 연다.",
+  "order": [
+   "그 가게는",
+   "열려 있다",
+   "[자정]까지"
+  ],
+  "set": "daily",
+  "rank": 1260,
+  "tag": "life",
+  "note": "정오 = noon"
+ },
+ {
+  "id": "dl1261",
+  "w": "overnight",
+  "pos": "adv. / adj.",
+  "ko": "밤새; 하룻밤 사이에",
+  "ex": "We stayed overnight at my parents' house.",
+  "exKo": "우리는 부모님 댁에서 하룻밤 묵었다.",
+  "order": [
+   "우리는",
+   "묵었다",
+   "[하룻밤]",
+   "내 부모님 댁에서"
+  ],
+  "set": "daily",
+  "rank": 1261,
+  "tag": "life",
+  "note": "overnight delivery = 익일 배송"
+ },
+ {
+  "id": "dl1262",
+  "w": "half-day",
+  "pos": "n. / adj.",
+  "ko": "반차; 반나절",
+  "ex": "I'm taking a half-day off on Friday.",
+  "exKo": "금요일에 반차를 낸다.",
+  "order": [
+   "나는",
+   "낸다",
+   "[반나절] 휴가를",
+   "금요일에"
+  ],
+  "set": "daily",
+  "rank": 1262,
+  "tag": "life",
+  "note": "'반차'는 a half-day (off)"
+ },
+ {
+  "id": "dl1263",
+  "w": "daylight saving time",
+  "pos": "n.",
+  "ko": "서머타임",
+  "ex": "Daylight saving time starts in March in the US.",
+  "exKo": "미국은 3월에 서머타임이 시작된다.",
+  "order": [
+   "[서머타임]은",
+   "시작된다",
+   "3월에",
+   "미국에서"
+  ],
+  "set": "daily",
+  "rank": 1263,
+  "tag": "life",
+  "note": "'서머타임'은 영국식 summer time"
+ },
+ {
+  "id": "dl1264",
+  "w": "fortnight",
+  "pos": "n.",
+  "ko": "2주",
+  "ex": "I'll be on vacation for a fortnight.",
+  "exKo": "2주 동안 휴가를 간다.",
+  "order": [
+   "나는",
+   "휴가 중일 것이다",
+   "[2주] 동안"
+  ],
+  "set": "daily",
+  "rank": 1264,
+  "tag": "life",
+  "note": "주로 영국식, 미국은 two weeks"
+ },
+ {
+  "id": "dl1265",
+  "w": "leap year",
+  "pos": "n.",
+  "ko": "윤년",
+  "ex": "February has 29 days in a leap year.",
+  "exKo": "윤년에는 2월이 29일이다.",
+  "order": [
+   "2월은",
+   "가지고 있다",
+   "29일을",
+   "[윤년]에는"
+  ],
+  "set": "daily",
+  "rank": 1265,
+  "tag": "life"
+ },
+ {
+  "id": "dl1266",
+  "w": "lunar calendar",
+  "pos": "n.",
+  "ko": "음력",
+  "ex": "My grandmother's birthday follows the lunar calendar.",
+  "exKo": "할머니 생신은 음력을 따른다.",
+  "order": [
+   "내 할머니의 생신은",
+   "따른다",
+   "[음력]을"
+  ],
+  "set": "daily",
+  "rank": 1266,
+  "tag": "life",
+  "note": "양력 = solar calendar"
+ },
+ {
+  "id": "dl1267",
+  "w": "Lunar New Year",
+  "pos": "n.",
+  "ko": "설날; 음력 설",
+  "ex": "We visit my parents every Lunar New Year.",
+  "exKo": "우리는 설날마다 부모님을 찾아뵌다.",
+  "order": [
+   "우리는",
+   "방문한다",
+   "내 부모님을",
+   "매 [설날]에"
+  ],
+  "set": "daily",
+  "rank": 1267,
+  "tag": "life"
+ },
+ {
+  "id": "dl1268",
+  "w": "Chuseok",
+  "pos": "n.",
+  "ko": "추석",
+  "ex": "Chuseok is like Korean Thanksgiving.",
+  "exKo": "추석은 한국의 추수감사절 같은 것이다.",
+  "order": [
+   "[추석]은",
+   "같다",
+   "한국의 추수감사절"
+  ],
+  "set": "daily",
+  "rank": 1268,
+  "tag": "life",
+  "note": "외국인에게 Korean Thanksgiving이라고 설명"
+ },
+ {
+  "id": "dl1269",
+  "w": "Thanksgiving",
+  "pos": "n.",
+  "ko": "추수감사절",
+  "ex": "Americans eat turkey on Thanksgiving.",
+  "exKo": "미국인들은 추수감사절에 칠면조를 먹는다.",
+  "order": [
+   "미국인들은",
+   "먹는다",
+   "칠면조를",
+   "[추수감사절]에"
+  ],
+  "set": "daily",
+  "rank": 1269,
+  "tag": "life",
+  "note": "11월 넷째 목요일"
+ },
+ {
+  "id": "dl1270",
+  "w": "Christmas Eve",
+  "pos": "n.",
+  "ko": "크리스마스이브",
+  "ex": "We open one present on Christmas Eve.",
+  "exKo": "우리는 크리스마스이브에 선물 하나를 연다.",
+  "order": [
+   "우리는",
+   "연다",
+   "선물 하나를",
+   "[크리스마스이브]에"
+  ],
+  "set": "daily",
+  "rank": 1270,
+  "tag": "life"
+ },
+ {
+  "id": "dl1271",
+  "w": "New Year's Eve",
+  "pos": "n.",
+  "ko": "12월 31일 밤; 섣달그믐",
+  "ex": "We watched fireworks on New Year's Eve.",
+  "exKo": "12월 31일 밤에 불꽃놀이를 봤다.",
+  "order": [
+   "우리는",
+   "봤다",
+   "불꽃놀이를",
+   "[12월 31일 밤]에"
+  ],
+  "set": "daily",
+  "rank": 1271,
+  "tag": "life"
+ },
+ {
+  "id": "dl1272",
+  "w": "New Year's Day",
+  "pos": "n.",
+  "ko": "새해 첫날; 1월 1일",
+  "ex": "Most shops are closed on New Year's Day.",
+  "exKo": "1월 1일에는 대부분 가게가 문을 닫는다.",
+  "order": [
+   "대부분의 가게가",
+   "닫혀 있다",
+   "[새해 첫날]에"
+  ],
+  "set": "daily",
+  "rank": 1272,
+  "tag": "life"
+ },
+ {
+  "id": "dl1273",
+  "w": "Halloween",
+  "pos": "n.",
+  "ko": "핼러윈",
+  "ex": "Kids wear costumes on Halloween.",
+  "exKo": "아이들은 핼러윈에 분장 옷을 입는다.",
+  "order": [
+   "아이들은",
+   "입는다",
+   "분장 옷을",
+   "[핼러윈]에"
+  ],
+  "set": "daily",
+  "rank": 1273,
+  "tag": "life",
+  "note": "10월 31일"
+ },
+ {
+  "id": "dl1274",
+  "w": "birthday party",
+  "pos": "n.",
+  "ko": "생일 파티",
+  "ex": "My son is invited to a birthday party on Saturday.",
+  "exKo": "아들이 토요일 생일 파티에 초대받았다.",
+  "order": [
+   "내 아들은",
+   "초대받았다",
+   "[생일 파티]에",
+   "토요일에"
+  ],
+  "set": "daily",
+  "rank": 1274,
+  "tag": "life"
+ },
+ {
+  "id": "dl1275",
+  "w": "wedding anniversary",
+  "pos": "n.",
+  "ko": "결혼기념일",
+  "ex": "Our wedding anniversary is next week.",
+  "exKo": "우리 결혼기념일이 다음 주다.",
+  "order": [
+   "우리의 [결혼기념일]은",
+   "다음 주다"
+  ],
+  "set": "daily",
+  "rank": 1275,
+  "tag": "life"
+ },
+ {
+  "id": "dl1276",
+  "w": "housewarming",
+  "pos": "n.",
+  "ko": "집들이",
+  "ex": "We're having a housewarming party on Saturday.",
+  "exKo": "토요일에 집들이를 한다.",
+  "order": [
+   "우리는",
+   "할 거다",
+   "[집들이] 파티를",
+   "토요일에"
+  ],
+  "set": "daily",
+  "rank": 1276,
+  "tag": "life"
+ },
+ {
+  "id": "dl1277",
+  "w": "baby shower",
+  "pos": "n.",
+  "ko": "출산 축하 파티",
+  "ex": "We're planning a baby shower for my sister.",
+  "exKo": "언니를 위해 출산 축하 파티를 준비하고 있다.",
+  "order": [
+   "우리는",
+   "계획하고 있다",
+   "[출산 축하 파티]를",
+   "내 언니를 위해"
+  ],
+  "set": "daily",
+  "rank": 1277,
+  "tag": "life"
+ },
+ {
+  "id": "dl1278",
+  "w": "graduation ceremony",
+  "pos": "n.",
+  "ko": "졸업식",
+  "ex": "My parents came to my graduation ceremony.",
+  "exKo": "부모님이 내 졸업식에 오셨다.",
+  "order": [
+   "내 부모님이",
+   "오셨다",
+   "나의 [졸업식]에"
+  ],
+  "set": "daily",
+  "rank": 1278,
+  "tag": "life"
+ },
+ {
+  "id": "dl1279",
+  "w": "family gathering",
+  "pos": "n.",
+  "ko": "가족 모임",
+  "ex": "We have a big family gathering at Chuseok.",
+  "exKo": "추석에는 큰 가족 모임이 있다.",
+  "order": [
+   "우리는",
+   "가진다",
+   "큰 [가족 모임]을",
+   "추석에"
+  ],
+  "set": "daily",
+  "rank": 1279,
+  "tag": "life"
+ },
+ {
+  "id": "dl1280",
+  "w": "family reunion",
+  "pos": "n.",
+  "ko": "가족 상봉; 친척 모임",
+  "ex": "We see all our cousins at the family reunion.",
+  "exKo": "친척 모임에서 사촌들을 다 본다.",
+  "order": [
+   "우리는",
+   "본다",
+   "우리 사촌들을 모두",
+   "[친척 모임]에서"
+  ],
+  "set": "daily",
+  "rank": 1280,
+  "tag": "life"
+ },
+ {
+  "id": "dl1281",
+  "w": "fireworks",
+  "pos": "n.",
+  "ko": "불꽃놀이",
+  "ex": "The fireworks over the river were amazing.",
+  "exKo": "강 위의 불꽃놀이가 정말 멋졌다.",
+  "order": [
+   "[불꽃놀이]가",
+   "강 위의",
+   "정말 멋졌다"
+  ],
+  "set": "daily",
+  "rank": 1281,
+  "tag": "life"
+ },
+ {
+  "id": "dl1282",
+  "w": "greeting card",
+  "pos": "n.",
+  "ko": "축하 카드; 연하장",
+  "ex": "I sent my teacher a greeting card.",
+  "exKo": "선생님께 축하 카드를 보냈다.",
+  "order": [
+   "나는",
+   "보냈다",
+   "나의 선생님께",
+   "[축하 카드]를"
+  ],
+  "set": "daily",
+  "rank": 1282,
+  "tag": "life"
+ },
+ {
+  "id": "dl1283",
+  "w": "in-laws",
+  "pos": "n.",
+  "ko": "시댁; 처가 (식구)",
+  "ex": "We're having dinner with my in-laws tonight.",
+  "exKo": "오늘 밤 처가 식구들과 저녁을 먹는다.",
+  "order": [
+   "우리는",
+   "먹는다",
+   "저녁을",
+   "나의 [처가 식구들]과",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 1283,
+  "tag": "life",
+  "note": "시댁·처가 모두 in-laws"
+ },
+ {
+  "id": "dl1284",
+  "w": "mother-in-law",
+  "pos": "n.",
+  "ko": "시어머니; 장모",
+  "ex": "My mother-in-law makes great kimchi.",
+  "exKo": "장모님은 김치를 정말 잘 담그신다.",
+  "order": [
+   "나의 [장모님]은",
+   "만드신다",
+   "훌륭한 김치를"
+  ],
+  "set": "daily",
+  "rank": 1284,
+  "tag": "life"
+ },
+ {
+  "id": "dl1285",
+  "w": "father-in-law",
+  "pos": "n.",
+  "ko": "시아버지; 장인",
+  "ex": "My father-in-law loves fishing on weekends.",
+  "exKo": "장인어른은 주말마다 낚시를 아주 좋아하신다.",
+  "order": [
+   "나의 [장인어른]은",
+   "아주 좋아하신다",
+   "낚시를",
+   "주말에"
+  ],
+  "set": "daily",
+  "rank": 1285,
+  "tag": "life"
+ },
+ {
+  "id": "dl1286",
+  "w": "son-in-law",
+  "pos": "n.",
+  "ko": "사위",
+  "ex": "He is a good son-in-law to my parents.",
+  "exKo": "그는 우리 부모님께 좋은 사위다.",
+  "order": [
+   "그는",
+   "좋은 [사위]다",
+   "내 부모님께"
+  ],
+  "set": "daily",
+  "rank": 1286,
+  "tag": "life"
+ },
+ {
+  "id": "dl1287",
+  "w": "daughter-in-law",
+  "pos": "n.",
+  "ko": "며느리",
+  "ex": "My mother calls her daughter-in-law every week.",
+  "exKo": "어머니는 매주 며느리에게 전화하신다.",
+  "order": [
+   "내 어머니는",
+   "전화하신다",
+   "그녀의 [며느리]에게",
+   "매주"
+  ],
+  "set": "daily",
+  "rank": 1287,
+  "tag": "life"
+ },
+ {
+  "id": "dl1288",
+  "w": "brother-in-law",
+  "pos": "n.",
+  "ko": "처남; 매형; 시아주버니",
+  "ex": "My brother-in-law works in Busan.",
+  "exKo": "처남은 부산에서 일한다.",
+  "order": [
+   "나의 [처남]은",
+   "일한다",
+   "부산에서"
+  ],
+  "set": "daily",
+  "rank": 1288,
+  "tag": "life",
+  "note": "배우자의 형제, 자매의 남편 모두"
+ },
+ {
+  "id": "dl1289",
+  "w": "sister-in-law",
+  "pos": "n.",
+  "ko": "올케; 처제; 시누이",
+  "ex": "My sister-in-law is a nurse.",
+  "exKo": "처제는 간호사다.",
+  "order": [
+   "나의 [처제]는",
+   "간호사다"
+  ],
+  "set": "daily",
+  "rank": 1289,
+  "tag": "life",
+  "note": "배우자의 자매, 형제의 아내 모두"
+ },
+ {
+  "id": "dl1290",
+  "w": "older sister",
+  "pos": "n.",
+  "ko": "누나; 언니",
+  "ex": "My older sister lives in Canada.",
+  "exKo": "누나는 캐나다에 산다.",
+  "order": [
+   "나의 [누나]는",
+   "산다",
+   "캐나다에"
+  ],
+  "set": "daily",
+  "rank": 1290,
+  "tag": "life",
+  "note": "big sister도 씀"
+ },
+ {
+  "id": "dl1291",
+  "w": "younger brother",
+  "pos": "n.",
+  "ko": "남동생",
+  "ex": "My younger brother is getting married.",
+  "exKo": "남동생이 결혼한다.",
+  "order": [
+   "나의 [남동생]이",
+   "결혼한다"
+  ],
+  "set": "daily",
+  "rank": 1291,
+  "tag": "life",
+  "note": "little brother도 씀"
+ },
+ {
+  "id": "dl1292",
+  "w": "big brother",
+  "pos": "n.",
+  "ko": "형; 오빠",
+  "ex": "My big brother taught me how to swim.",
+  "exKo": "형이 나에게 수영을 가르쳐 줬다.",
+  "order": [
+   "나의 [형]이",
+   "가르쳐 줬다",
+   "나에게",
+   "수영하는 법을"
+  ],
+  "set": "daily",
+  "rank": 1292,
+  "tag": "life",
+  "note": "older brother와 같은 뜻"
+ },
+ {
+  "id": "dl1293",
+  "w": "little sister",
+  "pos": "n.",
+  "ko": "여동생",
+  "ex": "My little sister is still in college.",
+  "exKo": "여동생은 아직 대학생이다.",
+  "order": [
+   "나의 [여동생]은",
+   "아직 있다",
+   "대학에"
+  ],
+  "set": "daily",
+  "rank": 1293,
+  "tag": "life",
+  "note": "younger sister와 같은 뜻"
+ },
+ {
+  "id": "dl1294",
+  "w": "eldest",
+  "pos": "adj. / n.",
+  "ko": "맏이(의); 가장 나이 많은",
+  "ex": "My eldest son is twelve.",
+  "exKo": "큰아들은 열두 살이다.",
+  "order": [
+   "나의 [맏]아들은",
+   "열두 살이다"
+  ],
+  "set": "daily",
+  "rank": 1294,
+  "tag": "life"
+ },
+ {
+  "id": "dl1295",
+  "w": "youngest",
+  "pos": "adj. / n.",
+  "ko": "막내(의); 가장 어린",
+  "ex": "I'm the youngest in my family.",
+  "exKo": "나는 우리 집 막내다.",
+  "order": [
+   "나는",
+   "[막내]다",
+   "우리 가족에서"
+  ],
+  "set": "daily",
+  "rank": 1295,
+  "tag": "life"
+ },
+ {
+  "id": "dl1296",
+  "w": "middle child",
+  "pos": "n.",
+  "ko": "둘째 (가운데 아이)",
+  "ex": "As a middle child, I learned to share.",
+  "exKo": "둘째로 자라서 나누는 법을 배웠다.",
+  "order": [
+   "[가운데 아이]로서",
+   "나는",
+   "배웠다",
+   "나누는 것을"
+  ],
+  "set": "daily",
+  "rank": 1296,
+  "tag": "life"
+ },
+ {
+  "id": "dl1297",
+  "w": "only child",
+  "pos": "n.",
+  "ko": "외동",
+  "ex": "Our daughter is an only child.",
+  "exKo": "우리 딸은 외동이다.",
+  "order": [
+   "우리 딸은",
+   "[외동]이다"
+  ],
+  "set": "daily",
+  "rank": 1297,
+  "tag": "life"
+ },
+ {
+  "id": "dl1298",
+  "w": "twins",
+  "pos": "n.",
+  "ko": "쌍둥이",
+  "ex": "They have twins, a boy and a girl.",
+  "exKo": "그들에게는 아들딸 쌍둥이가 있다.",
+  "order": [
+   "그들은",
+   "있다",
+   "[쌍둥이]가",
+   "남자아이와 여자아이"
+  ],
+  "set": "daily",
+  "rank": 1298,
+  "tag": "life",
+  "note": "한 명은 a twin"
+ },
+ {
+  "id": "dl1299",
+  "w": "siblings",
+  "pos": "n.",
+  "ko": "형제자매",
+  "ex": "Do you have any siblings?",
+  "exKo": "형제자매가 있어요?",
+  "order": [
+   "당신은 있나요",
+   "[형제자매]가"
+  ],
+  "set": "daily",
+  "rank": 1299,
+  "tag": "life"
+ },
+ {
+  "id": "dl1300",
+  "w": "relatives",
+  "pos": "n.",
+  "ko": "친척",
+  "ex": "All our relatives came to the wedding.",
+  "exKo": "친척들이 모두 결혼식에 왔다.",
+  "order": [
+   "우리의 모든 [친척]들이",
+   "왔다",
+   "결혼식에"
+  ],
+  "set": "daily",
+  "rank": 1300,
+  "tag": "life"
+ },
+ {
+  "id": "dl1301",
+  "w": "grandparents",
+  "pos": "n.",
+  "ko": "조부모",
+  "ex": "The kids stay with their grandparents in summer.",
+  "exKo": "아이들은 여름에 조부모님 댁에 머문다.",
+  "order": [
+   "아이들은",
+   "머문다",
+   "그들의 [조부모]와",
+   "여름에"
+  ],
+  "set": "daily",
+  "rank": 1301,
+  "tag": "life"
+ },
+ {
+  "id": "dl1302",
+  "w": "grandson",
+  "pos": "n.",
+  "ko": "손자",
+  "ex": "My father plays soccer with his grandson.",
+  "exKo": "아버지는 손자와 축구를 하신다.",
+  "order": [
+   "내 아버지는",
+   "하신다",
+   "축구를",
+   "그의 [손자]와"
+  ],
+  "set": "daily",
+  "rank": 1302,
+  "tag": "life"
+ },
+ {
+  "id": "dl1303",
+  "w": "granddaughter",
+  "pos": "n.",
+  "ko": "손녀",
+  "ex": "My mother bought a dress for her granddaughter.",
+  "exKo": "어머니가 손녀에게 원피스를 사 주셨다.",
+  "order": [
+   "내 어머니가",
+   "사셨다",
+   "원피스를",
+   "그녀의 [손녀]를 위해"
+  ],
+  "set": "daily",
+  "rank": 1303,
+  "tag": "life"
+ },
+ {
+  "id": "dl1304",
+  "w": "stepfather",
+  "pos": "n.",
+  "ko": "새아버지; 의붓아버지",
+  "ex": "He gets along well with his stepfather.",
+  "exKo": "그는 새아버지와 잘 지낸다.",
+  "order": [
+   "그는",
+   "잘 지낸다",
+   "그의 [새아버지]와"
+  ],
+  "set": "daily",
+  "rank": 1304,
+  "tag": "life",
+  "note": "stepmother = 새어머니"
+ },
+ {
+  "id": "dl1305",
+  "w": "fiance",
+  "pos": "n.",
+  "ko": "약혼자",
+  "ex": "This is my fiance, Minho.",
+  "exKo": "이쪽은 제 약혼자 민호예요.",
+  "order": [
+   "이 사람은",
+   "나의 [약혼자] 민호다"
+  ],
+  "set": "daily",
+  "rank": 1305,
+  "tag": "life",
+  "note": "여성은 fiancée"
+ },
+ {
+  "id": "dl1306",
+  "w": "newlyweds",
+  "pos": "n.",
+  "ko": "신혼부부",
+  "ex": "The newlyweds left for Bali.",
+  "exKo": "신혼부부는 발리로 떠났다.",
+  "order": [
+   "[신혼부부]는",
+   "떠났다",
+   "발리로"
+  ],
+  "set": "daily",
+  "rank": 1306,
+  "tag": "life"
+ },
+ {
+  "id": "dl1307",
+  "w": "single parent",
+  "pos": "n.",
+  "ko": "한부모",
+  "ex": "My friend is raising two kids as a single parent.",
+  "exKo": "내 친구는 한부모로 두 아이를 키우고 있다.",
+  "order": [
+   "내 친구는",
+   "키우고 있다",
+   "두 아이를",
+   "[한부모]로서"
+  ],
+  "set": "daily",
+  "rank": 1307,
+  "tag": "life"
+ },
+ {
+  "id": "dl1308",
+  "w": "boyfriend",
+  "pos": "n.",
+  "ko": "남자 친구",
+  "ex": "Her boyfriend lives in another city.",
+  "exKo": "그녀의 남자 친구는 다른 도시에 산다.",
+  "order": [
+   "그녀의 [남자 친구]는",
+   "산다",
+   "다른 도시에"
+  ],
+  "set": "daily",
+  "rank": 1308,
+  "tag": "life"
+ },
+ {
+  "id": "dl1309",
+  "w": "girlfriend",
+  "pos": "n.",
+  "ko": "여자 친구",
+  "ex": "I met my girlfriend at a book club.",
+  "exKo": "독서 모임에서 여자 친구를 만났다.",
+  "order": [
+   "나는",
+   "만났다",
+   "나의 [여자 친구]를",
+   "독서 모임에서"
+  ],
+  "set": "daily",
+  "rank": 1309,
+  "tag": "life",
+  "note": "여자끼리는 그냥 친구도 girlfriend라 하기도 함"
+ },
+ {
+  "id": "dl1310",
+  "w": "ex",
+  "pos": "n.",
+  "ko": "전 애인; 전 배우자",
+  "ex": "I ran into my ex at the mall.",
+  "exKo": "쇼핑몰에서 전 애인을 우연히 만났다.",
+  "order": [
+   "나는",
+   "우연히 만났다",
+   "나의 [전 애인]을",
+   "쇼핑몰에서"
+  ],
+  "set": "daily",
+  "rank": 1310,
+  "tag": "life",
+  "note": "ex-girlfriend, ex-husband 등"
+ },
+ {
+  "id": "dl1311",
+  "w": "sunny",
+  "pos": "adj.",
+  "ko": "화창한; 햇볕이 잘 드는",
+  "ex": "It's sunny and warm today.",
+  "exKo": "오늘은 화창하고 따뜻하다.",
+  "order": [
+   "오늘은",
+   "[화창하고]",
+   "따뜻하다"
+  ],
+  "set": "daily",
+  "rank": 1311,
+  "tag": "life"
+ },
+ {
+  "id": "dl1312",
+  "w": "cloudy",
+  "pos": "adj.",
+  "ko": "흐린; 구름 낀",
+  "ex": "It was cloudy all day yesterday.",
+  "exKo": "어제는 하루 종일 흐렸다.",
+  "order": [
+   "[흐렸다]",
+   "하루 종일",
+   "어제"
+  ],
+  "set": "daily",
+  "rank": 1312,
+  "tag": "life"
+ },
+ {
+  "id": "dl1313",
+  "w": "windy",
+  "pos": "adj.",
+  "ko": "바람이 많이 부는",
+  "ex": "It's too windy to ride a bike.",
+  "exKo": "바람이 너무 세서 자전거를 못 타겠다.",
+  "order": [
+   "너무 [바람이 분다]",
+   "자전거를 타기에는"
+  ],
+  "set": "daily",
+  "rank": 1313,
+  "tag": "life"
+ },
+ {
+  "id": "dl1314",
+  "w": "humid",
+  "pos": "adj.",
+  "ko": "습한",
+  "ex": "Seoul is very hot and humid in July.",
+  "exKo": "서울은 7월에 아주 덥고 습하다.",
+  "order": [
+   "서울은",
+   "아주 덥고 [습하다]",
+   "7월에"
+  ],
+  "set": "daily",
+  "rank": 1314,
+  "tag": "life"
+ },
+ {
+  "id": "dl1315",
+  "w": "muggy",
+  "pos": "adj.",
+  "ko": "후텁지근한",
+  "ex": "It's so muggy; I'm sweating already.",
+  "exKo": "너무 후텁지근해서 벌써 땀이 난다.",
+  "order": [
+   "너무 [후텁지근하다]",
+   "나는 벌써 땀이 난다"
+  ],
+  "set": "daily",
+  "rank": 1315,
+  "tag": "life",
+  "note": "덥고 습해서 답답한 날씨"
+ },
+ {
+  "id": "dl1316",
+  "w": "chilly",
+  "pos": "adj.",
+  "ko": "쌀쌀한",
+  "ex": "It's a bit chilly; bring a jacket.",
+  "exKo": "좀 쌀쌀하니 재킷 챙겨.",
+  "order": [
+   "조금 [쌀쌀하다]",
+   "가져와",
+   "재킷을"
+  ],
+  "set": "daily",
+  "rank": 1316,
+  "tag": "life",
+  "note": "cold보다 약한 추위"
+ },
+ {
+  "id": "dl1317",
+  "w": "freezing",
+  "pos": "adj.",
+  "ko": "몹시 추운; 얼어붙는",
+  "ex": "It's freezing outside this morning.",
+  "exKo": "오늘 아침 밖이 엄청 춥다.",
+  "order": [
+   "[엄청 춥다]",
+   "밖은",
+   "오늘 아침"
+  ],
+  "set": "daily",
+  "rank": 1317,
+  "tag": "life"
+ },
+ {
+  "id": "dl1318",
+  "w": "foggy",
+  "pos": "adj.",
+  "ko": "안개 낀",
+  "ex": "Drive slowly; it's foggy on the bridge.",
+  "exKo": "다리 위에 안개가 꼈으니 천천히 운전해.",
+  "order": [
+   "운전해",
+   "천천히",
+   "[안개가 꼈다]",
+   "다리 위에"
+  ],
+  "set": "daily",
+  "rank": 1318,
+  "tag": "life"
+ },
+ {
+  "id": "dl1319",
+  "w": "overcast",
+  "pos": "adj.",
+  "ko": "잔뜩 흐린",
+  "ex": "The sky is overcast, but it isn't raining.",
+  "exKo": "하늘은 잔뜩 흐리지만 비는 안 온다.",
+  "order": [
+   "하늘은",
+   "[잔뜩 흐리다]",
+   "하지만 비가 오지 않는다"
+  ],
+  "set": "daily",
+  "rank": 1319,
+  "tag": "life"
+ },
+ {
+  "id": "dl1320",
+  "w": "drizzle",
+  "pos": "n. / v.",
+  "ko": "이슬비; 보슬비가 내리다",
+  "ex": "It's just a light drizzle; we don't need umbrellas.",
+  "exKo": "그냥 보슬비니까 우산 필요 없어.",
+  "order": [
+   "그것은",
+   "그냥 가벼운 [보슬비]다",
+   "우리는 필요 없다",
+   "우산이"
+  ],
+  "set": "daily",
+  "rank": 1320,
+  "tag": "life"
+ },
+ {
+  "id": "dl1321",
+  "w": "downpour",
+  "pos": "n.",
+  "ko": "폭우; 억수",
+  "ex": "We got caught in a sudden downpour.",
+  "exKo": "갑자기 쏟아진 폭우를 만났다.",
+  "order": [
+   "우리는",
+   "갇혔다",
+   "갑작스러운 [폭우]에"
+  ],
+  "set": "daily",
+  "rank": 1321,
+  "tag": "life"
+ },
+ {
+  "id": "dl1322",
+  "w": "thunderstorm",
+  "pos": "n.",
+  "ko": "뇌우; 천둥 번개를 동반한 폭풍",
+  "ex": "The flight was delayed by a thunderstorm.",
+  "exKo": "뇌우 때문에 비행기가 지연됐다.",
+  "order": [
+   "비행기가",
+   "지연됐다",
+   "[뇌우]로"
+  ],
+  "set": "daily",
+  "rank": 1322,
+  "tag": "life"
+ },
+ {
+  "id": "dl1323",
+  "w": "lightning",
+  "pos": "n.",
+  "ko": "번개",
+  "ex": "Lightning hit a tree near our house.",
+  "exKo": "번개가 우리 집 근처 나무에 떨어졌다.",
+  "order": [
+   "[번개]가",
+   "쳤다",
+   "나무를",
+   "우리 집 근처의"
+  ],
+  "set": "daily",
+  "rank": 1323,
+  "tag": "life",
+  "note": "천둥 = thunder"
+ },
+ {
+  "id": "dl1324",
+  "w": "heat wave",
+  "pos": "n.",
+  "ko": "폭염",
+  "ex": "The heat wave lasted for two weeks.",
+  "exKo": "폭염이 2주 동안 계속됐다.",
+  "order": [
+   "[폭염]이",
+   "계속됐다",
+   "2주 동안"
+  ],
+  "set": "daily",
+  "rank": 1324,
+  "tag": "life"
+ },
+ {
+  "id": "dl1325",
+  "w": "cold wave",
+  "pos": "n.",
+  "ko": "한파",
+  "ex": "A cold wave is coming this weekend.",
+  "exKo": "이번 주말에 한파가 온다.",
+  "order": [
+   "[한파]가",
+   "오고 있다",
+   "이번 주말에"
+  ],
+  "set": "daily",
+  "rank": 1325,
+  "tag": "life",
+  "note": "cold snap도 씀"
+ },
+ {
+  "id": "dl1326",
+  "w": "fine dust",
+  "pos": "n.",
+  "ko": "미세먼지",
+  "ex": "Wear a mask; the fine dust is bad today.",
+  "exKo": "오늘 미세먼지가 심하니 마스크 써.",
+  "order": [
+   "써",
+   "마스크를",
+   "[미세먼지]가",
+   "나쁘다",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 1326,
+  "tag": "life",
+  "note": "외국에서는 air pollution이라고 하면 잘 통함"
+ },
+ {
+  "id": "dl1327",
+  "w": "yellow dust",
+  "pos": "n.",
+  "ko": "황사",
+  "ex": "Yellow dust comes from China every spring.",
+  "exKo": "매년 봄 중국에서 황사가 온다.",
+  "order": [
+   "[황사]가",
+   "온다",
+   "중국에서",
+   "매년 봄"
+  ],
+  "set": "daily",
+  "rank": 1327,
+  "tag": "life"
+ },
+ {
+  "id": "dl1328",
+  "w": "rainy season",
+  "pos": "n.",
+  "ko": "장마철; 우기",
+  "ex": "The rainy season starts in late June.",
+  "exKo": "장마는 6월 말에 시작된다.",
+  "order": [
+   "[장마철]은",
+   "시작된다",
+   "6월 말에"
+  ],
+  "set": "daily",
+  "rank": 1328,
+  "tag": "life",
+  "note": "monsoon season도 씀"
+ },
+ {
+  "id": "dl1329",
+  "w": "typhoon",
+  "pos": "n.",
+  "ko": "태풍",
+  "ex": "The typhoon canceled all flights to Jeju.",
+  "exKo": "태풍으로 제주행 항공편이 모두 취소됐다.",
+  "order": [
+   "[태풍]이",
+   "취소시켰다",
+   "모든 항공편을",
+   "제주로 가는"
+  ],
+  "set": "daily",
+  "rank": 1329,
+  "tag": "life"
+ },
+ {
+  "id": "dl1330",
+  "w": "sleet",
+  "pos": "n.",
+  "ko": "진눈깨비",
+  "ex": "The rain turned into sleet at night.",
+  "exKo": "밤에 비가 진눈깨비로 바뀌었다.",
+  "order": [
+   "비가",
+   "바뀌었다",
+   "[진눈깨비]로",
+   "밤에"
+  ],
+  "set": "daily",
+  "rank": 1330,
+  "tag": "life"
+ },
+ {
+  "id": "dl1331",
+  "w": "gust",
+  "pos": "n.",
+  "ko": "돌풍; 세찬 바람",
+  "ex": "A gust of wind blew my hat away.",
+  "exKo": "돌풍이 불어 모자가 날아갔다.",
+  "order": [
+   "한 [돌풍]이",
+   "날려 보냈다",
+   "내 모자를"
+  ],
+  "set": "daily",
+  "rank": 1331,
+  "tag": "life"
+ },
+ {
+  "id": "dl1332",
+  "w": "puddle",
+  "pos": "n.",
+  "ko": "물웅덩이",
+  "ex": "The kids love jumping in puddles.",
+  "f": "puddles",
+  "exKo": "아이들은 물웅덩이에서 뛰는 걸 좋아한다.",
+  "order": [
+   "아이들은",
+   "아주 좋아한다",
+   "뛰는 것을",
+   "[물웅덩이]에서"
+  ],
+  "set": "daily",
+  "rank": 1332,
+  "tag": "life"
+ },
+ {
+  "id": "dl1333",
+  "w": "below zero",
+  "pos": "adj.",
+  "ko": "영하의",
+  "ex": "It was ten degrees below zero last night.",
+  "exKo": "어젯밤은 영하 10도였다.",
+  "order": [
+   "그것은",
+   "10도였다",
+   "[영하]",
+   "어젯밤"
+  ],
+  "set": "daily",
+  "rank": 1333,
+  "tag": "life",
+  "note": "minus ten degrees라고도 함"
+ },
+ {
+  "id": "dl1334",
+  "w": "Celsius",
+  "pos": "n.",
+  "ko": "섭씨",
+  "ex": "It's 30 degrees Celsius today.",
+  "exKo": "오늘은 섭씨 30도다.",
+  "order": [
+   "오늘은",
+   "30도 [섭씨]다"
+  ],
+  "set": "daily",
+  "rank": 1334,
+  "tag": "life",
+  "note": "미국은 화씨 Fahrenheit 사용"
+ },
+ {
+  "id": "dl1335",
+  "w": "weather forecast",
+  "pos": "n.",
+  "ko": "일기 예보",
+  "ex": "The weather forecast says it will rain tomorrow.",
+  "exKo": "일기 예보에서 내일 비가 온다고 한다.",
+  "order": [
+   "[일기 예보]는",
+   "말한다",
+   "내일 비가 올 것이라고"
+  ],
+  "set": "daily",
+  "rank": 1335,
+  "tag": "life"
+ },
+ {
+  "id": "dl1336",
+  "w": "cherry blossoms",
+  "pos": "n.",
+  "ko": "벚꽃",
+  "ex": "Let's go see the cherry blossoms this weekend.",
+  "exKo": "이번 주말에 벚꽃 보러 가자.",
+  "order": [
+   "가자",
+   "보러",
+   "[벚꽃]을",
+   "이번 주말에"
+  ],
+  "set": "daily",
+  "rank": 1336,
+  "tag": "life"
+ },
+ {
+  "id": "dl1337",
+  "w": "autumn leaves",
+  "pos": "n.",
+  "ko": "단풍",
+  "ex": "The autumn leaves in Seoraksan are beautiful.",
+  "exKo": "설악산 단풍이 아름답다.",
+  "order": [
+   "[단풍]이",
+   "설악산의",
+   "아름답다"
+  ],
+  "set": "daily",
+  "rank": 1337,
+  "tag": "life",
+  "note": "fall colors, fall foliage도 씀"
+ },
+ {
+  "id": "dl1338",
+  "w": "snowman",
+  "pos": "n.",
+  "ko": "눈사람",
+  "ex": "The kids built a snowman in the yard.",
+  "exKo": "아이들이 마당에 눈사람을 만들었다.",
+  "order": [
+   "아이들이",
+   "만들었다",
+   "[눈사람]을",
+   "마당에"
+  ],
+  "set": "daily",
+  "rank": 1338,
+  "tag": "life"
+ },
+ {
+  "id": "dl1339",
+  "w": "sunrise",
+  "pos": "n.",
+  "ko": "일출; 해돋이",
+  "ex": "We watched the sunrise on New Year's Day.",
+  "exKo": "1월 1일에 해돋이를 봤다.",
+  "order": [
+   "우리는",
+   "봤다",
+   "[일출]을",
+   "새해 첫날에"
+  ],
+  "set": "daily",
+  "rank": 1339,
+  "tag": "life"
+ },
+ {
+  "id": "dl1340",
+  "w": "sunset",
+  "pos": "n.",
+  "ko": "일몰; 해 질 녘",
+  "ex": "The sunset over the sea was beautiful.",
+  "exKo": "바다 위로 지는 해가 아름다웠다.",
+  "order": [
+   "[일몰]이",
+   "바다 위의",
+   "아름다웠다"
+  ],
+  "set": "daily",
+  "rank": 1340,
+  "tag": "life"
+ },
+ {
+  "id": "dl1341",
+  "w": "downtown",
+  "pos": "adv. / n.",
+  "ko": "시내에; 도심",
+  "ex": "I work downtown, near city hall.",
+  "exKo": "나는 시청 근처 시내에서 일한다.",
+  "order": [
+   "나는",
+   "일한다",
+   "[시내에서]",
+   "시청 근처"
+  ],
+  "set": "daily",
+  "rank": 1341,
+  "tag": "life"
+ },
+ {
+  "id": "dl1342",
+  "w": "city center",
+  "pos": "n.",
+  "ko": "도심; 시내 중심가",
+  "ex": "The hotel is in the city center.",
+  "exKo": "호텔은 시내 중심가에 있다.",
+  "order": [
+   "호텔은",
+   "있다",
+   "[도심]에"
+  ],
+  "set": "daily",
+  "rank": 1342,
+  "tag": "life"
+ },
+ {
+  "id": "dl1343",
+  "w": "city hall",
+  "pos": "n.",
+  "ko": "시청",
+  "ex": "Get off at City Hall Station.",
+  "f": "City Hall",
+  "exKo": "시청역에서 내려.",
+  "order": [
+   "내려",
+   "[시청]역에서"
+  ],
+  "set": "daily",
+  "rank": 1343,
+  "tag": "life"
+ },
+ {
+  "id": "dl1344",
+  "w": "neighborhood",
+  "pos": "n.",
+  "ko": "동네; 이웃",
+  "ex": "I love this quiet neighborhood.",
+  "exKo": "이 조용한 동네가 정말 좋다.",
+  "order": [
+   "나는",
+   "아주 좋아한다",
+   "이 조용한 [동네]를"
+  ],
+  "set": "daily",
+  "rank": 1344,
+  "tag": "life"
+ },
+ {
+  "id": "dl1345",
+  "w": "suburb",
+  "pos": "n.",
+  "ko": "교외; 근교",
+  "ex": "We moved to a suburb with good schools.",
+  "exKo": "우리는 학교가 좋은 교외로 이사했다.",
+  "order": [
+   "우리는",
+   "이사했다",
+   "[교외]로",
+   "좋은 학교가 있는"
+  ],
+  "set": "daily",
+  "rank": 1345,
+  "tag": "life",
+  "note": "the suburbs = 교외 지역"
+ },
+ {
+  "id": "dl1346",
+  "w": "countryside",
+  "pos": "n.",
+  "ko": "시골",
+  "ex": "My parents live in the countryside.",
+  "exKo": "부모님은 시골에 사신다.",
+  "order": [
+   "내 부모님은",
+   "사신다",
+   "[시골]에"
+  ],
+  "set": "daily",
+  "rank": 1346,
+  "tag": "life"
+ },
+ {
+  "id": "dl1347",
+  "w": "hometown",
+  "pos": "n.",
+  "ko": "고향",
+  "ex": "My hometown is a small city near the sea.",
+  "exKo": "내 고향은 바닷가의 작은 도시다.",
+  "order": [
+   "나의 [고향]은",
+   "작은 도시다",
+   "바다 근처의"
+  ],
+  "set": "daily",
+  "rank": 1347,
+  "tag": "life"
+ },
+ {
+  "id": "dl1348",
+  "w": "skyscraper",
+  "pos": "n.",
+  "ko": "고층 빌딩",
+  "ex": "The city is full of tall skyscrapers.",
+  "f": "skyscrapers",
+  "exKo": "그 도시는 높은 고층 빌딩으로 가득하다.",
+  "order": [
+   "그 도시는",
+   "가득하다",
+   "높은 [고층 빌딩]으로"
+  ],
+  "set": "daily",
+  "rank": 1348,
+  "tag": "life"
+ },
+ {
+  "id": "dl1349",
+  "w": "community center",
+  "pos": "n.",
+  "ko": "주민 센터; 문화 센터",
+  "ex": "My mom takes a dance class at the community center.",
+  "exKo": "엄마는 주민 센터에서 댄스 수업을 들으신다.",
+  "order": [
+   "내 엄마는",
+   "들으신다",
+   "댄스 수업을",
+   "[주민 센터]에서"
+  ],
+  "set": "daily",
+  "rank": 1349,
+  "tag": "life"
+ },
+ {
+  "id": "dl1350",
+  "w": "police station",
+  "pos": "n.",
+  "ko": "경찰서; 파출소",
+  "ex": "I took the lost wallet to the police station.",
+  "exKo": "주운 지갑을 경찰서에 가져다줬다.",
+  "order": [
+   "나는",
+   "가져갔다",
+   "잃어버린 지갑을",
+   "[경찰서]에"
+  ],
+  "set": "daily",
+  "rank": 1350,
+  "tag": "life"
+ },
+ {
+  "id": "dl1351",
+  "w": "fire station",
+  "pos": "n.",
+  "ko": "소방서",
+  "ex": "There's a fire station across from our school.",
+  "exKo": "학교 맞은편에 소방서가 있다.",
+  "order": [
+   "있다",
+   "[소방서]가",
+   "우리 학교 맞은편에"
+  ],
+  "set": "daily",
+  "rank": 1351,
+  "tag": "life"
+ },
+ {
+  "id": "dl1352",
+  "w": "playground",
+  "pos": "n.",
+  "ko": "놀이터; 운동장",
+  "ex": "The kids are playing at the playground.",
+  "exKo": "애들이 놀이터에서 놀고 있다.",
+  "order": [
+   "아이들이",
+   "놀고 있다",
+   "[놀이터]에서"
+  ],
+  "set": "daily",
+  "rank": 1352,
+  "tag": "life"
+ },
+ {
+  "id": "dl1353",
+  "w": "bus terminal",
+  "pos": "n.",
+  "ko": "버스 터미널",
+  "ex": "The express bus leaves from the bus terminal.",
+  "exKo": "고속버스는 버스 터미널에서 출발한다.",
+  "order": [
+   "고속버스는",
+   "떠난다",
+   "[버스 터미널]에서"
+  ],
+  "set": "daily",
+  "rank": 1353,
+  "tag": "life"
+ },
+ {
+  "id": "dl1354",
+  "w": "public restroom",
+  "pos": "n.",
+  "ko": "공중화장실",
+  "ex": "Is there a public restroom around here?",
+  "exKo": "이 근처에 공중화장실 있나요?",
+  "order": [
+   "있나요",
+   "[공중화장실]이",
+   "이 근처에"
+  ],
+  "set": "daily",
+  "rank": 1354,
+  "tag": "life",
+  "note": "restroom은 미국, toilet은 영국에서 흔함"
+ },
+ {
+  "id": "dl1355",
+  "w": "construction site",
+  "pos": "n.",
+  "ko": "공사 현장",
+  "ex": "There's a noisy construction site next to my office.",
+  "exKo": "사무실 옆에 시끄러운 공사 현장이 있다.",
+  "order": [
+   "있다",
+   "시끄러운 [공사 현장]이",
+   "내 사무실 옆에"
+  ],
+  "set": "daily",
+  "rank": 1355,
+  "tag": "life"
+ },
+ {
+  "id": "dl1356",
+  "w": "parking garage",
+  "pos": "n.",
+  "ko": "주차 건물; 실내 주차장",
+  "ex": "I parked on the third floor of the parking garage.",
+  "exKo": "주차 건물 3층에 주차했다.",
+  "order": [
+   "나는",
+   "주차했다",
+   "3층에",
+   "[주차 건물]의"
+  ],
+  "set": "daily",
+  "rank": 1356,
+  "tag": "life"
+ },
+ {
+  "id": "dl1357",
+  "w": "street vendor",
+  "pos": "n.",
+  "ko": "노점상",
+  "ex": "I bought some fruit from a street vendor.",
+  "exKo": "노점상에게서 과일을 좀 샀다.",
+  "order": [
+   "나는",
+   "샀다",
+   "과일을 좀",
+   "[노점상]에게서"
+  ],
+  "set": "daily",
+  "rank": 1357,
+  "tag": "life"
+ },
+ {
+  "id": "dl1358",
+  "w": "plaza",
+  "pos": "n.",
+  "ko": "광장",
+  "ex": "Let's meet in the plaza in front of the station.",
+  "exKo": "역 앞 광장에서 만나자.",
+  "order": [
+   "만나자",
+   "[광장]에서",
+   "역 앞의"
+  ],
+  "set": "daily",
+  "rank": 1358,
+  "tag": "life"
+ },
+ {
+  "id": "dl1359",
+  "w": "walking trail",
+  "pos": "n.",
+  "ko": "산책로",
+  "ex": "There's a nice walking trail along the river.",
+  "exKo": "강을 따라 좋은 산책로가 있다.",
+  "order": [
+   "있다",
+   "좋은 [산책로]가",
+   "강을 따라"
+  ],
+  "set": "daily",
+  "rank": 1359,
+  "tag": "life"
+ },
+ {
+  "id": "dl1360",
+  "w": "bike path",
+  "pos": "n.",
+  "ko": "자전거 도로",
+  "ex": "I ride to work on the bike path.",
+  "exKo": "자전거 도로로 출근한다.",
+  "order": [
+   "나는",
+   "타고 간다",
+   "직장에",
+   "[자전거 도로]로"
+  ],
+  "set": "daily",
+  "rank": 1360,
+  "tag": "life",
+  "note": "bike lane도 씀"
+ },
+ {
+  "id": "dl1361",
+  "w": "streetlight",
+  "pos": "n.",
+  "ko": "가로등",
+  "ex": "The streetlight in front of my house is broken.",
+  "exKo": "우리 집 앞 가로등이 고장 났다.",
+  "order": [
+   "[가로등]이",
+   "내 집 앞의",
+   "고장 났다"
+  ],
+  "set": "daily",
+  "rank": 1361,
+  "tag": "life"
+ },
+ {
+  "id": "dl1362",
+  "w": "bookstore",
+  "pos": "n.",
+  "ko": "서점",
+  "ex": "Let's meet at the bookstore on the corner.",
+  "exKo": "모퉁이에 있는 서점에서 만나자.",
+  "order": [
+   "만나자",
+   "[서점]에서",
+   "모퉁이의"
+  ],
+  "set": "daily",
+  "rank": 1362,
+  "tag": "life",
+  "note": "영국식 bookshop"
+ },
+ {
+  "id": "dl1363",
+  "w": "stationery store",
+  "pos": "n.",
+  "ko": "문구점",
+  "ex": "I bought pens at the stationery store.",
+  "exKo": "문구점에서 펜을 샀다.",
+  "order": [
+   "나는",
+   "샀다",
+   "펜을",
+   "[문구점]에서"
+  ],
+  "set": "daily",
+  "rank": 1363,
+  "tag": "life",
+  "note": "stationery = 문구류"
+ },
+ {
+  "id": "dl1364",
+  "w": "vet",
+  "pos": "n.",
+  "ko": "수의사; 동물 병원",
+  "ex": "I took my dog to the vet.",
+  "exKo": "강아지를 동물 병원에 데려갔다.",
+  "order": [
+   "나는",
+   "데려갔다",
+   "내 개를",
+   "[동물 병원]에"
+  ],
+  "set": "daily",
+  "rank": 1364,
+  "tag": "life",
+  "note": "veterinarian의 줄임말"
+ },
+ {
+  "id": "dl1365",
+  "w": "animal shelter",
+  "pos": "n.",
+  "ko": "동물 보호소",
+  "ex": "We adopted our cat from an animal shelter.",
+  "exKo": "우리는 동물 보호소에서 고양이를 입양했다.",
+  "order": [
+   "우리는",
+   "입양했다",
+   "우리 고양이를",
+   "[동물 보호소]에서"
+  ],
+  "set": "daily",
+  "rank": 1365,
+  "tag": "life"
+ },
+ {
+  "id": "dl1366",
+  "w": "puppy",
+  "pos": "n.",
+  "ko": "강아지",
+  "ex": "My daughter wants a puppy for her birthday.",
+  "exKo": "딸이 생일 선물로 강아지를 원한다.",
+  "order": [
+   "내 딸은",
+   "원한다",
+   "[강아지]를",
+   "그녀의 생일에"
+  ],
+  "set": "daily",
+  "rank": 1366,
+  "tag": "life",
+  "note": "다 큰 개는 dog"
+ },
+ {
+  "id": "dl1367",
+  "w": "kitten",
+  "pos": "n.",
+  "ko": "새끼 고양이",
+  "ex": "The kitten is sleeping on the sofa.",
+  "exKo": "새끼 고양이가 소파에서 자고 있다.",
+  "order": [
+   "[새끼 고양이]가",
+   "자고 있다",
+   "소파 위에서"
+  ],
+  "set": "daily",
+  "rank": 1367,
+  "tag": "life"
+ },
+ {
+  "id": "dl1368",
+  "w": "stray cat",
+  "pos": "n.",
+  "ko": "길고양이",
+  "ex": "My neighbor feeds the stray cats.",
+  "f": "stray cats",
+  "exKo": "이웃이 길고양이들에게 밥을 준다.",
+  "order": [
+   "내 이웃은",
+   "먹이를 준다",
+   "[길고양이]들에게"
+  ],
+  "set": "daily",
+  "rank": 1368,
+  "tag": "life",
+  "note": "stray dog = 떠돌이 개"
+ },
+ {
+  "id": "dl1369",
+  "w": "paw",
+  "pos": "n.",
+  "ko": "(동물의) 발",
+  "ex": "The dog gave me his paw.",
+  "exKo": "강아지가 나에게 앞발을 내밀었다.",
+  "order": [
+   "그 개가",
+   "줬다",
+   "나에게",
+   "그의 [발]을"
+  ],
+  "set": "daily",
+  "rank": 1369,
+  "tag": "life"
+ },
+ {
+  "id": "dl1370",
+  "w": "goldfish",
+  "pos": "n.",
+  "ko": "금붕어",
+  "ex": "My son keeps two goldfish in a bowl.",
+  "exKo": "아들은 어항에 금붕어 두 마리를 키운다.",
+  "order": [
+   "내 아들은",
+   "키운다",
+   "두 마리 [금붕어]를",
+   "어항에"
+  ],
+  "set": "daily",
+  "rank": 1370,
+  "tag": "life",
+  "note": "복수도 goldfish"
+ },
+ {
+  "id": "dl1371",
+  "w": "hamster",
+  "pos": "n.",
+  "ko": "햄스터",
+  "ex": "Our hamster runs on its wheel all night.",
+  "exKo": "우리 햄스터는 밤새 쳇바퀴를 돈다.",
+  "order": [
+   "우리 [햄스터]는",
+   "달린다",
+   "그것의 쳇바퀴 위에서",
+   "밤새"
+  ],
+  "set": "daily",
+  "rank": 1371,
+  "tag": "life"
+ },
+ {
+  "id": "dl1372",
+  "w": "parrot",
+  "pos": "n.",
+  "ko": "앵무새",
+  "ex": "The parrot can say hello.",
+  "exKo": "그 앵무새는 '안녕'이라고 말할 수 있다.",
+  "order": [
+   "그 [앵무새]는",
+   "말할 수 있다",
+   "안녕을"
+  ],
+  "set": "daily",
+  "rank": 1372,
+  "tag": "life"
+ },
+ {
+  "id": "dl1373",
+  "w": "kindergarten",
+  "pos": "n.",
+  "ko": "유치원",
+  "ex": "My daughter started kindergarten this year.",
+  "exKo": "딸이 올해 유치원에 들어갔다.",
+  "order": [
+   "내 딸은",
+   "시작했다",
+   "[유치원]을",
+   "올해"
+  ],
+  "set": "daily",
+  "rank": 1373,
+  "tag": "life"
+ },
+ {
+  "id": "dl1374",
+  "w": "daycare",
+  "pos": "n.",
+  "ko": "어린이집",
+  "ex": "I drop my son off at daycare at eight.",
+  "exKo": "8시에 아들을 어린이집에 데려다준다.",
+  "order": [
+   "나는",
+   "데려다준다",
+   "내 아들을",
+   "[어린이집]에",
+   "8시에"
+  ],
+  "set": "daily",
+  "rank": 1374,
+  "tag": "life"
+ },
+ {
+  "id": "dl1375",
+  "w": "elementary school",
+  "pos": "n.",
+  "ko": "초등학교",
+  "ex": "My son is in his third year of elementary school.",
+  "exKo": "아들은 초등학교 3학년이다.",
+  "order": [
+   "내 아들은",
+   "있다",
+   "3학년에",
+   "[초등학교]의"
+  ],
+  "set": "daily",
+  "rank": 1375,
+  "tag": "life",
+  "note": "영국식 primary school"
+ },
+ {
+  "id": "dl1376",
+  "w": "middle school",
+  "pos": "n.",
+  "ko": "중학교",
+  "ex": "Middle school students have a lot of homework.",
+  "exKo": "중학생들은 숙제가 많다.",
+  "order": [
+   "[중학교] 학생들은",
+   "있다",
+   "많은 숙제가"
+  ],
+  "set": "daily",
+  "rank": 1376,
+  "tag": "life"
+ },
+ {
+  "id": "dl1377",
+  "w": "high school",
+  "pos": "n.",
+  "ko": "고등학교",
+  "ex": "We were best friends in high school.",
+  "exKo": "우리는 고등학교 때 단짝이었다.",
+  "order": [
+   "우리는",
+   "단짝이었다",
+   "[고등학교]에서"
+  ],
+  "set": "daily",
+  "rank": 1377,
+  "tag": "life"
+ },
+ {
+  "id": "dl1378",
+  "w": "homeroom teacher",
+  "pos": "n.",
+  "ko": "담임 선생님",
+  "ex": "I met my son's homeroom teacher today.",
+  "exKo": "오늘 아들의 담임 선생님을 만났다.",
+  "order": [
+   "나는",
+   "만났다",
+   "내 아들의 [담임 선생님]을",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 1378,
+  "tag": "life"
+ },
+ {
+  "id": "dl1379",
+  "w": "classmate",
+  "pos": "n.",
+  "ko": "반 친구",
+  "ex": "He was my classmate in college.",
+  "exKo": "그는 대학 때 같은 반 친구였다.",
+  "order": [
+   "그는",
+   "나의 [동기]였다",
+   "대학에서"
+  ],
+  "set": "daily",
+  "rank": 1379,
+  "tag": "life"
+ },
+ {
+  "id": "dl1380",
+  "w": "first grader",
+  "pos": "n.",
+  "ko": "1학년생",
+  "ex": "My daughter is a first grader this year.",
+  "exKo": "딸은 올해 1학년이다.",
+  "order": [
+   "내 딸은",
+   "[1학년생]이다",
+   "올해"
+  ],
+  "set": "daily",
+  "rank": 1380,
+  "tag": "life"
+ },
+ {
+  "id": "dl1381",
+  "w": "report card",
+  "pos": "n.",
+  "ko": "성적표",
+  "ex": "He was happy with his report card.",
+  "exKo": "그는 성적표를 보고 기뻐했다.",
+  "order": [
+   "그는",
+   "기뻐했다",
+   "그의 [성적표]에"
+  ],
+  "set": "daily",
+  "rank": 1381,
+  "tag": "life"
+ },
+ {
+  "id": "dl1382",
+  "w": "midterm",
+  "pos": "n.",
+  "ko": "중간고사",
+  "ex": "I have to study for my midterms.",
+  "f": "midterms",
+  "exKo": "중간고사 공부를 해야 한다.",
+  "order": [
+   "나는",
+   "공부해야 한다",
+   "나의 [중간고사]를 위해"
+  ],
+  "set": "daily",
+  "rank": 1382,
+  "tag": "life",
+  "note": "기말고사 = final exam"
+ },
+ {
+  "id": "dl1383",
+  "w": "final exam",
+  "pos": "n.",
+  "ko": "기말고사",
+  "ex": "Our final exams start next Monday.",
+  "f": "final exams",
+  "exKo": "기말고사가 다음 주 월요일에 시작된다.",
+  "order": [
+   "우리의 [기말고사]가",
+   "시작된다",
+   "다음 월요일에"
+  ],
+  "set": "daily",
+  "rank": 1383,
+  "tag": "life"
+ },
+ {
+  "id": "dl1384",
+  "w": "entrance exam",
+  "pos": "n.",
+  "ko": "입학시험",
+  "ex": "She is studying hard for the entrance exam.",
+  "exKo": "그녀는 입학시험을 위해 열심히 공부하고 있다.",
+  "order": [
+   "그녀는",
+   "열심히 공부하고 있다",
+   "[입학시험]을 위해"
+  ],
+  "set": "daily",
+  "rank": 1384,
+  "tag": "life",
+  "note": "한국 수능 = the college entrance exam"
+ },
+ {
+  "id": "dl1385",
+  "w": "cram school",
+  "pos": "n.",
+  "ko": "학원 (입시)",
+  "ex": "My son goes to cram school after class.",
+  "exKo": "아들은 수업 후에 학원에 간다.",
+  "order": [
+   "내 아들은",
+   "간다",
+   "[학원]에",
+   "수업 후에"
+  ],
+  "set": "daily",
+  "rank": 1385,
+  "tag": "life",
+  "note": "academy, hagwon이라고도 함"
+ },
+ {
+  "id": "dl1386",
+  "w": "after-school program",
+  "pos": "n.",
+  "ko": "방과 후 수업",
+  "ex": "She joined an after-school program for art.",
+  "exKo": "그녀는 미술 방과 후 수업에 들어갔다.",
+  "order": [
+   "그녀는",
+   "들어갔다",
+   "[방과 후 수업]에",
+   "미술을 위한"
+  ],
+  "set": "daily",
+  "rank": 1386,
+  "tag": "life"
+ },
+ {
+  "id": "dl1387",
+  "w": "private lessons",
+  "pos": "n.",
+  "ko": "개인 레슨; 과외",
+  "ex": "My daughter takes private lessons in piano.",
+  "exKo": "딸은 피아노 개인 레슨을 받는다.",
+  "order": [
+   "내 딸은",
+   "받는다",
+   "[개인 레슨]을",
+   "피아노에서"
+  ],
+  "set": "daily",
+  "rank": 1387,
+  "tag": "life"
+ },
+ {
+  "id": "dl1388",
+  "w": "parent-teacher meeting",
+  "pos": "n.",
+  "ko": "학부모 상담",
+  "ex": "I have a parent-teacher meeting on Thursday.",
+  "exKo": "목요일에 학부모 상담이 있다.",
+  "order": [
+   "나는",
+   "있다",
+   "[학부모 상담]이",
+   "목요일에"
+  ],
+  "set": "daily",
+  "rank": 1388,
+  "tag": "life"
+ },
+ {
+  "id": "dl1389",
+  "w": "school supplies",
+  "pos": "n.",
+  "ko": "학용품",
+  "ex": "We bought school supplies for the new semester.",
+  "exKo": "새 학기를 위해 학용품을 샀다.",
+  "order": [
+   "우리는",
+   "샀다",
+   "[학용품]을",
+   "새 학기를 위해"
+  ],
+  "set": "daily",
+  "rank": 1389,
+  "tag": "life"
+ },
+ {
+  "id": "dl1390",
+  "w": "pencil case",
+  "pos": "n.",
+  "ko": "필통",
+  "ex": "She forgot her pencil case at school.",
+  "exKo": "그녀는 학교에 필통을 두고 왔다.",
+  "order": [
+   "그녀는",
+   "잊었다",
+   "그녀의 [필통]을",
+   "학교에"
+  ],
+  "set": "daily",
+  "rank": 1390,
+  "tag": "life"
+ },
+ {
+  "id": "dl1391",
+  "w": "crayon",
+  "pos": "n.",
+  "ko": "크레용",
+  "ex": "The kids drew pictures with crayons.",
+  "f": "crayons",
+  "exKo": "아이들이 크레용으로 그림을 그렸다.",
+  "order": [
+   "아이들이",
+   "그렸다",
+   "그림을",
+   "[크레용]으로"
+  ],
+  "set": "daily",
+  "rank": 1391,
+  "tag": "life"
+ },
+ {
+  "id": "dl1392",
+  "w": "P.E.",
+  "pos": "abbr.",
+  "ko": "체육 (수업)",
+  "ex": "P.E. is my son's favorite class.",
+  "exKo": "체육은 아들이 가장 좋아하는 수업이다.",
+  "order": [
+   "[체육]은",
+   "내 아들이 가장 좋아하는 수업이다"
+  ],
+  "set": "daily",
+  "rank": 1392,
+  "tag": "life",
+  "note": "physical education"
+ },
+ {
+  "id": "dl1393",
+  "w": "school play",
+  "pos": "n.",
+  "ko": "학예회 연극",
+  "ex": "My daughter is a tree in the school play.",
+  "exKo": "딸이 학교 연극에서 나무 역을 맡았다.",
+  "order": [
+   "내 딸은",
+   "나무다",
+   "[학교 연극]에서"
+  ],
+  "set": "daily",
+  "rank": 1393,
+  "tag": "life"
+ },
+ {
+  "id": "dl1394",
+  "w": "science fair",
+  "pos": "n.",
+  "ko": "과학 경진 대회",
+  "ex": "He won first prize at the science fair.",
+  "exKo": "그는 과학 경진 대회에서 1등을 했다.",
+  "order": [
+   "그는",
+   "받았다",
+   "1등을",
+   "[과학 경진 대회]에서"
+  ],
+  "set": "daily",
+  "rank": 1394,
+  "tag": "life"
+ },
+ {
+  "id": "dl1395",
+  "w": "summer vacation",
+  "pos": "n.",
+  "ko": "여름 방학; 여름휴가",
+  "ex": "The kids are on summer vacation now.",
+  "exKo": "애들이 지금 여름 방학이다.",
+  "order": [
+   "아이들은",
+   "있다",
+   "[여름 방학] 중에",
+   "지금"
+  ],
+  "set": "daily",
+  "rank": 1395,
+  "tag": "life",
+  "note": "영국식 summer holidays"
+ },
+ {
+  "id": "dl1396",
+  "w": "winter break",
+  "pos": "n.",
+  "ko": "겨울 방학",
+  "ex": "We're going skiing during winter break.",
+  "exKo": "겨울 방학에 스키 타러 간다.",
+  "order": [
+   "우리는",
+   "간다",
+   "스키 타러",
+   "[겨울 방학] 동안"
+  ],
+  "set": "daily",
+  "rank": 1396,
+  "tag": "life"
+ },
+ {
+  "id": "dl1397",
+  "w": "spring break",
+  "pos": "n.",
+  "ko": "봄방학",
+  "ex": "College students travel a lot during spring break.",
+  "exKo": "대학생들은 봄방학에 여행을 많이 간다.",
+  "order": [
+   "대학생들은",
+   "여행한다",
+   "많이",
+   "[봄방학] 동안"
+  ],
+  "set": "daily",
+  "rank": 1397,
+  "tag": "life"
+ },
+ {
+  "id": "dl1398",
+  "w": "summer camp",
+  "pos": "n.",
+  "ko": "여름 캠프",
+  "ex": "Our son is going to summer camp for a week.",
+  "exKo": "아들이 일주일 동안 여름 캠프에 간다.",
+  "order": [
+   "우리 아들은",
+   "간다",
+   "[여름 캠프]에",
+   "일주일 동안"
+  ],
+  "set": "daily",
+  "rank": 1398,
+  "tag": "life"
+ },
+ {
+  "id": "dl1399",
+  "w": "field trip",
+  "pos": "n.",
+  "ko": "현장 학습; 견학",
+  "ex": "The class went on a field trip to the museum.",
+  "exKo": "반 아이들이 박물관으로 현장 학습을 갔다.",
+  "order": [
+   "그 반은",
+   "갔다",
+   "[현장 학습]을",
+   "박물관으로"
+  ],
+  "set": "daily",
+  "rank": 1399,
+  "tag": "life"
+ },
+ {
+  "id": "dl1400",
+  "w": "school trip",
+  "pos": "n.",
+  "ko": "수학여행",
+  "ex": "She went to Gyeongju on a school trip.",
+  "exKo": "그녀는 수학여행으로 경주에 갔다.",
+  "order": [
+   "그녀는",
+   "갔다",
+   "경주에",
+   "[수학여행]으로"
+  ],
+  "set": "daily",
+  "rank": 1400,
+  "tag": "life"
+ },
+ {
+  "id": "dl1401",
+  "w": "bully",
+  "pos": "n. / v.",
+  "ko": "괴롭히는 아이; 괴롭히다",
+  "ex": "A boy at school bullies my son.",
+  "f": "bullies",
+  "exKo": "학교의 한 아이가 내 아들을 괴롭힌다.",
+  "order": [
+   "한 남자아이가",
+   "학교의",
+   "[괴롭힌다]",
+   "내 아들을"
+  ],
+  "set": "daily",
+  "rank": 1401,
+  "tag": "life",
+  "note": "bullying = 따돌림, 괴롭힘"
+ },
+ {
+  "id": "dl1402",
+  "w": "well-behaved",
+  "pos": "adj.",
+  "ko": "예의 바른; 얌전한",
+  "ex": "Your kids are so well-behaved.",
+  "exKo": "아이들이 정말 얌전하네요.",
+  "order": [
+   "당신의 아이들은",
+   "정말 [예의 바르다]"
+  ],
+  "set": "daily",
+  "rank": 1402,
+  "tag": "life"
+ },
+ {
+  "id": "dl1403",
+  "w": "bedtime story",
+  "pos": "n.",
+  "ko": "잠자리 동화",
+  "ex": "I read my daughter a bedtime story every night.",
+  "exKo": "매일 밤 딸에게 잠자리 동화를 읽어 준다.",
+  "order": [
+   "나는",
+   "읽어 준다",
+   "내 딸에게",
+   "[잠자리 동화]를",
+   "매일 밤"
+  ],
+  "set": "daily",
+  "rank": 1403,
+  "tag": "life"
+ },
+ {
+  "id": "dl1404",
+  "w": "lullaby",
+  "pos": "n.",
+  "ko": "자장가",
+  "ex": "My wife sang a lullaby to the baby.",
+  "exKo": "아내가 아기에게 자장가를 불러 줬다.",
+  "order": [
+   "내 아내가",
+   "불렀다",
+   "[자장가]를",
+   "아기에게"
+  ],
+  "set": "daily",
+  "rank": 1404,
+  "tag": "life"
+ },
+ {
+  "id": "dl1405",
+  "w": "diaper",
+  "pos": "n.",
+  "ko": "기저귀",
+  "ex": "Can you change the baby's diaper?",
+  "exKo": "아기 기저귀 좀 갈아 줄래?",
+  "order": [
+   "갈아 줄 수 있니",
+   "아기의 [기저귀]를"
+  ],
+  "set": "daily",
+  "rank": 1405,
+  "tag": "life",
+  "note": "영국식 nappy"
+ },
+ {
+  "id": "dl1406",
+  "w": "pacifier",
+  "pos": "n.",
+  "ko": "노리개 젖꼭지; 쪽쪽이",
+  "ex": "The baby won't sleep without her pacifier.",
+  "exKo": "아기는 쪽쪽이 없이는 안 자려고 한다.",
+  "order": [
+   "아기는",
+   "자지 않으려 한다",
+   "그녀의 [쪽쪽이] 없이"
+  ],
+  "set": "daily",
+  "rank": 1406,
+  "tag": "life",
+  "note": "영국식 dummy"
+ },
+ {
+  "id": "dl1407",
+  "w": "car seat",
+  "pos": "n.",
+  "ko": "카시트",
+  "ex": "Kids must sit in a car seat.",
+  "exKo": "아이들은 카시트에 앉아야 한다.",
+  "order": [
+   "아이들은",
+   "앉아야 한다",
+   "[카시트]에"
+  ],
+  "set": "daily",
+  "rank": 1407,
+  "tag": "life"
+ },
+ {
+  "id": "dl1408",
+  "w": "babysitter",
+  "pos": "n.",
+  "ko": "아이 돌보미; 베이비시터",
+  "ex": "We need a babysitter for Friday night.",
+  "exKo": "금요일 밤에 아이 봐 줄 사람이 필요하다.",
+  "order": [
+   "우리는",
+   "필요하다",
+   "[아이 돌보미]가",
+   "금요일 밤에"
+  ],
+  "set": "daily",
+  "rank": 1408,
+  "tag": "life"
+ },
+ {
+  "id": "dl1409",
+  "w": "stay-at-home mom",
+  "pos": "n.",
+  "ko": "전업주부 엄마",
+  "ex": "She was a stay-at-home mom for five years.",
+  "exKo": "그녀는 5년 동안 전업주부였다.",
+  "order": [
+   "그녀는",
+   "[전업주부 엄마]였다",
+   "5년 동안"
+  ],
+  "set": "daily",
+  "rank": 1409,
+  "tag": "life",
+  "note": "아빠는 stay-at-home dad"
+ },
+ {
+  "id": "dl1410",
+  "w": "working mom",
+  "pos": "n.",
+  "ko": "워킹맘",
+  "ex": "Being a working mom is not easy.",
+  "exKo": "워킹맘으로 사는 건 쉽지 않다.",
+  "order": [
+   "[워킹맘]인 것은",
+   "쉽지 않다"
+  ],
+  "set": "daily",
+  "rank": 1410,
+  "tag": "life"
+ },
+ {
+  "id": "dl1411",
+  "w": "paternity leave",
+  "pos": "n.",
+  "ko": "(남성) 육아 휴직; 배우자 출산 휴가",
+  "ex": "He took two months of paternity leave.",
+  "exKo": "그는 두 달 육아 휴직을 썼다.",
+  "order": [
+   "그는",
+   "썼다",
+   "두 달의 [육아 휴직]을"
+  ],
+  "set": "daily",
+  "rank": 1411,
+  "tag": "life"
+ },
+ {
+  "id": "dl1412",
+  "w": "parenting",
+  "pos": "n.",
+  "ko": "육아; 양육",
+  "ex": "Parenting is the hardest job in the world.",
+  "exKo": "육아는 세상에서 가장 힘든 일이다.",
+  "order": [
+   "[육아]는",
+   "가장 힘든 일이다",
+   "세상에서"
+  ],
+  "set": "daily",
+  "rank": 1412,
+  "tag": "life"
+ },
+ {
+  "id": "dl1413",
+  "w": "hiking",
+  "pos": "n.",
+  "ko": "등산; 하이킹",
+  "ex": "We go hiking almost every Sunday.",
+  "exKo": "우리는 거의 일요일마다 등산을 간다.",
+  "order": [
+   "우리는",
+   "간다",
+   "[등산]을",
+   "거의 일요일마다"
+  ],
+  "set": "daily",
+  "rank": 1413,
+  "tag": "life",
+  "note": "go hiking = 등산 가다"
+ },
+ {
+  "id": "dl1414",
+  "w": "fishing",
+  "pos": "n.",
+  "ko": "낚시",
+  "ex": "My father and I went fishing on the lake.",
+  "exKo": "아버지와 나는 호수로 낚시를 갔다.",
+  "order": [
+   "아버지와 나는",
+   "갔다",
+   "[낚시]를",
+   "호수에서"
+  ],
+  "set": "daily",
+  "rank": 1414,
+  "tag": "life",
+  "note": "go fishing"
+ },
+ {
+  "id": "dl1415",
+  "w": "gardening",
+  "pos": "n.",
+  "ko": "정원 가꾸기",
+  "ex": "My mother enjoys gardening on weekends.",
+  "exKo": "어머니는 주말에 정원 가꾸기를 즐기신다.",
+  "order": [
+   "내 어머니는",
+   "즐기신다",
+   "[정원 가꾸기]를",
+   "주말에"
+  ],
+  "set": "daily",
+  "rank": 1415,
+  "tag": "life"
+ },
+ {
+  "id": "dl1416",
+  "w": "knitting",
+  "pos": "n.",
+  "ko": "뜨개질",
+  "ex": "My wife is learning knitting this winter.",
+  "exKo": "아내는 이번 겨울에 뜨개질을 배우고 있다.",
+  "order": [
+   "내 아내는",
+   "배우고 있다",
+   "[뜨개질]을",
+   "이번 겨울"
+  ],
+  "set": "daily",
+  "rank": 1416,
+  "tag": "life"
+ },
+ {
+  "id": "dl1417",
+  "w": "board game",
+  "pos": "n.",
+  "ko": "보드게임",
+  "ex": "We play board games with the kids on Friday nights.",
+  "f": "board games",
+  "exKo": "금요일 밤마다 아이들과 보드게임을 한다.",
+  "order": [
+   "우리는",
+   "한다",
+   "[보드게임]을",
+   "아이들과",
+   "금요일 밤마다"
+  ],
+  "set": "daily",
+  "rank": 1417,
+  "tag": "life"
+ },
+ {
+  "id": "dl1418",
+  "w": "card game",
+  "pos": "n.",
+  "ko": "카드 게임",
+  "ex": "Do you know any good card games?",
+  "f": "card games",
+  "exKo": "재미있는 카드 게임 아는 거 있어?",
+  "order": [
+   "너는 아니",
+   "좋은 [카드 게임]을"
+  ],
+  "set": "daily",
+  "rank": 1418,
+  "tag": "life"
+ },
+ {
+  "id": "dl1419",
+  "w": "jigsaw puzzle",
+  "pos": "n.",
+  "ko": "직소 퍼즐; 조각 그림 맞추기",
+  "ex": "We finished a 1,000-piece jigsaw puzzle.",
+  "exKo": "1,000조각 퍼즐을 다 맞췄다.",
+  "order": [
+   "우리는",
+   "끝냈다",
+   "1,000조각 [퍼즐]을"
+  ],
+  "set": "daily",
+  "rank": 1419,
+  "tag": "life"
+ },
+ {
+  "id": "dl1420",
+  "w": "crossword",
+  "pos": "n.",
+  "ko": "십자말풀이",
+  "ex": "My father does the crossword every morning.",
+  "exKo": "아버지는 매일 아침 십자말풀이를 하신다.",
+  "order": [
+   "내 아버지는",
+   "하신다",
+   "[십자말풀이]를",
+   "매일 아침"
+  ],
+  "set": "daily",
+  "rank": 1420,
+  "tag": "life"
+ },
+ {
+  "id": "dl1421",
+  "w": "chess",
+  "pos": "n.",
+  "ko": "체스",
+  "ex": "Can you teach me how to play chess?",
+  "exKo": "체스 두는 법 가르쳐 줄래?",
+  "order": [
+   "가르쳐 줄 수 있니",
+   "나에게",
+   "두는 법을",
+   "[체스]를"
+  ],
+  "set": "daily",
+  "rank": 1421,
+  "tag": "life"
+ },
+ {
+  "id": "dl1422",
+  "w": "baduk",
+  "pos": "n.",
+  "ko": "바둑",
+  "ex": "My grandfather plays baduk with his friends.",
+  "exKo": "할아버지는 친구분들과 바둑을 두신다.",
+  "order": [
+   "내 할아버지는",
+   "두신다",
+   "[바둑]을",
+   "그의 친구들과"
+  ],
+  "set": "daily",
+  "rank": 1422,
+  "tag": "life",
+  "note": "영어권에서는 go라고도 함"
+ },
+ {
+  "id": "dl1423",
+  "w": "video game",
+  "pos": "n.",
+  "ko": "비디오 게임; 게임",
+  "ex": "My son plays video games too much.",
+  "f": "video games",
+  "exKo": "아들이 게임을 너무 많이 한다.",
+  "order": [
+   "내 아들은",
+   "한다",
+   "[게임]을",
+   "너무 많이"
+  ],
+  "set": "daily",
+  "rank": 1423,
+  "tag": "life"
+ },
+ {
+  "id": "dl1424",
+  "w": "karaoke",
+  "pos": "n.",
+  "ko": "노래방",
+  "ex": "Let's go to karaoke after dinner.",
+  "exKo": "저녁 먹고 노래방 가자.",
+  "order": [
+   "가자",
+   "[노래방]에",
+   "저녁 후에"
+  ],
+  "set": "daily",
+  "rank": 1424,
+  "tag": "life",
+  "note": "발음 [캐리오키]"
+ },
+ {
+  "id": "dl1425",
+  "w": "bowling",
+  "pos": "n.",
+  "ko": "볼링",
+  "ex": "We went bowling with our team.",
+  "exKo": "팀원들과 볼링을 치러 갔다.",
+  "order": [
+   "우리는",
+   "갔다",
+   "[볼링]을 치러",
+   "우리 팀과"
+  ],
+  "set": "daily",
+  "rank": 1425,
+  "tag": "life"
+ },
+ {
+  "id": "dl1426",
+  "w": "billiards",
+  "pos": "n.",
+  "ko": "당구",
+  "ex": "He plays billiards with his coworkers.",
+  "exKo": "그는 동료들과 당구를 친다.",
+  "order": [
+   "그는",
+   "친다",
+   "[당구]를",
+   "그의 동료들과"
+  ],
+  "set": "daily",
+  "rank": 1426,
+  "tag": "life",
+  "note": "pool도 당구의 한 종류"
+ },
+ {
+  "id": "dl1427",
+  "w": "golf",
+  "pos": "n.",
+  "ko": "골프",
+  "ex": "My boss plays golf every weekend.",
+  "exKo": "상사는 주말마다 골프를 친다.",
+  "order": [
+   "내 상사는",
+   "친다",
+   "[골프]를",
+   "주말마다"
+  ],
+  "set": "daily",
+  "rank": 1427,
+  "tag": "life"
+ },
+ {
+  "id": "dl1428",
+  "w": "tennis",
+  "pos": "n.",
+  "ko": "테니스",
+  "ex": "I play tennis twice a week.",
+  "exKo": "나는 일주일에 두 번 테니스를 친다.",
+  "order": [
+   "나는",
+   "친다",
+   "[테니스]를",
+   "일주일에 두 번"
+  ],
+  "set": "daily",
+  "rank": 1428,
+  "tag": "life"
+ },
+ {
+  "id": "dl1429",
+  "w": "badminton",
+  "pos": "n.",
+  "ko": "배드민턴",
+  "ex": "We play badminton in the park.",
+  "exKo": "우리는 공원에서 배드민턴을 친다.",
+  "order": [
+   "우리는",
+   "친다",
+   "[배드민턴]을",
+   "공원에서"
+  ],
+  "set": "daily",
+  "rank": 1429,
+  "tag": "life"
+ },
+ {
+  "id": "dl1430",
+  "w": "table tennis",
+  "pos": "n.",
+  "ko": "탁구",
+  "ex": "Our office has a table tennis table.",
+  "exKo": "우리 사무실에는 탁구대가 있다.",
+  "order": [
+   "우리 사무실은",
+   "가지고 있다",
+   "[탁구]대를"
+  ],
+  "set": "daily",
+  "rank": 1430,
+  "tag": "life",
+  "note": "ping-pong도 씀"
+ },
+ {
+  "id": "dl1431",
+  "w": "basketball",
+  "pos": "n.",
+  "ko": "농구",
+  "ex": "The boys play basketball after school.",
+  "exKo": "남자아이들은 방과 후 농구를 한다.",
+  "order": [
+   "남자아이들은",
+   "한다",
+   "[농구]를",
+   "방과 후에"
+  ],
+  "set": "daily",
+  "rank": 1431,
+  "tag": "life"
+ },
+ {
+  "id": "dl1432",
+  "w": "volleyball",
+  "pos": "n.",
+  "ko": "배구",
+  "ex": "We played beach volleyball on vacation.",
+  "exKo": "휴가 때 비치발리볼을 했다.",
+  "order": [
+   "우리는",
+   "했다",
+   "비치 [배구]를",
+   "휴가 때"
+  ],
+  "set": "daily",
+  "rank": 1432,
+  "tag": "life"
+ },
+ {
+  "id": "dl1433",
+  "w": "swimming",
+  "pos": "n.",
+  "ko": "수영",
+  "ex": "Swimming is good exercise for your back.",
+  "exKo": "수영은 허리에 좋은 운동이다.",
+  "order": [
+   "[수영]은",
+   "좋은 운동이다",
+   "너의 허리에"
+  ],
+  "set": "daily",
+  "rank": 1433,
+  "tag": "life"
+ },
+ {
+  "id": "dl1434",
+  "w": "cycling",
+  "pos": "n.",
+  "ko": "자전거 타기; 사이클",
+  "ex": "Cycling along the Han River is fun.",
+  "exKo": "한강을 따라 자전거 타는 건 재밌다.",
+  "order": [
+   "[자전거 타기]는",
+   "한강을 따라",
+   "재밌다"
+  ],
+  "set": "daily",
+  "rank": 1434,
+  "tag": "life"
+ },
+ {
+  "id": "dl1435",
+  "w": "marathon",
+  "pos": "n.",
+  "ko": "마라톤",
+  "ex": "He ran his first marathon last year.",
+  "exKo": "그는 작년에 첫 마라톤을 뛰었다.",
+  "order": [
+   "그는",
+   "뛰었다",
+   "그의 첫 [마라톤]을",
+   "작년에"
+  ],
+  "set": "daily",
+  "rank": 1435,
+  "tag": "life",
+  "note": "half marathon = 하프 마라톤"
+ },
+ {
+  "id": "dl1436",
+  "w": "skiing",
+  "pos": "n.",
+  "ko": "스키 (타기)",
+  "ex": "We go skiing every January.",
+  "exKo": "우리는 매년 1월에 스키 타러 간다.",
+  "order": [
+   "우리는",
+   "간다",
+   "[스키 타러]",
+   "매년 1월"
+  ],
+  "set": "daily",
+  "rank": 1436,
+  "tag": "life"
+ },
+ {
+  "id": "dl1437",
+  "w": "snowboarding",
+  "pos": "n.",
+  "ko": "스노보드 (타기)",
+  "ex": "My son prefers snowboarding to skiing.",
+  "exKo": "아들은 스키보다 스노보드를 더 좋아한다.",
+  "order": [
+   "내 아들은",
+   "더 좋아한다",
+   "[스노보드]를",
+   "스키보다"
+  ],
+  "set": "daily",
+  "rank": 1437,
+  "tag": "life"
+ },
+ {
+  "id": "dl1438",
+  "w": "surfing",
+  "pos": "n.",
+  "ko": "서핑; 파도타기",
+  "ex": "I tried surfing for the first time in Bali.",
+  "exKo": "발리에서 처음으로 서핑을 해 봤다.",
+  "order": [
+   "나는",
+   "해 봤다",
+   "[서핑]을",
+   "처음으로",
+   "발리에서"
+  ],
+  "set": "daily",
+  "rank": 1438,
+  "tag": "life"
+ },
+ {
+  "id": "dl1439",
+  "w": "scuba diving",
+  "pos": "n.",
+  "ko": "스쿠버 다이빙",
+  "ex": "We went scuba diving in the Philippines.",
+  "exKo": "필리핀에서 스쿠버 다이빙을 했다.",
+  "order": [
+   "우리는",
+   "갔다",
+   "[스쿠버 다이빙]을",
+   "필리핀에서"
+  ],
+  "set": "daily",
+  "rank": 1439,
+  "tag": "life"
+ },
+ {
+  "id": "dl1440",
+  "w": "snorkeling",
+  "pos": "n.",
+  "ko": "스노클링",
+  "ex": "The water was clear, so snorkeling was great.",
+  "exKo": "물이 맑아서 스노클링이 정말 좋았다.",
+  "order": [
+   "물이 맑았다",
+   "그래서 [스노클링]이",
+   "정말 좋았다"
+  ],
+  "set": "daily",
+  "rank": 1440,
+  "tag": "life"
+ },
+ {
+  "id": "dl1441",
+  "w": "ice skating",
+  "pos": "n.",
+  "ko": "아이스 스케이팅",
+  "ex": "The kids went ice skating at the mall.",
+  "exKo": "아이들은 쇼핑몰에서 스케이트를 탔다.",
+  "order": [
+   "아이들은",
+   "갔다",
+   "[스케이트 타러]",
+   "쇼핑몰에서"
+  ],
+  "set": "daily",
+  "rank": 1441,
+  "tag": "life"
+ },
+ {
+  "id": "dl1442",
+  "w": "horse riding",
+  "pos": "n.",
+  "ko": "승마",
+  "ex": "We tried horse riding on Jeju Island.",
+  "exKo": "제주도에서 승마를 해 봤다.",
+  "order": [
+   "우리는",
+   "해 봤다",
+   "[승마]를",
+   "제주도에서"
+  ],
+  "set": "daily",
+  "rank": 1442,
+  "tag": "life",
+  "note": "horseback riding (미국)"
+ },
+ {
+  "id": "dl1443",
+  "w": "rock climbing",
+  "pos": "n.",
+  "ko": "암벽 등반; 클라이밍",
+  "ex": "Indoor rock climbing is popular these days.",
+  "exKo": "요즘 실내 클라이밍이 인기다.",
+  "order": [
+   "실내 [암벽 등반]이",
+   "인기 있다",
+   "요즘"
+  ],
+  "set": "daily",
+  "rank": 1443,
+  "tag": "life"
+ },
+ {
+  "id": "dl1444",
+  "w": "taekwondo",
+  "pos": "n.",
+  "ko": "태권도",
+  "ex": "My son has a black belt in taekwondo.",
+  "exKo": "아들은 태권도 검은 띠다.",
+  "order": [
+   "내 아들은",
+   "가지고 있다",
+   "검은 띠를",
+   "[태권도]에서"
+  ],
+  "set": "daily",
+  "rank": 1444,
+  "tag": "life"
+ },
+ {
+  "id": "dl1445",
+  "w": "martial arts",
+  "pos": "n.",
+  "ko": "무술",
+  "ex": "She teaches martial arts to children.",
+  "exKo": "그녀는 아이들에게 무술을 가르친다.",
+  "order": [
+   "그녀는",
+   "가르친다",
+   "[무술]을",
+   "아이들에게"
+  ],
+  "set": "daily",
+  "rank": 1445,
+  "tag": "life"
+ },
+ {
+  "id": "dl1446",
+  "w": "boxing",
+  "pos": "n.",
+  "ko": "복싱; 권투",
+  "ex": "I started boxing to lose weight.",
+  "exKo": "살을 빼려고 복싱을 시작했다.",
+  "order": [
+   "나는",
+   "시작했다",
+   "[복싱]을",
+   "살을 빼려고"
+  ],
+  "set": "daily",
+  "rank": 1446,
+  "tag": "life"
+ },
+ {
+  "id": "dl1447",
+  "w": "skateboard",
+  "pos": "n.",
+  "ko": "스케이트보드",
+  "ex": "He rides his skateboard to school.",
+  "exKo": "그는 스케이트보드를 타고 학교에 간다.",
+  "order": [
+   "그는",
+   "탄다",
+   "그의 [스케이트보드]를",
+   "학교로"
+  ],
+  "set": "daily",
+  "rank": 1447,
+  "tag": "life"
+ },
+ {
+  "id": "dl1448",
+  "w": "photography",
+  "pos": "n.",
+  "ko": "사진 (촬영)",
+  "ex": "Photography is my favorite hobby.",
+  "exKo": "사진 찍기가 내가 제일 좋아하는 취미다.",
+  "order": [
+   "[사진 촬영]은",
+   "나의 가장 좋아하는 취미다"
+  ],
+  "set": "daily",
+  "rank": 1448,
+  "tag": "life",
+  "note": "photographer = 사진작가"
+ },
+ {
+  "id": "dl1449",
+  "w": "painting",
+  "pos": "n.",
+  "ko": "그림 (그리기); 페인트칠",
+  "ex": "She took up painting after she retired.",
+  "exKo": "그녀는 은퇴 후 그림을 시작했다.",
+  "order": [
+   "그녀는",
+   "시작했다",
+   "[그림 그리기]를",
+   "그녀가 은퇴한 후"
+  ],
+  "set": "daily",
+  "rank": 1449,
+  "tag": "life"
+ },
+ {
+  "id": "dl1450",
+  "w": "drawing",
+  "pos": "n.",
+  "ko": "그림 (연필 등으로 그린 것)",
+  "ex": "My daughter gave me a drawing of our family.",
+  "exKo": "딸이 우리 가족 그림을 그려 줬다.",
+  "order": [
+   "내 딸이",
+   "줬다",
+   "나에게",
+   "[그림]을",
+   "우리 가족의"
+  ],
+  "set": "daily",
+  "rank": 1450,
+  "tag": "life"
+ },
+ {
+  "id": "dl1451",
+  "w": "calligraphy",
+  "pos": "n.",
+  "ko": "서예; 캘리그라피",
+  "ex": "My father practices calligraphy every evening.",
+  "exKo": "아버지는 매일 저녁 서예를 연습하신다.",
+  "order": [
+   "내 아버지는",
+   "연습하신다",
+   "[서예]를",
+   "매일 저녁"
+  ],
+  "set": "daily",
+  "rank": 1451,
+  "tag": "life"
+ },
+ {
+  "id": "dl1452",
+  "w": "sewing",
+  "pos": "n.",
+  "ko": "바느질",
+  "ex": "My grandmother taught me sewing.",
+  "exKo": "할머니가 바느질을 가르쳐 주셨다.",
+  "order": [
+   "내 할머니가",
+   "가르쳐 주셨다",
+   "나에게",
+   "[바느질]을"
+  ],
+  "set": "daily",
+  "rank": 1452,
+  "tag": "life"
+ },
+ {
+  "id": "dl1453",
+  "w": "book club",
+  "pos": "n.",
+  "ko": "독서 모임",
+  "ex": "I joined a book club at work.",
+  "exKo": "회사에서 독서 모임에 가입했다.",
+  "order": [
+   "나는",
+   "가입했다",
+   "[독서 모임]에",
+   "직장에서"
+  ],
+  "set": "daily",
+  "rank": 1453,
+  "tag": "life"
+ },
+ {
+  "id": "dl1454",
+  "w": "volunteer work",
+  "pos": "n.",
+  "ko": "봉사 활동",
+  "ex": "We do volunteer work at a shelter once a month.",
+  "exKo": "우리는 한 달에 한 번 보호소에서 봉사 활동을 한다.",
+  "order": [
+   "우리는",
+   "한다",
+   "[봉사 활동]을",
+   "보호소에서",
+   "한 달에 한 번"
+  ],
+  "set": "daily",
+  "rank": 1454,
+  "tag": "life"
+ },
+ {
+  "id": "dl1455",
+  "w": "bird-watching",
+  "pos": "n.",
+  "ko": "조류 관찰; 탐조",
+  "ex": "My uncle goes bird-watching on weekends.",
+  "exKo": "삼촌은 주말에 새를 관찰하러 간다.",
+  "order": [
+   "내 삼촌은",
+   "간다",
+   "[조류 관찰]을",
+   "주말에"
+  ],
+  "set": "daily",
+  "rank": 1455,
+  "tag": "life"
+ },
+ {
+  "id": "dl1456",
+  "w": "stadium",
+  "pos": "n.",
+  "ko": "경기장",
+  "ex": "The stadium was full for the final game.",
+  "exKo": "결승전에 경기장이 꽉 찼다.",
+  "order": [
+   "[경기장]은",
+   "꽉 찼다",
+   "결승전을 위해"
+  ],
+  "set": "daily",
+  "rank": 1456,
+  "tag": "life"
+ },
+ {
+  "id": "dl1457",
+  "w": "tournament",
+  "pos": "n.",
+  "ko": "토너먼트; 대회",
+  "ex": "Our company has a golf tournament every fall.",
+  "exKo": "우리 회사는 매년 가을 골프 대회를 한다.",
+  "order": [
+   "우리 회사는",
+   "가진다",
+   "골프 [대회]를",
+   "매년 가을"
+  ],
+  "set": "daily",
+  "rank": 1457,
+  "tag": "life"
+ },
+ {
+  "id": "dl1458",
+  "w": "referee",
+  "pos": "n.",
+  "ko": "심판",
+  "ex": "The referee gave him a yellow card.",
+  "exKo": "심판이 그에게 옐로카드를 줬다.",
+  "order": [
+   "[심판]이",
+   "줬다",
+   "그에게",
+   "옐로카드를"
+  ],
+  "set": "daily",
+  "rank": 1458,
+  "tag": "life",
+  "note": "야구·테니스 심판은 umpire"
+ },
+ {
+  "id": "dl1459",
+  "w": "goalkeeper",
+  "pos": "n.",
+  "ko": "골키퍼",
+  "ex": "Our goalkeeper stopped the penalty kick.",
+  "exKo": "우리 골키퍼가 페널티킥을 막았다.",
+  "order": [
+   "우리 [골키퍼]가",
+   "막았다",
+   "페널티킥을"
+  ],
+  "set": "daily",
+  "rank": 1459,
+  "tag": "life",
+  "note": "goalie로 줄여 씀"
+ },
+ {
+  "id": "dl1460",
+  "w": "World Cup",
+  "pos": "n.",
+  "ko": "월드컵",
+  "ex": "The whole country watched the World Cup.",
+  "exKo": "온 나라가 월드컵을 봤다.",
+  "order": [
+   "온 나라가",
+   "봤다",
+   "[월드컵]을"
+  ],
+  "set": "daily",
+  "rank": 1460,
+  "tag": "life"
+ },
+ {
+  "id": "dl1461",
+  "w": "Olympics",
+  "pos": "n.",
+  "ko": "올림픽",
+  "ex": "Korea won many medals at the Olympics.",
+  "exKo": "한국은 올림픽에서 메달을 많이 땄다.",
+  "order": [
+   "한국은",
+   "땄다",
+   "많은 메달을",
+   "[올림픽]에서"
+  ],
+  "set": "daily",
+  "rank": 1461,
+  "tag": "life",
+  "note": "the Olympic Games"
+ },
+ {
+  "id": "dl1462",
+  "w": "staycation",
+  "pos": "n.",
+  "ko": "스테이케이션 (집 근처에서 보내는 휴가)",
+  "ex": "We had a staycation at a hotel in Seoul.",
+  "exKo": "서울의 호텔에서 호캉스를 보냈다.",
+  "order": [
+   "우리는",
+   "보냈다",
+   "[스테이케이션]을",
+   "서울의 호텔에서"
+  ],
+  "set": "daily",
+  "rank": 1462,
+  "tag": "life",
+  "note": "'호캉스'와 비슷함"
+ },
+ {
+  "id": "dl1463",
+  "w": "binge-watch",
+  "pos": "v.",
+  "ko": "(드라마 등을) 몰아서 보다",
+  "ex": "I binge-watched the whole series this weekend.",
+  "f": "binge-watched",
+  "exKo": "이번 주말에 그 시리즈 전체를 정주행했다.",
+  "order": [
+   "나는",
+   "[몰아서 봤다]",
+   "전체 시리즈를",
+   "이번 주말에"
+  ],
+  "set": "daily",
+  "rank": 1463,
+  "tag": "life",
+  "note": "'정주행'과 같은 뜻"
+ },
+ {
+  "id": "dl1464",
+  "w": "spoiler",
+  "pos": "n.",
+  "ko": "스포일러",
+  "ex": "Don't tell me the ending; no spoilers!",
+  "f": "spoilers",
+  "exKo": "결말 말하지 마, 스포 금지!",
+  "order": [
+   "말하지 마",
+   "나에게",
+   "결말을",
+   "[스포일러] 금지"
+  ],
+  "set": "daily",
+  "rank": 1464,
+  "tag": "life"
+ },
+ {
+  "id": "dl1465",
+  "w": "sequel",
+  "pos": "n.",
+  "ko": "속편",
+  "ex": "The sequel was better than the first movie.",
+  "exKo": "속편이 첫 영화보다 나았다.",
+  "order": [
+   "[속편]이",
+   "더 좋았다",
+   "첫 영화보다"
+  ],
+  "set": "daily",
+  "rank": 1465,
+  "tag": "life"
+ },
+ {
+  "id": "dl1466",
+  "w": "trailer",
+  "pos": "n.",
+  "ko": "예고편; 트레일러",
+  "ex": "Have you seen the trailer for the new movie?",
+  "exKo": "새 영화 예고편 봤어?",
+  "order": [
+   "너는 봤니",
+   "[예고편]을",
+   "새 영화의"
+  ],
+  "set": "daily",
+  "rank": 1466,
+  "tag": "life"
+ },
+ {
+  "id": "dl1467",
+  "w": "subtitles",
+  "pos": "n.",
+  "ko": "자막",
+  "ex": "I watch American shows with English subtitles.",
+  "exKo": "미국 드라마를 영어 자막으로 본다.",
+  "order": [
+   "나는",
+   "본다",
+   "미국 쇼를",
+   "영어 [자막]과 함께"
+  ],
+  "set": "daily",
+  "rank": 1467,
+  "tag": "life"
+ },
+ {
+  "id": "dl1468",
+  "w": "streaming",
+  "pos": "n.",
+  "ko": "스트리밍 (온라인 시청)",
+  "ex": "Most people watch movies by streaming now.",
+  "exKo": "이제 대부분 스트리밍으로 영화를 본다.",
+  "order": [
+   "대부분의 사람들은",
+   "본다",
+   "영화를",
+   "[스트리밍]으로",
+   "이제"
+  ],
+  "set": "daily",
+  "rank": 1468,
+  "tag": "life"
+ },
+ {
+  "id": "dl1469",
+  "w": "reality show",
+  "pos": "n.",
+  "ko": "리얼리티 쇼; 예능",
+  "ex": "My wife loves dating reality shows.",
+  "f": "reality shows",
+  "exKo": "아내는 연애 리얼리티 쇼를 아주 좋아한다.",
+  "order": [
+   "내 아내는",
+   "아주 좋아한다",
+   "연애 [리얼리티 쇼]를"
+  ],
+  "set": "daily",
+  "rank": 1469,
+  "tag": "life"
+ },
+ {
+  "id": "dl1470",
+  "w": "movie theater",
+  "pos": "n.",
+  "ko": "영화관",
+  "ex": "The movie theater near us has huge seats.",
+  "exKo": "우리 근처 영화관은 좌석이 아주 크다.",
+  "order": [
+   "[영화관]은",
+   "우리 근처의",
+   "가지고 있다",
+   "아주 큰 좌석을"
+  ],
+  "set": "daily",
+  "rank": 1470,
+  "tag": "life",
+  "note": "영국식 cinema"
+ },
+ {
+  "id": "dl1471",
+  "w": "musical",
+  "pos": "n.",
+  "ko": "뮤지컬",
+  "ex": "We saw a musical on Broadway.",
+  "exKo": "우리는 브로드웨이에서 뮤지컬을 봤다.",
+  "order": [
+   "우리는",
+   "봤다",
+   "[뮤지컬]을",
+   "브로드웨이에서"
+  ],
+  "set": "daily",
+  "rank": 1471,
+  "tag": "life"
+ },
+ {
+  "id": "dl1472",
+  "w": "webtoon",
+  "pos": "n.",
+  "ko": "웹툰",
+  "ex": "Many Korean dramas come from webtoons.",
+  "f": "webtoons",
+  "exKo": "많은 한국 드라마가 웹툰에서 나온다.",
+  "order": [
+   "많은 한국 드라마가",
+   "나온다",
+   "[웹툰]에서"
+  ],
+  "set": "daily",
+  "rank": 1472,
+  "tag": "life"
+ },
+ {
+  "id": "dl1473",
+  "w": "comic book",
+  "pos": "n.",
+  "ko": "만화책",
+  "ex": "My son reads comic books before bed.",
+  "f": "comic books",
+  "exKo": "아들은 자기 전에 만화책을 읽는다.",
+  "order": [
+   "내 아들은",
+   "읽는다",
+   "[만화책]을",
+   "자기 전에"
+  ],
+  "set": "daily",
+  "rank": 1473,
+  "tag": "life"
+ },
+ {
+  "id": "dl1474",
+  "w": "K-pop",
+  "pos": "n.",
+  "ko": "케이팝",
+  "ex": "My daughter is a big fan of K-pop.",
+  "exKo": "딸은 케이팝을 정말 좋아한다.",
+  "order": [
+   "내 딸은",
+   "큰 팬이다",
+   "[케이팝]의"
+  ],
+  "set": "daily",
+  "rank": 1474,
+  "tag": "life"
+ },
+ {
+  "id": "dl1475",
+  "w": "influencer",
+  "pos": "n.",
+  "ko": "인플루언서",
+  "ex": "She is a famous travel influencer.",
+  "exKo": "그녀는 유명한 여행 인플루언서다.",
+  "order": [
+   "그녀는",
+   "유명한 여행 [인플루언서]다"
+  ],
+  "set": "daily",
+  "rank": 1475,
+  "tag": "life"
+ },
+ {
+  "id": "dl1476",
+  "w": "YouTuber",
+  "pos": "n.",
+  "ko": "유튜버",
+  "ex": "My son wants to be a YouTuber.",
+  "exKo": "아들은 유튜버가 되고 싶어 한다.",
+  "order": [
+   "내 아들은",
+   "원한다",
+   "되기를",
+   "[유튜버]가"
+  ],
+  "set": "daily",
+  "rank": 1476,
+  "tag": "life"
+ },
+ {
+  "id": "dl1477",
+  "w": "vlog",
+  "pos": "n.",
+  "ko": "브이로그",
+  "ex": "She posts a travel vlog every week.",
+  "exKo": "그녀는 매주 여행 브이로그를 올린다.",
+  "order": [
+   "그녀는",
+   "올린다",
+   "여행 [브이로그]를",
+   "매주"
+  ],
+  "set": "daily",
+  "rank": 1477,
+  "tag": "life",
+  "note": "video + blog"
+ },
+ {
+  "id": "dl1478",
+  "w": "selfie",
+  "pos": "n.",
+  "ko": "셀카",
+  "ex": "Let's take a selfie in front of the tower.",
+  "exKo": "탑 앞에서 셀카 찍자.",
+  "order": [
+   "찍자",
+   "[셀카]를",
+   "탑 앞에서"
+  ],
+  "set": "daily",
+  "rank": 1478,
+  "tag": "life",
+  "note": "'셀카'는 콩글리시"
+ },
+ {
+  "id": "dl1479",
+  "w": "social media",
+  "pos": "n.",
+  "ko": "소셜 미디어; SNS",
+  "ex": "I spend too much time on social media.",
+  "exKo": "나는 SNS에 시간을 너무 많이 쓴다.",
+  "order": [
+   "나는",
+   "쓴다",
+   "너무 많은 시간을",
+   "[소셜 미디어]에"
+  ],
+  "set": "daily",
+  "rank": 1479,
+  "tag": "life",
+  "note": "'SNS'는 영어권에서 잘 안 씀"
+ },
+ {
+  "id": "dl1480",
+  "w": "hashtag",
+  "pos": "n.",
+  "ko": "해시태그",
+  "ex": "Use our hashtag when you post photos.",
+  "exKo": "사진 올릴 때 우리 해시태그를 써 주세요.",
+  "order": [
+   "쓰세요",
+   "우리 [해시태그]를",
+   "사진을 올릴 때"
+  ],
+  "set": "daily",
+  "rank": 1480,
+  "tag": "life"
+ },
+ {
+  "id": "dl1481",
+  "w": "follower",
+  "pos": "n.",
+  "ko": "팔로워",
+  "ex": "She has a million followers on Instagram.",
+  "f": "followers",
+  "exKo": "그녀는 인스타그램 팔로워가 백만 명이다.",
+  "order": [
+   "그녀는",
+   "있다",
+   "백만 [팔로워]가",
+   "인스타그램에"
+  ],
+  "set": "daily",
+  "rank": 1481,
+  "tag": "life"
+ },
+ {
+  "id": "dl1482",
+  "w": "group chat",
+  "pos": "n.",
+  "ko": "단톡방; 그룹 채팅",
+  "ex": "I'll post the photos in the group chat.",
+  "exKo": "사진은 단톡방에 올릴게.",
+  "order": [
+   "나는",
+   "올릴게",
+   "사진을",
+   "[단톡방]에"
+  ],
+  "set": "daily",
+  "rank": 1482,
+  "tag": "life"
+ },
+ {
+  "id": "dl1483",
+  "w": "emoji",
+  "pos": "n.",
+  "ko": "이모티콘; 이모지",
+  "ex": "She replied with a heart emoji.",
+  "exKo": "그녀는 하트 이모티콘으로 답했다.",
+  "order": [
+   "그녀는",
+   "답했다",
+   "하트 [이모티콘]으로"
+  ],
+  "set": "daily",
+  "rank": 1483,
+  "tag": "life"
+ },
+ {
+  "id": "dl1484",
+  "w": "meme",
+  "pos": "n.",
+  "ko": "밈; 유행 짤",
+  "ex": "My son sent me a funny meme.",
+  "exKo": "아들이 웃긴 짤을 보내 줬다.",
+  "order": [
+   "내 아들이",
+   "보냈다",
+   "나에게",
+   "웃긴 [밈]을"
+  ],
+  "set": "daily",
+  "rank": 1484,
+  "tag": "life",
+  "note": "발음 [밈]"
+ },
+ {
+  "id": "dl1485",
+  "w": "viral",
+  "pos": "adj.",
+  "ko": "(인터넷에서) 크게 퍼진; 바이럴의",
+  "ex": "The video went viral overnight.",
+  "exKo": "그 영상은 하룻밤 사이에 크게 퍼졌다.",
+  "order": [
+   "그 영상은",
+   "[퍼졌다]",
+   "하룻밤 사이에"
+  ],
+  "set": "daily",
+  "rank": 1485,
+  "tag": "life",
+  "note": "go viral = 입소문 나다"
+ },
+ {
+  "id": "dl1486",
+  "w": "trending",
+  "pos": "adj.",
+  "ko": "유행하는; 인기 급상승 중인",
+  "ex": "This song is trending on social media.",
+  "exKo": "이 노래는 SNS에서 유행 중이다.",
+  "order": [
+   "이 노래는",
+   "[유행 중이다]",
+   "소셜 미디어에서"
+  ],
+  "set": "daily",
+  "rank": 1486,
+  "tag": "life"
+ },
+ {
+  "id": "dl1487",
+  "w": "seashell",
+  "pos": "n.",
+  "ko": "조개껍데기",
+  "ex": "The kids collected seashells on the beach.",
+  "f": "seashells",
+  "exKo": "아이들이 해변에서 조개껍데기를 주웠다.",
+  "order": [
+   "아이들이",
+   "모았다",
+   "[조개껍데기]를",
+   "해변에서"
+  ],
+  "set": "daily",
+  "rank": 1487,
+  "tag": "life"
+ },
+ {
+  "id": "dl1488",
+  "w": "sunflower",
+  "pos": "n.",
+  "ko": "해바라기",
+  "ex": "There's a sunflower field near the village.",
+  "exKo": "마을 근처에 해바라기 밭이 있다.",
+  "order": [
+   "있다",
+   "[해바라기] 밭이",
+   "마을 근처에"
+  ],
+  "set": "daily",
+  "rank": 1488,
+  "tag": "life"
+ },
+ {
+  "id": "dl1489",
+  "w": "tulip",
+  "pos": "n.",
+  "ko": "튤립",
+  "ex": "The park is full of tulips in April.",
+  "f": "tulips",
+  "exKo": "4월이면 공원이 튤립으로 가득하다.",
+  "order": [
+   "공원은",
+   "가득하다",
+   "[튤립]으로",
+   "4월에"
+  ],
+  "set": "daily",
+  "rank": 1489,
+  "tag": "life"
+ },
+ {
+  "id": "dl1490",
+  "w": "dandelion",
+  "pos": "n.",
+  "ko": "민들레",
+  "ex": "My daughter blew on a dandelion.",
+  "exKo": "딸이 민들레 홀씨를 불었다.",
+  "order": [
+   "내 딸이",
+   "불었다",
+   "[민들레]를"
+  ],
+  "set": "daily",
+  "rank": 1490,
+  "tag": "life"
+ },
+ {
+  "id": "dl1491",
+  "w": "cactus",
+  "pos": "n.",
+  "ko": "선인장",
+  "ex": "A cactus is easy to keep alive.",
+  "exKo": "선인장은 키우기 쉽다.",
+  "order": [
+   "[선인장]은",
+   "쉽다",
+   "살려 두기"
+  ],
+  "set": "daily",
+  "rank": 1491,
+  "tag": "life",
+  "note": "복수 cacti, cactuses"
+ },
+ {
+  "id": "dl1492",
+  "w": "ginkgo",
+  "pos": "n.",
+  "ko": "은행나무",
+  "ex": "Ginkgo leaves turn bright yellow in fall.",
+  "exKo": "은행잎은 가을에 샛노랗게 변한다.",
+  "order": [
+   "[은행나무] 잎은",
+   "변한다",
+   "샛노랗게",
+   "가을에"
+  ],
+  "set": "daily",
+  "rank": 1492,
+  "tag": "life"
+ },
+ {
+  "id": "dl1493",
+  "w": "dragonfly",
+  "pos": "n.",
+  "ko": "잠자리",
+  "ex": "A red dragonfly sat on my finger.",
+  "exKo": "빨간 잠자리가 내 손가락에 앉았다.",
+  "order": [
+   "빨간 [잠자리]가",
+   "앉았다",
+   "내 손가락에"
+  ],
+  "set": "daily",
+  "rank": 1493,
+  "tag": "life"
+ },
+ {
+  "id": "dl1494",
+  "w": "cicada",
+  "pos": "n.",
+  "ko": "매미",
+  "ex": "The cicadas are so loud in August.",
+  "f": "cicadas",
+  "exKo": "8월엔 매미가 너무 시끄럽다.",
+  "order": [
+   "[매미]들이",
+   "너무 시끄럽다",
+   "8월에"
+  ],
+  "set": "daily",
+  "rank": 1494,
+  "tag": "life"
+ },
+ {
+  "id": "dl1495",
+  "w": "caterpillar",
+  "pos": "n.",
+  "ko": "애벌레",
+  "ex": "A caterpillar turns into a butterfly.",
+  "exKo": "애벌레는 나비가 된다.",
+  "order": [
+   "[애벌레]는",
+   "변한다",
+   "나비로"
+  ],
+  "set": "daily",
+  "rank": 1495,
+  "tag": "life"
+ },
+ {
+  "id": "dl1496",
+  "w": "bug",
+  "pos": "n.",
+  "ko": "벌레; (프로그램) 오류",
+  "ex": "There's a bug on your shirt.",
+  "exKo": "네 셔츠에 벌레 붙어 있어.",
+  "order": [
+   "있다",
+   "[벌레]가",
+   "너의 셔츠에"
+  ],
+  "set": "daily",
+  "rank": 1496,
+  "tag": "life"
+ },
+ {
+  "id": "dl1497",
+  "w": "owl",
+  "pos": "n.",
+  "ko": "부엉이; 올빼미",
+  "ex": "We heard an owl in the forest at night.",
+  "exKo": "밤에 숲에서 부엉이 소리를 들었다.",
+  "order": [
+   "우리는",
+   "들었다",
+   "[부엉이]를",
+   "숲에서",
+   "밤에"
+  ],
+  "set": "daily",
+  "rank": 1497,
+  "tag": "life"
+ },
+ {
+  "id": "dl1498",
+  "w": "sparrow",
+  "pos": "n.",
+  "ko": "참새",
+  "ex": "Sparrows are eating seeds in the yard.",
+  "f": "Sparrows",
+  "exKo": "참새들이 마당에서 씨앗을 먹고 있다.",
+  "order": [
+   "[참새]들이",
+   "먹고 있다",
+   "씨앗을",
+   "마당에서"
+  ],
+  "set": "daily",
+  "rank": 1498,
+  "tag": "life"
+ },
+ {
+  "id": "dl1499",
+  "w": "magpie",
+  "pos": "n.",
+  "ko": "까치",
+  "ex": "In Korea, a magpie means good news.",
+  "exKo": "한국에서 까치는 좋은 소식을 뜻한다.",
+  "order": [
+   "한국에서",
+   "[까치]는",
+   "뜻한다",
+   "좋은 소식을"
+  ],
+  "set": "daily",
+  "rank": 1499,
+  "tag": "life"
+ },
+ {
+  "id": "dl1500",
+  "w": "penguin",
+  "pos": "n.",
+  "ko": "펭귄",
+  "ex": "The kids loved the penguins at the zoo.",
+  "f": "penguins",
+  "exKo": "아이들은 동물원의 펭귄을 아주 좋아했다.",
+  "order": [
+   "아이들은",
+   "아주 좋아했다",
+   "[펭귄]을",
+   "동물원의"
+  ],
+  "set": "daily",
+  "rank": 1500,
+  "tag": "life"
+ }
+]

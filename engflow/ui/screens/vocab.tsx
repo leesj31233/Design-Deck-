@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { ArrowRight, BookOpen, Check, Flame, Lightbulb, RotateCcw, Search, Target, X } from "lucide-react";
 import { VOCAB, VOCAB_BY_ID, SET_LABEL_KO, type VocabEntry } from "../../content/vocab";
 import {
-  blankOrder, buildVocabSession, checkRecall, clozeSentence, createVocabState, isLeech, recordVocab, splitOrder, vocabStats,
+  blankOrder, buildVocabSession, markKnown, checkRecall, clozeSentence, createVocabState, isLeech, recordVocab, splitOrder, vocabStats,
   type RecallVerdict, type VocabStep,
 } from "../../core/vocab";
 import { useApp } from "../store";
@@ -209,9 +209,23 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
               <div className="flex items-center gap-2"><Tag tone="accent">새 단어</Tag><Tag>{SET_LABEL_KO[entry.set]}</Tag></div>
               <WordHead entry={entry} />
               <ExampleBlock entry={entry} />
-              <Button variant="primary" size="lg" className="w-full" onClick={() => { record("seen"); next(); }}>
-                외웠어요 <ArrowRight className="size-4" />
-              </Button>
+              <div className="grid grid-cols-[auto_1fr] gap-2">
+                <Button
+                  variant="secondary"
+                  size="lg"
+                  onClick={() => {
+                    app.updateVocab((v) => markKnown(v, step.id, app.now()));
+                    // Its checks in this block are dropped: the word is already known.
+                    setSteps((s) => s.filter((x, k) => k <= i || x.id !== step.id));
+                    next();
+                  }}
+                >
+                  알아요
+                </Button>
+                <Button variant="primary" size="lg" onClick={() => { record("seen"); next(); }}>
+                  외웠어요 <ArrowRight className="size-4" />
+                </Button>
+              </div>
             </Card>
           ) : step.kind === "meaning" ? (
             <Card className="space-y-4 p-5">
@@ -415,7 +429,7 @@ export function VocabScreen() {
                 className={cn("rounded-2xl border p-3", active ? "border-[var(--foreground)] bg-[var(--surface-strong)] ring-2 ring-[var(--foreground)]/10" : "border-[var(--line)] bg-[var(--surface-strong)]")}
               >
                 <div className="flex items-baseline justify-between gap-2">
-                  <span className="text-[14px] font-semibold">{s === "all" ? "전체 (BIG VOCA부터)" : SET_LABEL_KO[s]}</span>
+                  <span className="text-[14px] font-semibold">{s === "all" ? "전체 (일상 회화부터)" : SET_LABEL_KO[s]}</span>
                   <span className="ef-num text-[12px] text-[var(--muted)]">{b.learned} / {b.total}</span>
                 </div>
                 <Progress value={b.total ? (b.learned / b.total) * 100 : 0} className="mt-2" />
