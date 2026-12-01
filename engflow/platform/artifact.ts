@@ -91,7 +91,25 @@ function splitState(s: LearnerState): Docs {
     weak: { weak: s.weak ?? {} },
   };
   for (let i = 0; i * CHUNK < s.attempts.length; i++) docs[`attempts-${i}`] = { list: s.attempts.slice(i * CHUNK, (i + 1) * CHUNK) };
+  if (s.vocab) {
+    // The word book: settings and the last 120 days in one doc; cards in fixed buckets by id, so a session rewrites
+    // only the buckets it touched (thousands of cards would not fit one doc).
+    const days = Object.fromEntries(Object.entries(s.vocab.days).sort(([a], [b]) => (a < b ? 1 : -1)).slice(0, 120));
+    docs.vocab = { dailyNew: s.vocab.dailyNew, focus: s.vocab.focus, days };
+    const buckets: Record<string, unknown>[] = Array.from({ length: VOCAB_BUCKETS }, () => ({}));
+    for (const [id, c] of Object.entries(s.vocab.cards)) buckets[vocabBucket(id)][id] = c;
+    buckets.forEach((cards, i) => {
+      if (Object.keys(cards).length) docs[`vocab-cards-${i}`] = { cards };
+    });
+  }
   return docs;
+}
+
+const VOCAB_BUCKETS = 16;
+function vocabBucket(id: string): number {
+  let h = 0;
+  for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0;
+  return h % VOCAB_BUCKETS;
 }
 
 export function artifactStorage(): StorageService & { ready: Promise<boolean> } {
@@ -141,6 +159,14 @@ export function artifactStorage(): StorageService & { ready: Promise<boolean> } 
     const chunks = Number(st.attemptChunks ?? 0);
     const attemptDocs = await Promise.all(Array.from({ length: chunks }, (_, i) => db!.doc(`${base}/attempts-${i}`).get()));
     const attempts = attemptDocs.flatMap((d) => ((d.data()?.list as AttemptRecord[]) ?? []));
+    const vocabHead = await db.doc(`${base}/vocab`).get();
+    let vocab: LearnerState["vocab"];
+    if (vocabHead.exists) {
+      const v = vocabHead.data() as { dailyNew?: number; focus?: string; days?: Record<string, NonNullable<LearnerState["vocab"]>["days"][string]> };
+      const bucketDocs = await Promise.all(Array.from({ length: VOCAB_BUCKETS }, (_, i) => db!.doc(`${base}/vocab-cards-${i}`).get()));
+      const cards = Object.assign({}, ...bucketDocs.map((d) => (d.exists ? (d.data()?.cards as Record<string, unknown>) ?? {} : {})));
+      vocab = { dailyNew: v.dailyNew ?? 50, focus: v.focus ?? "all", days: v.days ?? {}, cards };
+    }
     const state = {
       schema: 1,
       profile: st.profile,
@@ -154,6 +180,7 @@ export function artifactStorage(): StorageService & { ready: Promise<boolean> } 
       generated: (generated.data()?.generated as Question[]) ?? [],
       weak: (weak.data()?.weak as LearnerState["weak"]) ?? {},
       attempts,
+      ...(vocab ? { vocab } : {}),
       updatedAt: Number(st.updatedAt ?? 0),
     } as LearnerState;
     for (const [k, v] of Object.entries(splitState(state))) written.set(k, JSON.stringify(v));

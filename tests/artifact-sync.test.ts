@@ -47,6 +47,23 @@ describe("artifact storage (claude.ai db)", () => {
     expect(loaded?.attempts).toHaveLength(450);
     expect(Object.keys(loaded!.items)).toEqual(Object.keys(s.items));
   });
+  it("keeps the word book: thousands of cards in buckets under the doc size limit, loaded back intact", async () => {
+    const rt = fakeRuntime({ db: true });
+    const { artifactStorage } = await import("@/engflow/platform/artifact");
+    const storage = artifactStorage();
+    const s = createInitialState(1);
+    const card = { stability: 3.2, difficulty: 5.1, reps: 2, lapses: 0, lastReview: 1, due: 2, introduced: 1, right: 2, wrong: 0 };
+    s.vocab = { dailyNew: 50, focus: "all", days: { "2026-12-01": { newCount: 50, reviews: 10, correct: 40, wrong: 5 } }, cards: Object.fromEntries(Array.from({ length: 8000 }, (_, i) => [`bv${i}`, card])) };
+    await storage.save(s);
+    expect(rt.docs.has("data/users/u_test/vocab")).toBe(true);
+    const loaded = await artifactStorage().load();
+    expect(Object.keys(loaded!.vocab!.cards)).toHaveLength(8000);
+    expect(loaded!.vocab!.days["2026-12-01"].newCount).toBe(50);
+    // One more card changes one bucket, not all of them.
+    const n = rt.writes.length;
+    await storage.save({ ...s, vocab: { ...s.vocab, cards: { ...s.vocab.cards, xp0001: card } }, updatedAt: 3 });
+    expect(rt.writes.slice(n).filter((w) => w.includes("vocab-cards")).length).toBe(1);
+  });
   it("writes only documents that changed", async () => {
     const rt = fakeRuntime({ db: true });
     const { artifactStorage } = await import("@/engflow/platform/artifact");
