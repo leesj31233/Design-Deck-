@@ -8,7 +8,8 @@ const API = "https://vercel.com/api/blob";
 const token = () => process.env.BLOB_READ_WRITE_TOKEN ?? "";
 /** vercel_blob_rw_<storeId>_<secret> */
 const storeId = () => token().split("_")[3] ?? "";
-export const blobEnabled = () => Boolean(storeId());
+// Only on the News deployment: elsewhere (PAPERFLOW) the connected store is the private PDF store.
+export const blobEnabled = () => Boolean(storeId()) && process.env.NAYSOR_NEWS_ONLY === "1";
 /** Where the store's public files are served from. */
 export const blobBase = () => storeId() ? `https://${storeId().toLowerCase()}.public.blob.vercel-storage.com` : "";
 

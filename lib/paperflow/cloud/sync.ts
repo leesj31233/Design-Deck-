@@ -2,7 +2,7 @@
 import { create } from "zustand";
 import type { Session, SupabaseClient } from "@supabase/supabase-js";
 import { cloudClient } from "./browser";
-import { PAPER_BUCKET, isR2Path, paperPath, type AccountPlan } from "./config";
+import { PAPER_BUCKET, isExternalPath, paperPath, storePrefix, type AccountPlan } from "./config";
 import { documentRepository } from "../persistence/document-repository";
 import { annotationRepository } from "../persistence/annotation-repository";
 import { translationRepository, TRANSLATION_PROMPT_VERSION } from "../persistence/translation-repository";
@@ -51,9 +51,9 @@ async function uploadPdf(doc: StoredDocument): Promise<string | null> {
   const response = await fetch("/api/cloud/upload-url", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ documentId: doc.id, byteLength: blob.size }) });
   const body = await response.json().catch(() => ({}));
   if (!response.ok) { if (response.status !== 409) set({ error: body.error ?? `"${doc.title}" PDF를 클라우드에 올리지 못했습니다. 다음 동기화 때 다시 시도합니다.` }); return null; }
-  // Cloudflare R2: the server signed one PUT for this file.
-  if (body.provider === "r2") {
-    const put = await fetch(body.url, { method: "PUT", body: blob, headers: { "Content-Type": "application/pdf" } }).catch(() => null);
+  // A private Vercel Blob store or Cloudflare R2: the server signed one PUT for this file.
+  if (body.provider === "blob" || body.provider === "r2") {
+    const put = await fetch(body.url, { method: "PUT", body: blob, headers: body.headers ?? { "Content-Type": "application/pdf" } }).catch(() => null);
     if (!put?.ok) { set({ error: `"${doc.title}" PDF를 클라우드에 올리지 못했습니다. 다음 동기화 때 다시 시도합니다.` }); return null; }
     return body.path as string;
   }
@@ -61,16 +61,17 @@ async function uploadPdf(doc: StoredDocument): Promise<string | null> {
   if (error) { set({ error: `"${doc.title}" PDF를 클라우드에 올리지 못했습니다. 다음 동기화 때 다시 시도합니다.` }); return null; }
   return body.path as string;
 }
-/** PDFs go to Cloudflare R2 on this deployment. */
-const onR2 = () => useCloud.getState().plan?.store === "r2";
+/** A copy kept somewhere this deployment no longer stores PDFs (the old Supabase bucket, say): it counts as missing. */
+const misplaced = (path: string) => { const prefix = storePrefix(useCloud.getState().plan?.store); return Boolean(prefix && !path.startsWith(prefix)); };
+const offSupabase = () => Boolean(storePrefix(useCloud.getState().plan?.store));
 /** The bucket's per-file limit (supabase/migrations/20261003000001_paperflow_cloud.sql). */
 const MAX_PDF_BYTES = 52428800;
 
 async function pushDocument(doc: StoredDocument, remote?: DocumentRow) {
   if (!session) return;
   let storagePath = remote?.storage_path ?? doc.storagePath ?? null;
-  // With R2 in use, a copy in the old Supabase bucket counts as missing: this device sends the file to R2.
-  if (storagePath && onR2() && !isR2Path(storagePath)) storagePath = null;
+  // A copy in the old Supabase bucket counts as missing: this device sends the file to the current store.
+  if (storagePath && misplaced(storagePath)) storagePath = null;
   const uploaded = !storagePath && (storagePath = await uploadPdf(doc)) !== null;
   // A PDF uploaded after the row was first written moves the row's date forward, so every other
   // device sees the change and learns that the file is now in the account.
@@ -139,7 +140,7 @@ async function purgeRemote(item: Purge) {
   if (!session) return false;
   const db = supabase(), uid = session.user.id, now = new Date().toISOString();
   await db.storage.from(PAPER_BUCKET).remove([paperPath(uid, item.id)]).catch(() => undefined);
-  if (onR2()) await fetch(`/api/cloud/pdf?documentId=${item.id}`, { method: "DELETE" }).catch(() => undefined);
+  if (offSupabase()) await fetch(`/api/cloud/pdf?documentId=${item.id}`, { method: "DELETE" }).catch(() => undefined);
   const [notes, texts] = await Promise.all([db.from("annotations").delete().eq("document_id", item.id), db.from("translations").delete().eq("document_id", item.id)]);
   const { error } = await db.from("documents").upsert({ user_id: uid, id: item.id, filename: item.filename || "deleted.pdf", title: item.title || "deleted", byte_length: Math.max(1, item.byteLength), page_count: item.pageCount || 1, storage_path: null, metadata: { purged: true }, archived: false, updated_at: now }, { onConflict: "user_id,id" });
   return !error && !notes.error && !texts.error;
@@ -170,7 +171,7 @@ export async function syncAll() {
     }
     const uploads = useCloud.getState().plan?.mode === "cloud";
     const kept = uploads ? new Set(await documentRepository.localBlobIds()) : new Set<string>();
-    for (const doc of local) { if (purged.has(doc.id)) continue; const row = remote.get(doc.id); if (!row || doc.updatedAt > row.updated_at || (uploads && (!row.storage_path || (onR2() && !isR2Path(row.storage_path))) && kept.has(doc.id))) await pushDocument(doc, row); }
+    for (const doc of local) { if (purged.has(doc.id)) continue; const row = remote.get(doc.id); if (!row || doc.updatedAt > row.updated_at || (uploads && (!row.storage_path || misplaced(row.storage_path)) && kept.has(doc.id))) await pushDocument(doc, row); }
 
     const [{ data: notes }, { data: intelIndex }, localNotes] = await Promise.all([
       db.from("annotations").select("id, document_id, data, deleted, updated_at").neq("document_id", INTEL),
@@ -311,7 +312,7 @@ async function downloadPdf(documentId: string): Promise<Blob | null> {
     if (!storagePath) return null;
     await documentRepository.putRecord({ ...doc, storagePath, sourceStatus: "cloud" });
   }
-  if (isR2Path(storagePath)) {
+  if (isExternalPath(storagePath)) {
     try {
       const signed = await fetch(`/api/cloud/pdf?documentId=${documentId}`);
       if (!signed.ok) return null;

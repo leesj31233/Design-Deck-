@@ -1,6 +1,7 @@
 import { accountPlan, adminClient, currentUser } from "@/lib/paperflow/cloud/server";
 import { PAPER_BUCKET, paperPath } from "@/lib/paperflow/cloud/config";
 import { R2_PREFIX, presign, r2Enabled, r2Key } from "@/lib/paperflow/cloud/r2";
+import { BLOB_PREFIX, PUT_HEADERS, blobKey, blobPdfEnabled, blobPresign } from "@/lib/paperflow/cloud/blob-pdf";
 
 /**
  * A signed upload URL for one PDF, issued only after the quota check. Users have no direct insert
@@ -24,6 +25,12 @@ export async function POST(request: Request) {
   const already = existing?.storage_path ? Number(existing.byte_length) : 0;
   if (plan.quotaBytes !== null && plan.usedBytes - already + byteLength > plan.quotaBytes) {
     return Response.json({ error: `저장 공간이 부족하다 (${Math.round(plan.usedBytes / 1048576)}MB / ${Math.round(plan.quotaBytes / 1048576)}MB).`, plan }, { status: 413 });
+  }
+  // The private Vercel Blob store when connected: a presigned PUT for this one file (a PDF of this size at most), valid ten minutes.
+  if (blobPdfEnabled()) {
+    const key = blobKey(user.id, documentId);
+    try { return Response.json({ path: BLOB_PREFIX + key, url: await blobPresign("put", key, 600, Math.max(byteLength, 1)), headers: { ...PUT_HEADERS, "Content-Type": "application/pdf" }, provider: "blob", plan }); }
+    catch { return Response.json({ error: "업로드 주소를 만들지 못했습니다." }, { status: 502 }); }
   }
   // Cloudflare R2 when configured: a presigned PUT for this one file, valid ten minutes.
   if (r2Enabled()) { const key = r2Key(user.id, documentId); return Response.json({ path: R2_PREFIX + key, url: presign("PUT", key), provider: "r2", plan }); }
