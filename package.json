@@ -30,7 +30,7 @@
     "drizzle-orm": "^0.45.4",
     "lucide-react": "latest",
     "motion": "latest",
-    "next": "latest",
+    "next": "^16.4.6",
     "postgres": "^3.4.9",
     "react": "latest",
     "react-dom": "latest",
