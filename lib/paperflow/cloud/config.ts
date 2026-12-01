@@ -15,6 +15,8 @@ export type StorageMode = "cloud" | "local";
 /** An account's plan: storage (cloud within a quota, or PDFs on the device) and this month's translation credits. */
 export interface AccountPlan {
   tier: import("./plans").PlanTier; mode: StorageMode; quotaBytes: number | null; usedBytes: number; owner: boolean;
+  /** Where this deployment keeps PDFs: Cloudflare R2 when it is configured, otherwise the Supabase bucket. */
+  store?: "r2" | "supabase";
   credits: { used: number; limit: number | null; month: string };
 }
 
@@ -25,3 +27,7 @@ export function isOwnerEmail(email: string | undefined | null, list = process.en
 }
 
 export const paperPath = (userId: string, documentId: string) => `${userId}/${documentId}.pdf`;
+
+/** documents.storage_path of a PDF kept in Cloudflare R2 ("r2:<user id>/<document id>.pdf"). */
+export const R2_PREFIX = "r2:";
+export const isR2Path = (path: string | null | undefined) => Boolean(path?.startsWith(R2_PREFIX));

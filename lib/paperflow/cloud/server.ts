@@ -3,6 +3,7 @@ import { createClient, type SupabaseClient, type User } from "@supabase/supabase
 import { cookies } from "next/headers";
 import { cloudAnonKey, cloudEnabled, cloudUrl, isOwnerEmail, type AccountPlan, type StorageMode } from "./config";
 import { PLANS, creditMonth, isPlanTier, type PlanTier } from "./plans";
+import { r2Enabled } from "./r2";
 
 /** Route-handler client acting as the signed-in user (row level security applies). */
 export async function userClient(): Promise<SupabaseClient | null> {
@@ -50,7 +51,7 @@ export async function accountPlan(user: User): Promise<AccountPlan> {
     if (!owner && profile?.storage_mode === "local") mode = "local";
   }
   const spec = PLANS[tier];
-  return { tier, mode, quotaBytes: spec.storageBytes, usedBytes, owner: owner || tier === "admin", credits: { used: creditsUsed, limit: spec.monthlyCredits, month } };
+  return { tier, mode, quotaBytes: spec.storageBytes, usedBytes, owner: owner || tier === "admin", store: r2Enabled() ? "r2" : "supabase", credits: { used: creditsUsed, limit: spec.monthlyCredits, month } };
 }
 
 export async function isAdmin(user: User | null) {

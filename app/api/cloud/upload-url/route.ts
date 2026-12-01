@@ -1,5 +1,6 @@
 import { accountPlan, adminClient, currentUser } from "@/lib/paperflow/cloud/server";
 import { PAPER_BUCKET, paperPath } from "@/lib/paperflow/cloud/config";
+import { R2_PREFIX, presign, r2Enabled, r2Key } from "@/lib/paperflow/cloud/r2";
 
 /**
  * A signed upload URL for one PDF, issued only after the quota check. Users have no direct insert
@@ -24,6 +25,8 @@ export async function POST(request: Request) {
   if (plan.quotaBytes !== null && plan.usedBytes - already + byteLength > plan.quotaBytes) {
     return Response.json({ error: `저장 공간이 부족하다 (${Math.round(plan.usedBytes / 1048576)}MB / ${Math.round(plan.quotaBytes / 1048576)}MB).`, plan }, { status: 413 });
   }
+  // Cloudflare R2 when configured: a presigned PUT for this one file, valid ten minutes.
+  if (r2Enabled()) { const key = r2Key(user.id, documentId); return Response.json({ path: R2_PREFIX + key, url: presign("PUT", key), provider: "r2", plan }); }
   const path = paperPath(user.id, documentId);
   const { data, error } = await admin.storage.from(PAPER_BUCKET).createSignedUploadUrl(path, { upsert: true });
   if (error || !data) return Response.json({ error: "업로드 주소를 만들지 못했습니다." }, { status: 502 });
