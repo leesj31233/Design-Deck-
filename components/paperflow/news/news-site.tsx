@@ -102,7 +102,12 @@ function NewsPage() {
           if (manifest) break;
           try { const response = await fetch(`${source}/manifest.json?t=${Math.floor(Date.now() / 60_000)}`); if (response.ok) { const body = await response.json() as Manifest; if (body?.parts) manifest = body; } } catch { /* the next source */ }
         }
-        if (manifest && held && read(VERSION_KEY) === manifest.version) return;
+        // What arrived after the copy was built (daily briefings), from the site's own store; laid over the copy.
+        type Delta = { base: string; version: string; items: IntelItem[]; briefs: IntelBrief[]; covers: Record<string, string> };
+        const delta = await ((window as unknown as { __naysorDelta?: Promise<Delta | null> }).__naysorDelta ?? Promise.resolve(null)).catch(() => null);
+        const layer = delta && manifest && delta.base === manifest.version ? delta : null;
+        const key = manifest ? `${manifest.version}${layer ? `+${layer.version}` : ""}` : null;
+        if (key && held && read(VERSION_KEY) === key) return;
         // Korean keys: the progress bar shows them in the reader's language.
         const label = held ? "일일 업데이트 및 기존 뉴스 반영 중" : "NAYSOR News 전체 자료를 받는 중";
         let received = 0;
@@ -118,11 +123,14 @@ function NewsPage() {
           const first = await get(0);
           all = [first, ...await Promise.all(Array.from({ length: Math.max(0, (first.parts ?? 1) - 1) }, (_, index) => get(index + 1)))];
         }
-        const covers = Object.assign({}, ...all.map(part => part.covers ?? {}));
+        const covers = Object.assign({}, ...all.map(part => part.covers ?? {}), layer?.covers ?? {});
         setRemoteCovers(covers); write(COVERS_KEY, JSON.stringify(covers));
         reportProgress({ label: "기기에 반영하는 중", done: received, total: received });
-        await intelRepository.replaceFeed(all.flatMap(part => part.items ?? []), all[0]?.briefs ?? []);
-        if (manifest) write(VERSION_KEY, manifest.version);
+        const items = new Map(all.flatMap(part => part.items ?? []).map(item => [item.id, item])), briefs = new Map((all[0]?.briefs ?? []).map(brief => [brief.id, brief]));
+        for (const item of layer?.items ?? []) items.set(item.id, item);
+        for (const brief of layer?.briefs ?? []) briefs.set(brief.id, brief);
+        await intelRepository.replaceFeed([...items.values()], [...briefs.values()]);
+        if (key) write(VERSION_KEY, key);
       } catch { if (alive) notifyText(tRef.current("새 자료를 불러오지 못했습니다. 이 기기에 저장된 자료를 보여 줍니다.")); }
       finally { reportProgress(null); if (alive) setLoading(false); }
     })();

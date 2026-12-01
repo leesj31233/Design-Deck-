@@ -52,5 +52,6 @@ for (let start = 0, n = 0; start < Math.max(items.length, 1); start += PART, n++
   writeFileSync(join(out, "v", stamp, `part-${n}.json`), JSON.stringify(body));
   parts.push(`${BASE}/v/${stamp}/part-${n}.json`);
 }
-writeFileSync(join(out, "manifest.json"), JSON.stringify({ version: stamp, generatedAt: at, total: items.length, parts }));
+// builtAt: packs delivered to the store after this moment form the delta the page lays over this copy.
+writeFileSync(join(out, "manifest.json"), JSON.stringify({ version: stamp, generatedAt: at, builtAt: new Date().toISOString(), total: items.length, parts }));
 console.log(JSON.stringify({ version: stamp, items: items.length, briefs: briefs.length, covers: Object.keys(covers).length, parts: parts.length }));
