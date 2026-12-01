@@ -162,7 +162,8 @@ export function rotatingLeeches(state: VocabState, now: number, limit = 8): stri
 
 /**
  * Builds the steps: reviews first (due words, then a few rotating leeches), then new words in blocks of 10:
- * each new word typed from its meaning (first meeting), then the whole block again from the examples.
+ * every word is asked inside its example sentence (blank in the English, the meaning shown in the Korean read in
+ * English order), first on meeting it, then the whole block again in a shuffled order.
  */
 export function buildVocabSession(state: VocabState, entries: VocabEntry[], byId: Record<string, VocabEntry>, now: number, spec: VocabSessionSpec): VocabStep[] {
   const steps: VocabStep[] = [];
@@ -171,13 +172,14 @@ export function buildVocabSession(state: VocabState, entries: VocabEntry[], byId
     : [...dueCards(state, now), ...rotatingLeeches(state, now)].filter((id, k, all) => byId[id] && all.indexOf(id) === k);
   for (const id of reviews.slice(0, spec.reviewCount)) {
     const c = state.cards[id];
-    steps.push({ kind: "recall", id, review: true, prompt: hash(`${id}:${c.reps}`) % 2 ? "meaning" : "context" });
+    void c;
+    steps.push({ kind: "recall", id, review: true, prompt: "context" });
   }
   if (spec.leechesOnly) return steps;
   const fresh = newWordQueue(state, entries, spec.advancedShare).slice(0, spec.newCount);
   for (let b = 0; b < fresh.length; b += 10) {
     const block = fresh.slice(b, b + 10);
-    for (const e of block) steps.push({ kind: "recall", id: e.id, prompt: "meaning", intro: true });
+    for (const e of block) steps.push({ kind: "recall", id: e.id, prompt: "context", intro: true });
     // The block again from the examples, in a shuffled order so position does not give the answer.
     for (const e of [...block].sort((x, y) => hash(`${x.id}:r`) - hash(`${y.id}:r`))) steps.push({ kind: "recall", id: e.id, prompt: "context" });
   }

@@ -37,6 +37,21 @@ function OrderLine({ entry, blank }: { entry: VocabEntry; blank?: boolean }) {
   );
 }
 
+/** The example as the question: the target's form blanked as "(        )", filled in once answered. */
+function ClozeLine({ entry, answer }: { entry: VocabEntry; answer: string | null }) {
+  const [before, after = ""] = clozeSentence(entry).split("____");
+  const width = Math.max(6, (entry.f ?? entry.w).length + 2);
+  return (
+    <p className="ef-en mt-1.5 text-[22px] font-medium leading-9 tracking-[-.01em]" data-testid="vocab-cloze">
+      {before}
+      <span className={cn("mx-0.5 inline-block rounded-lg border-b-2 px-1 text-center", answer ? "border-[var(--ef-accent)] text-[var(--ef-accent-ink)]" : "border-[var(--muted)]/50 text-transparent")} style={{ minWidth: `${width * 0.62}em` }}>
+        {answer ?? "\u00a0"}
+      </span>
+      {after}
+    </p>
+  );
+}
+
 /** The example with the target word emphasised; speakers at two speeds, words lit as they are spoken. */
 function Example({ entry, size = "lg" }: { entry: VocabEntry; size?: "md" | "lg" }) {
   return <ListenText text={entry.ex} emphasis={entry.f ?? entry.w} label="예문" size={size} />;
@@ -187,7 +202,6 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
 
   if (!entry) return null;
   const card = app.state.vocab?.cards[entry.id];
-  const context = step.prompt === "context";
   return (
     <div className="mx-auto max-w-2xl">
       <div className="flex items-center gap-3">
@@ -210,30 +224,21 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
               {isLeech(card) ? <Tag tone="bad">자주 틀림</Tag> : null}
             </div>
 
-            {context ? (
-              <div>
-                <p className="ef-ko text-[19px] font-semibold leading-snug">{entry.exKo}</p>
-                <div className="mt-2.5"><OrderLine entry={entry} blank={!verdict} /></div>
-                {!verdict ? <p className="ef-en mt-2.5 text-[16px] text-[var(--ef-ink-2)]">{clozeSentence(entry)}</p> : null}
+            <div>
+              <div className="text-[12px] text-[var(--muted)]">빈칸에 들어갈 영어 · 문장에 맞는 형태로 (-ing, 과거형, 복수…)</div>
+              <ClozeLine entry={entry} answer={verdict ? entry.f ?? entry.w : null} />
+              <div className="mt-3">
+                <div className="mb-1 text-[11px] font-semibold text-[var(--muted)]">영어 어순으로 읽으면</div>
+                <OrderLine entry={entry} />
               </div>
-            ) : (
-              <div>
-                <div className="text-[12px] text-[var(--muted)]">이 뜻의 영어 단어는? <span className="ml-1">{entry.pos}</span></div>
-                <p className="ef-ko mt-1 text-[26px] font-semibold leading-tight tracking-[-.02em]" data-testid="vocab-meaning">{entry.ko}</p>
-              </div>
-            )}
+            </div>
 
             {!verdict && hints >= 1 ? <p className="ef-en text-[22px] tracking-[.18em] text-[var(--ef-accent-ink)]" data-testid="vocab-hint-half" aria-label="절반 힌트">{halfHint(entry)}</p> : null}
             {!verdict && hints >= 2 ? (
-              context ? (
-                <p className="ef-ko text-[14px] text-[var(--ef-ink-2)]">뜻: <b>{entry.ko}</b></p>
-              ) : (
-                <div className="rounded-2xl bg-[var(--background)] p-3" data-testid="vocab-hint-example">
-                  <p className="ef-en text-[16px]">{clozeSentence(entry)}</p>
-                  <p className="ef-ko mt-0.5 text-[13px] text-[var(--ef-ink-2)]">{entry.exKo}</p>
-                  <div className="mt-2"><OrderLine entry={entry} blank /></div>
-                </div>
-              )
+              <div className="rounded-2xl bg-[var(--background)] p-3" data-testid="vocab-hint-example">
+                <p className="ef-ko text-[14px]">기본형 <b className="ef-en">{entry.w}</b> <span className="text-[var(--muted)]">{entry.pos}</span> · {entry.ko}</p>
+                <p className="ef-ko mt-0.5 text-[13px] text-[var(--ef-ink-2)]">{entry.exKo}</p>
+              </div>
             ) : null}
 
             <form onSubmit={(e) => { e.preventDefault(); if (verdict) next(); else submit(); }} className="flex gap-2">
@@ -249,7 +254,7 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
                 autoComplete="off"
                 spellCheck={false}
                 lang="en"
-                placeholder="영어로 쓰세요"
+                placeholder="빈칸의 영어를 쓰세요"
                 className={cn(
                   "dd-focus ef-en h-12 min-w-0 flex-1 rounded-xl border bg-[var(--surface-strong)] px-4 text-[18px]",
                   verdict === "correct" ? "border-[var(--ef-ok-fill)]" : verdict === "close" ? "border-[var(--ef-warn-fill)]" : missed ? "border-[var(--ef-bad-fill)]" : "border-[var(--line)]",
@@ -261,7 +266,7 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
             {!verdict ? (
               <div className="flex flex-wrap gap-2">
                 <Button variant="secondary" size="sm" onClick={() => setHints((h) => Math.min(2, h + 1))} disabled={hints >= 2}>
-                  <Lightbulb className="size-3.5" /> {hints === 0 ? "힌트 1 · 절반 보기" : context ? "힌트 2 · 뜻 보기" : "힌트 2 · 예문 보기"}
+                  <Lightbulb className="size-3.5" /> {hints === 0 ? "힌트 1 · 절반 보기" : "힌트 2 · 기본형·해석 보기"}
                 </Button>
                 <Button variant="ghost" size="sm" onClick={pass}>패스</Button>
               </div>

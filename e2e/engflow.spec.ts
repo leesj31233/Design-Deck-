@@ -571,9 +571,10 @@ test("word learning: type the word from its meaning, hints, pass and copy, then 
   await nav(page, "단어");
   await expect(page.getByRole("heading", { name: "단어 학습" })).toBeVisible();
   await page.getByRole("button", { name: /단어 10개/ }).click();
-  // First card: only the meaning; two hints (half the letters, then the example).
+  // Every card is the example sentence with a blank, and the Korean read in English order; two hints.
   const first = page.locator("[data-testid='vocab-card'][data-step='0']");
-  await expect(first.getByTestId("vocab-meaning")).toBeVisible();
+  await expect(first.getByTestId("vocab-cloze")).toBeVisible();
+  await expect(first.getByLabel("영어 어순으로 본 뜻")).toBeVisible();
   await first.getByRole("button", { name: /힌트 1/ }).click();
   await expect(first.getByTestId("vocab-hint-half")).toBeVisible();
   await first.getByRole("button", { name: /힌트 2/ }).click();

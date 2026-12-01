@@ -38,10 +38,11 @@ describe("word learning: type the word", () => {
     expect(checkRecall(airport, "")).toBe("wrong");
   });
 
-  it("a block of new words: each typed from its meaning first, then the whole block again from the examples", () => {
+  it("every step is a sentence: a block of new words met in their examples, then the whole block again shuffled", () => {
     const steps = buildVocabSession(createVocabState(), ALL, BY, 0, { newCount: 10, reviewCount: 0 });
     expect(steps).toHaveLength(20);
-    expect(steps.slice(0, 10).every((s) => s.prompt === "meaning" && s.intro)).toBe(true);
+    expect(steps.every((s) => s.prompt === "context")).toBe(true);
+    expect(steps.slice(0, 10).every((s) => s.intro)).toBe(true);
     expect(steps.slice(10).every((s) => s.prompt === "context" && !s.intro)).toBe(true);
     expect(new Set(steps.slice(10).map((s) => s.id))).toEqual(new Set(steps.slice(0, 10).map((s) => s.id)));
   });
