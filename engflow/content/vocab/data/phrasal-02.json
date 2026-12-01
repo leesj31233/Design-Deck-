@@ -1,0 +1,3413 @@
+[
+ {
+  "id": "pv0201",
+  "w": "take back",
+  "pos": "phr.v.",
+  "ko": "(말을) 취소하다; 반품하다; 되찾다",
+  "ex": "I'm sorry. I take back what I said.",
+  "exKo": "미안해. 내가 한 말 취소할게.",
+  "order": [
+   "미안해",
+   "나는",
+   "[취소한다]",
+   "내가 한 말을"
+  ],
+  "set": "phrasal",
+  "rank": 201,
+  "tag": "take",
+  "note": "take it back to the store: 가게에 반품하다"
+ },
+ {
+  "id": "pv0202",
+  "w": "take up",
+  "pos": "phr.v.",
+  "ko": "(취미를) 시작하다; (공간·시간을) 차지하다",
+  "ex": "I took up golf last year.",
+  "f": "took up",
+  "exKo": "작년에 골프를 시작했다.",
+  "order": [
+   "나는",
+   "[시작했다]",
+   "골프를",
+   "작년에"
+  ],
+  "set": "phrasal",
+  "rank": 202,
+  "tag": "take",
+  "note": "This desk takes up too much space.: 자리를 너무 차지한다"
+ },
+ {
+  "id": "pv0203",
+  "w": "take apart",
+  "pos": "phr.v.",
+  "ko": "분해하다",
+  "ex": "We took apart the pump to clean it.",
+  "f": "took apart",
+  "exKo": "청소하려고 펌프를 분해했다.",
+  "order": [
+   "우리는",
+   "[분해했다]",
+   "펌프를",
+   "청소하려고"
+  ],
+  "set": "phrasal",
+  "rank": 203,
+  "tag": "take",
+  "note": "put together: 조립하다"
+ },
+ {
+  "id": "pv0204",
+  "w": "take after",
+  "pos": "phr.v.",
+  "ko": "(부모를) 닮다",
+  "ex": "My daughter takes after her mother.",
+  "f": "takes after",
+  "exKo": "딸은 엄마를 닮았다.",
+  "order": [
+   "내 딸은",
+   "[닮았다]",
+   "엄마를"
+  ],
+  "set": "phrasal",
+  "rank": 204,
+  "tag": "take"
+ },
+ {
+  "id": "pv0205",
+  "w": "take down",
+  "pos": "phr.v.",
+  "ko": "받아 적다; (구조물을) 철거하다",
+  "ex": "Did you take down his phone number?",
+  "exKo": "그 사람 전화번호 받아 적었어요?",
+  "order": [
+   "당신은",
+   "[받아 적었나요]",
+   "그의 전화번호를"
+  ],
+  "set": "phrasal",
+  "rank": 205,
+  "tag": "take",
+  "note": "take down the poster: 포스터를 떼다"
+ },
+ {
+  "id": "pv0206",
+  "w": "take in",
+  "pos": "phr.v.",
+  "ko": "이해하다; 받아들이다; (옷을) 줄이다",
+  "ex": "There was too much information to take in.",
+  "exKo": "받아들이기엔 정보가 너무 많았다.",
+  "order": [
+   "있었다",
+   "너무 많은 정보가",
+   "[받아들이기에는]"
+  ],
+  "set": "phrasal",
+  "rank": 206,
+  "tag": "take"
+ },
+ {
+  "id": "pv0207",
+  "w": "get across",
+  "pos": "phr.v.",
+  "ko": "(생각을) 전달하다; 이해시키다",
+  "ex": "I tried hard to get my idea across.",
+  "f": "get my idea across",
+  "exKo": "내 생각을 전달하려고 애썼다.",
+  "order": [
+   "나는",
+   "애썼다",
+   "[전달하려고]",
+   "내 생각을"
+  ],
+  "set": "phrasal",
+  "rank": 207,
+  "tag": "get"
+ },
+ {
+  "id": "pv0208",
+  "w": "get on with",
+  "pos": "phr.v.",
+  "ko": "(일을) 계속하다; ~와 잘 지내다",
+  "ex": "Let's stop talking and get on with the work.",
+  "exKo": "이야기 그만하고 일 계속합시다.",
+  "order": [
+   "그만합시다",
+   "이야기를",
+   "그리고 [계속합시다]",
+   "일을"
+  ],
+  "set": "phrasal",
+  "rank": 208,
+  "tag": "get"
+ },
+ {
+  "id": "pv0209",
+  "w": "get behind",
+  "pos": "phr.v.",
+  "ko": "뒤처지다; 지지하다",
+  "ex": "I got behind on my emails this week.",
+  "f": "got behind",
+  "exKo": "이번 주에 이메일 처리가 밀렸다.",
+  "order": [
+   "나는",
+   "[밀렸다]",
+   "이메일에서",
+   "이번 주에"
+  ],
+  "set": "phrasal",
+  "rank": 209,
+  "tag": "get"
+ },
+ {
+  "id": "pv0210",
+  "w": "get in touch",
+  "pos": "phr.v.",
+  "ko": "연락하다",
+  "ex": "I'll get in touch with you next week.",
+  "exKo": "다음 주에 연락드릴게요.",
+  "order": [
+   "제가",
+   "[연락드릴게요]",
+   "당신에게",
+   "다음 주에"
+  ],
+  "set": "phrasal",
+  "rank": 210,
+  "tag": "get",
+  "note": "get in touch with ~: ~에게 연락하다"
+ },
+ {
+  "id": "pv0211",
+  "w": "put through",
+  "pos": "phr.v.",
+  "ko": "(전화를) 연결하다; 겪게 하다",
+  "ex": "Could you put me through to Mr. Lee?",
+  "f": "put me through",
+  "exKo": "이 부장님께 전화 연결해 주시겠어요?",
+  "order": [
+   "[연결해] 주시겠어요",
+   "나를",
+   "이 부장님께"
+  ],
+  "set": "phrasal",
+  "rank": 211,
+  "tag": "put"
+ },
+ {
+  "id": "pv0212",
+  "w": "put aside",
+  "pos": "phr.v.",
+  "ko": "(돈·시간을) 따로 떼어 두다; 제쳐 두다",
+  "ex": "Let's put aside our differences and work together.",
+  "exKo": "의견 차이는 제쳐 두고 함께 일합시다.",
+  "order": [
+   "[제쳐 둡시다]",
+   "우리의 차이를",
+   "그리고 함께 일합시다"
+  ],
+  "set": "phrasal",
+  "rank": 212,
+  "tag": "put"
+ },
+ {
+  "id": "pv0213",
+  "w": "put up",
+  "pos": "phr.v.",
+  "ko": "(벽에) 붙이다; 세우다; 묵게 하다",
+  "ex": "We put up a safety sign near the tank.",
+  "f": "put up",
+  "exKo": "탱크 근처에 안전 표지판을 세웠다.",
+  "order": [
+   "우리는",
+   "[세웠다]",
+   "안전 표지판을",
+   "탱크 근처에"
+  ],
+  "set": "phrasal",
+  "rank": 213,
+  "tag": "put"
+ },
+ {
+  "id": "pv0214",
+  "w": "put forward",
+  "pos": "phr.v.",
+  "ko": "(의견을) 제안하다; 내놓다",
+  "ex": "She put forward a new plan at the meeting.",
+  "f": "put forward",
+  "exKo": "그녀가 회의에서 새 계획을 제안했다.",
+  "order": [
+   "그녀가",
+   "[제안했다]",
+   "새 계획을",
+   "회의에서"
+  ],
+  "set": "phrasal",
+  "rank": 214,
+  "tag": "put"
+ },
+ {
+  "id": "pv0215",
+  "w": "make out",
+  "pos": "phr.v.",
+  "ko": "알아보다; 이해하다; 작성하다",
+  "ex": "I can't make out what he's saying.",
+  "exKo": "그가 뭐라고 하는지 못 알아듣겠어.",
+  "order": [
+   "나는",
+   "[알아들을] 수 없다",
+   "그가 뭐라고 하는지"
+  ],
+  "set": "phrasal",
+  "rank": 215,
+  "tag": "make",
+  "note": "make out a check: 수표를 쓰다"
+ },
+ {
+  "id": "pv0216",
+  "w": "come from",
+  "pos": "phr.v.",
+  "ko": "~ 출신이다; ~에서 나오다",
+  "ex": "Where do you come from?",
+  "exKo": "어디 출신이세요?",
+  "order": [
+   "어디에서",
+   "당신은",
+   "[왔나요]"
+  ],
+  "set": "phrasal",
+  "rank": 216,
+  "tag": "come"
+ },
+ {
+  "id": "pv0217",
+  "w": "come off",
+  "pos": "phr.v.",
+  "ko": "떨어지다; 벗겨지다; (일이) 성공하다",
+  "ex": "A button came off my shirt.",
+  "f": "came off",
+  "exKo": "셔츠 단추가 떨어졌다.",
+  "order": [
+   "단추 하나가",
+   "[떨어졌다]",
+   "내 셔츠에서"
+  ],
+  "set": "phrasal",
+  "rank": 217,
+  "tag": "come"
+ },
+ {
+  "id": "pv0218",
+  "w": "come around",
+  "pos": "phr.v.",
+  "ko": "(의견을) 바꾸다; 들르다; 정신이 들다",
+  "ex": "He'll come around to our idea soon.",
+  "exKo": "그도 곧 우리 생각에 동의하게 될 거야.",
+  "order": [
+   "그도",
+   "[동의하게 될 거야]",
+   "우리 생각에",
+   "곧"
+  ],
+  "set": "phrasal",
+  "rank": 218,
+  "tag": "come"
+ },
+ {
+  "id": "pv0219",
+  "w": "come through",
+  "pos": "phr.v.",
+  "ko": "(약속을) 지키다; 해내다; 견뎌 내다",
+  "ex": "Thanks for coming through for us.",
+  "f": "coming through",
+  "exKo": "우리를 위해 해내 줘서 고마워요.",
+  "order": [
+   "고마워요",
+   "[해내 줘서]",
+   "우리를 위해"
+  ],
+  "set": "phrasal",
+  "rank": 219,
+  "tag": "come"
+ },
+ {
+  "id": "pv0220",
+  "w": "come down to",
+  "pos": "phr.v.",
+  "ko": "결국 ~의 문제이다",
+  "ex": "It all comes down to money.",
+  "f": "comes down to",
+  "exKo": "결국 다 돈 문제야.",
+  "order": [
+   "그것은 모두",
+   "[결국 ~의 문제이다]",
+   "돈"
+  ],
+  "set": "phrasal",
+  "rank": 220,
+  "tag": "come"
+ },
+ {
+  "id": "pv0221",
+  "w": "go along with",
+  "pos": "phr.v.",
+  "ko": "동의하다; 따르다",
+  "ex": "I'll go along with your decision.",
+  "exKo": "당신 결정에 따를게요.",
+  "order": [
+   "저는",
+   "[따를게요]",
+   "당신의 결정을"
+  ],
+  "set": "phrasal",
+  "rank": 221,
+  "tag": "go"
+ },
+ {
+  "id": "pv0222",
+  "w": "go without",
+  "pos": "phr.v.",
+  "ko": "~ 없이 지내다",
+  "ex": "I can't go without coffee in the morning.",
+  "exKo": "나는 아침에 커피 없이는 못 산다.",
+  "order": [
+   "나는",
+   "[지낼] 수 없다",
+   "커피 없이",
+   "아침에"
+  ],
+  "set": "phrasal",
+  "rank": 222,
+  "tag": "go"
+ },
+ {
+  "id": "pv0223",
+  "w": "go by",
+  "pos": "phr.v.",
+  "ko": "(시간이) 지나가다; ~에 따르다",
+  "ex": "Time goes by so fast.",
+  "f": "goes by",
+  "exKo": "시간이 너무 빨리 지나간다.",
+  "order": [
+   "시간이",
+   "[지나간다]",
+   "너무 빨리"
+  ],
+  "set": "phrasal",
+  "rank": 223,
+  "tag": "go",
+  "note": "go by the rules: 규칙대로 하다"
+ },
+ {
+  "id": "pv0224",
+  "w": "go after",
+  "pos": "phr.v.",
+  "ko": "추구하다; 뒤쫓다",
+  "ex": "You should go after your dream.",
+  "exKo": "꿈을 좇아야 해.",
+  "order": [
+   "너는",
+   "[좇아야] 한다",
+   "네 꿈을"
+  ],
+  "set": "phrasal",
+  "rank": 224,
+  "tag": "go"
+ },
+ {
+  "id": "pv0225",
+  "w": "look back",
+  "pos": "phr.v.",
+  "ko": "돌아보다; 회상하다",
+  "ex": "When I look back, I have no regrets.",
+  "exKo": "돌아보면 후회는 없다.",
+  "order": [
+   "내가 [돌아볼] 때",
+   "나는",
+   "후회가 없다"
+  ],
+  "set": "phrasal",
+  "rank": 225,
+  "tag": "look",
+  "note": "look back on ~: ~을 회상하다"
+ },
+ {
+  "id": "pv0226",
+  "w": "look through",
+  "pos": "phr.v.",
+  "ko": "훑어보다; 뒤지다",
+  "ex": "I looked through the files but couldn't find it.",
+  "f": "looked through",
+  "exKo": "파일들을 훑어봤지만 찾을 수 없었다.",
+  "order": [
+   "나는",
+   "[훑어봤다]",
+   "파일들을",
+   "하지만 찾을 수 없었다"
+  ],
+  "set": "phrasal",
+  "rank": 226,
+  "tag": "look"
+ },
+ {
+  "id": "pv0227",
+  "w": "look down on",
+  "pos": "phr.v.",
+  "ko": "깔보다; 무시하다",
+  "ex": "Don't look down on people with less money.",
+  "exKo": "돈이 적은 사람들을 깔보지 마.",
+  "order": [
+   "[깔보지] 마",
+   "사람들을",
+   "돈이 적은"
+  ],
+  "set": "phrasal",
+  "rank": 227,
+  "tag": "look"
+ },
+ {
+  "id": "pv0228",
+  "w": "look out for",
+  "pos": "phr.v.",
+  "ko": "조심하다; 챙겨 주다",
+  "ex": "Look out for ice on the road.",
+  "exKo": "길에 얼음 조심하세요.",
+  "order": [
+   "[조심하세요]",
+   "얼음을",
+   "길 위의"
+  ],
+  "set": "phrasal",
+  "rank": 228,
+  "tag": "look",
+  "note": "look out for each other: 서로 챙기다"
+ },
+ {
+  "id": "pv0229",
+  "w": "turn over",
+  "pos": "phr.v.",
+  "ko": "뒤집다; 넘겨주다",
+  "ex": "Turn over the paper and start the test.",
+  "exKo": "종이를 뒤집고 시험을 시작하세요.",
+  "order": [
+   "[뒤집고]",
+   "종이를",
+   "시작하세요",
+   "시험을"
+  ],
+  "set": "phrasal",
+  "rank": 229,
+  "tag": "turn",
+  "note": "turnover (n.): 이직률; 매출"
+ },
+ {
+  "id": "pv0230",
+  "w": "turn back",
+  "pos": "phr.v.",
+  "ko": "되돌아가다; 돌려보내다",
+  "ex": "The road was closed, so we turned back.",
+  "f": "turned back",
+  "exKo": "길이 막혀서 우리는 되돌아갔다.",
+  "order": [
+   "길이 막혀서",
+   "우리는",
+   "[되돌아갔다]"
+  ],
+  "set": "phrasal",
+  "rank": 230,
+  "tag": "turn"
+ },
+ {
+  "id": "pv0231",
+  "w": "set out",
+  "pos": "phr.v.",
+  "ko": "출발하다; (일을) 시작하다",
+  "ex": "We set out for the mountain at dawn.",
+  "exKo": "우리는 새벽에 산으로 출발했다.",
+  "order": [
+   "우리는",
+   "[출발했다]",
+   "산으로",
+   "새벽에"
+  ],
+  "set": "phrasal",
+  "rank": 231,
+  "tag": "set"
+ },
+ {
+  "id": "pv0232",
+  "w": "set back",
+  "pos": "phr.v.",
+  "ko": "(일정을) 늦추다; 지연시키다",
+  "ex": "The machine failure set us back two days.",
+  "f": "set us back",
+  "exKo": "기계 고장으로 이틀이 늦어졌다.",
+  "order": [
+   "기계 고장이",
+   "[늦췄다]",
+   "우리를",
+   "이틀"
+  ],
+  "set": "phrasal",
+  "rank": 232,
+  "tag": "set",
+  "note": "setback (n.): 차질"
+ },
+ {
+  "id": "pv0233",
+  "w": "run over",
+  "pos": "phr.v.",
+  "ko": "(차로) 치다; (시간을) 초과하다; 넘치다",
+  "ex": "The meeting ran over by twenty minutes.",
+  "f": "ran over",
+  "exKo": "회의가 20분 초과됐다.",
+  "order": [
+   "회의가",
+   "[초과됐다]",
+   "20분"
+  ],
+  "set": "phrasal",
+  "rank": 233,
+  "tag": "run"
+ },
+ {
+  "id": "pv0234",
+  "w": "run away",
+  "pos": "phr.v.",
+  "ko": "도망가다; 달아나다",
+  "ex": "Our dog ran away last night.",
+  "f": "ran away",
+  "exKo": "어젯밤에 우리 개가 도망갔다.",
+  "order": [
+   "우리 개가",
+   "[도망갔다]",
+   "어젯밤에"
+  ],
+  "set": "phrasal",
+  "rank": 234,
+  "tag": "run"
+ },
+ {
+  "id": "pv0235",
+  "w": "run through",
+  "pos": "phr.v.",
+  "ko": "(빠르게) 훑어보다; 연습하다",
+  "ex": "Let's run through the slides once more.",
+  "exKo": "슬라이드를 한 번 더 훑어봅시다.",
+  "order": [
+   "[훑어봅시다]",
+   "슬라이드를",
+   "한 번 더"
+  ],
+  "set": "phrasal",
+  "rank": 235,
+  "tag": "run"
+ },
+ {
+  "id": "pv0236",
+  "w": "run by",
+  "pos": "phr.v.",
+  "ko": "(의견을) 물어보다; 보여 주다",
+  "ex": "Let me run this idea by my manager first.",
+  "f": "run this idea by",
+  "exKo": "이 아이디어는 먼저 팀장님께 여쭤볼게요.",
+  "order": [
+   "제가",
+   "[여쭤볼게요]",
+   "이 아이디어를",
+   "팀장님께",
+   "먼저"
+  ],
+  "set": "phrasal",
+  "rank": 236,
+  "tag": "run"
+ },
+ {
+  "id": "pv0237",
+  "w": "give out",
+  "pos": "phr.v.",
+  "ko": "나누어 주다; (기계가) 고장 나다",
+  "ex": "The old printer finally gave out.",
+  "f": "gave out",
+  "exKo": "오래된 프린터가 결국 고장 났다.",
+  "order": [
+   "오래된 프린터가",
+   "결국",
+   "[고장 났다]"
+  ],
+  "set": "phrasal",
+  "rank": 237,
+  "tag": "give",
+  "note": "give out flyers: 전단지를 나눠 주다"
+ },
+ {
+  "id": "pv0238",
+  "w": "give in",
+  "pos": "phr.v.",
+  "ko": "굴복하다; 항복하다",
+  "ex": "He finally gave in and said yes.",
+  "f": "gave in",
+  "exKo": "그는 결국 굴복하고 좋다고 했다.",
+  "order": [
+   "그는",
+   "결국",
+   "[굴복했다]",
+   "그리고 좋다고 했다"
+  ],
+  "set": "phrasal",
+  "rank": 238,
+  "tag": "give"
+ },
+ {
+  "id": "pv0239",
+  "w": "give off",
+  "pos": "phr.v.",
+  "ko": "(냄새·열을) 내다; 발산하다",
+  "ex": "The machine gives off a lot of heat.",
+  "f": "gives off",
+  "exKo": "그 기계는 열이 많이 난다.",
+  "order": [
+   "그 기계는",
+   "[낸다]",
+   "많은 열을"
+  ],
+  "set": "phrasal",
+  "rank": 239,
+  "tag": "give"
+ },
+ {
+  "id": "pv0240",
+  "w": "bring about",
+  "pos": "phr.v.",
+  "ko": "일으키다; 초래하다",
+  "ex": "The new system brought about big changes.",
+  "f": "brought about",
+  "exKo": "새 시스템이 큰 변화를 가져왔다.",
+  "order": [
+   "새 시스템이",
+   "[가져왔다]",
+   "큰 변화를"
+  ],
+  "set": "phrasal",
+  "rank": 240,
+  "tag": "bring"
+ },
+ {
+  "id": "pv0241",
+  "w": "bring out",
+  "pos": "phr.v.",
+  "ko": "꺼내다; 출시하다; 드러내다",
+  "ex": "The company will bring out a new phone soon.",
+  "exKo": "그 회사는 곧 새 휴대폰을 출시한다.",
+  "order": [
+   "그 회사는",
+   "[출시할 것이다]",
+   "새 휴대폰을",
+   "곧"
+  ],
+  "set": "phrasal",
+  "rank": 241,
+  "tag": "bring"
+ },
+ {
+  "id": "pv0242",
+  "w": "bring down",
+  "pos": "phr.v.",
+  "ko": "낮추다; 줄이다",
+  "ex": "We need to bring down the cost by ten percent.",
+  "exKo": "비용을 10퍼센트 낮춰야 해요.",
+  "order": [
+   "우리는",
+   "[낮춰야] 한다",
+   "비용을",
+   "10퍼센트만큼"
+  ],
+  "set": "phrasal",
+  "rank": 242,
+  "tag": "bring"
+ },
+ {
+  "id": "pv0243",
+  "w": "bring along",
+  "pos": "phr.v.",
+  "ko": "데려오다; 가져오다",
+  "ex": "You can bring along a friend to the party.",
+  "exKo": "파티에 친구를 데려와도 돼.",
+  "order": [
+   "너는",
+   "[데려와도] 된다",
+   "친구를",
+   "파티에"
+  ],
+  "set": "phrasal",
+  "rank": 243,
+  "tag": "bring"
+ },
+ {
+  "id": "pv0244",
+  "w": "break out",
+  "pos": "phr.v.",
+  "ko": "(전쟁·화재가) 발생하다; 탈출하다",
+  "ex": "A fire broke out in the warehouse.",
+  "f": "broke out",
+  "exKo": "창고에서 불이 났다.",
+  "order": [
+   "불이",
+   "[발생했다]",
+   "창고에서"
+  ],
+  "set": "phrasal",
+  "rank": 244,
+  "tag": "break"
+ },
+ {
+  "id": "pv0245",
+  "w": "break in",
+  "pos": "phr.v.",
+  "ko": "침입하다; (말에) 끼어들다; 길들이다",
+  "ex": "Thieves broke in through the back door.",
+  "f": "broke in",
+  "exKo": "도둑이 뒷문으로 침입했다.",
+  "order": [
+   "도둑들이",
+   "[침입했다]",
+   "뒷문을 통해"
+  ],
+  "set": "phrasal",
+  "rank": 245,
+  "tag": "break",
+  "note": "break in new shoes: 새 신발을 길들이다"
+ },
+ {
+  "id": "pv0246",
+  "w": "break off",
+  "pos": "phr.v.",
+  "ko": "중단하다; 끊다; 떼어 내다",
+  "ex": "They broke off the talks last week.",
+  "f": "broke off",
+  "exKo": "그들은 지난주에 협상을 중단했다.",
+  "order": [
+   "그들은",
+   "[중단했다]",
+   "협상을",
+   "지난주에"
+  ],
+  "set": "phrasal",
+  "rank": 246,
+  "tag": "break"
+ },
+ {
+  "id": "pv0247",
+  "w": "check with",
+  "pos": "phr.v.",
+  "ko": "~에게 확인하다; 물어보다",
+  "ex": "Let me check with my boss first.",
+  "exKo": "먼저 상사에게 확인해 볼게요.",
+  "order": [
+   "제가",
+   "[확인해 볼게요]",
+   "상사에게",
+   "먼저"
+  ],
+  "set": "phrasal",
+  "rank": 247,
+  "tag": "check"
+ },
+ {
+  "id": "pv0248",
+  "w": "check off",
+  "pos": "phr.v.",
+  "ko": "(목록에) 체크 표시하다",
+  "ex": "Check off each item when it's done.",
+  "exKo": "끝난 항목마다 체크 표시하세요.",
+  "order": [
+   "[체크 표시하세요]",
+   "각 항목을",
+   "그것이 끝나면"
+  ],
+  "set": "phrasal",
+  "rank": 248,
+  "tag": "check"
+ },
+ {
+  "id": "pv0249",
+  "w": "hold back",
+  "pos": "phr.v.",
+  "ko": "참다; 억누르다; 막다",
+  "ex": "She held back her tears.",
+  "f": "held back",
+  "exKo": "그녀는 눈물을 참았다.",
+  "order": [
+   "그녀는",
+   "[참았다]",
+   "눈물을"
+  ],
+  "set": "phrasal",
+  "rank": 249,
+  "tag": "hold"
+ },
+ {
+  "id": "pv0250",
+  "w": "hold off",
+  "pos": "phr.v.",
+  "ko": "미루다; 보류하다",
+  "ex": "Let's hold off on the decision until Monday.",
+  "exKo": "결정은 월요일까지 보류합시다.",
+  "order": [
+   "[보류합시다]",
+   "결정을",
+   "월요일까지"
+  ],
+  "set": "phrasal",
+  "rank": 250,
+  "tag": "hold"
+ },
+ {
+  "id": "pv0251",
+  "w": "hold onto",
+  "pos": "phr.v.",
+  "ko": "꼭 잡다; 보관하다",
+  "ex": "Hold onto the rail on the stairs.",
+  "exKo": "계단에서는 난간을 꼭 잡으세요.",
+  "order": [
+   "[꼭 잡으세요]",
+   "난간을",
+   "계단에서"
+  ],
+  "set": "phrasal",
+  "rank": 251,
+  "tag": "hold",
+  "note": "Hold onto the receipt.: 영수증을 보관하세요"
+ },
+ {
+  "id": "pv0252",
+  "w": "keep away",
+  "pos": "phr.v.",
+  "ko": "가까이 오지 않게 하다; 멀리하다",
+  "ex": "Keep away from the machine while it's running.",
+  "f": "Keep away from",
+  "exKo": "기계가 돌아가는 동안 가까이 가지 마세요.",
+  "order": [
+   "[가까이 가지 마세요]",
+   "기계에",
+   "그것이 돌아가는 동안"
+  ],
+  "set": "phrasal",
+  "rank": 252,
+  "tag": "keep"
+ },
+ {
+  "id": "pv0253",
+  "w": "keep out",
+  "pos": "phr.v.",
+  "ko": "들어가지 않다; 막다",
+  "ex": "Keep out! Authorized staff only.",
+  "exKo": "출입 금지! 허가된 직원만 가능.",
+  "order": [
+   "[들어오지 마시오]",
+   "허가된 직원만"
+  ],
+  "set": "phrasal",
+  "rank": 253,
+  "tag": "keep"
+ },
+ {
+  "id": "pv0254",
+  "w": "keep off",
+  "pos": "phr.v.",
+  "ko": "(~에) 들어가지 않다; 피하다",
+  "ex": "Please keep off the grass.",
+  "exKo": "잔디에 들어가지 마세요.",
+  "order": [
+   "[들어가지 마세요]",
+   "잔디에"
+  ],
+  "set": "phrasal",
+  "rank": 254,
+  "tag": "keep"
+ },
+ {
+  "id": "pv0255",
+  "w": "let go of",
+  "pos": "phr.v.",
+  "ko": "놓다; (생각을) 버리다",
+  "ex": "Let go of the rope slowly.",
+  "exKo": "밧줄을 천천히 놓으세요.",
+  "order": [
+   "[놓으세요]",
+   "밧줄을",
+   "천천히"
+  ],
+  "set": "phrasal",
+  "rank": 255,
+  "tag": "let"
+ },
+ {
+  "id": "pv0256",
+  "w": "let out",
+  "pos": "phr.v.",
+  "ko": "내보내다; (소리를) 내다",
+  "ex": "She let out a big sigh.",
+  "f": "let out",
+  "exKo": "그녀는 크게 한숨을 쉬었다.",
+  "order": [
+   "그녀는",
+   "[내쉬었다]",
+   "큰 한숨을"
+  ],
+  "set": "phrasal",
+  "rank": 256,
+  "tag": "let"
+ },
+ {
+  "id": "pv0257",
+  "w": "carry over",
+  "pos": "phr.v.",
+  "ko": "이월하다; 넘기다",
+  "ex": "You can carry over five vacation days.",
+  "exKo": "휴가 5일은 이월할 수 있어요.",
+  "order": [
+   "당신은",
+   "[이월할] 수 있다",
+   "휴가 5일을"
+  ],
+  "set": "phrasal",
+  "rank": 257,
+  "tag": "carry"
+ },
+ {
+  "id": "pv0258",
+  "w": "back off",
+  "pos": "phr.v.",
+  "ko": "물러서다; 손을 떼다",
+  "ex": "Back off and give him some space.",
+  "exKo": "물러서서 그 사람한테 공간을 좀 줘.",
+  "order": [
+   "[물러서서]",
+   "줘",
+   "그에게",
+   "약간의 공간을"
+  ],
+  "set": "phrasal",
+  "rank": 258,
+  "tag": "back"
+ },
+ {
+  "id": "pv0259",
+  "w": "back out",
+  "pos": "phr.v.",
+  "ko": "(약속에서) 빠지다; 손을 떼다",
+  "ex": "The buyer backed out at the last minute.",
+  "f": "backed out",
+  "exKo": "구매자가 마지막 순간에 빠졌다.",
+  "order": [
+   "구매자가",
+   "[빠졌다]",
+   "마지막 순간에"
+  ],
+  "set": "phrasal",
+  "rank": 259,
+  "tag": "back",
+  "note": "back out of a deal: 거래에서 빠지다"
+ },
+ {
+  "id": "pv0260",
+  "w": "call up",
+  "pos": "phr.v.",
+  "ko": "전화하다; 불러오다",
+  "ex": "I called up my mom on her birthday.",
+  "f": "called up",
+  "exKo": "엄마 생신에 전화를 드렸다.",
+  "order": [
+   "나는",
+   "[전화했다]",
+   "엄마에게",
+   "그녀의 생일에"
+  ],
+  "set": "phrasal",
+  "rank": 260,
+  "tag": "call"
+ },
+ {
+  "id": "pv0261",
+  "w": "call for",
+  "pos": "phr.v.",
+  "ko": "요구하다; 필요로 하다",
+  "ex": "This job calls for a lot of patience.",
+  "f": "calls for",
+  "exKo": "이 일은 인내심이 많이 필요하다.",
+  "order": [
+   "이 일은",
+   "[필요로 한다]",
+   "많은 인내심을"
+  ],
+  "set": "phrasal",
+  "rank": 261,
+  "tag": "call",
+  "note": "This calls for a celebration!: 축하할 일이네!"
+ },
+ {
+  "id": "pv0262",
+  "w": "call out",
+  "pos": "phr.v.",
+  "ko": "큰 소리로 부르다; 지적하다",
+  "ex": "The nurse called out my name.",
+  "f": "called out",
+  "exKo": "간호사가 내 이름을 불렀다.",
+  "order": [
+   "간호사가",
+   "[불렀다]",
+   "내 이름을"
+  ],
+  "set": "phrasal",
+  "rank": 262,
+  "tag": "call"
+ },
+ {
+  "id": "pv0263",
+  "w": "catch on",
+  "pos": "phr.v.",
+  "ko": "이해하다; 유행하다",
+  "ex": "The new app caught on quickly.",
+  "f": "caught on",
+  "exKo": "새 앱이 빠르게 인기를 끌었다.",
+  "order": [
+   "새 앱이",
+   "[인기를 끌었다]",
+   "빠르게"
+  ],
+  "set": "phrasal",
+  "rank": 263,
+  "tag": "catch"
+ },
+ {
+  "id": "pv0264",
+  "w": "catch up on",
+  "pos": "phr.v.",
+  "ko": "(밀린 것을) 하다; 보충하다",
+  "ex": "I need to catch up on some sleep.",
+  "exKo": "밀린 잠을 좀 자야겠어.",
+  "order": [
+   "나는",
+   "[보충해야] 한다",
+   "약간의 잠을"
+  ],
+  "set": "phrasal",
+  "rank": 264,
+  "tag": "catch"
+ },
+ {
+  "id": "pv0265",
+  "w": "cut back",
+  "pos": "phr.v.",
+  "ko": "줄이다; 삭감하다",
+  "ex": "The company cut back on overtime.",
+  "f": "cut back on",
+  "exKo": "회사가 초과 근무를 줄였다.",
+  "order": [
+   "회사가",
+   "[줄였다]",
+   "초과 근무를"
+  ],
+  "set": "phrasal",
+  "rank": 265,
+  "tag": "cut",
+  "note": "cutback (n.): 삭감"
+ },
+ {
+  "id": "pv0266",
+  "w": "cut out",
+  "pos": "phr.v.",
+  "ko": "잘라 내다; 끊다; 빼다",
+  "ex": "I cut out sugar from my diet.",
+  "exKo": "나는 식단에서 설탕을 끊었다.",
+  "order": [
+   "나는",
+   "[끊었다]",
+   "설탕을",
+   "내 식단에서"
+  ],
+  "set": "phrasal",
+  "rank": 266,
+  "tag": "cut"
+ },
+ {
+  "id": "pv0267",
+  "w": "cut in",
+  "pos": "phr.v.",
+  "ko": "끼어들다",
+  "ex": "Sorry to cut in, but I have a question.",
+  "exKo": "끼어들어 죄송한데 질문이 있어요.",
+  "order": [
+   "죄송해요",
+   "[끼어들어서]",
+   "하지만 질문이 있어요"
+  ],
+  "set": "phrasal",
+  "rank": 267,
+  "tag": "cut",
+  "note": "cut in line: 새치기하다"
+ },
+ {
+  "id": "pv0268",
+  "w": "drop out",
+  "pos": "phr.v.",
+  "ko": "중퇴하다; 빠지다",
+  "ex": "He dropped out of college after one year.",
+  "f": "dropped out of",
+  "exKo": "그는 1년 만에 대학을 그만뒀다.",
+  "order": [
+   "그는",
+   "[그만뒀다]",
+   "대학을",
+   "1년 후에"
+  ],
+  "set": "phrasal",
+  "rank": 268,
+  "tag": "drop"
+ },
+ {
+  "id": "pv0269",
+  "w": "drop in",
+  "pos": "phr.v.",
+  "ko": "잠깐 들르다",
+  "ex": "My aunt dropped in for coffee.",
+  "f": "dropped in",
+  "exKo": "이모가 커피 마시러 잠깐 들렀다.",
+  "order": [
+   "이모가",
+   "[잠깐 들렀다]",
+   "커피 마시러"
+  ],
+  "set": "phrasal",
+  "rank": 269,
+  "tag": "drop"
+ },
+ {
+  "id": "pv0270",
+  "w": "fall through",
+  "pos": "phr.v.",
+  "ko": "(계획이) 무산되다",
+  "ex": "Our travel plans fell through.",
+  "f": "fell through",
+  "exKo": "우리 여행 계획이 무산됐다.",
+  "order": [
+   "우리 여행 계획이",
+   "[무산됐다]"
+  ],
+  "set": "phrasal",
+  "rank": 270,
+  "tag": "fall"
+ },
+ {
+  "id": "pv0271",
+  "w": "fall for",
+  "pos": "phr.v.",
+  "ko": "반하다; 속아 넘어가다",
+  "ex": "Don't fall for that old trick.",
+  "exKo": "그런 뻔한 수법에 넘어가지 마.",
+  "order": [
+   "[넘어가지] 마",
+   "그런 오래된 수법에"
+  ],
+  "set": "phrasal",
+  "rank": 271,
+  "tag": "fall",
+  "note": "fall for someone: ~에게 반하다"
+ },
+ {
+  "id": "pv0272",
+  "w": "fall off",
+  "pos": "phr.v.",
+  "ko": "떨어지다; 감소하다",
+  "ex": "He fell off his bike and broke his arm.",
+  "f": "fell off",
+  "exKo": "그는 자전거에서 떨어져 팔이 부러졌다.",
+  "order": [
+   "그는",
+   "[떨어졌다]",
+   "그의 자전거에서",
+   "그리고 팔이 부러졌다"
+  ],
+  "set": "phrasal",
+  "rank": 272,
+  "tag": "fall",
+  "note": "Sales fell off.: 매출이 줄었다"
+ },
+ {
+  "id": "pv0273",
+  "w": "fall out",
+  "pos": "phr.v.",
+  "ko": "(사이가) 틀어지다; 빠지다",
+  "ex": "My hair is falling out.",
+  "f": "falling out",
+  "exKo": "머리카락이 빠지고 있다.",
+  "order": [
+   "내 머리카락이",
+   "[빠지고 있다]"
+  ],
+  "set": "phrasal",
+  "rank": 273,
+  "tag": "fall",
+  "note": "fall out with ~: ~와 사이가 틀어지다"
+ },
+ {
+  "id": "pv0274",
+  "w": "hand back",
+  "pos": "phr.v.",
+  "ko": "돌려주다",
+  "ex": "The teacher handed back our tests.",
+  "f": "handed back",
+  "exKo": "선생님이 시험지를 돌려주셨다.",
+  "order": [
+   "선생님이",
+   "[돌려주셨다]",
+   "우리 시험지를"
+  ],
+  "set": "phrasal",
+  "rank": 274,
+  "tag": "hand"
+ },
+ {
+  "id": "pv0275",
+  "w": "hang around",
+  "pos": "phr.v.",
+  "ko": "어슬렁거리다; 기다리다",
+  "ex": "Don't hang around here after work.",
+  "exKo": "퇴근 후에 여기서 어슬렁거리지 마.",
+  "order": [
+   "[어슬렁거리지] 마",
+   "여기서",
+   "퇴근 후에"
+  ],
+  "set": "phrasal",
+  "rank": 275,
+  "tag": "hang"
+ },
+ {
+  "id": "pv0276",
+  "w": "log on",
+  "pos": "phr.v.",
+  "ko": "접속하다; 로그온하다",
+  "ex": "I log on to my email first thing in the morning.",
+  "exKo": "아침에 제일 먼저 이메일에 접속한다.",
+  "order": [
+   "나는",
+   "[접속한다]",
+   "내 이메일에",
+   "아침에 제일 먼저"
+  ],
+  "set": "phrasal",
+  "rank": 276,
+  "tag": "log"
+ },
+ {
+  "id": "pv0277",
+  "w": "log off",
+  "pos": "phr.v.",
+  "ko": "로그오프하다; 접속을 끊다",
+  "ex": "Don't forget to log off before you leave.",
+  "exKo": "퇴근하기 전에 로그오프하는 거 잊지 마.",
+  "order": [
+   "잊지 마",
+   "[로그오프하는 것을]",
+   "떠나기 전에"
+  ],
+  "set": "phrasal",
+  "rank": 277,
+  "tag": "log"
+ },
+ {
+  "id": "pv0278",
+  "w": "move in",
+  "pos": "phr.v.",
+  "ko": "이사 들어오다",
+  "ex": "We moved in last month.",
+  "f": "moved in",
+  "exKo": "우리는 지난달에 이사 왔다.",
+  "order": [
+   "우리는",
+   "[이사 왔다]",
+   "지난달에"
+  ],
+  "set": "phrasal",
+  "rank": 278,
+  "tag": "move"
+ },
+ {
+  "id": "pv0279",
+  "w": "move out",
+  "pos": "phr.v.",
+  "ko": "이사 나가다",
+  "ex": "My neighbor is moving out this weekend.",
+  "f": "moving out",
+  "exKo": "옆집이 이번 주말에 이사 나간다.",
+  "order": [
+   "내 이웃이",
+   "[이사 나간다]",
+   "이번 주말에"
+  ],
+  "set": "phrasal",
+  "rank": 279,
+  "tag": "move"
+ },
+ {
+  "id": "pv0280",
+  "w": "move up",
+  "pos": "phr.v.",
+  "ko": "(일정을) 앞당기다; 승진하다",
+  "ex": "Can we move up the meeting to 2 p.m.?",
+  "exKo": "회의를 오후 2시로 앞당길 수 있을까요?",
+  "order": [
+   "우리가",
+   "[앞당길] 수 있을까요",
+   "회의를",
+   "오후 2시로"
+  ],
+  "set": "phrasal",
+  "rank": 280,
+  "tag": "move",
+  "note": "push back: 미루다"
+ },
+ {
+  "id": "pv0281",
+  "w": "pass by",
+  "pos": "phr.v.",
+  "ko": "지나가다",
+  "ex": "I pass by your office every morning.",
+  "exKo": "매일 아침 당신 사무실 앞을 지나가요.",
+  "order": [
+   "나는",
+   "[지나간다]",
+   "당신 사무실 앞을",
+   "매일 아침"
+  ],
+  "set": "phrasal",
+  "rank": 281,
+  "tag": "pass"
+ },
+ {
+  "id": "pv0282",
+  "w": "pass away",
+  "pos": "phr.v.",
+  "ko": "돌아가시다; 세상을 떠나다",
+  "ex": "His grandfather passed away last year.",
+  "f": "passed away",
+  "exKo": "그의 할아버지는 작년에 돌아가셨다.",
+  "order": [
+   "그의 할아버지는",
+   "[돌아가셨다]",
+   "작년에"
+  ],
+  "set": "phrasal",
+  "rank": 282,
+  "tag": "pass",
+  "note": "die의 공손한 표현"
+ },
+ {
+  "id": "pv0283",
+  "w": "pass around",
+  "pos": "phr.v.",
+  "ko": "돌리다; 차례로 건네다",
+  "ex": "Please pass around these handouts.",
+  "exKo": "이 유인물 좀 돌려 주세요.",
+  "order": [
+   "[돌려] 주세요",
+   "이 유인물들을"
+  ],
+  "set": "phrasal",
+  "rank": 283,
+  "tag": "pass"
+ },
+ {
+  "id": "pv0284",
+  "w": "pay for",
+  "pos": "phr.v.",
+  "ko": "(값을) 지불하다; 대가를 치르다",
+  "ex": "Who paid for the lunch?",
+  "f": "paid for",
+  "exKo": "점심값은 누가 냈어요?",
+  "order": [
+   "누가",
+   "[냈나요]",
+   "점심값을"
+  ],
+  "set": "phrasal",
+  "rank": 284,
+  "tag": "pay"
+ },
+ {
+  "id": "pv0285",
+  "w": "pull out",
+  "pos": "phr.v.",
+  "ko": "빼다; 철수하다; (차가) 빠져나가다",
+  "ex": "The car pulled out of the parking lot.",
+  "f": "pulled out of",
+  "exKo": "차가 주차장에서 빠져나갔다.",
+  "order": [
+   "차가",
+   "[빠져나갔다]",
+   "주차장에서"
+  ],
+  "set": "phrasal",
+  "rank": 285,
+  "tag": "pull"
+ },
+ {
+  "id": "pv0286",
+  "w": "pull up",
+  "pos": "phr.v.",
+  "ko": "(차를) 세우다; (자료를) 띄우다",
+  "ex": "Can you pull up last month's data?",
+  "exKo": "지난달 자료 좀 띄워 줄래요?",
+  "order": [
+   "당신이",
+   "[띄워] 줄래요",
+   "지난달 자료를"
+  ],
+  "set": "phrasal",
+  "rank": 286,
+  "tag": "pull"
+ },
+ {
+  "id": "pv0287",
+  "w": "pull off",
+  "pos": "phr.v.",
+  "ko": "해내다; (어려운 일을) 성공시키다",
+  "ex": "We pulled off the project on time.",
+  "f": "pulled off",
+  "exKo": "우리는 프로젝트를 제때 해냈다.",
+  "order": [
+   "우리는",
+   "[해냈다]",
+   "프로젝트를",
+   "제때"
+  ],
+  "set": "phrasal",
+  "rank": 287,
+  "tag": "pull"
+ },
+ {
+  "id": "pv0288",
+  "w": "shut up",
+  "pos": "phr.v.",
+  "ko": "입 다물다; (가게를) 닫다",
+  "ex": "Shut up and listen.",
+  "exKo": "입 다물고 들어.",
+  "order": [
+   "[입 다물고]",
+   "들어"
+  ],
+  "set": "phrasal",
+  "rank": 288,
+  "tag": "shut",
+  "note": "무례할 수 있으니 조심"
+ },
+ {
+  "id": "pv0289",
+  "w": "shut off",
+  "pos": "phr.v.",
+  "ko": "(전원·물을) 차단하다; 잠그다",
+  "ex": "Shut off the water before you fix the pipe.",
+  "exKo": "배관을 고치기 전에 물을 잠그세요.",
+  "order": [
+   "[잠그세요]",
+   "물을",
+   "배관을 고치기 전에"
+  ],
+  "set": "phrasal",
+  "rank": 289,
+  "tag": "shut"
+ },
+ {
+  "id": "pv0290",
+  "w": "sign in",
+  "pos": "phr.v.",
+  "ko": "서명하고 들어가다; 로그인하다",
+  "ex": "Visitors must sign in at the front desk.",
+  "exKo": "방문객은 안내 데스크에서 출입 기록을 해야 한다.",
+  "order": [
+   "방문객은",
+   "[출입 기록을 해야] 한다",
+   "안내 데스크에서"
+  ],
+  "set": "phrasal",
+  "rank": 290,
+  "tag": "sign"
+ },
+ {
+  "id": "pv0291",
+  "w": "sign out",
+  "pos": "phr.v.",
+  "ko": "서명하고 나가다; 로그아웃하다",
+  "ex": "Please sign out when you leave the building.",
+  "exKo": "건물을 나갈 때 퇴실 서명해 주세요.",
+  "order": [
+   "[퇴실 서명해] 주세요",
+   "나갈 때",
+   "건물을"
+  ],
+  "set": "phrasal",
+  "rank": 291,
+  "tag": "sign"
+ },
+ {
+  "id": "pv0292",
+  "w": "sign off",
+  "pos": "phr.v.",
+  "ko": "(편지·방송을) 끝내다; 승인하다",
+  "ex": "The manager signed off on the budget.",
+  "f": "signed off on",
+  "exKo": "매니저가 예산을 승인했다.",
+  "order": [
+   "매니저가",
+   "[승인했다]",
+   "예산을"
+  ],
+  "set": "phrasal",
+  "rank": 292,
+  "tag": "sign",
+  "note": "sign off on ~: ~을 승인하다"
+ },
+ {
+  "id": "pv0293",
+  "w": "speak out",
+  "pos": "phr.v.",
+  "ko": "공개적으로 말하다; 목소리를 내다",
+  "ex": "She spoke out against the unfair rule.",
+  "f": "spoke out",
+  "exKo": "그녀는 불공정한 규칙에 반대 목소리를 냈다.",
+  "order": [
+   "그녀는",
+   "[목소리를 냈다]",
+   "반대하여",
+   "불공정한 규칙에"
+  ],
+  "set": "phrasal",
+  "rank": 293,
+  "tag": "speak"
+ },
+ {
+  "id": "pv0294",
+  "w": "stand for",
+  "pos": "phr.v.",
+  "ko": "(약자가) ~을 나타내다; 지지하다",
+  "ex": "What does KPI stand for?",
+  "exKo": "KPI는 무엇의 약자인가요?",
+  "order": [
+   "무엇을",
+   "KPI는",
+   "[나타내나요]"
+  ],
+  "set": "phrasal",
+  "rank": 294,
+  "tag": "stand"
+ },
+ {
+  "id": "pv0295",
+  "w": "stand by",
+  "pos": "phr.v.",
+  "ko": "대기하다; 지지하다",
+  "ex": "Please stand by. We'll start soon.",
+  "exKo": "대기해 주세요. 곧 시작합니다.",
+  "order": [
+   "[대기해] 주세요",
+   "우리는 곧 시작합니다"
+  ],
+  "set": "phrasal",
+  "rank": 295,
+  "tag": "stand",
+  "note": "stand by someone: ~의 곁을 지키다"
+ },
+ {
+  "id": "pv0296",
+  "w": "stand up for",
+  "pos": "phr.v.",
+  "ko": "옹호하다; 지지하다",
+  "ex": "You should stand up for yourself.",
+  "exKo": "너 자신을 지켜야 해.",
+  "order": [
+   "너는",
+   "[지켜야] 한다",
+   "너 자신을"
+  ],
+  "set": "phrasal",
+  "rank": 296,
+  "tag": "stand"
+ },
+ {
+  "id": "pv0297",
+  "w": "stick around",
+  "pos": "phr.v.",
+  "ko": "(가지 않고) 머물다",
+  "ex": "Stick around after the meeting. I want to talk.",
+  "exKo": "회의 끝나고 좀 남아 있어. 얘기 좀 하자.",
+  "order": [
+   "[남아 있어]",
+   "회의 후에",
+   "나는 얘기하고 싶다"
+  ],
+  "set": "phrasal",
+  "rank": 297,
+  "tag": "stick"
+ },
+ {
+  "id": "pv0298",
+  "w": "stick with",
+  "pos": "phr.v.",
+  "ko": "계속하다; 고수하다",
+  "ex": "I'll stick with my old phone for now.",
+  "exKo": "당분간 예전 휴대폰을 계속 쓸 거야.",
+  "order": [
+   "나는",
+   "[계속 쓸 거야]",
+   "내 예전 휴대폰을",
+   "당분간"
+  ],
+  "set": "phrasal",
+  "rank": 298,
+  "tag": "stick"
+ },
+ {
+  "id": "pv0299",
+  "w": "stick out",
+  "pos": "phr.v.",
+  "ko": "튀어나오다; 눈에 띄다",
+  "ex": "A nail is sticking out of the board.",
+  "f": "sticking out of",
+  "exKo": "판자에 못이 튀어나와 있다.",
+  "order": [
+   "못 하나가",
+   "[튀어나와 있다]",
+   "판자에서"
+  ],
+  "set": "phrasal",
+  "rank": 299,
+  "tag": "stick"
+ },
+ {
+  "id": "pv0300",
+  "w": "throw out",
+  "pos": "phr.v.",
+  "ko": "버리다; 쫓아내다; (의견을) 내다",
+  "ex": "I threw out the old newspapers.",
+  "f": "threw out",
+  "exKo": "오래된 신문을 버렸다.",
+  "order": [
+   "나는",
+   "[버렸다]",
+   "오래된 신문을"
+  ],
+  "set": "phrasal",
+  "rank": 300,
+  "tag": "throw",
+  "note": "throw out an idea: 아이디어를 던지다"
+ },
+ {
+  "id": "pv0301",
+  "w": "write back",
+  "pos": "phr.v.",
+  "ko": "답장하다",
+  "ex": "Please write back when you get this.",
+  "exKo": "이거 받으면 답장해 줘.",
+  "order": [
+   "[답장해] 줘",
+   "네가 이것을 받으면"
+  ],
+  "set": "phrasal",
+  "rank": 301,
+  "tag": "write"
+ },
+ {
+  "id": "pv0302",
+  "w": "write off",
+  "pos": "phr.v.",
+  "ko": "(빚을) 탕감하다; 손실 처리하다; 포기하다",
+  "ex": "The company wrote off the bad debt.",
+  "f": "wrote off",
+  "exKo": "회사는 그 부실 채권을 손실 처리했다.",
+  "order": [
+   "회사는",
+   "[손실 처리했다]",
+   "부실 채권을"
+  ],
+  "set": "phrasal",
+  "rank": 302,
+  "tag": "write",
+  "note": "write-off (n.): 손실 처리"
+ },
+ {
+  "id": "pv0303",
+  "w": "start over",
+  "pos": "phr.v.",
+  "ko": "처음부터 다시 하다",
+  "ex": "I made a mistake, so I had to start over.",
+  "exKo": "실수해서 처음부터 다시 해야 했다.",
+  "order": [
+   "나는 실수했다",
+   "그래서",
+   "[처음부터 다시 해야] 했다"
+  ],
+  "set": "phrasal",
+  "rank": 303,
+  "tag": "start"
+ },
+ {
+  "id": "pv0304",
+  "w": "clear up",
+  "pos": "phr.v.",
+  "ko": "(날씨가) 개다; (오해를) 풀다; 치우다",
+  "ex": "I hope the weather clears up tomorrow.",
+  "f": "clears up",
+  "exKo": "내일은 날씨가 개면 좋겠다.",
+  "order": [
+   "나는 바란다",
+   "날씨가",
+   "[개기를]",
+   "내일"
+  ],
+  "set": "phrasal",
+  "rank": 304,
+  "tag": "clear",
+  "note": "clear up a misunderstanding: 오해를 풀다"
+ },
+ {
+  "id": "pv0305",
+  "w": "tidy up",
+  "pos": "phr.v.",
+  "ko": "정리하다; 정돈하다",
+  "ex": "Tidy up your desk before you go home.",
+  "exKo": "퇴근 전에 책상 정리해.",
+  "order": [
+   "[정리해]",
+   "네 책상을",
+   "집에 가기 전에"
+  ],
+  "set": "phrasal",
+  "rank": 305,
+  "tag": "tidy"
+ },
+ {
+  "id": "pv0306",
+  "w": "cool down",
+  "pos": "phr.v.",
+  "ko": "식다; 진정하다",
+  "ex": "Let the engine cool down before you touch it.",
+  "exKo": "만지기 전에 엔진이 식도록 두세요.",
+  "order": [
+   "두세요",
+   "엔진이",
+   "[식도록]",
+   "만지기 전에"
+  ],
+  "set": "phrasal",
+  "rank": 306,
+  "tag": "cool"
+ },
+ {
+  "id": "pv0307",
+  "w": "burn out",
+  "pos": "phr.v.",
+  "ko": "지치다; 다 타다",
+  "ex": "Take a break, or you'll burn out.",
+  "exKo": "좀 쉬어, 안 그러면 지쳐 버릴 거야.",
+  "order": [
+   "좀 쉬어",
+   "안 그러면",
+   "너는",
+   "[지쳐 버릴 거야]"
+  ],
+  "set": "phrasal",
+  "rank": 307,
+  "tag": "burn",
+  "note": "burnout (n.): 번아웃"
+ },
+ {
+  "id": "pv0308",
+  "w": "talk over",
+  "pos": "phr.v.",
+  "ko": "의논하다",
+  "ex": "Let's talk over the details at lunch.",
+  "exKo": "점심 먹으면서 세부 사항을 의논하자.",
+  "order": [
+   "[의논하자]",
+   "세부 사항을",
+   "점심 때"
+  ],
+  "set": "phrasal",
+  "rank": 308,
+  "tag": "talk"
+ },
+ {
+  "id": "pv0309",
+  "w": "talk into",
+  "pos": "phr.v.",
+  "ko": "설득해서 ~하게 하다",
+  "ex": "She talked me into joining the gym.",
+  "f": "talked me into",
+  "exKo": "그녀가 나를 설득해서 헬스장에 등록하게 했다.",
+  "order": [
+   "그녀가",
+   "[설득해서 ~하게 했다]",
+   "나를",
+   "헬스장에 등록하도록"
+  ],
+  "set": "phrasal",
+  "rank": 309,
+  "tag": "talk",
+  "note": "talk out of: 설득해서 ~하지 않게 하다"
+ },
+ {
+  "id": "pv0310",
+  "w": "talk out of",
+  "pos": "phr.v.",
+  "ko": "설득해서 그만두게 하다",
+  "ex": "My wife talked me out of buying a new car.",
+  "f": "talked me out of",
+  "exKo": "아내가 나를 설득해서 새 차를 안 사게 했다.",
+  "order": [
+   "아내가",
+   "[설득해서 그만두게 했다]",
+   "나를",
+   "새 차를 사는 것을"
+  ],
+  "set": "phrasal",
+  "rank": 310,
+  "tag": "talk"
+ },
+ {
+  "id": "pv0311",
+  "w": "open up",
+  "pos": "phr.v.",
+  "ko": "열다; (마음을) 터놓다; 개업하다",
+  "ex": "He finally opened up about his problems.",
+  "f": "opened up",
+  "exKo": "그는 마침내 자기 문제를 털어놓았다.",
+  "order": [
+   "그는",
+   "마침내",
+   "[털어놓았다]",
+   "그의 문제에 대해"
+  ],
+  "set": "phrasal",
+  "rank": 311,
+  "tag": "open"
+ },
+ {
+  "id": "pv0312",
+  "w": "close down",
+  "pos": "phr.v.",
+  "ko": "폐업하다; 문을 닫다",
+  "ex": "The shop on the corner closed down.",
+  "f": "closed down",
+  "exKo": "모퉁이 가게가 문을 닫았다.",
+  "order": [
+   "모퉁이의 가게가",
+   "[폐업했다]"
+  ],
+  "set": "phrasal",
+  "rank": 312,
+  "tag": "close"
+ },
+ {
+  "id": "pv0313",
+  "w": "shop around",
+  "pos": "phr.v.",
+  "ko": "여러 가게를 비교해 보다",
+  "ex": "It's smart to shop around before you buy.",
+  "exKo": "사기 전에 여러 곳을 비교해 보는 게 현명해.",
+  "order": [
+   "현명하다",
+   "[비교해 보는 것이]",
+   "네가 사기 전에"
+  ],
+  "set": "phrasal",
+  "rank": 313,
+  "tag": "shop"
+ },
+ {
+  "id": "pv0314",
+  "w": "stock up on",
+  "pos": "phr.v.",
+  "ko": "비축하다; 사재다",
+  "ex": "We stocked up on water before the storm.",
+  "f": "stocked up on",
+  "exKo": "폭풍 전에 물을 사 두었다.",
+  "order": [
+   "우리는",
+   "[사 두었다]",
+   "물을",
+   "폭풍 전에"
+  ],
+  "set": "phrasal",
+  "rank": 314,
+  "tag": "stock"
+ },
+ {
+  "id": "pv0315",
+  "w": "sell out",
+  "pos": "phr.v.",
+  "ko": "다 팔리다; 매진되다",
+  "ex": "The concert tickets sold out in an hour.",
+  "f": "sold out",
+  "exKo": "콘서트 표가 한 시간 만에 매진됐다.",
+  "order": [
+   "콘서트 표가",
+   "[매진됐다]",
+   "한 시간 만에"
+  ],
+  "set": "phrasal",
+  "rank": 315,
+  "tag": "sell"
+ },
+ {
+  "id": "pv0316",
+  "w": "lay off",
+  "pos": "phr.v.",
+  "ko": "해고하다",
+  "ex": "The factory laid off fifty workers.",
+  "f": "laid off",
+  "exKo": "공장이 50명을 해고했다.",
+  "order": [
+   "공장이",
+   "[해고했다]",
+   "50명의 직원을"
+  ],
+  "set": "phrasal",
+  "rank": 316,
+  "tag": "lay",
+  "note": "layoff (n.): 정리 해고"
+ },
+ {
+  "id": "pv0317",
+  "w": "lay out",
+  "pos": "phr.v.",
+  "ko": "배치하다; 펼치다; 설명하다",
+  "ex": "Let me lay out the plan for you.",
+  "exKo": "계획을 설명해 드릴게요.",
+  "order": [
+   "제가",
+   "[설명해 드릴게요]",
+   "계획을",
+   "당신에게"
+  ],
+  "set": "phrasal",
+  "rank": 317,
+  "tag": "lay",
+  "note": "layout (n.): 배치"
+ },
+ {
+  "id": "pv0318",
+  "w": "lead to",
+  "pos": "phr.v.",
+  "ko": "~로 이어지다; 초래하다",
+  "ex": "Small mistakes can lead to big problems.",
+  "exKo": "작은 실수가 큰 문제로 이어질 수 있다.",
+  "order": [
+   "작은 실수가",
+   "[이어질] 수 있다",
+   "큰 문제로"
+  ],
+  "set": "phrasal",
+  "rank": 318,
+  "tag": "lead"
+ },
+ {
+  "id": "pv0319",
+  "w": "live up to",
+  "pos": "phr.v.",
+  "ko": "(기대에) 부응하다",
+  "ex": "The new hire lived up to our expectations.",
+  "f": "lived up to",
+  "exKo": "새로 온 직원은 우리 기대에 부응했다.",
+  "order": [
+   "새 직원은",
+   "[부응했다]",
+   "우리 기대에"
+  ],
+  "set": "phrasal",
+  "rank": 319,
+  "tag": "live"
+ },
+ {
+  "id": "pv0320",
+  "w": "lock up",
+  "pos": "phr.v.",
+  "ko": "문을 다 잠그다; 가두다",
+  "ex": "The last person must lock up the office.",
+  "exKo": "마지막 사람이 사무실 문을 잠가야 한다.",
+  "order": [
+   "마지막 사람이",
+   "[잠가야] 한다",
+   "사무실을"
+  ],
+  "set": "phrasal",
+  "rank": 320,
+  "tag": "lock"
+ },
+ {
+  "id": "pv0321",
+  "w": "leave out",
+  "pos": "phr.v.",
+  "ko": "빼다; 빠뜨리다",
+  "ex": "Don't leave out any important details.",
+  "exKo": "중요한 세부 사항은 빠뜨리지 마세요.",
+  "order": [
+   "[빠뜨리지] 마세요",
+   "어떤 중요한 세부 사항도"
+  ],
+  "set": "phrasal",
+  "rank": 321,
+  "tag": "leave"
+ },
+ {
+  "id": "pv0322",
+  "w": "leave behind",
+  "pos": "phr.v.",
+  "ko": "두고 오다; 남기다",
+  "ex": "I left my umbrella behind on the bus.",
+  "f": "left my umbrella behind",
+  "exKo": "버스에 우산을 두고 내렸다.",
+  "order": [
+   "나는",
+   "[두고 왔다]",
+   "내 우산을",
+   "버스에"
+  ],
+  "set": "phrasal",
+  "rank": 322,
+  "tag": "leave"
+ },
+ {
+  "id": "pv0323",
+  "w": "rule out",
+  "pos": "phr.v.",
+  "ko": "배제하다; 제외하다",
+  "ex": "We can't rule out a sensor problem.",
+  "exKo": "센서 문제일 가능성을 배제할 수 없다.",
+  "order": [
+   "우리는",
+   "[배제할] 수 없다",
+   "센서 문제를"
+  ],
+  "set": "phrasal",
+  "rank": 323,
+  "tag": "rule"
+ },
+ {
+  "id": "pv0324",
+  "w": "mess up",
+  "pos": "phr.v.",
+  "ko": "망치다; 엉망으로 만들다",
+  "ex": "I messed up the presentation.",
+  "f": "messed up",
+  "exKo": "발표를 망쳤다.",
+  "order": [
+   "나는",
+   "[망쳤다]",
+   "발표를"
+  ],
+  "set": "phrasal",
+  "rank": 324,
+  "tag": "mess",
+  "note": "mess-up (n.): 실수, 엉망"
+ },
+ {
+  "id": "pv0325",
+  "w": "screw up",
+  "pos": "phr.v.",
+  "ko": "망치다; 실수하다",
+  "ex": "Don't worry. Everyone screws up sometimes.",
+  "f": "screws up",
+  "exKo": "걱정 마. 누구나 가끔 실수해.",
+  "order": [
+   "걱정 마",
+   "누구나",
+   "[실수한다]",
+   "가끔"
+  ],
+  "set": "phrasal",
+  "rank": 325,
+  "tag": "screw",
+  "note": "mess up보다 거친 말"
+ },
+ {
+  "id": "pv0326",
+  "w": "step down",
+  "pos": "phr.v.",
+  "ko": "(직위에서) 물러나다",
+  "ex": "The CEO will step down next year.",
+  "exKo": "대표는 내년에 물러날 것이다.",
+  "order": [
+   "대표는",
+   "[물러날 것이다]",
+   "내년에"
+  ],
+  "set": "phrasal",
+  "rank": 326,
+  "tag": "step"
+ },
+ {
+  "id": "pv0327",
+  "w": "step in",
+  "pos": "phr.v.",
+  "ko": "개입하다; (대신) 나서다",
+  "ex": "The manager stepped in to solve the problem.",
+  "f": "stepped in",
+  "exKo": "매니저가 문제 해결에 나섰다.",
+  "order": [
+   "매니저가",
+   "[나섰다]",
+   "해결하려고",
+   "문제를"
+  ],
+  "set": "phrasal",
+  "rank": 327,
+  "tag": "step"
+ },
+ {
+  "id": "pv0328",
+  "w": "step up",
+  "pos": "phr.v.",
+  "ko": "강화하다; (책임지고) 나서다",
+  "ex": "We need to step up safety checks.",
+  "exKo": "안전 점검을 강화해야 해요.",
+  "order": [
+   "우리는",
+   "[강화해야] 한다",
+   "안전 점검을"
+  ],
+  "set": "phrasal",
+  "rank": 328,
+  "tag": "step"
+ },
+ {
+  "id": "pv0329",
+  "w": "tear down",
+  "pos": "phr.v.",
+  "ko": "(건물을) 허물다; 철거하다",
+  "ex": "They tore down the old building.",
+  "f": "tore down",
+  "exKo": "그들은 오래된 건물을 허물었다.",
+  "order": [
+   "그들은",
+   "[허물었다]",
+   "오래된 건물을"
+  ],
+  "set": "phrasal",
+  "rank": 329,
+  "tag": "tear"
+ },
+ {
+  "id": "pv0330",
+  "w": "tear up",
+  "pos": "phr.v.",
+  "ko": "찢다; 눈물이 고이다",
+  "ex": "He tore up the old contract.",
+  "f": "tore up",
+  "exKo": "그는 옛 계약서를 찢어 버렸다.",
+  "order": [
+   "그는",
+   "[찢었다]",
+   "옛 계약서를"
+  ],
+  "set": "phrasal",
+  "rank": 330,
+  "tag": "tear"
+ },
+ {
+  "id": "pv0331",
+  "w": "wear out",
+  "pos": "phr.v.",
+  "ko": "닳다; 지치게 하다",
+  "ex": "My running shoes wore out quickly.",
+  "f": "wore out",
+  "exKo": "운동화가 빨리 닳았다.",
+  "order": [
+   "내 운동화가",
+   "[닳았다]",
+   "빨리"
+  ],
+  "set": "phrasal",
+  "rank": 331,
+  "tag": "wear",
+  "note": "I'm worn out.: 녹초가 됐다"
+ },
+ {
+  "id": "pv0332",
+  "w": "wear off",
+  "pos": "phr.v.",
+  "ko": "(효과가) 점점 사라지다",
+  "ex": "The medicine will wear off in a few hours.",
+  "exKo": "약효는 몇 시간 후면 떨어질 거예요.",
+  "order": [
+   "약효는",
+   "[사라질 것이다]",
+   "몇 시간 후에"
+  ],
+  "set": "phrasal",
+  "rank": 332,
+  "tag": "wear"
+ },
+ {
+  "id": "pv0333",
+  "w": "wind down",
+  "pos": "phr.v.",
+  "ko": "긴장을 풀다; 점차 줄이다",
+  "ex": "I read a book to wind down before bed.",
+  "exKo": "자기 전에 긴장을 풀려고 책을 읽는다.",
+  "order": [
+   "나는",
+   "책을 읽는다",
+   "[긴장을 풀려고]",
+   "자기 전에"
+  ],
+  "set": "phrasal",
+  "rank": 333,
+  "tag": "wind"
+ },
+ {
+  "id": "pv0334",
+  "w": "wipe out",
+  "pos": "phr.v.",
+  "ko": "완전히 없애다; 녹초로 만들다",
+  "ex": "The flood wiped out the whole crop.",
+  "f": "wiped out",
+  "exKo": "홍수로 농작물이 모두 망가졌다.",
+  "order": [
+   "홍수가",
+   "[완전히 없앴다]",
+   "모든 농작물을"
+  ],
+  "set": "phrasal",
+  "rank": 334,
+  "tag": "wipe",
+  "note": "I'm wiped out.: 완전히 지쳤다"
+ },
+ {
+  "id": "pv0335",
+  "w": "boil down to",
+  "pos": "phr.v.",
+  "ko": "결국 ~으로 요약되다",
+  "ex": "The problem boils down to poor planning.",
+  "f": "boils down to",
+  "exKo": "문제는 결국 계획 부족으로 요약된다.",
+  "order": [
+   "문제는",
+   "[결국 ~으로 요약된다]",
+   "부족한 계획"
+  ],
+  "set": "phrasal",
+  "rank": 335,
+  "tag": "boil"
+ },
+ {
+  "id": "pv0336",
+  "w": "bounce back",
+  "pos": "phr.v.",
+  "ko": "회복하다; 다시 일어서다",
+  "ex": "Sales bounced back after the summer.",
+  "f": "bounced back",
+  "exKo": "여름이 지나고 매출이 회복됐다.",
+  "order": [
+   "매출이",
+   "[회복됐다]",
+   "여름 후에"
+  ],
+  "set": "phrasal",
+  "rank": 336,
+  "tag": "bounce"
+ },
+ {
+  "id": "pv0337",
+  "w": "build up",
+  "pos": "phr.v.",
+  "ko": "쌓다; 늘리다; 강화하다",
+  "ex": "Dust builds up inside the filter.",
+  "f": "builds up",
+  "exKo": "필터 안에 먼지가 쌓인다.",
+  "order": [
+   "먼지가",
+   "[쌓인다]",
+   "필터 안에"
+  ],
+  "set": "phrasal",
+  "rank": 337,
+  "tag": "build",
+  "note": "build-up (n.): 축적"
+ },
+ {
+  "id": "pv0338",
+  "w": "burn down",
+  "pos": "phr.v.",
+  "ko": "(불에) 다 타 버리다",
+  "ex": "The old barn burned down last night.",
+  "f": "burned down",
+  "exKo": "어젯밤 오래된 헛간이 다 타 버렸다.",
+  "order": [
+   "오래된 헛간이",
+   "[다 타 버렸다]",
+   "어젯밤"
+  ],
+  "set": "phrasal",
+  "rank": 338,
+  "tag": "burn"
+ },
+ {
+  "id": "pv0339",
+  "w": "chip in",
+  "pos": "phr.v.",
+  "ko": "(돈을) 조금씩 보태다; 거들다",
+  "ex": "We all chipped in for her birthday gift.",
+  "f": "chipped in",
+  "exKo": "우리 모두 그녀 생일 선물에 돈을 보탰다.",
+  "order": [
+   "우리 모두",
+   "[돈을 보탰다]",
+   "그녀의 생일 선물을 위해"
+  ],
+  "set": "phrasal",
+  "rank": 339,
+  "tag": "chip"
+ },
+ {
+  "id": "pv0340",
+  "w": "cross out",
+  "pos": "phr.v.",
+  "ko": "(줄을 그어) 지우다",
+  "ex": "Cross out the wrong number and write the new one.",
+  "exKo": "틀린 숫자는 줄을 긋고 새 숫자를 쓰세요.",
+  "order": [
+   "[줄을 그어 지우세요]",
+   "틀린 숫자를",
+   "그리고 새것을 쓰세요"
+  ],
+  "set": "phrasal",
+  "rank": 340,
+  "tag": "cross"
+ },
+ {
+  "id": "pv0341",
+  "w": "dig into",
+  "pos": "phr.v.",
+  "ko": "파고들다; (음식을) 먹기 시작하다",
+  "ex": "Let's dig into the data and find the cause.",
+  "exKo": "자료를 파고들어서 원인을 찾아봅시다.",
+  "order": [
+   "[파고듭시다]",
+   "자료를",
+   "그리고 원인을 찾읍시다"
+  ],
+  "set": "phrasal",
+  "rank": 341,
+  "tag": "dig"
+ },
+ {
+  "id": "pv0342",
+  "w": "do without",
+  "pos": "phr.v.",
+  "ko": "~ 없이 지내다",
+  "ex": "We'll have to do without a car for a week.",
+  "exKo": "일주일 동안 차 없이 지내야 할 거야.",
+  "order": [
+   "우리는",
+   "[없이 지내야] 할 것이다",
+   "차",
+   "일주일 동안"
+  ],
+  "set": "phrasal",
+  "rank": 342,
+  "tag": "do"
+ },
+ {
+  "id": "pv0343",
+  "w": "draw up",
+  "pos": "phr.v.",
+  "ko": "(문서를) 작성하다",
+  "ex": "The lawyer will draw up the contract.",
+  "exKo": "변호사가 계약서를 작성할 것이다.",
+  "order": [
+   "변호사가",
+   "[작성할 것이다]",
+   "계약서를"
+  ],
+  "set": "phrasal",
+  "rank": 343,
+  "tag": "draw"
+ },
+ {
+  "id": "pv0344",
+  "w": "drag on",
+  "pos": "phr.v.",
+  "ko": "질질 끌다",
+  "ex": "The meeting dragged on for three hours.",
+  "f": "dragged on",
+  "exKo": "회의가 세 시간이나 질질 끌었다.",
+  "order": [
+   "회의가",
+   "[질질 끌었다]",
+   "세 시간 동안"
+  ],
+  "set": "phrasal",
+  "rank": 344,
+  "tag": "drag"
+ },
+ {
+  "id": "pv0345",
+  "w": "follow through",
+  "pos": "phr.v.",
+  "ko": "끝까지 해내다; 이행하다",
+  "ex": "It's important to follow through on your promises.",
+  "exKo": "약속은 끝까지 지키는 게 중요하다.",
+  "order": [
+   "중요하다",
+   "[끝까지 지키는 것이]",
+   "당신의 약속을"
+  ],
+  "set": "phrasal",
+  "rank": 345,
+  "tag": "follow",
+  "note": "follow-through (n.): 마무리"
+ },
+ {
+  "id": "pv0346",
+  "w": "gear up",
+  "pos": "phr.v.",
+  "ko": "준비를 갖추다",
+  "ex": "We're gearing up for the busy season.",
+  "f": "gearing up",
+  "exKo": "성수기를 대비해 준비하고 있다.",
+  "order": [
+   "우리는",
+   "[준비하고 있다]",
+   "바쁜 시즌을 위해"
+  ],
+  "set": "phrasal",
+  "rank": 346,
+  "tag": "gear"
+ },
+ {
+  "id": "pv0347",
+  "w": "head out",
+  "pos": "phr.v.",
+  "ko": "나가다; 떠나다",
+  "ex": "I'm heading out. See you tomorrow.",
+  "f": "heading out",
+  "exKo": "저 먼저 나가요. 내일 봬요.",
+  "order": [
+   "저는",
+   "[나가요]",
+   "내일 봬요"
+  ],
+  "set": "phrasal",
+  "rank": 347,
+  "tag": "head"
+ },
+ {
+  "id": "pv0348",
+  "w": "head back",
+  "pos": "phr.v.",
+  "ko": "돌아가다",
+  "ex": "We should head back before it gets dark.",
+  "exKo": "어두워지기 전에 돌아가야 해.",
+  "order": [
+   "우리는",
+   "[돌아가야] 한다",
+   "어두워지기 전에"
+  ],
+  "set": "phrasal",
+  "rank": 348,
+  "tag": "head"
+ },
+ {
+  "id": "pv0349",
+  "w": "kick off",
+  "pos": "phr.v.",
+  "ko": "시작하다; 개시하다",
+  "ex": "We'll kick off the project next Monday.",
+  "exKo": "다음 주 월요일에 프로젝트를 시작합니다.",
+  "order": [
+   "우리는",
+   "[시작할 것이다]",
+   "프로젝트를",
+   "다음 주 월요일에"
+  ],
+  "set": "phrasal",
+  "rank": 349,
+  "tag": "kick",
+  "note": "kickoff meeting: 착수 회의"
+ },
+ {
+  "id": "pv0350",
+  "w": "knock over",
+  "pos": "phr.v.",
+  "ko": "넘어뜨리다; (차로) 치다",
+  "ex": "I knocked over my coffee on the desk.",
+  "f": "knocked over",
+  "exKo": "책상 위의 커피를 쏟았다.",
+  "order": [
+   "나는",
+   "[넘어뜨렸다]",
+   "내 커피를",
+   "책상 위의"
+  ],
+  "set": "phrasal",
+  "rank": 350,
+  "tag": "knock"
+ },
+ {
+  "id": "pv0351",
+  "w": "lighten up",
+  "pos": "phr.v.",
+  "ko": "기운 내다; 너무 심각해지지 않다",
+  "ex": "Lighten up! It's just a game.",
+  "exKo": "너무 심각하게 굴지 마! 그냥 게임이야.",
+  "order": [
+   "[너무 심각하게 굴지 마]",
+   "그건 그냥 게임이야"
+  ],
+  "set": "phrasal",
+  "rank": 351,
+  "tag": "lighten"
+ },
+ {
+  "id": "pv0352",
+  "w": "miss out on",
+  "pos": "phr.v.",
+  "ko": "(좋은 기회를) 놓치다",
+  "ex": "Don't miss out on this great deal.",
+  "exKo": "이 좋은 기회를 놓치지 마세요.",
+  "order": [
+   "[놓치지] 마세요",
+   "이 좋은 거래를"
+  ],
+  "set": "phrasal",
+  "rank": 352,
+  "tag": "miss"
+ },
+ {
+  "id": "pv0353",
+  "w": "narrow down",
+  "pos": "phr.v.",
+  "ko": "(범위를) 좁히다",
+  "ex": "We narrowed down the list to three vendors.",
+  "f": "narrowed down",
+  "exKo": "후보 업체를 세 곳으로 좁혔다.",
+  "order": [
+   "우리는",
+   "[좁혔다]",
+   "목록을",
+   "세 업체로"
+  ],
+  "set": "phrasal",
+  "rank": 353,
+  "tag": "narrow"
+ },
+ {
+  "id": "pv0354",
+  "w": "nod off",
+  "pos": "phr.v.",
+  "ko": "(깜빡) 졸다",
+  "ex": "I nodded off during the long meeting.",
+  "f": "nodded off",
+  "exKo": "긴 회의 중에 깜빡 졸았다.",
+  "order": [
+   "나는",
+   "[깜빡 졸았다]",
+   "긴 회의 중에"
+  ],
+  "set": "phrasal",
+  "rank": 354,
+  "tag": "nod"
+ },
+ {
+  "id": "pv0355",
+  "w": "opt out",
+  "pos": "phr.v.",
+  "ko": "빠지다; 탈퇴하다",
+  "ex": "You can opt out of the email list anytime.",
+  "exKo": "언제든 이메일 수신을 거부할 수 있어요.",
+  "order": [
+   "당신은",
+   "[빠질] 수 있다",
+   "이메일 목록에서",
+   "언제든"
+  ],
+  "set": "phrasal",
+  "rank": 355,
+  "tag": "opt",
+  "note": "opt in: 참여하다, 수신 동의하다"
+ },
+ {
+  "id": "pv0356",
+  "w": "pile up",
+  "pos": "phr.v.",
+  "ko": "쌓이다; 밀리다",
+  "ex": "The work piled up while I was sick.",
+  "f": "piled up",
+  "exKo": "아픈 동안 일이 산더미처럼 쌓였다.",
+  "order": [
+   "일이",
+   "[쌓였다]",
+   "내가 아픈 동안"
+  ],
+  "set": "phrasal",
+  "rank": 356,
+  "tag": "pile"
+ },
+ {
+  "id": "pv0357",
+  "w": "pin down",
+  "pos": "phr.v.",
+  "ko": "정확히 파악하다; (약속을) 확정하다",
+  "ex": "We couldn't pin down the cause of the leak.",
+  "exKo": "누수 원인을 정확히 찾지 못했다.",
+  "order": [
+   "우리는",
+   "[정확히 찾지] 못했다",
+   "누수의 원인을"
+  ],
+  "set": "phrasal",
+  "rank": 357,
+  "tag": "pin"
+ },
+ {
+  "id": "pv0358",
+  "w": "pop up",
+  "pos": "phr.v.",
+  "ko": "갑자기 나타나다; (창이) 뜨다",
+  "ex": "An error message popped up on the screen.",
+  "f": "popped up",
+  "exKo": "화면에 오류 메시지가 떴다.",
+  "order": [
+   "오류 메시지가",
+   "[떴다]",
+   "화면에"
+  ],
+  "set": "phrasal",
+  "rank": 358,
+  "tag": "pop",
+  "note": "pop-up (n.): 팝업"
+ },
+ {
+  "id": "pv0359",
+  "w": "push back",
+  "pos": "phr.v.",
+  "ko": "(일정을) 미루다; 반발하다",
+  "ex": "They pushed back the launch to May.",
+  "f": "pushed back",
+  "exKo": "그들은 출시를 5월로 미뤘다.",
+  "order": [
+   "그들은",
+   "[미뤘다]",
+   "출시를",
+   "5월로"
+  ],
+  "set": "phrasal",
+  "rank": 359,
+  "tag": "push",
+  "note": "pushback (n.): 반발"
+ },
+ {
+  "id": "pv0360",
+  "w": "ramp up",
+  "pos": "phr.v.",
+  "ko": "(생산을) 늘리다; 증가시키다",
+  "ex": "We need to ramp up production next month.",
+  "exKo": "다음 달에 생산을 늘려야 해요.",
+  "order": [
+   "우리는",
+   "[늘려야] 한다",
+   "생산을",
+   "다음 달에"
+  ],
+  "set": "phrasal",
+  "rank": 360,
+  "tag": "ramp"
+ },
+ {
+  "id": "pv0361",
+  "w": "read out",
+  "pos": "phr.v.",
+  "ko": "소리 내어 읽다",
+  "ex": "Could you read out the numbers for me?",
+  "exKo": "숫자 좀 읽어 주시겠어요?",
+  "order": [
+   "[소리 내어 읽어] 주시겠어요",
+   "숫자를",
+   "나를 위해"
+  ],
+  "set": "phrasal",
+  "rank": 361,
+  "tag": "read"
+ },
+ {
+  "id": "pv0362",
+  "w": "rip off",
+  "pos": "phr.v.",
+  "ko": "바가지를 씌우다; 뜯어내다",
+  "ex": "That taxi driver ripped us off.",
+  "f": "ripped us off",
+  "exKo": "그 택시 기사가 우리한테 바가지를 씌웠다.",
+  "order": [
+   "그 택시 기사가",
+   "[바가지를 씌웠다]",
+   "우리에게"
+  ],
+  "set": "phrasal",
+  "rank": 362,
+  "tag": "rip",
+  "note": "rip-off (n.): 바가지"
+ },
+ {
+  "id": "pv0363",
+  "w": "roll out",
+  "pos": "phr.v.",
+  "ko": "출시하다; 도입하다",
+  "ex": "The company will roll out the new system in June.",
+  "exKo": "회사는 6월에 새 시스템을 도입한다.",
+  "order": [
+   "회사는",
+   "[도입할 것이다]",
+   "새 시스템을",
+   "6월에"
+  ],
+  "set": "phrasal",
+  "rank": 363,
+  "tag": "roll",
+  "note": "rollout (n.): 출시, 도입"
+ },
+ {
+  "id": "pv0364",
+  "w": "send back",
+  "pos": "phr.v.",
+  "ko": "돌려보내다; 반송하다",
+  "ex": "I sent back the shoes because they were too small.",
+  "f": "sent back",
+  "exKo": "신발이 너무 작아서 반송했다.",
+  "order": [
+   "나는",
+   "[반송했다]",
+   "신발을",
+   "너무 작아서"
+  ],
+  "set": "phrasal",
+  "rank": 364,
+  "tag": "send"
+ },
+ {
+  "id": "pv0365",
+  "w": "send out",
+  "pos": "phr.v.",
+  "ko": "발송하다; 보내다",
+  "ex": "We'll send out the invitations next week.",
+  "exKo": "다음 주에 초대장을 발송할 거예요.",
+  "order": [
+   "우리는",
+   "[발송할 것이다]",
+   "초대장을",
+   "다음 주에"
+  ],
+  "set": "phrasal",
+  "rank": 365,
+  "tag": "send"
+ },
+ {
+  "id": "pv0366",
+  "w": "see off",
+  "pos": "phr.v.",
+  "ko": "배웅하다",
+  "ex": "I went to the airport to see off my friend.",
+  "exKo": "친구를 배웅하러 공항에 갔다.",
+  "order": [
+   "나는",
+   "공항에 갔다",
+   "[배웅하러]",
+   "내 친구를"
+  ],
+  "set": "phrasal",
+  "rank": 366,
+  "tag": "see"
+ },
+ {
+  "id": "pv0367",
+  "w": "shake up",
+  "pos": "phr.v.",
+  "ko": "(조직을) 개편하다; 뒤흔들다",
+  "ex": "The new boss shook up the whole team.",
+  "f": "shook up",
+  "exKo": "새 상사가 팀 전체를 개편했다.",
+  "order": [
+   "새 상사가",
+   "[개편했다]",
+   "팀 전체를"
+  ],
+  "set": "phrasal",
+  "rank": 367,
+  "tag": "shake",
+  "note": "shake-up (n.): 개편"
+ },
+ {
+  "id": "pv0368",
+  "w": "sink in",
+  "pos": "phr.v.",
+  "ko": "(사실이) 실감 나다; 이해되다",
+  "ex": "The good news hasn't sunk in yet.",
+  "f": "sunk in",
+  "exKo": "좋은 소식이 아직 실감이 안 난다.",
+  "order": [
+   "좋은 소식이",
+   "[실감 나지] 않았다",
+   "아직"
+  ],
+  "set": "phrasal",
+  "rank": 368,
+  "tag": "sink"
+ },
+ {
+  "id": "pv0369",
+  "w": "slip up",
+  "pos": "phr.v.",
+  "ko": "실수하다",
+  "ex": "I slipped up and sent the wrong file.",
+  "f": "slipped up",
+  "exKo": "실수로 엉뚱한 파일을 보냈다.",
+  "order": [
+   "나는",
+   "[실수했다]",
+   "그리고 엉뚱한 파일을 보냈다"
+  ],
+  "set": "phrasal",
+  "rank": 369,
+  "tag": "slip",
+  "note": "slip-up (n.): 작은 실수"
+ },
+ {
+  "id": "pv0370",
+  "w": "spell out",
+  "pos": "phr.v.",
+  "ko": "자세히 설명하다; 철자를 말하다",
+  "ex": "Let me spell out the rules clearly.",
+  "exKo": "규칙을 분명하게 설명해 드릴게요.",
+  "order": [
+   "제가",
+   "[자세히 설명할게요]",
+   "규칙을",
+   "분명하게"
+  ],
+  "set": "phrasal",
+  "rank": 370,
+  "tag": "spell"
+ },
+ {
+  "id": "pv0371",
+  "w": "split up",
+  "pos": "phr.v.",
+  "ko": "나누다; 헤어지다",
+  "ex": "Let's split up the work between us.",
+  "exKo": "일을 우리끼리 나눕시다.",
+  "order": [
+   "[나눕시다]",
+   "일을",
+   "우리 사이에서"
+  ],
+  "set": "phrasal",
+  "rank": 371,
+  "tag": "split"
+ },
+ {
+  "id": "pv0372",
+  "w": "stand in for",
+  "pos": "phr.v.",
+  "ko": "대신하다; 대역을 하다",
+  "ex": "Who will stand in for you during your vacation?",
+  "exKo": "휴가 동안 누가 당신 일을 대신해요?",
+  "order": [
+   "누가",
+   "[대신할 건가요]",
+   "당신을",
+   "휴가 동안"
+  ],
+  "set": "phrasal",
+  "rank": 372,
+  "tag": "stand"
+ },
+ {
+  "id": "pv0373",
+  "w": "start up",
+  "pos": "phr.v.",
+  "ko": "시작하다; (기계를) 가동하다",
+  "ex": "We start up the boiler at 6 a.m.",
+  "exKo": "우리는 아침 6시에 보일러를 가동한다.",
+  "order": [
+   "우리는",
+   "[가동한다]",
+   "보일러를",
+   "아침 6시에"
+  ],
+  "set": "phrasal",
+  "rank": 373,
+  "tag": "start",
+  "note": "startup (n.): 신생 기업; 가동"
+ },
+ {
+  "id": "pv0374",
+  "w": "stay away from",
+  "pos": "phr.v.",
+  "ko": "멀리하다; 가까이 가지 않다",
+  "ex": "Stay away from the edge of the platform.",
+  "exKo": "승강장 가장자리에서 떨어지세요.",
+  "order": [
+   "[멀리하세요]",
+   "가장자리를",
+   "승강장의"
+  ],
+  "set": "phrasal",
+  "rank": 374,
+  "tag": "stay"
+ },
+ {
+  "id": "pv0375",
+  "w": "stay in",
+  "pos": "phr.v.",
+  "ko": "집에 있다; 외출하지 않다",
+  "ex": "I'm tired, so I'll stay in tonight.",
+  "exKo": "피곤해서 오늘 밤엔 집에 있을래.",
+  "order": [
+   "나는 피곤하다",
+   "그래서",
+   "[집에 있을 거야]",
+   "오늘 밤"
+  ],
+  "set": "phrasal",
+  "rank": 375,
+  "tag": "stay"
+ },
+ {
+  "id": "pv0376",
+  "w": "stress out",
+  "pos": "phr.v.",
+  "ko": "스트레스를 받다; 스트레스를 주다",
+  "ex": "Don't stress out about the test.",
+  "exKo": "시험 때문에 너무 스트레스 받지 마.",
+  "order": [
+   "[스트레스 받지] 마",
+   "시험에 대해"
+  ],
+  "set": "phrasal",
+  "rank": 376,
+  "tag": "stress",
+  "note": "I'm stressed out.: 스트레스 받아"
+ },
+ {
+  "id": "pv0377",
+  "w": "team up",
+  "pos": "phr.v.",
+  "ko": "협력하다; 팀을 이루다",
+  "ex": "We teamed up with a local company.",
+  "f": "teamed up",
+  "exKo": "우리는 현지 회사와 손을 잡았다.",
+  "order": [
+   "우리는",
+   "[협력했다]",
+   "현지 회사와"
+  ],
+  "set": "phrasal",
+  "rank": 377,
+  "tag": "team"
+ },
+ {
+  "id": "pv0378",
+  "w": "think ahead",
+  "pos": "phr.v.",
+  "ko": "미리 생각하다",
+  "ex": "It's good to think ahead and plan your week.",
+  "exKo": "미리 생각해서 한 주를 계획하는 게 좋다.",
+  "order": [
+   "좋다",
+   "[미리 생각해서]",
+   "계획하는 것이",
+   "너의 한 주를"
+  ],
+  "set": "phrasal",
+  "rank": 378,
+  "tag": "think"
+ },
+ {
+  "id": "pv0379",
+  "w": "top up",
+  "pos": "phr.v.",
+  "ko": "(잔액을) 충전하다; 채우다",
+  "ex": "I need to top up my bus card.",
+  "exKo": "버스 카드 충전해야 해.",
+  "order": [
+   "나는",
+   "[충전해야] 한다",
+   "내 버스 카드를"
+  ],
+  "set": "phrasal",
+  "rank": 379,
+  "tag": "top"
+ },
+ {
+  "id": "pv0380",
+  "w": "track down",
+  "pos": "phr.v.",
+  "ko": "추적해서 찾아내다",
+  "ex": "We finally tracked down the missing package.",
+  "f": "tracked down",
+  "exKo": "마침내 분실된 소포를 찾아냈다.",
+  "order": [
+   "우리는",
+   "마침내",
+   "[찾아냈다]",
+   "분실된 소포를"
+  ],
+  "set": "phrasal",
+  "rank": 380,
+  "tag": "track"
+ },
+ {
+  "id": "pv0381",
+  "w": "trade in",
+  "pos": "phr.v.",
+  "ko": "(중고로) 보상 판매하다",
+  "ex": "I traded in my old car for a new one.",
+  "f": "traded in",
+  "exKo": "헌 차를 주고 새 차로 바꿨다.",
+  "order": [
+   "나는",
+   "[보상 판매했다]",
+   "내 헌 차를",
+   "새 차로"
+  ],
+  "set": "phrasal",
+  "rank": 381,
+  "tag": "trade",
+  "note": "trade-in (n.): 보상 판매"
+ },
+ {
+  "id": "pv0382",
+  "w": "walk out",
+  "pos": "phr.v.",
+  "ko": "(항의로) 나가 버리다; 퇴장하다",
+  "ex": "He got angry and walked out of the meeting.",
+  "f": "walked out of",
+  "exKo": "그는 화가 나서 회의장을 나가 버렸다.",
+  "order": [
+   "그는 화가 났다",
+   "그리고 [나가 버렸다]",
+   "회의에서"
+  ],
+  "set": "phrasal",
+  "rank": 382,
+  "tag": "walk",
+  "note": "walkout (n.): 파업, 퇴장"
+ },
+ {
+  "id": "pv0383",
+  "w": "watch over",
+  "pos": "phr.v.",
+  "ko": "지켜보다; 보살피다",
+  "ex": "The guard watches over the site at night.",
+  "f": "watches over",
+  "exKo": "경비원이 밤에 현장을 지킨다.",
+  "order": [
+   "경비원이",
+   "[지킨다]",
+   "현장을",
+   "밤에"
+  ],
+  "set": "phrasal",
+  "rank": 383,
+  "tag": "watch"
+ },
+ {
+  "id": "pv0384",
+  "w": "wash up",
+  "pos": "phr.v.",
+  "ko": "설거지하다; 씻다",
+  "ex": "I'll wash up after dinner.",
+  "exKo": "저녁 먹고 내가 설거지할게.",
+  "order": [
+   "내가",
+   "[설거지할게]",
+   "저녁 후에"
+  ],
+  "set": "phrasal",
+  "rank": 384,
+  "tag": "wash"
+ },
+ {
+  "id": "pv0385",
+  "w": "zoom in",
+  "pos": "phr.v.",
+  "ko": "확대하다; 줌인하다",
+  "ex": "Can you zoom in on the chart?",
+  "exKo": "차트 좀 확대해 줄래요?",
+  "order": [
+   "당신이",
+   "[확대해] 줄래요",
+   "차트를"
+  ],
+  "set": "phrasal",
+  "rank": 385,
+  "tag": "zoom",
+  "note": "zoom out: 축소하다"
+ },
+ {
+  "id": "pv0386",
+  "w": "zoom out",
+  "pos": "phr.v.",
+  "ko": "축소하다; 줌아웃하다",
+  "ex": "Zoom out so we can see the whole map.",
+  "exKo": "지도 전체가 보이게 축소해 줘.",
+  "order": [
+   "[축소해] 줘",
+   "우리가 볼 수 있게",
+   "지도 전체를"
+  ],
+  "set": "phrasal",
+  "rank": 386,
+  "tag": "zoom"
+ },
+ {
+  "id": "pv0387",
+  "w": "scroll down",
+  "pos": "phr.v.",
+  "ko": "(화면을) 아래로 내리다",
+  "ex": "Scroll down to the bottom of the page.",
+  "exKo": "페이지 맨 아래로 내리세요.",
+  "order": [
+   "[아래로 내리세요]",
+   "맨 아래까지",
+   "페이지의"
+  ],
+  "set": "phrasal",
+  "rank": 387,
+  "tag": "scroll",
+  "note": "scroll up: 위로 올리다"
+ },
+ {
+  "id": "pv0388",
+  "w": "jot down",
+  "pos": "phr.v.",
+  "ko": "간단히 적다; 메모하다",
+  "ex": "Let me jot down a few notes.",
+  "exKo": "메모 좀 할게요.",
+  "order": [
+   "제가",
+   "[간단히 적을게요]",
+   "몇 가지 메모를"
+  ],
+  "set": "phrasal",
+  "rank": 388,
+  "tag": "jot"
+ },
+ {
+  "id": "pv0389",
+  "w": "key in",
+  "pos": "phr.v.",
+  "ko": "(키보드로) 입력하다",
+  "ex": "Key in your password and press Enter.",
+  "exKo": "비밀번호를 입력하고 엔터를 누르세요.",
+  "order": [
+   "[입력하고]",
+   "당신의 비밀번호를",
+   "누르세요",
+   "엔터를"
+  ],
+  "set": "phrasal",
+  "rank": 389,
+  "tag": "key"
+ },
+ {
+  "id": "pv0390",
+  "w": "iron out",
+  "pos": "phr.v.",
+  "ko": "(문제를) 해결하다; 조율하다",
+  "ex": "We still need to iron out a few details.",
+  "exKo": "아직 세부 사항 몇 가지를 조율해야 해요.",
+  "order": [
+   "우리는",
+   "아직",
+   "[해결해야] 한다",
+   "몇 가지 세부 사항을"
+  ],
+  "set": "phrasal",
+  "rank": 390,
+  "tag": "iron"
+ },
+ {
+  "id": "pv0391",
+  "w": "hammer out",
+  "pos": "phr.v.",
+  "ko": "(합의를) 어렵게 도출하다",
+  "ex": "They hammered out a deal after long talks.",
+  "f": "hammered out",
+  "exKo": "긴 협상 끝에 그들은 합의를 도출했다.",
+  "order": [
+   "그들은",
+   "[도출했다]",
+   "합의를",
+   "긴 협상 후에"
+  ],
+  "set": "phrasal",
+  "rank": 391,
+  "tag": "hammer"
+ },
+ {
+  "id": "pv0392",
+  "w": "phase out",
+  "pos": "phr.v.",
+  "ko": "단계적으로 폐지하다",
+  "ex": "The company will phase out the old model.",
+  "exKo": "회사는 구형 모델을 단계적으로 단종할 것이다.",
+  "order": [
+   "회사는",
+   "[단계적으로 없앨 것이다]",
+   "구형 모델을"
+  ],
+  "set": "phrasal",
+  "rank": 392,
+  "tag": "phase",
+  "note": "phase in: 단계적으로 도입하다"
+ },
+ {
+  "id": "pv0393",
+  "w": "pitch in",
+  "pos": "phr.v.",
+  "ko": "(일을) 거들다; 협력하다",
+  "ex": "Everyone pitched in to clean the office.",
+  "f": "pitched in",
+  "exKo": "모두가 거들어서 사무실을 청소했다.",
+  "order": [
+   "모두가",
+   "[거들었다]",
+   "청소하는 데",
+   "사무실을"
+  ],
+  "set": "phrasal",
+  "rank": 393,
+  "tag": "pitch"
+ },
+ {
+  "id": "pv0394",
+  "w": "pencil in",
+  "pos": "phr.v.",
+  "ko": "일단 (일정을) 잡아 두다",
+  "ex": "I'll pencil in the meeting for Tuesday.",
+  "exKo": "일단 화요일로 회의를 잡아 둘게요.",
+  "order": [
+   "제가",
+   "[일단 잡아 둘게요]",
+   "회의를",
+   "화요일로"
+  ],
+  "set": "phrasal",
+  "rank": 394,
+  "tag": "pencil"
+ },
+ {
+  "id": "pv0395",
+  "w": "lag behind",
+  "pos": "phr.v.",
+  "ko": "뒤처지다",
+  "ex": "Our sales are lagging behind last year.",
+  "f": "lagging behind",
+  "exKo": "우리 매출이 작년보다 뒤처지고 있다.",
+  "order": [
+   "우리 매출이",
+   "[뒤처지고 있다]",
+   "작년에"
+  ],
+  "set": "phrasal",
+  "rank": 395,
+  "tag": "lag"
+ },
+ {
+  "id": "pv0396",
+  "w": "chase up",
+  "pos": "phr.v.",
+  "ko": "(진행을) 독촉하다; 확인하다",
+  "ex": "Can you chase up the missing invoice?",
+  "exKo": "빠진 송장 좀 독촉해 줄래요?",
+  "order": [
+   "당신이",
+   "[독촉해] 줄래요",
+   "빠진 송장을"
+  ],
+  "set": "phrasal",
+  "rank": 396,
+  "tag": "chase",
+  "note": "영국식; 미국은 follow up을 주로 씀"
+ },
+ {
+  "id": "pv0397",
+  "w": "pass up",
+  "pos": "phr.v.",
+  "ko": "(기회를) 놓치다; 거절하다",
+  "ex": "You shouldn't pass up this chance.",
+  "exKo": "이 기회를 놓치면 안 돼.",
+  "order": [
+   "너는",
+   "[놓치면] 안 된다",
+   "이 기회를"
+  ],
+  "set": "phrasal",
+  "rank": 397,
+  "tag": "pass"
+ },
+ {
+  "id": "pv0398",
+  "w": "snap up",
+  "pos": "phr.v.",
+  "ko": "잽싸게 사다",
+  "ex": "Shoppers snapped up the cheap TVs.",
+  "f": "snapped up",
+  "exKo": "쇼핑객들이 싼 TV를 잽싸게 사 갔다.",
+  "order": [
+   "쇼핑객들이",
+   "[잽싸게 사 갔다]",
+   "싼 TV를"
+  ],
+  "set": "phrasal",
+  "rank": 398,
+  "tag": "snap"
+ },
+ {
+  "id": "pv0399",
+  "w": "weed out",
+  "pos": "phr.v.",
+  "ko": "(불필요한 것을) 걸러내다",
+  "ex": "The test weeds out bad parts.",
+  "f": "weeds out",
+  "exKo": "그 검사로 불량 부품을 걸러낸다.",
+  "order": [
+   "그 검사는",
+   "[걸러낸다]",
+   "불량 부품을"
+  ],
+  "set": "phrasal",
+  "rank": 399,
+  "tag": "weed"
+ },
+ {
+  "id": "pv0400",
+  "w": "sleep on",
+  "pos": "phr.v.",
+  "ko": "(결정을) 하룻밤 생각해 보다",
+  "ex": "Let me sleep on it and tell you tomorrow.",
+  "f": "sleep on it",
+  "exKo": "하룻밤 생각해 보고 내일 말해 줄게.",
+  "order": [
+   "내가",
+   "[하룻밤 생각해 보고]",
+   "말해 줄게",
+   "너에게",
+   "내일"
+  ],
+  "set": "phrasal",
+  "rank": 400,
+  "tag": "sleep"
+ }
+]

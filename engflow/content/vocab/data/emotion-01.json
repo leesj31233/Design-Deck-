@@ -1,0 +1,4246 @@
+[
+ {
+  "id": "em0001",
+  "w": "embarrassed",
+  "pos": "adj.",
+  "ko": "당황한; 창피한",
+  "ex": "I felt embarrassed when I called him by the wrong name.",
+  "exKo": "그를 다른 이름으로 불러서 창피했다.",
+  "order": [
+   "나는",
+   "[창피함을] 느꼈다",
+   "내가 그를 불렀을 때",
+   "틀린 이름으로"
+  ],
+  "set": "emotion",
+  "rank": 1,
+  "tag": "shame",
+  "note": "embarrassing: (상황이) 창피하게 만드는"
+ },
+ {
+  "id": "em0002",
+  "w": "nervous",
+  "pos": "adj.",
+  "ko": "긴장한; 초조한",
+  "ex": "I always get nervous before a presentation.",
+  "exKo": "나는 발표 전에 항상 긴장한다.",
+  "order": [
+   "나는",
+   "항상",
+   "[긴장하게] 된다",
+   "발표 전에"
+  ],
+  "set": "emotion",
+  "rank": 2,
+  "tag": "fear",
+  "note": "시험·발표 전 떨림; worried보다 순간적인 긴장"
+ },
+ {
+  "id": "em0003",
+  "w": "worried",
+  "pos": "adj.",
+  "ko": "걱정하는",
+  "ex": "My mom is worried because I work late every night.",
+  "exKo": "내가 매일 밤 늦게 일해서 엄마가 걱정하신다.",
+  "order": [
+   "엄마는",
+   "[걱정하신다]",
+   "내가 일하기 때문에",
+   "매일 밤 늦게"
+  ],
+  "set": "emotion",
+  "rank": 3,
+  "tag": "fear",
+  "note": "be worried about ~: ~을 걱정하다"
+ },
+ {
+  "id": "em0004",
+  "w": "excited",
+  "pos": "adj.",
+  "ko": "신이 난; 들뜬",
+  "ex": "The kids are excited about the trip tomorrow.",
+  "exKo": "아이들은 내일 여행 때문에 들떠 있다.",
+  "order": [
+   "아이들은",
+   "[들떠] 있다",
+   "여행에 대해",
+   "내일"
+  ],
+  "set": "emotion",
+  "rank": 4,
+  "tag": "joy",
+  "note": "exciting: (일이) 신나는, 흥미진진한"
+ },
+ {
+  "id": "em0005",
+  "w": "scared",
+  "pos": "adj.",
+  "ko": "무서워하는; 겁먹은",
+  "ex": "My son is scared of the dark.",
+  "exKo": "내 아들은 어둠을 무서워한다.",
+  "order": [
+   "내 아들은",
+   "[무서워한다]",
+   "어둠을"
+  ],
+  "set": "emotion",
+  "rank": 5,
+  "tag": "fear",
+  "note": "be scared of ~; afraid보다 구어적"
+ },
+ {
+  "id": "em0006",
+  "w": "surprised",
+  "pos": "adj.",
+  "ko": "놀란",
+  "ex": "I was surprised to see him at the gym.",
+  "exKo": "헬스장에서 그를 보고 놀랐다.",
+  "order": [
+   "나는",
+   "[놀랐다]",
+   "그를 보고",
+   "헬스장에서"
+  ],
+  "set": "emotion",
+  "rank": 6,
+  "tag": "surprise",
+  "note": "surprising: (일이) 놀라운"
+ },
+ {
+  "id": "em0007",
+  "w": "disappointed",
+  "pos": "adj.",
+  "ko": "실망한",
+  "ex": "I was disappointed with the test results.",
+  "exKo": "시험 결과에 실망했다.",
+  "order": [
+   "나는",
+   "[실망했다]",
+   "시험 결과에"
+  ],
+  "set": "emotion",
+  "rank": 7,
+  "tag": "satisfaction",
+  "note": "disappointing: (결과가) 실망스러운"
+ },
+ {
+  "id": "em0008",
+  "w": "stressed",
+  "pos": "adj.",
+  "ko": "스트레스 받는",
+  "ex": "I feel stressed because of the deadline.",
+  "exKo": "마감 때문에 스트레스를 받는다.",
+  "order": [
+   "나는",
+   "[스트레스를] 느낀다",
+   "마감 때문에"
+  ],
+  "set": "emotion",
+  "rank": 8,
+  "tag": "stress",
+  "note": "stressful: (일이) 스트레스가 많은"
+ },
+ {
+  "id": "em0009",
+  "w": "bored",
+  "pos": "adj.",
+  "ko": "지루한; 심심한",
+  "ex": "I was so bored during the long meeting.",
+  "exKo": "긴 회의 동안 너무 지루했다.",
+  "order": [
+   "나는",
+   "너무 [지루했다]",
+   "긴 회의 동안"
+  ],
+  "set": "emotion",
+  "rank": 9,
+  "tag": "boredom",
+  "note": "bored(사람이 지루함) vs boring(일이 지루함)"
+ },
+ {
+  "id": "em0010",
+  "w": "boring",
+  "pos": "adj.",
+  "ko": "지루한; 재미없는",
+  "ex": "The safety video was long and boring.",
+  "exKo": "안전 교육 영상은 길고 지루했다.",
+  "order": [
+   "안전 영상은",
+   "길고",
+   "[지루했다]"
+  ],
+  "set": "emotion",
+  "rank": 10,
+  "tag": "boredom",
+  "note": "사람에게 boring이라 하면 '재미없는 사람'"
+ },
+ {
+  "id": "em0011",
+  "w": "annoyed",
+  "pos": "adj.",
+  "ko": "짜증 난",
+  "ex": "I was annoyed because the bus was late again.",
+  "exKo": "버스가 또 늦어서 짜증이 났다.",
+  "order": [
+   "나는",
+   "[짜증이 났다]",
+   "버스가 늦었기 때문에",
+   "또"
+  ],
+  "set": "emotion",
+  "rank": 11,
+  "tag": "anger",
+  "note": "angry보다 약한 짜증"
+ },
+ {
+  "id": "em0012",
+  "w": "annoying",
+  "pos": "adj.",
+  "ko": "짜증 나게 하는",
+  "ex": "The noise from upstairs is really annoying.",
+  "exKo": "위층 소음이 정말 짜증 난다.",
+  "order": [
+   "소음은",
+   "위층에서 나는",
+   "정말 [짜증 나게 한다]"
+  ],
+  "set": "emotion",
+  "rank": 12,
+  "tag": "anger",
+  "note": "사람·소리·상황에 다 씀"
+ },
+ {
+  "id": "em0013",
+  "w": "relaxed",
+  "pos": "adj.",
+  "ko": "느긋한; 편안한",
+  "ex": "I feel relaxed after a hot shower.",
+  "exKo": "뜨거운 물로 샤워하면 몸이 편안해진다.",
+  "order": [
+   "나는",
+   "[편안함을] 느낀다",
+   "뜨거운 샤워 후에"
+  ],
+  "set": "emotion",
+  "rank": 13,
+  "tag": "calm",
+  "note": "relaxing: (음악·장소가) 편안하게 해 주는"
+ },
+ {
+  "id": "em0014",
+  "w": "confused",
+  "pos": "adj.",
+  "ko": "헷갈리는; 혼란스러운",
+  "ex": "I'm confused about the new schedule.",
+  "exKo": "새 일정이 헷갈린다.",
+  "order": [
+   "나는",
+   "[헷갈린다]",
+   "새 일정에 대해"
+  ],
+  "set": "emotion",
+  "rank": 14,
+  "tag": "surprise",
+  "note": "confusing: (설명이) 헷갈리게 하는"
+ },
+ {
+  "id": "em0015",
+  "w": "exhausted",
+  "pos": "adj.",
+  "ko": "녹초가 된; 기진맥진한",
+  "ex": "I was exhausted after the night shift.",
+  "exKo": "야간 근무 후에 녹초가 됐다.",
+  "order": [
+   "나는",
+   "[녹초가 됐다]",
+   "야간 근무 후에"
+  ],
+  "set": "emotion",
+  "rank": 15,
+  "tag": "tired",
+  "note": "very tired보다 강함"
+ },
+ {
+  "id": "em0016",
+  "w": "satisfied",
+  "pos": "adj.",
+  "ko": "만족한",
+  "ex": "The customer was satisfied with our service.",
+  "exKo": "고객은 우리 서비스에 만족했다.",
+  "order": [
+   "고객은",
+   "[만족했다]",
+   "우리 서비스에"
+  ],
+  "set": "emotion",
+  "rank": 16,
+  "tag": "satisfaction",
+  "note": "be satisfied with ~"
+ },
+ {
+  "id": "em0017",
+  "w": "pleased",
+  "pos": "adj.",
+  "ko": "기쁜; 만족한",
+  "ex": "My boss was pleased with my report.",
+  "exKo": "상사가 내 보고서를 마음에 들어 했다.",
+  "order": [
+   "내 상사는",
+   "[만족했다]",
+   "내 보고서에"
+  ],
+  "set": "emotion",
+  "rank": 17,
+  "tag": "joy",
+  "note": "공손한 말투: Pleased to meet you."
+ },
+ {
+  "id": "em0018",
+  "w": "relieved",
+  "pos": "adj.",
+  "ko": "안심한; 다행으로 여기는",
+  "ex": "I was relieved when the test passed.",
+  "exKo": "테스트가 통과돼서 안심했다.",
+  "order": [
+   "나는",
+   "[안심했다]",
+   "테스트가 통과됐을 때"
+  ],
+  "set": "emotion",
+  "rank": 18,
+  "tag": "joy",
+  "note": "relief(n.) 안도"
+ },
+ {
+  "id": "em0019",
+  "w": "interested",
+  "pos": "adj.",
+  "ko": "관심 있는",
+  "ex": "I'm interested in learning to cook.",
+  "exKo": "나는 요리를 배우는 데 관심이 있다.",
+  "order": [
+   "나는",
+   "[관심이 있다]",
+   "요리 배우는 것에"
+  ],
+  "set": "emotion",
+  "rank": 19,
+  "tag": "interest",
+  "note": "interesting: (일이) 흥미로운"
+ },
+ {
+  "id": "em0020",
+  "w": "frustrated",
+  "pos": "adj.",
+  "ko": "답답한; 좌절한",
+  "ex": "I get frustrated when my computer is slow.",
+  "exKo": "컴퓨터가 느리면 답답하다.",
+  "order": [
+   "나는",
+   "[답답해진다]",
+   "내 컴퓨터가 느릴 때"
+  ],
+  "set": "emotion",
+  "rank": 20,
+  "tag": "anger",
+  "note": "원하는 대로 안 될 때의 답답함"
+ },
+ {
+  "id": "em0021",
+  "w": "frustrating",
+  "pos": "adj.",
+  "ko": "답답하게 하는; 짜증 나는",
+  "ex": "Waiting on the phone for an hour is frustrating.",
+  "exKo": "전화로 한 시간 기다리는 건 답답하다.",
+  "order": [
+   "기다리는 것은",
+   "전화로",
+   "한 시간 동안",
+   "[답답하다]"
+  ],
+  "set": "emotion",
+  "rank": 21,
+  "tag": "anger",
+  "note": "frustrated(사람) vs frustrating(상황)"
+ },
+ {
+  "id": "em0022",
+  "w": "confident",
+  "pos": "adj.",
+  "ko": "자신 있는",
+  "ex": "I feel confident about my English test.",
+  "exKo": "영어 시험에 자신이 있다.",
+  "order": [
+   "나는",
+   "[자신감을] 느낀다",
+   "내 영어 시험에 대해"
+  ],
+  "set": "emotion",
+  "rank": 22,
+  "tag": "confidence",
+  "note": "confidence(n.) 자신감"
+ },
+ {
+  "id": "em0023",
+  "w": "feel down",
+  "pos": "phr.v.",
+  "ko": "기분이 처지다; 우울하다",
+  "ex": "I feel down when it rains all day.",
+  "exKo": "하루 종일 비가 오면 기분이 처진다.",
+  "order": [
+   "나는",
+   "[기분이 처진다]",
+   "비가 올 때",
+   "하루 종일"
+  ],
+  "set": "emotion",
+  "rank": 23,
+  "tag": "sad",
+  "note": "depressed보다 가벼운 우울"
+ },
+ {
+  "id": "em0024",
+  "w": "cheer up",
+  "pos": "phr.v.",
+  "ko": "기운 내다; 기운 나게 하다",
+  "ex": "Cheer up! You'll do better next time.",
+  "exKo": "힘내! 다음엔 더 잘할 거야.",
+  "order": [
+   "[힘내]",
+   "너는 더 잘할 거야",
+   "다음번에"
+  ],
+  "set": "emotion",
+  "rank": 24,
+  "tag": "phrase",
+  "note": "cheer someone up: ~을 기운 나게 하다"
+ },
+ {
+  "id": "em0025",
+  "w": "calm down",
+  "pos": "phr.v.",
+  "ko": "진정하다; 진정시키다",
+  "ex": "Calm down and tell me what happened.",
+  "exKo": "진정하고 무슨 일인지 말해 봐.",
+  "order": [
+   "[진정해]",
+   "그리고 말해 줘",
+   "무슨 일이 있었는지"
+  ],
+  "set": "emotion",
+  "rank": 25,
+  "tag": "phrase",
+  "note": "화난 사람에게 직접 말하면 무례할 수 있음"
+ },
+ {
+  "id": "em0026",
+  "w": "look forward to",
+  "pos": "phr.v.",
+  "ko": "기대하다; 고대하다",
+  "ex": "I'm looking forward to the long weekend.",
+  "f": "looking forward to",
+  "exKo": "긴 주말을 기대하고 있다.",
+  "order": [
+   "나는",
+   "[고대하고 있다]",
+   "긴 주말을"
+  ],
+  "set": "emotion",
+  "rank": 26,
+  "tag": "phrase",
+  "note": "to 뒤에 명사·동사ing"
+ },
+ {
+  "id": "em0027",
+  "w": "can't stand",
+  "pos": "expr.",
+  "ko": "참을 수 없다; 질색이다",
+  "ex": "I can't stand people who cut in line.",
+  "exKo": "새치기하는 사람은 정말 못 참겠다.",
+  "order": [
+   "나는",
+   "[참을 수 없다]",
+   "사람들을",
+   "줄에 끼어드는"
+  ],
+  "set": "emotion",
+  "rank": 27,
+  "tag": "phrase",
+  "note": "hate보다 구어적이고 강함"
+ },
+ {
+  "id": "em0028",
+  "w": "in a good mood",
+  "pos": "expr.",
+  "ko": "기분이 좋은",
+  "ex": "The boss is in a good mood today.",
+  "exKo": "오늘 사장님 기분이 좋다.",
+  "order": [
+   "사장님은",
+   "[기분이 좋다]",
+   "오늘"
+  ],
+  "set": "emotion",
+  "rank": 28,
+  "tag": "phrase",
+  "note": "반대: in a bad mood"
+ },
+ {
+  "id": "em0029",
+  "w": "in a bad mood",
+  "pos": "expr.",
+  "ko": "기분이 나쁜",
+  "ex": "Don't talk to him now. He's in a bad mood.",
+  "exKo": "지금 그에게 말 걸지 마. 기분이 안 좋아.",
+  "order": [
+   "말 걸지 마",
+   "그에게",
+   "지금",
+   "그는 [기분이 안 좋다]"
+  ],
+  "set": "emotion",
+  "rank": 29,
+  "tag": "phrase",
+  "note": "not in the mood(~할 기분 아님)와 구분"
+ },
+ {
+  "id": "em0030",
+  "w": "fed up",
+  "pos": "adj.",
+  "ko": "진절머리 난; 지긋지긋한",
+  "ex": "I'm fed up with this rainy weather.",
+  "exKo": "이 비 오는 날씨가 지긋지긋하다.",
+  "order": [
+   "나는",
+   "[지긋지긋하다]",
+   "이 비 오는 날씨가"
+  ],
+  "set": "emotion",
+  "rank": 30,
+  "tag": "anger",
+  "note": "be fed up with ~; 오래 참아서 질린 느낌"
+ },
+ {
+  "id": "em0031",
+  "w": "lose my temper",
+  "pos": "expr.",
+  "ko": "화를 내다; 욱하다",
+  "ex": "I lost my temper and shouted at my kids.",
+  "f": "lost my temper",
+  "exKo": "욱해서 아이들에게 소리를 질렀다.",
+  "order": [
+   "나는",
+   "[욱했다]",
+   "그리고 소리쳤다",
+   "내 아이들에게"
+  ],
+  "set": "emotion",
+  "rank": 31,
+  "tag": "anger",
+  "note": "반대: keep my temper(화를 참다)"
+ },
+ {
+  "id": "em0032",
+  "w": "freak out",
+  "pos": "phr.v.",
+  "ko": "기겁하다; 패닉에 빠지다",
+  "ex": "I freaked out when I lost my passport.",
+  "f": "freaked out",
+  "exKo": "여권을 잃어버려서 기겁했다.",
+  "order": [
+   "나는",
+   "[기겁했다]",
+   "내가 여권을 잃어버렸을 때"
+  ],
+  "set": "emotion",
+  "rank": 32,
+  "tag": "fear",
+  "note": "친구끼리 쓰는 구어"
+ },
+ {
+  "id": "em0033",
+  "w": "get on my nerves",
+  "pos": "expr.",
+  "ko": "신경을 건드리다; 짜증 나게 하다",
+  "ex": "His loud music really gets on my nerves.",
+  "f": "gets on my nerves",
+  "exKo": "그의 시끄러운 음악이 정말 신경 쓰인다.",
+  "order": [
+   "그의 시끄러운 음악이",
+   "정말",
+   "[신경을 건드린다]"
+  ],
+  "set": "emotion",
+  "rank": 33,
+  "tag": "anger",
+  "note": "반복되는 작은 짜증"
+ },
+ {
+  "id": "em0034",
+  "w": "sleepy",
+  "pos": "adj.",
+  "ko": "졸린",
+  "ex": "I always feel sleepy after lunch.",
+  "exKo": "점심 먹고 나면 항상 졸리다.",
+  "order": [
+   "나는",
+   "항상",
+   "[졸림을] 느낀다",
+   "점심 후에"
+  ],
+  "set": "emotion",
+  "rank": 34,
+  "tag": "tired",
+  "note": "tired(피곤)와 다름: 잠이 오는 상태"
+ },
+ {
+  "id": "em0035",
+  "w": "depressed",
+  "pos": "adj.",
+  "ko": "우울한",
+  "ex": "She felt depressed after she lost her job.",
+  "exKo": "그녀는 직장을 잃고 우울해했다.",
+  "order": [
+   "그녀는",
+   "[우울함을] 느꼈다",
+   "직장을 잃은 후"
+  ],
+  "set": "emotion",
+  "rank": 35,
+  "tag": "sad",
+  "note": "진지한 우울; 가벼우면 feel down"
+ },
+ {
+  "id": "em0036",
+  "w": "homesick",
+  "pos": "adj.",
+  "ko": "향수병에 걸린; 집이 그리운",
+  "ex": "I got homesick during my first month abroad.",
+  "exKo": "해외에서 첫 달에 집이 그리웠다.",
+  "order": [
+   "나는",
+   "[집이 그리워졌다]",
+   "첫 달 동안",
+   "해외에서"
+  ],
+  "set": "emotion",
+  "rank": 36,
+  "tag": "sad"
+ },
+ {
+  "id": "em0037",
+  "w": "heartbroken",
+  "pos": "adj.",
+  "ko": "마음이 찢어지는; 상심한",
+  "ex": "She was heartbroken when her dog died.",
+  "exKo": "강아지가 죽었을 때 그녀는 가슴이 찢어졌다.",
+  "order": [
+   "그녀는",
+   "[가슴이 찢어졌다]",
+   "그녀의 개가 죽었을 때"
+  ],
+  "set": "emotion",
+  "rank": 37,
+  "tag": "sad",
+  "note": "sad보다 훨씬 강함"
+ },
+ {
+  "id": "em0038",
+  "w": "delighted",
+  "pos": "adj.",
+  "ko": "아주 기쁜",
+  "ex": "We were delighted to hear the good news.",
+  "exKo": "좋은 소식을 듣고 무척 기뻤다.",
+  "order": [
+   "우리는",
+   "[무척 기뻤다]",
+   "좋은 소식을 들어서"
+  ],
+  "set": "emotion",
+  "rank": 38,
+  "tag": "joy",
+  "note": "happy보다 강하고 약간 격식"
+ },
+ {
+  "id": "em0039",
+  "w": "thrilled",
+  "pos": "adj.",
+  "ko": "몹시 신이 난; 황홀한",
+  "ex": "I'm thrilled to get tickets to the concert.",
+  "exKo": "콘서트 표를 구해서 너무 신난다.",
+  "order": [
+   "나는",
+   "[너무 신난다]",
+   "표를 구해서",
+   "콘서트의"
+  ],
+  "set": "emotion",
+  "rank": 39,
+  "tag": "joy",
+  "note": "excited보다 강함"
+ },
+ {
+  "id": "em0040",
+  "w": "worn out",
+  "pos": "adj.",
+  "ko": "지친; 닳아 해진",
+  "ex": "I'm worn out after moving all day.",
+  "exKo": "하루 종일 이사해서 지쳤다.",
+  "order": [
+   "나는",
+   "[지쳤다]",
+   "이사한 후에",
+   "하루 종일"
+  ],
+  "set": "emotion",
+  "rank": 40,
+  "tag": "tired",
+  "note": "물건이 '닳은'의 뜻도 있음"
+ },
+ {
+  "id": "em0041",
+  "w": "drained",
+  "pos": "adj.",
+  "ko": "진이 빠진",
+  "ex": "Long meetings leave me feeling drained.",
+  "exKo": "긴 회의를 하고 나면 진이 빠진다.",
+  "order": [
+   "긴 회의들은",
+   "나를 만든다",
+   "[진이 빠지게]"
+  ],
+  "set": "emotion",
+  "rank": 41,
+  "tag": "tired",
+  "note": "정신적으로 지친 느낌"
+ },
+ {
+  "id": "em0042",
+  "w": "shocked",
+  "pos": "adj.",
+  "ko": "충격받은",
+  "ex": "I was shocked by the price of the repair.",
+  "exKo": "수리비를 보고 충격받았다.",
+  "order": [
+   "나는",
+   "[충격받았다]",
+   "가격에",
+   "수리의"
+  ],
+  "set": "emotion",
+  "rank": 42,
+  "tag": "surprise",
+  "note": "surprised보다 강하고 대개 나쁜 일"
+ },
+ {
+  "id": "em0043",
+  "w": "shocking",
+  "pos": "adj.",
+  "ko": "충격적인",
+  "ex": "The news about the accident was shocking.",
+  "exKo": "그 사고 소식은 충격적이었다.",
+  "order": [
+   "소식은",
+   "사고에 관한",
+   "[충격적이었다]"
+  ],
+  "set": "emotion",
+  "rank": 43,
+  "tag": "surprise"
+ },
+ {
+  "id": "em0044",
+  "w": "amazed",
+  "pos": "adj.",
+  "ko": "놀란; 감탄한",
+  "ex": "I was amazed at how fast he learned.",
+  "exKo": "그가 얼마나 빨리 배우는지 놀랐다.",
+  "order": [
+   "나는",
+   "[놀랐다]",
+   "얼마나 빨리 그가 배웠는지에"
+  ],
+  "set": "emotion",
+  "rank": 44,
+  "tag": "surprise",
+  "note": "좋은 쪽 놀람; amazing은 '굉장한'"
+ },
+ {
+  "id": "em0045",
+  "w": "speechless",
+  "pos": "adj.",
+  "ko": "말문이 막힌; 할 말을 잃은",
+  "ex": "I was speechless when they gave me the award.",
+  "exKo": "그들이 상을 줬을 때 말문이 막혔다.",
+  "order": [
+   "나는",
+   "[말문이 막혔다]",
+   "그들이 줬을 때",
+   "나에게 상을"
+  ],
+  "set": "emotion",
+  "rank": 45,
+  "tag": "surprise",
+  "note": "좋은 일·나쁜 일 모두"
+ },
+ {
+  "id": "em0046",
+  "w": "terrified",
+  "pos": "adj.",
+  "ko": "겁에 질린; 몹시 무서운",
+  "ex": "I'm terrified of flying on small planes.",
+  "exKo": "나는 작은 비행기 타는 게 너무 무섭다.",
+  "order": [
+   "나는",
+   "[몹시 무섭다]",
+   "비행하는 것이",
+   "작은 비행기로"
+  ],
+  "set": "emotion",
+  "rank": 46,
+  "tag": "fear",
+  "note": "scared보다 훨씬 강함"
+ },
+ {
+  "id": "em0047",
+  "w": "frightened",
+  "pos": "adj.",
+  "ko": "겁먹은; 놀란",
+  "ex": "The loud thunder frightened the children.",
+  "exKo": "큰 천둥소리에 아이들이 겁먹었다.",
+  "order": [
+   "큰 천둥이",
+   "[겁먹게 했다]",
+   "아이들을"
+  ],
+  "set": "emotion",
+  "rank": 47,
+  "tag": "fear",
+  "note": "scared와 비슷, 조금 더 문어적"
+ },
+ {
+  "id": "em0048",
+  "w": "overwhelmed",
+  "pos": "adj.",
+  "ko": "벅찬; 압도된",
+  "ex": "I feel overwhelmed by all this work.",
+  "exKo": "이 많은 일에 압도되는 느낌이다.",
+  "order": [
+   "나는",
+   "[압도되는] 느낌이다",
+   "이 모든 일에"
+  ],
+  "set": "emotion",
+  "rank": 48,
+  "tag": "fear",
+  "note": "감정이 북받칠 때도 씀"
+ },
+ {
+  "id": "em0049",
+  "w": "tense",
+  "pos": "adj.",
+  "ko": "긴장한; 팽팽한",
+  "ex": "The meeting was tense after the accident.",
+  "exKo": "사고 후 회의 분위기가 팽팽했다.",
+  "order": [
+   "회의는",
+   "[팽팽했다]",
+   "사고 후에"
+  ],
+  "set": "emotion",
+  "rank": 49,
+  "tag": "fear",
+  "note": "사람·분위기·근육에 다 씀"
+ },
+ {
+  "id": "em0050",
+  "w": "uneasy",
+  "pos": "adj.",
+  "ko": "불안한; 마음이 편치 않은",
+  "ex": "I feel uneasy about walking home alone.",
+  "exKo": "혼자 걸어서 집에 가는 게 불안하다.",
+  "order": [
+   "나는",
+   "[불안함을] 느낀다",
+   "혼자 집에 걸어가는 것에"
+  ],
+  "set": "emotion",
+  "rank": 50,
+  "tag": "fear",
+  "note": "뭔가 잘못될 것 같은 막연한 불안"
+ },
+ {
+  "id": "em0051",
+  "w": "stressful",
+  "pos": "adj.",
+  "ko": "스트레스가 많은",
+  "ex": "This week has been really stressful.",
+  "exKo": "이번 주는 정말 스트레스가 많았다.",
+  "order": [
+   "이번 주는",
+   "정말",
+   "[스트레스가 많았다]"
+  ],
+  "set": "emotion",
+  "rank": 51,
+  "tag": "stress",
+  "note": "stressed(사람) vs stressful(일)"
+ },
+ {
+  "id": "em0052",
+  "w": "relaxing",
+  "pos": "adj.",
+  "ko": "편안하게 해 주는",
+  "ex": "Listening to music is very relaxing.",
+  "exKo": "음악을 들으면 아주 편안해진다.",
+  "order": [
+   "음악을 듣는 것은",
+   "아주",
+   "[편안하게 해 준다]"
+  ],
+  "set": "emotion",
+  "rank": 52,
+  "tag": "calm"
+ },
+ {
+  "id": "em0053",
+  "w": "exhausting",
+  "pos": "adj.",
+  "ko": "진을 빼는; 매우 힘든",
+  "ex": "Taking care of a baby is exhausting.",
+  "exKo": "아기를 돌보는 건 진이 빠지는 일이다.",
+  "order": [
+   "돌보는 것은",
+   "아기를",
+   "[진을 뺀다]"
+  ],
+  "set": "emotion",
+  "rank": 53,
+  "tag": "tired",
+  "note": "exhausted(사람) vs exhausting(일)"
+ },
+ {
+  "id": "em0054",
+  "w": "tiring",
+  "pos": "adj.",
+  "ko": "피곤하게 하는",
+  "ex": "It was a long and tiring day.",
+  "exKo": "길고 피곤한 하루였다.",
+  "order": [
+   "그것은",
+   "길고",
+   "[피곤한] 하루였다"
+  ],
+  "set": "emotion",
+  "rank": 54,
+  "tag": "tired",
+  "note": "tired(사람) vs tiring(일)"
+ },
+ {
+  "id": "em0055",
+  "w": "embarrassing",
+  "pos": "adj.",
+  "ko": "창피한; 당황스러운",
+  "ex": "It was embarrassing to fall in front of everyone.",
+  "exKo": "모두 앞에서 넘어져서 창피했다.",
+  "order": [
+   "그것은",
+   "[창피했다]",
+   "넘어지는 것은",
+   "모두 앞에서"
+  ],
+  "set": "emotion",
+  "rank": 55,
+  "tag": "shame"
+ },
+ {
+  "id": "em0056",
+  "w": "surprising",
+  "pos": "adj.",
+  "ko": "놀라운; 뜻밖의",
+  "ex": "It's surprising that he quit his job.",
+  "exKo": "그가 회사를 그만뒀다니 놀랍다.",
+  "order": [
+   "[놀랍다]",
+   "그가 그만뒀다는 것이",
+   "그의 직장을"
+  ],
+  "set": "emotion",
+  "rank": 56,
+  "tag": "surprise"
+ },
+ {
+  "id": "em0057",
+  "w": "disappointing",
+  "pos": "adj.",
+  "ko": "실망스러운",
+  "ex": "The movie was really disappointing after all the hype.",
+  "exKo": "그렇게 떠들썩했는데 영화는 정말 실망스러웠다.",
+  "order": [
+   "그 영화는",
+   "정말",
+   "[실망스러웠다]",
+   "모든 홍보 후에"
+  ],
+  "set": "emotion",
+  "rank": 57,
+  "tag": "satisfaction"
+ },
+ {
+  "id": "em0058",
+  "w": "confusing",
+  "pos": "adj.",
+  "ko": "헷갈리게 하는; 혼란스러운",
+  "ex": "The signs at this station are confusing.",
+  "exKo": "이 역의 표지판은 헷갈린다.",
+  "order": [
+   "표지판들은",
+   "이 역의",
+   "[헷갈린다]"
+  ],
+  "set": "emotion",
+  "rank": 58,
+  "tag": "surprise"
+ },
+ {
+  "id": "em0059",
+  "w": "satisfying",
+  "pos": "adj.",
+  "ko": "만족스러운; 뿌듯한",
+  "ex": "It's satisfying to finish a big project.",
+  "exKo": "큰 프로젝트를 끝내면 뿌듯하다.",
+  "order": [
+   "[뿌듯하다]",
+   "끝내는 것은",
+   "큰 프로젝트를"
+  ],
+  "set": "emotion",
+  "rank": 59,
+  "tag": "satisfaction"
+ },
+ {
+  "id": "em0060",
+  "w": "interesting",
+  "pos": "adj.",
+  "ko": "흥미로운; 재미있는",
+  "ex": "That's an interesting idea for the new menu.",
+  "exKo": "새 메뉴에 대한 흥미로운 아이디어네요.",
+  "order": [
+   "그것은",
+   "[흥미로운] 아이디어다",
+   "새 메뉴에 대한"
+  ],
+  "set": "emotion",
+  "rank": 60,
+  "tag": "interest",
+  "note": "funny(웃긴)와 구분"
+ },
+ {
+  "id": "em0061",
+  "w": "excitement",
+  "pos": "n.",
+  "ko": "흥분; 설렘",
+  "ex": "I couldn't sleep because of the excitement.",
+  "exKo": "설레서 잠을 잘 수 없었다.",
+  "order": [
+   "나는",
+   "잘 수 없었다",
+   "[설렘] 때문에"
+  ],
+  "set": "emotion",
+  "rank": 61,
+  "tag": "joy"
+ },
+ {
+  "id": "em0062",
+  "w": "anxiety",
+  "pos": "n.",
+  "ko": "불안; 걱정",
+  "ex": "I have a lot of anxiety before job interviews.",
+  "exKo": "면접 전에 불안감이 심하다.",
+  "order": [
+   "나는",
+   "많은 [불안]을 가진다",
+   "면접 전에"
+  ],
+  "set": "emotion",
+  "rank": 62,
+  "tag": "fear",
+  "note": "anxious(adj.) 불안한"
+ },
+ {
+  "id": "em0063",
+  "w": "loneliness",
+  "pos": "n.",
+  "ko": "외로움",
+  "ex": "Many old people suffer from loneliness.",
+  "exKo": "많은 노인이 외로움으로 고통받는다.",
+  "order": [
+   "많은 노인들이",
+   "고통받는다",
+   "[외로움]으로"
+  ],
+  "set": "emotion",
+  "rank": 63,
+  "tag": "sad"
+ },
+ {
+  "id": "em0064",
+  "w": "frustration",
+  "pos": "n.",
+  "ko": "답답함; 좌절감",
+  "ex": "I shouted out of frustration.",
+  "exKo": "답답한 마음에 소리를 질렀다.",
+  "order": [
+   "나는",
+   "소리쳤다",
+   "[답답함]에서"
+  ],
+  "set": "emotion",
+  "rank": 64,
+  "tag": "anger"
+ },
+ {
+  "id": "em0065",
+  "w": "anger",
+  "pos": "n.",
+  "ko": "화; 분노",
+  "ex": "He couldn't hide his anger.",
+  "exKo": "그는 화를 숨기지 못했다.",
+  "order": [
+   "그는",
+   "숨길 수 없었다",
+   "그의 [화]를"
+  ],
+  "set": "emotion",
+  "rank": 65,
+  "tag": "anger",
+  "note": "angry(adj.)"
+ },
+ {
+  "id": "em0066",
+  "w": "happiness",
+  "pos": "n.",
+  "ko": "행복",
+  "ex": "They say money can't buy happiness.",
+  "exKo": "돈으로 행복을 살 수 없다고들 한다.",
+  "order": [
+   "사람들은 말한다",
+   "돈은",
+   "살 수 없다고",
+   "[행복]을"
+  ],
+  "set": "emotion",
+  "rank": 66,
+  "tag": "joy"
+ },
+ {
+  "id": "em0067",
+  "w": "sadness",
+  "pos": "n.",
+  "ko": "슬픔",
+  "ex": "I felt a deep sadness after the funeral.",
+  "exKo": "장례식 후에 깊은 슬픔을 느꼈다.",
+  "order": [
+   "나는",
+   "느꼈다",
+   "깊은 [슬픔]을",
+   "장례식 후에"
+  ],
+  "set": "emotion",
+  "rank": 67,
+  "tag": "sad",
+  "note": "sorrow보다 일상적"
+ },
+ {
+  "id": "em0068",
+  "w": "embarrassment",
+  "pos": "n.",
+  "ko": "당황; 창피함",
+  "ex": "His face turned red with embarrassment.",
+  "exKo": "그는 창피해서 얼굴이 빨개졌다.",
+  "order": [
+   "그의 얼굴은",
+   "빨개졌다",
+   "[창피함]으로"
+  ],
+  "set": "emotion",
+  "rank": 68,
+  "tag": "shame"
+ },
+ {
+  "id": "em0069",
+  "w": "satisfaction",
+  "pos": "n.",
+  "ko": "만족; 만족감",
+  "ex": "Customer satisfaction is our top goal.",
+  "exKo": "고객 만족이 우리의 최우선 목표다.",
+  "order": [
+   "고객 [만족]이",
+   "우리의 최우선 목표다"
+  ],
+  "set": "emotion",
+  "rank": 69,
+  "tag": "satisfaction"
+ },
+ {
+  "id": "em0070",
+  "w": "jealousy",
+  "pos": "n.",
+  "ko": "질투",
+  "ex": "Jealousy can ruin a friendship.",
+  "exKo": "질투는 우정을 망칠 수 있다.",
+  "order": [
+   "[질투]는",
+   "망칠 수 있다",
+   "우정을"
+  ],
+  "set": "emotion",
+  "rank": 70,
+  "tag": "jealousy"
+ },
+ {
+  "id": "em0071",
+  "w": "guilt",
+  "pos": "n.",
+  "ko": "죄책감",
+  "ex": "I felt guilt for missing my son's game.",
+  "exKo": "아들 경기에 못 가서 죄책감이 들었다.",
+  "order": [
+   "나는",
+   "[죄책감]을 느꼈다",
+   "놓친 것에 대해",
+   "내 아들의 경기를"
+  ],
+  "set": "emotion",
+  "rank": 71,
+  "tag": "shame",
+  "note": "guilty(adj.)는 BIG VOCA"
+ },
+ {
+  "id": "em0072",
+  "w": "boredom",
+  "pos": "n.",
+  "ko": "지루함; 따분함",
+  "ex": "I started playing games out of boredom.",
+  "exKo": "심심해서 게임을 하기 시작했다.",
+  "order": [
+   "나는",
+   "시작했다",
+   "게임하는 것을",
+   "[심심함]에서"
+  ],
+  "set": "emotion",
+  "rank": 72,
+  "tag": "boredom"
+ },
+ {
+  "id": "em0073",
+  "w": "confusion",
+  "pos": "n.",
+  "ko": "혼란; 헷갈림",
+  "ex": "There was some confusion about the meeting time.",
+  "exKo": "회의 시간에 대해 약간 혼란이 있었다.",
+  "order": [
+   "있었다",
+   "약간의 [혼란]이",
+   "회의 시간에 대해"
+  ],
+  "set": "emotion",
+  "rank": 73,
+  "tag": "surprise"
+ },
+ {
+  "id": "em0074",
+  "w": "fascinated",
+  "pos": "adj.",
+  "ko": "매료된; 푹 빠진",
+  "ex": "My son is fascinated by dinosaurs.",
+  "exKo": "우리 아들은 공룡에 푹 빠져 있다.",
+  "order": [
+   "내 아들은",
+   "[푹 빠져 있다]",
+   "공룡에"
+  ],
+  "set": "emotion",
+  "rank": 74,
+  "tag": "interest",
+  "note": "interested보다 훨씬 강함"
+ },
+ {
+  "id": "em0075",
+  "w": "fascinating",
+  "pos": "adj.",
+  "ko": "매혹적인; 아주 흥미로운",
+  "ex": "The factory tour was fascinating.",
+  "exKo": "공장 견학은 아주 흥미로웠다.",
+  "order": [
+   "공장 견학은",
+   "[아주 흥미로웠다]"
+  ],
+  "set": "emotion",
+  "rank": 75,
+  "tag": "interest"
+ },
+ {
+  "id": "em0076",
+  "w": "astonished",
+  "pos": "adj.",
+  "ko": "몹시 놀란",
+  "ex": "I was astonished by how cheap the hotel was.",
+  "exKo": "호텔이 너무 싸서 깜짝 놀랐다.",
+  "order": [
+   "나는",
+   "[몹시 놀랐다]",
+   "얼마나 싼지에",
+   "그 호텔이"
+  ],
+  "set": "emotion",
+  "rank": 76,
+  "tag": "surprise",
+  "note": "surprised보다 강하고 약간 격식"
+ },
+ {
+  "id": "em0077",
+  "w": "impressed",
+  "pos": "adj.",
+  "ko": "감명받은; 인상 깊은",
+  "ex": "I was impressed by her English.",
+  "exKo": "그녀의 영어 실력에 감탄했다.",
+  "order": [
+   "나는",
+   "[감탄했다]",
+   "그녀의 영어에"
+  ],
+  "set": "emotion",
+  "rank": 77,
+  "tag": "moved",
+  "note": "impress(v.)는 BIG VOCA"
+ },
+ {
+  "id": "em0078",
+  "w": "impressive",
+  "pos": "adj.",
+  "ko": "인상적인; 대단한",
+  "ex": "Your presentation was very impressive.",
+  "exKo": "발표가 아주 인상적이었어요.",
+  "order": [
+   "당신의 발표는",
+   "아주",
+   "[인상적이었다]"
+  ],
+  "set": "emotion",
+  "rank": 78,
+  "tag": "moved"
+ },
+ {
+  "id": "em0079",
+  "w": "touched",
+  "pos": "adj.",
+  "ko": "감동한; 뭉클한",
+  "ex": "I was touched by their kind letter.",
+  "exKo": "그들의 친절한 편지에 감동했다.",
+  "order": [
+   "나는",
+   "[감동했다]",
+   "그들의 친절한 편지에"
+  ],
+  "set": "emotion",
+  "rank": 79,
+  "tag": "moved",
+  "note": "작은 친절에 마음이 따뜻해짐"
+ },
+ {
+  "id": "em0080",
+  "w": "moved",
+  "pos": "adj.",
+  "ko": "감동한",
+  "ex": "Everyone was moved by his speech.",
+  "exKo": "모두가 그의 연설에 감동받았다.",
+  "order": [
+   "모두가",
+   "[감동받았다]",
+   "그의 연설에"
+  ],
+  "set": "emotion",
+  "rank": 80,
+  "tag": "moved",
+  "note": "touched보다 깊은 감동"
+ },
+ {
+  "id": "em0081",
+  "w": "touching",
+  "pos": "adj.",
+  "ko": "감동적인; 뭉클한",
+  "ex": "It was a touching story about a father and son.",
+  "exKo": "그것은 아버지와 아들에 관한 감동적인 이야기였다.",
+  "order": [
+   "그것은",
+   "[감동적인] 이야기였다",
+   "아버지와 아들에 관한"
+  ],
+  "set": "emotion",
+  "rank": 81,
+  "tag": "moved"
+ },
+ {
+  "id": "em0082",
+  "w": "moving",
+  "pos": "adj.",
+  "ko": "감동적인",
+  "ex": "The ending of the movie was very moving.",
+  "exKo": "영화의 결말이 매우 감동적이었다.",
+  "order": [
+   "결말은",
+   "영화의",
+   "매우",
+   "[감동적이었다]"
+  ],
+  "set": "emotion",
+  "rank": 82,
+  "tag": "moved",
+  "note": "'움직이는'의 뜻도 있음"
+ },
+ {
+  "id": "em0083",
+  "w": "emotional",
+  "pos": "adj.",
+  "ko": "감정적인; 감정이 북받친",
+  "ex": "I got emotional at my daughter's wedding.",
+  "exKo": "딸의 결혼식에서 감정이 북받쳤다.",
+  "order": [
+   "나는",
+   "[감정이 북받쳤다]",
+   "내 딸의 결혼식에서"
+  ],
+  "set": "emotion",
+  "rank": 83,
+  "tag": "moved",
+  "note": "회의에서 쓰면 '감정적인'(부정적)"
+ },
+ {
+  "id": "em0084",
+  "w": "inspired",
+  "pos": "adj.",
+  "ko": "영감을 받은; 자극받은",
+  "ex": "I felt inspired after reading his book.",
+  "exKo": "그의 책을 읽고 자극을 받았다.",
+  "order": [
+   "나는",
+   "[자극받았다]",
+   "그의 책을 읽은 후에"
+  ],
+  "set": "emotion",
+  "rank": 84,
+  "tag": "moved",
+  "note": "inspiring: 영감을 주는"
+ },
+ {
+  "id": "em0085",
+  "w": "inspiring",
+  "pos": "adj.",
+  "ko": "영감을 주는; 고무적인",
+  "ex": "Her life story is really inspiring.",
+  "exKo": "그녀의 인생 이야기는 정말 감동을 준다.",
+  "order": [
+   "그녀의 인생 이야기는",
+   "정말",
+   "[영감을 준다]"
+  ],
+  "set": "emotion",
+  "rank": 85,
+  "tag": "moved"
+ },
+ {
+  "id": "em0086",
+  "w": "let down",
+  "pos": "adj.",
+  "ko": "실망한; 기대가 꺾인",
+  "ex": "I felt let down when he didn't come.",
+  "exKo": "그가 오지 않아서 실망했다.",
+  "order": [
+   "나는",
+   "[실망했다]",
+   "그가 오지 않았을 때"
+  ],
+  "set": "emotion",
+  "rank": 86,
+  "tag": "satisfaction",
+  "note": "let someone down: ~을 실망시키다"
+ },
+ {
+  "id": "em0087",
+  "w": "disappoint",
+  "pos": "v.",
+  "ko": "실망시키다",
+  "ex": "I don't want to disappoint my parents.",
+  "exKo": "부모님을 실망시키고 싶지 않다.",
+  "order": [
+   "나는",
+   "원하지 않는다",
+   "[실망시키는 것을]",
+   "내 부모님을"
+  ],
+  "set": "emotion",
+  "rank": 87,
+  "tag": "satisfaction"
+ },
+ {
+  "id": "em0088",
+  "w": "dissatisfied",
+  "pos": "adj.",
+  "ko": "불만스러운",
+  "ex": "Many workers are dissatisfied with their pay.",
+  "exKo": "많은 직원들이 급여에 불만이 있다.",
+  "order": [
+   "많은 직원들이",
+   "[불만이 있다]",
+   "그들의 급여에"
+  ],
+  "set": "emotion",
+  "rank": 88,
+  "tag": "satisfaction",
+  "note": "unsatisfied보다 흔함"
+ },
+ {
+  "id": "em0089",
+  "w": "unhappy",
+  "pos": "adj.",
+  "ko": "불행한; 불만인",
+  "ex": "He is unhappy with his new boss.",
+  "exKo": "그는 새 상사가 마음에 들지 않는다.",
+  "order": [
+   "그는",
+   "[불만이다]",
+   "그의 새 상사에"
+  ],
+  "set": "emotion",
+  "rank": 89,
+  "tag": "sad",
+  "note": "'불만인'의 뜻으로도 자주 씀"
+ },
+ {
+  "id": "em0090",
+  "w": "gloomy",
+  "pos": "adj.",
+  "ko": "우울한; 어두컴컴한",
+  "ex": "The sky is gray and gloomy today.",
+  "exKo": "오늘 하늘이 흐리고 우중충하다.",
+  "order": [
+   "하늘이",
+   "흐리고",
+   "[우중충하다]",
+   "오늘"
+  ],
+  "set": "emotion",
+  "rank": 90,
+  "tag": "sad",
+  "note": "날씨·분위기·사람에 다 씀"
+ },
+ {
+  "id": "em0091",
+  "w": "feel left out",
+  "pos": "expr.",
+  "ko": "소외감을 느끼다",
+  "ex": "I felt left out when they spoke only Spanish.",
+  "f": "felt left out",
+  "exKo": "그들이 스페인어로만 얘기해서 소외감을 느꼈다.",
+  "order": [
+   "나는",
+   "[소외감을 느꼈다]",
+   "그들이 말했을 때",
+   "스페인어로만"
+  ],
+  "set": "emotion",
+  "rank": 91,
+  "tag": "sad"
+ },
+ {
+  "id": "em0092",
+  "w": "sulk",
+  "pos": "v.",
+  "ko": "삐치다; 뾰로통하다",
+  "ex": "He sulked all day because he lost the game.",
+  "f": "sulked",
+  "exKo": "그는 게임에 져서 하루 종일 삐쳐 있었다.",
+  "order": [
+   "그는",
+   "[삐쳐 있었다]",
+   "하루 종일",
+   "그가 게임에 졌기 때문에"
+  ],
+  "set": "emotion",
+  "rank": 92,
+  "tag": "anger",
+  "note": "sulky(adj.) 뾰로통한"
+ },
+ {
+  "id": "em0093",
+  "w": "devastated",
+  "pos": "adj.",
+  "ko": "큰 충격을 받은; 망연자실한",
+  "ex": "They were devastated when the fire destroyed their home.",
+  "exKo": "화재로 집이 다 타서 그들은 망연자실했다.",
+  "order": [
+   "그들은",
+   "[망연자실했다]",
+   "화재가 파괴했을 때",
+   "그들의 집을"
+  ],
+  "set": "emotion",
+  "rank": 93,
+  "tag": "sad",
+  "note": "아주 강한 슬픔·충격"
+ },
+ {
+  "id": "em0094",
+  "w": "tearful",
+  "pos": "adj.",
+  "ko": "눈물 어린",
+  "ex": "She gave a tearful goodbye at the airport.",
+  "exKo": "그녀는 공항에서 눈물로 작별 인사를 했다.",
+  "order": [
+   "그녀는",
+   "했다",
+   "[눈물 어린] 작별 인사를",
+   "공항에서"
+  ],
+  "set": "emotion",
+  "rank": 94,
+  "tag": "sad"
+ },
+ {
+  "id": "em0095",
+  "w": "in tears",
+  "pos": "expr.",
+  "ko": "눈물을 흘리며; 울고 있는",
+  "ex": "She was in tears after the phone call.",
+  "exKo": "그녀는 전화를 끊고 울고 있었다.",
+  "order": [
+   "그녀는",
+   "[울고] 있었다",
+   "그 전화 후에"
+  ],
+  "set": "emotion",
+  "rank": 95,
+  "tag": "sad"
+ },
+ {
+  "id": "em0096",
+  "w": "burst into tears",
+  "pos": "expr.",
+  "ko": "울음을 터뜨리다",
+  "ex": "The little girl burst into tears when she fell.",
+  "f": "burst into tears",
+  "exKo": "여자아이는 넘어지자 울음을 터뜨렸다.",
+  "order": [
+   "그 어린 여자아이는",
+   "[울음을 터뜨렸다]",
+   "그녀가 넘어졌을 때"
+  ],
+  "set": "emotion",
+  "rank": 96,
+  "tag": "sad",
+  "note": "갑자기 우는 것"
+ },
+ {
+  "id": "em0097",
+  "w": "mad",
+  "pos": "adj.",
+  "ko": "화난; 미친",
+  "ex": "My wife was mad at me for coming home late.",
+  "exKo": "늦게 들어와서 아내가 나한테 화가 났다.",
+  "order": [
+   "내 아내는",
+   "[화가 났다]",
+   "나에게",
+   "늦게 집에 와서"
+  ],
+  "set": "emotion",
+  "rank": 97,
+  "tag": "anger",
+  "note": "미국 구어에서 angry 대신 자주 씀"
+ },
+ {
+  "id": "em0098",
+  "w": "irritated",
+  "pos": "adj.",
+  "ko": "짜증 난; (피부가) 따가운",
+  "ex": "I get irritated when people talk during movies.",
+  "exKo": "영화 볼 때 떠드는 사람들 때문에 짜증이 난다.",
+  "order": [
+   "나는",
+   "[짜증이 난다]",
+   "사람들이 떠들 때",
+   "영화 중에"
+  ],
+  "set": "emotion",
+  "rank": 98,
+  "tag": "anger",
+  "note": "annoyed와 비슷; 피부 자극에도 씀"
+ },
+ {
+  "id": "em0099",
+  "w": "offended",
+  "pos": "adj.",
+  "ko": "기분이 상한",
+  "ex": "I hope you weren't offended by my joke.",
+  "exKo": "제 농담에 기분 상하지 않으셨길 바라요.",
+  "order": [
+   "나는 바란다",
+   "당신이 [기분 상하지] 않았기를",
+   "내 농담에"
+  ],
+  "set": "emotion",
+  "rank": 99,
+  "tag": "anger",
+  "note": "무례한 말에 기분 상함"
+ },
+ {
+  "id": "em0100",
+  "w": "offensive",
+  "pos": "adj.",
+  "ko": "불쾌한; 모욕적인",
+  "ex": "Please don't use offensive words at work.",
+  "exKo": "직장에서 모욕적인 말은 쓰지 마세요.",
+  "order": [
+   "쓰지 마세요",
+   "[모욕적인] 말을",
+   "직장에서"
+  ],
+  "set": "emotion",
+  "rank": 100,
+  "tag": "anger"
+ },
+ {
+  "id": "em0101",
+  "w": "outraged",
+  "pos": "adj.",
+  "ko": "격분한",
+  "ex": "People were outraged by the price increase.",
+  "exKo": "사람들은 가격 인상에 격분했다.",
+  "order": [
+   "사람들은",
+   "[격분했다]",
+   "가격 인상에"
+  ],
+  "set": "emotion",
+  "rank": 101,
+  "tag": "anger",
+  "note": "사회적 불의에 대한 분노"
+ },
+ {
+  "id": "em0102",
+  "w": "grumpy",
+  "pos": "adj.",
+  "ko": "심술이 난; 투덜대는",
+  "ex": "He's always grumpy in the morning.",
+  "exKo": "그는 아침마다 늘 투덜거린다.",
+  "order": [
+   "그는",
+   "항상",
+   "[투덜거린다]",
+   "아침에"
+  ],
+  "set": "emotion",
+  "rank": 102,
+  "tag": "anger",
+  "note": "잠깐 기분 나쁜 상태, 귀여운 느낌도"
+ },
+ {
+  "id": "em0103",
+  "w": "cranky",
+  "pos": "adj.",
+  "ko": "짜증 내는; 보채는",
+  "ex": "The baby is cranky because she's hungry.",
+  "exKo": "아기가 배고파서 보챈다.",
+  "order": [
+   "아기는",
+   "[보챈다]",
+   "그녀가 배고프기 때문에"
+  ],
+  "set": "emotion",
+  "rank": 103,
+  "tag": "anger",
+  "note": "피곤·배고파서 짜증 내는 상태"
+ },
+ {
+  "id": "em0104",
+  "w": "irritable",
+  "pos": "adj.",
+  "ko": "짜증을 잘 내는; 예민한",
+  "ex": "I get irritable when I don't sleep enough.",
+  "exKo": "잠이 부족하면 예민해진다.",
+  "order": [
+   "나는",
+   "[예민해진다]",
+   "내가 충분히 자지 않을 때"
+  ],
+  "set": "emotion",
+  "rank": 104,
+  "tag": "anger"
+ },
+ {
+  "id": "em0105",
+  "w": "short-tempered",
+  "pos": "adj.",
+  "ko": "성질이 급한",
+  "ex": "My boss is short-tempered, so I'm careful.",
+  "exKo": "상사가 성질이 급해서 조심한다.",
+  "order": [
+   "내 상사는",
+   "[성질이 급하다]",
+   "그래서 나는 조심한다"
+  ],
+  "set": "emotion",
+  "rank": 105,
+  "tag": "personality",
+  "note": "hot-tempered와 비슷"
+ },
+ {
+  "id": "em0106",
+  "w": "resentful",
+  "pos": "adj.",
+  "ko": "분개한; 억울해하는",
+  "ex": "She felt resentful about doing all the housework.",
+  "exKo": "그녀는 집안일을 혼자 다 해서 억울했다.",
+  "order": [
+   "그녀는",
+   "[억울함을] 느꼈다",
+   "모든 집안일을 하는 것에 대해"
+  ],
+  "set": "emotion",
+  "rank": 106,
+  "tag": "anger",
+  "note": "오래 쌓인 불만"
+ },
+ {
+  "id": "em0107",
+  "w": "resent",
+  "pos": "v.",
+  "ko": "억울하게 여기다; 분하게 여기다",
+  "ex": "I resent being treated like a child.",
+  "exKo": "어린애 취급받는 게 분하다.",
+  "order": [
+   "나는",
+   "[분하다]",
+   "대우받는 것이",
+   "아이처럼"
+  ],
+  "set": "emotion",
+  "rank": 107,
+  "tag": "anger"
+ },
+ {
+  "id": "em0108",
+  "w": "hold a grudge",
+  "pos": "expr.",
+  "ko": "앙심을 품다; 뒤끝이 있다",
+  "ex": "She never holds a grudge after a fight.",
+  "f": "holds a grudge",
+  "exKo": "그녀는 싸운 후에도 뒤끝이 전혀 없다.",
+  "order": [
+   "그녀는",
+   "절대",
+   "[뒤끝을 갖지] 않는다",
+   "싸움 후에"
+  ],
+  "set": "emotion",
+  "rank": 108,
+  "tag": "anger"
+ },
+ {
+  "id": "em0109",
+  "w": "drive me crazy",
+  "pos": "expr.",
+  "ko": "미치게 하다; 돌아 버리게 하다",
+  "ex": "This slow internet drives me crazy.",
+  "f": "drives me crazy",
+  "exKo": "이 느린 인터넷 때문에 미치겠다.",
+  "order": [
+   "이 느린 인터넷이",
+   "[나를 미치게 한다]"
+  ],
+  "set": "emotion",
+  "rank": 109,
+  "tag": "anger"
+ },
+ {
+  "id": "em0110",
+  "w": "snap at",
+  "pos": "phr.v.",
+  "ko": "버럭 하다; 쏘아붙이다",
+  "ex": "I'm sorry I snapped at you this morning.",
+  "f": "snapped at",
+  "exKo": "오늘 아침에 너한테 쏘아붙여서 미안해.",
+  "order": [
+   "미안해",
+   "내가 [쏘아붙여서] 너에게",
+   "오늘 아침에"
+  ],
+  "set": "emotion",
+  "rank": 110,
+  "tag": "anger"
+ },
+ {
+  "id": "em0111",
+  "w": "blow up",
+  "pos": "phr.v.",
+  "ko": "버럭 화내다; 폭발하다",
+  "ex": "He blew up when he saw the mess.",
+  "f": "blew up",
+  "exKo": "그는 엉망인 걸 보고 버럭 화를 냈다.",
+  "order": [
+   "그는",
+   "[버럭 화냈다]",
+   "그가 봤을 때",
+   "엉망인 상태를"
+  ],
+  "set": "emotion",
+  "rank": 111,
+  "tag": "anger"
+ },
+ {
+  "id": "em0112",
+  "w": "pissed off",
+  "pos": "adj.",
+  "ko": "열받은 (비속어)",
+  "ex": "He was pissed off about the parking ticket.",
+  "exKo": "그는 주차 딱지 때문에 열받았다.",
+  "order": [
+   "그는",
+   "[열받았다]",
+   "주차 딱지에 대해"
+  ],
+  "set": "emotion",
+  "rank": 112,
+  "tag": "anger",
+  "note": "친한 사이에서만; 직장에서는 피할 것"
+ },
+ {
+  "id": "em0113",
+  "w": "upset about",
+  "pos": "expr.",
+  "ko": "에 속상한",
+  "ex": "She is still upset about the argument.",
+  "exKo": "그녀는 아직 그 말다툼 때문에 속상해한다.",
+  "order": [
+   "그녀는",
+   "아직",
+   "[속상해한다]",
+   "그 말다툼에 대해"
+  ],
+  "set": "emotion",
+  "rank": 113,
+  "tag": "sad",
+  "note": "upset with 사람: ~에게 화난"
+ },
+ {
+  "id": "em0114",
+  "w": "terrifying",
+  "pos": "adj.",
+  "ko": "무시무시한",
+  "ex": "Driving in the snow was terrifying.",
+  "exKo": "눈길 운전은 정말 무서웠다.",
+  "order": [
+   "운전하는 것은",
+   "눈 속에서",
+   "[무시무시했다]"
+  ],
+  "set": "emotion",
+  "rank": 114,
+  "tag": "fear"
+ },
+ {
+  "id": "em0115",
+  "w": "scary",
+  "pos": "adj.",
+  "ko": "무서운; 겁나는",
+  "ex": "That movie was too scary for the kids.",
+  "exKo": "그 영화는 아이들에게 너무 무서웠다.",
+  "order": [
+   "그 영화는",
+   "너무 [무서웠다]",
+   "아이들에게"
+  ],
+  "set": "emotion",
+  "rank": 115,
+  "tag": "fear",
+  "note": "scared(사람) vs scary(대상)"
+ },
+ {
+  "id": "em0116",
+  "w": "frightening",
+  "pos": "adj.",
+  "ko": "겁나게 하는",
+  "ex": "The earthquake was a frightening experience.",
+  "exKo": "그 지진은 무서운 경험이었다.",
+  "order": [
+   "그 지진은",
+   "[무서운] 경험이었다"
+  ],
+  "set": "emotion",
+  "rank": 116,
+  "tag": "fear"
+ },
+ {
+  "id": "em0117",
+  "w": "worrying",
+  "pos": "adj.",
+  "ko": "걱정스러운",
+  "ex": "The rise in defects is worrying.",
+  "exKo": "불량 증가가 걱정스럽다.",
+  "order": [
+   "증가는",
+   "불량의",
+   "[걱정스럽다]"
+  ],
+  "set": "emotion",
+  "rank": 117,
+  "tag": "fear"
+ },
+ {
+  "id": "em0118",
+  "w": "nerve-racking",
+  "pos": "adj.",
+  "ko": "신경이 곤두서는; 조마조마한",
+  "ex": "Waiting for the test results was nerve-racking.",
+  "exKo": "검사 결과를 기다리는 건 조마조마했다.",
+  "order": [
+   "기다리는 것은",
+   "검사 결과를",
+   "[조마조마했다]"
+  ],
+  "set": "emotion",
+  "rank": 118,
+  "tag": "fear"
+ },
+ {
+  "id": "em0119",
+  "w": "on edge",
+  "pos": "expr.",
+  "ko": "신경이 곤두선; 불안한",
+  "ex": "Everyone is on edge before the audit.",
+  "exKo": "감사 전이라 모두 신경이 곤두서 있다.",
+  "order": [
+   "모두가",
+   "[신경이 곤두서] 있다",
+   "감사 전에"
+  ],
+  "set": "emotion",
+  "rank": 119,
+  "tag": "fear"
+ },
+ {
+  "id": "em0120",
+  "w": "panicked",
+  "pos": "adj.",
+  "ko": "당황한; 공황 상태의",
+  "ex": "I panicked when I couldn't find my phone.",
+  "exKo": "휴대폰을 못 찾아서 당황했다.",
+  "order": [
+   "나는",
+   "[당황했다]",
+   "내가 찾을 수 없었을 때",
+   "내 휴대폰을"
+  ],
+  "set": "emotion",
+  "rank": 120,
+  "tag": "fear",
+  "note": "panic(v.)의 과거형과 같은 형태"
+ },
+ {
+  "id": "em0121",
+  "w": "butterflies in my stomach",
+  "pos": "expr.",
+  "ko": "속이 떨리다; 긴장되다",
+  "ex": "I had butterflies in my stomach before my wedding.",
+  "exKo": "결혼식 전에 가슴이 두근거렸다.",
+  "order": [
+   "나는",
+   "[속이 떨렸다]",
+   "내 결혼식 전에"
+  ],
+  "set": "emotion",
+  "rank": 121,
+  "tag": "fear",
+  "note": "설렘 섞인 긴장"
+ },
+ {
+  "id": "em0122",
+  "w": "jittery",
+  "pos": "adj.",
+  "ko": "초조한; 안절부절못하는",
+  "ex": "Too much coffee makes me jittery.",
+  "exKo": "커피를 너무 마시면 안절부절못하게 된다.",
+  "order": [
+   "너무 많은 커피는",
+   "나를 만든다",
+   "[안절부절못하게]"
+  ],
+  "set": "emotion",
+  "rank": 122,
+  "tag": "fear"
+ },
+ {
+  "id": "em0123",
+  "w": "jumpy",
+  "pos": "adj.",
+  "ko": "잘 놀라는; 신경이 곤두선",
+  "ex": "I was jumpy after watching a horror movie.",
+  "exKo": "공포 영화를 본 후 작은 소리에도 놀랐다.",
+  "order": [
+   "나는",
+   "[잘 놀랐다]",
+   "공포 영화를 본 후에"
+  ],
+  "set": "emotion",
+  "rank": 123,
+  "tag": "fear"
+ },
+ {
+  "id": "em0124",
+  "w": "startled",
+  "pos": "adj.",
+  "ko": "깜짝 놀란",
+  "ex": "I was startled by a knock on the door.",
+  "exKo": "문 두드리는 소리에 깜짝 놀랐다.",
+  "order": [
+   "나는",
+   "[깜짝 놀랐다]",
+   "노크 소리에",
+   "문의"
+  ],
+  "set": "emotion",
+  "rank": 124,
+  "tag": "surprise",
+  "note": "갑작스러운 소리·움직임에 움찔"
+ },
+ {
+  "id": "em0125",
+  "w": "humiliated",
+  "pos": "adj.",
+  "ko": "굴욕을 느낀; 망신당한",
+  "ex": "I felt humiliated when he yelled at me in front of everyone.",
+  "exKo": "그가 모두 앞에서 소리쳐서 굴욕감을 느꼈다.",
+  "order": [
+   "나는",
+   "[굴욕감을] 느꼈다",
+   "그가 소리쳤을 때",
+   "모두 앞에서"
+  ],
+  "set": "emotion",
+  "rank": 125,
+  "tag": "shame",
+  "note": "embarrassed보다 훨씬 강함"
+ },
+ {
+  "id": "em0126",
+  "w": "humiliating",
+  "pos": "adj.",
+  "ko": "굴욕적인",
+  "ex": "Losing 10 to 0 was humiliating.",
+  "exKo": "10대 0으로 진 건 굴욕적이었다.",
+  "order": [
+   "지는 것은",
+   "10대 0으로",
+   "[굴욕적이었다]"
+  ],
+  "set": "emotion",
+  "rank": 126,
+  "tag": "shame"
+ },
+ {
+  "id": "em0127",
+  "w": "self-conscious",
+  "pos": "adj.",
+  "ko": "남의 시선을 의식하는",
+  "ex": "I feel self-conscious about my English accent.",
+  "exKo": "내 영어 억양이 신경 쓰인다.",
+  "order": [
+   "나는",
+   "[남의 시선을 의식한다]",
+   "내 영어 억양에 대해"
+  ],
+  "set": "emotion",
+  "rank": 127,
+  "tag": "shame"
+ },
+ {
+  "id": "em0128",
+  "w": "mortified",
+  "pos": "adj.",
+  "ko": "몹시 창피한",
+  "ex": "I was mortified when my phone rang during the ceremony.",
+  "exKo": "식 중에 휴대폰이 울려서 쥐구멍에 숨고 싶었다.",
+  "order": [
+   "나는",
+   "[몹시 창피했다]",
+   "내 휴대폰이 울렸을 때",
+   "식 중에"
+  ],
+  "set": "emotion",
+  "rank": 128,
+  "tag": "shame",
+  "note": "embarrassed의 매우 강한 형태"
+ },
+ {
+  "id": "em0129",
+  "w": "sheepish",
+  "pos": "adj.",
+  "ko": "멋쩍은; 겸연쩍은",
+  "ex": "He gave me a sheepish smile after his mistake.",
+  "exKo": "그는 실수를 하고 멋쩍게 웃었다.",
+  "order": [
+   "그는",
+   "주었다",
+   "나에게",
+   "[멋쩍은] 미소를",
+   "그의 실수 후에"
+  ],
+  "set": "emotion",
+  "rank": 129,
+  "tag": "shame"
+ },
+ {
+  "id": "em0130",
+  "w": "flustered",
+  "pos": "adj.",
+  "ko": "허둥대는; 당황한",
+  "ex": "I got flustered when the customer asked a hard question.",
+  "exKo": "고객이 어려운 질문을 해서 허둥댔다.",
+  "order": [
+   "나는",
+   "[허둥댔다]",
+   "고객이 물었을 때",
+   "어려운 질문을"
+  ],
+  "set": "emotion",
+  "rank": 130,
+  "tag": "shame",
+  "note": "당황해서 말·행동이 꼬임"
+ },
+ {
+  "id": "em0131",
+  "w": "cringe",
+  "pos": "v.",
+  "ko": "오글거리다; 민망해하다",
+  "ex": "I cringe when I watch my old videos.",
+  "exKo": "내 옛날 영상을 보면 오글거린다.",
+  "order": [
+   "나는",
+   "[오글거린다]",
+   "내가 볼 때",
+   "내 옛날 영상들을"
+  ],
+  "set": "emotion",
+  "rank": 131,
+  "tag": "shame",
+  "note": "cringey(adj.) 오글거리는"
+ },
+ {
+  "id": "em0132",
+  "w": "feel bad",
+  "pos": "expr.",
+  "ko": "미안하다; 마음이 안 좋다",
+  "ex": "I feel bad that I forgot your birthday.",
+  "exKo": "네 생일을 잊어서 미안해.",
+  "order": [
+   "나는",
+   "[마음이 안 좋다]",
+   "내가 잊어서",
+   "네 생일을"
+  ],
+  "set": "emotion",
+  "rank": 132,
+  "tag": "shame",
+  "note": "몸이 아플 때는 feel sick"
+ },
+ {
+  "id": "em0133",
+  "w": "stunned",
+  "pos": "adj.",
+  "ko": "어리벙벙한; 큰 충격을 받은",
+  "ex": "We were stunned by the sudden news.",
+  "exKo": "갑작스러운 소식에 우리는 멍해졌다.",
+  "order": [
+   "우리는",
+   "[멍해졌다]",
+   "갑작스러운 소식에"
+  ],
+  "set": "emotion",
+  "rank": 133,
+  "tag": "surprise",
+  "note": "너무 놀라 말도 행동도 못함"
+ },
+ {
+  "id": "em0134",
+  "w": "taken aback",
+  "pos": "expr.",
+  "ko": "깜짝 놀란; 당황한",
+  "ex": "I was taken aback by his rude answer.",
+  "exKo": "그의 무례한 대답에 당황했다.",
+  "order": [
+   "나는",
+   "[당황했다]",
+   "그의 무례한 대답에"
+  ],
+  "set": "emotion",
+  "rank": 134,
+  "tag": "surprise",
+  "note": "예상 못한 말·행동에 놀람"
+ },
+ {
+  "id": "em0135",
+  "w": "blown away",
+  "pos": "expr.",
+  "ko": "크게 감탄한; 압도된",
+  "ex": "I was blown away by the view from the top.",
+  "exKo": "정상에서 본 경치에 완전히 압도됐다.",
+  "order": [
+   "나는",
+   "[완전히 감탄했다]",
+   "경치에",
+   "정상에서 본"
+  ],
+  "set": "emotion",
+  "rank": 135,
+  "tag": "surprise",
+  "note": "구어; 좋은 쪽으로 크게 놀람"
+ },
+ {
+  "id": "em0136",
+  "w": "puzzled",
+  "pos": "adj.",
+  "ko": "어리둥절한; 이해가 안 되는",
+  "ex": "I was puzzled by the strange error message.",
+  "exKo": "이상한 오류 메시지에 어리둥절했다.",
+  "order": [
+   "나는",
+   "[어리둥절했다]",
+   "이상한 오류 메시지에"
+  ],
+  "set": "emotion",
+  "rank": 136,
+  "tag": "surprise"
+ },
+ {
+  "id": "em0137",
+  "w": "baffled",
+  "pos": "adj.",
+  "ko": "도무지 이해가 안 되는",
+  "ex": "The engineers were baffled by the problem.",
+  "exKo": "엔지니어들은 그 문제를 도무지 이해할 수 없었다.",
+  "order": [
+   "엔지니어들은",
+   "[도무지 이해가 안 됐다]",
+   "그 문제에"
+  ],
+  "set": "emotion",
+  "rank": 137,
+  "tag": "surprise",
+  "note": "puzzled보다 강함"
+ },
+ {
+  "id": "em0138",
+  "w": "unbelievable",
+  "pos": "adj.",
+  "ko": "믿을 수 없는; 기가 막힌",
+  "ex": "The traffic this morning was unbelievable.",
+  "exKo": "오늘 아침 교통 체증은 믿을 수 없을 정도였다.",
+  "order": [
+   "교통은",
+   "오늘 아침",
+   "[믿을 수 없었다]"
+  ],
+  "set": "emotion",
+  "rank": 138,
+  "tag": "surprise",
+  "note": "좋은 일·나쁜 일 모두"
+ },
+ {
+  "id": "em0139",
+  "w": "can't believe",
+  "pos": "expr.",
+  "ko": "믿을 수 없다",
+  "ex": "I can't believe it's already Friday.",
+  "exKo": "벌써 금요일이라니 믿기지 않는다.",
+  "order": [
+   "나는",
+   "[믿을 수 없다]",
+   "벌써 금요일이라는 것을"
+  ],
+  "set": "emotion",
+  "rank": 139,
+  "tag": "surprise"
+ },
+ {
+  "id": "em0140",
+  "w": "burned out",
+  "pos": "adj.",
+  "ko": "번아웃된; 완전히 지친",
+  "ex": "After two years without a vacation, I'm burned out.",
+  "exKo": "2년 동안 휴가 없이 일해서 번아웃이 왔다.",
+  "order": [
+   "2년 후에",
+   "휴가 없이",
+   "나는 [번아웃됐다]"
+  ],
+  "set": "emotion",
+  "rank": 140,
+  "tag": "tired",
+  "note": "burnout(n.) 번아웃"
+ },
+ {
+  "id": "em0141",
+  "w": "burnout",
+  "pos": "n.",
+  "ko": "번아웃; 극도의 피로",
+  "ex": "Working too much overtime can lead to burnout.",
+  "exKo": "초과 근무를 너무 많이 하면 번아웃이 올 수 있다.",
+  "order": [
+   "일하는 것은",
+   "너무 많은 초과 근무를",
+   "이어질 수 있다",
+   "[번아웃]으로"
+  ],
+  "set": "emotion",
+  "rank": 141,
+  "tag": "tired"
+ },
+ {
+  "id": "em0142",
+  "w": "wiped out",
+  "pos": "adj.",
+  "ko": "완전히 지친",
+  "ex": "I'm wiped out after playing with the kids.",
+  "exKo": "아이들이랑 놀고 나니 완전히 뻗었다.",
+  "order": [
+   "나는",
+   "[완전히 지쳤다]",
+   "아이들과 논 후에"
+  ],
+  "set": "emotion",
+  "rank": 142,
+  "tag": "tired",
+  "note": "구어; exhausted와 비슷"
+ },
+ {
+  "id": "em0143",
+  "w": "drowsy",
+  "pos": "adj.",
+  "ko": "나른한; 졸리는",
+  "ex": "This cold medicine makes me drowsy.",
+  "exKo": "이 감기약을 먹으면 졸린다.",
+  "order": [
+   "이 감기약은",
+   "나를 만든다",
+   "[졸리게]"
+  ],
+  "set": "emotion",
+  "rank": 143,
+  "tag": "tired",
+  "note": "약 설명서에 자주 나옴"
+ },
+ {
+  "id": "em0144",
+  "w": "groggy",
+  "pos": "adj.",
+  "ko": "비몽사몽인; 정신이 몽롱한",
+  "ex": "I always feel groggy right after I wake up.",
+  "exKo": "잠에서 막 깨면 항상 비몽사몽이다.",
+  "order": [
+   "나는",
+   "항상",
+   "[비몽사몽이다]",
+   "내가 일어난 직후에"
+  ],
+  "set": "emotion",
+  "rank": 144,
+  "tag": "tired"
+ },
+ {
+  "id": "em0145",
+  "w": "jet-lagged",
+  "pos": "adj.",
+  "ko": "시차로 피곤한",
+  "ex": "I'm still jet-lagged from my trip to the US.",
+  "exKo": "미국 출장 때문에 아직 시차 적응이 안 됐다.",
+  "order": [
+   "나는",
+   "아직",
+   "[시차로 피곤하다]",
+   "내 미국 여행 때문에"
+  ],
+  "set": "emotion",
+  "rank": 145,
+  "tag": "tired",
+  "note": "jet lag(n.) 시차증"
+ },
+ {
+  "id": "em0146",
+  "w": "run-down",
+  "pos": "adj.",
+  "ko": "몸이 축난; (건물이) 낡은",
+  "ex": "I've been feeling run-down, so I took a day off.",
+  "exKo": "몸이 축나서 하루 쉬었다.",
+  "order": [
+   "나는",
+   "[몸이 축난] 느낌이었다",
+   "그래서 하루 쉬었다"
+  ],
+  "set": "emotion",
+  "rank": 146,
+  "tag": "tired"
+ },
+ {
+  "id": "em0147",
+  "w": "dead tired",
+  "pos": "expr.",
+  "ko": "녹초가 된",
+  "ex": "I was dead tired after the 12-hour shift.",
+  "exKo": "12시간 근무 후에 완전히 녹초가 됐다.",
+  "order": [
+   "나는",
+   "[녹초가 됐다]",
+   "12시간 근무 후에"
+  ],
+  "set": "emotion",
+  "rank": 147,
+  "tag": "tired",
+  "note": "구어"
+ },
+ {
+  "id": "em0148",
+  "w": "sluggish",
+  "pos": "adj.",
+  "ko": "축 처진; 굼뜬",
+  "ex": "I feel sluggish after a big lunch.",
+  "exKo": "점심을 많이 먹으면 몸이 축 처진다.",
+  "order": [
+   "나는",
+   "[축 처진] 느낌이다",
+   "많은 점심 후에"
+  ],
+  "set": "emotion",
+  "rank": 148,
+  "tag": "tired",
+  "note": "기계·경제가 '부진한'에도 씀"
+ },
+ {
+  "id": "em0149",
+  "w": "yawn",
+  "pos": "v. / n.",
+  "ko": "하품하다; 하품",
+  "ex": "He kept yawning during the training.",
+  "f": "yawning",
+  "exKo": "그는 교육 중에 계속 하품을 했다.",
+  "order": [
+   "그는",
+   "계속 [하품했다]",
+   "교육 중에"
+  ],
+  "set": "emotion",
+  "rank": 149,
+  "tag": "tired"
+ },
+ {
+  "id": "em0150",
+  "w": "uninterested",
+  "pos": "adj.",
+  "ko": "관심 없는",
+  "ex": "My son is uninterested in sports.",
+  "exKo": "우리 아들은 운동에 관심이 없다.",
+  "order": [
+   "내 아들은",
+   "[관심이 없다]",
+   "운동에"
+  ],
+  "set": "emotion",
+  "rank": 150,
+  "tag": "interest",
+  "note": "disinterested(공정한)와 구분"
+ },
+ {
+  "id": "em0151",
+  "w": "intrigued",
+  "pos": "adj.",
+  "ko": "호기심이 생긴; 흥미를 느낀",
+  "ex": "I was intrigued by his unusual job.",
+  "exKo": "그의 특이한 직업에 호기심이 생겼다.",
+  "order": [
+   "나는",
+   "[호기심이 생겼다]",
+   "그의 특이한 직업에"
+  ],
+  "set": "emotion",
+  "rank": 151,
+  "tag": "interest"
+ },
+ {
+  "id": "em0152",
+  "w": "enthusiastic",
+  "pos": "adj.",
+  "ko": "열정적인; 열심인",
+  "ex": "The new intern is very enthusiastic.",
+  "exKo": "새 인턴은 아주 열정적이다.",
+  "order": [
+   "새 인턴은",
+   "아주",
+   "[열정적이다]"
+  ],
+  "set": "emotion",
+  "rank": 152,
+  "tag": "interest",
+  "note": "enthusiasm(n.) 열정"
+ },
+ {
+  "id": "em0153",
+  "w": "passionate",
+  "pos": "adj.",
+  "ko": "열정적인",
+  "ex": "She is passionate about cooking.",
+  "exKo": "그녀는 요리에 열정적이다.",
+  "order": [
+   "그녀는",
+   "[열정적이다]",
+   "요리에 대해"
+  ],
+  "set": "emotion",
+  "rank": 153,
+  "tag": "interest",
+  "note": "be passionate about ~"
+ },
+ {
+  "id": "em0154",
+  "w": "obsessed",
+  "pos": "adj.",
+  "ko": "집착하는; 푹 빠진",
+  "ex": "My daughter is obsessed with K-pop.",
+  "exKo": "우리 딸은 케이팝에 푹 빠져 있다.",
+  "order": [
+   "내 딸은",
+   "[푹 빠져] 있다",
+   "케이팝에"
+  ],
+  "set": "emotion",
+  "rank": 154,
+  "tag": "interest"
+ },
+ {
+  "id": "em0155",
+  "w": "hooked",
+  "pos": "adj.",
+  "ko": "중독된; 푹 빠진",
+  "ex": "I watched one episode and got hooked.",
+  "exKo": "한 편을 보고 완전히 빠져 버렸다.",
+  "order": [
+   "나는",
+   "봤다",
+   "한 편을",
+   "그리고 [푹 빠졌다]"
+  ],
+  "set": "emotion",
+  "rank": 155,
+  "tag": "interest",
+  "note": "be hooked on ~"
+ },
+ {
+  "id": "em0156",
+  "w": "be into",
+  "pos": "expr.",
+  "ko": "좋아하다; 빠져 있다",
+  "ex": "I'm into hiking these days.",
+  "f": "I'm into",
+  "exKo": "요즘 등산에 빠져 있다.",
+  "order": [
+   "나는",
+   "[빠져 있다]",
+   "등산에",
+   "요즘"
+  ],
+  "set": "emotion",
+  "rank": 156,
+  "tag": "interest",
+  "note": "구어; like보다 '요즘 꽂힌' 느낌"
+ },
+ {
+  "id": "em0157",
+  "w": "can't wait",
+  "pos": "expr.",
+  "ko": "너무 기다려지다",
+  "ex": "I can't wait to see my family.",
+  "exKo": "가족을 빨리 보고 싶다.",
+  "order": [
+   "나는",
+   "[너무 기다려진다]",
+   "보는 것이",
+   "내 가족을"
+  ],
+  "set": "emotion",
+  "rank": 157,
+  "tag": "joy"
+ },
+ {
+  "id": "em0158",
+  "w": "unsure",
+  "pos": "adj.",
+  "ko": "확신이 없는",
+  "ex": "I'm unsure about the delivery date.",
+  "exKo": "배송 날짜를 확실히 모르겠다.",
+  "order": [
+   "나는",
+   "[확신이 없다]",
+   "배송 날짜에 대해"
+  ],
+  "set": "emotion",
+  "rank": 158,
+  "tag": "doubt",
+  "note": "not sure보다 조금 격식"
+ },
+ {
+  "id": "em0159",
+  "w": "hesitant",
+  "pos": "adj.",
+  "ko": "망설이는",
+  "ex": "I was hesitant to ask my boss for a raise.",
+  "exKo": "상사에게 월급 인상을 요청하는 게 망설여졌다.",
+  "order": [
+   "나는",
+   "[망설였다]",
+   "요청하는 것을",
+   "내 상사에게",
+   "인상을"
+  ],
+  "set": "emotion",
+  "rank": 159,
+  "tag": "doubt",
+  "note": "hesitate(v.)는 BIG VOCA"
+ },
+ {
+  "id": "em0160",
+  "w": "doubtful",
+  "pos": "adj.",
+  "ko": "의심스러운; 확신하지 못하는",
+  "ex": "I'm doubtful that we can finish by Friday.",
+  "exKo": "금요일까지 끝낼 수 있을지 의문이다.",
+  "order": [
+   "나는",
+   "[의문이다]",
+   "우리가 끝낼 수 있을지",
+   "금요일까지"
+  ],
+  "set": "emotion",
+  "rank": 160,
+  "tag": "doubt"
+ },
+ {
+  "id": "em0161",
+  "w": "uncertain",
+  "pos": "adj.",
+  "ko": "불확실한; 확신이 없는",
+  "ex": "My plans for next year are still uncertain.",
+  "exKo": "내년 계획은 아직 불확실하다.",
+  "order": [
+   "내 계획은",
+   "내년의",
+   "아직",
+   "[불확실하다]"
+  ],
+  "set": "emotion",
+  "rank": 161,
+  "tag": "doubt"
+ },
+ {
+  "id": "em0162",
+  "w": "insecure",
+  "pos": "adj.",
+  "ko": "자신감 없는; 불안정한",
+  "ex": "He feels insecure about his height.",
+  "exKo": "그는 키에 자신이 없다.",
+  "order": [
+   "그는",
+   "[자신감이 없다]",
+   "그의 키에 대해"
+  ],
+  "set": "emotion",
+  "rank": 162,
+  "tag": "doubt"
+ },
+ {
+  "id": "em0163",
+  "w": "determined",
+  "pos": "adj.",
+  "ko": "굳게 결심한; 단호한",
+  "ex": "I'm determined to pass the exam this time.",
+  "exKo": "이번에는 반드시 시험에 합격하기로 마음먹었다.",
+  "order": [
+   "나는",
+   "[굳게 결심했다]",
+   "합격하기로",
+   "시험에",
+   "이번에는"
+  ],
+  "set": "emotion",
+  "rank": 163,
+  "tag": "confidence"
+ },
+ {
+  "id": "em0164",
+  "w": "motivated",
+  "pos": "adj.",
+  "ko": "의욕이 있는",
+  "ex": "I feel more motivated after a good night's sleep.",
+  "exKo": "푹 자고 나면 의욕이 더 생긴다.",
+  "order": [
+   "나는",
+   "더 [의욕을] 느낀다",
+   "푹 잔 후에"
+  ],
+  "set": "emotion",
+  "rank": 164,
+  "tag": "confidence",
+  "note": "motivation(n.) 동기, 의욕"
+ },
+ {
+  "id": "em0165",
+  "w": "discouraged",
+  "pos": "adj.",
+  "ko": "낙담한; 의욕을 잃은",
+  "ex": "Don't get discouraged by one bad result.",
+  "exKo": "결과 하나 나쁘다고 낙담하지 마.",
+  "order": [
+   "[낙담하지] 마",
+   "하나의 나쁜 결과로"
+  ],
+  "set": "emotion",
+  "rank": 165,
+  "tag": "confidence"
+ },
+ {
+  "id": "em0166",
+  "w": "encouraged",
+  "pos": "adj.",
+  "ko": "용기를 얻은; 고무된",
+  "ex": "I felt encouraged by my teacher's words.",
+  "exKo": "선생님 말씀에 용기를 얻었다.",
+  "order": [
+   "나는",
+   "[용기를 얻었다]",
+   "내 선생님의 말씀에"
+  ],
+  "set": "emotion",
+  "rank": 166,
+  "tag": "confidence",
+  "note": "encouraging: 고무적인"
+ },
+ {
+  "id": "em0167",
+  "w": "encouraging",
+  "pos": "adj.",
+  "ko": "고무적인; 힘이 되는",
+  "ex": "The first test results are encouraging.",
+  "exKo": "첫 시험 결과가 고무적이다.",
+  "order": [
+   "첫 시험 결과가",
+   "[고무적이다]"
+  ],
+  "set": "emotion",
+  "rank": 167,
+  "tag": "confidence"
+ },
+ {
+  "id": "em0168",
+  "w": "self-esteem",
+  "pos": "n.",
+  "ko": "자존감",
+  "ex": "Praise can help children build self-esteem.",
+  "exKo": "칭찬은 아이들의 자존감을 키우는 데 도움이 된다.",
+  "order": [
+   "칭찬은",
+   "도울 수 있다",
+   "아이들이",
+   "[자존감을] 쌓도록"
+  ],
+  "set": "emotion",
+  "rank": 168,
+  "tag": "confidence"
+ },
+ {
+  "id": "em0169",
+  "w": "second thoughts",
+  "pos": "expr.",
+  "ko": "다시 생각해 봄; 망설임",
+  "ex": "I'm having second thoughts about buying this car.",
+  "exKo": "이 차를 살지 다시 고민 중이다.",
+  "order": [
+   "나는",
+   "[다시 고민하고] 있다",
+   "이 차를 사는 것에 대해"
+  ],
+  "set": "emotion",
+  "rank": 169,
+  "tag": "doubt",
+  "note": "have second thoughts about ~"
+ },
+ {
+  "id": "em0170",
+  "w": "torn",
+  "pos": "adj.",
+  "ko": "갈등하는; 마음이 갈팡질팡하는",
+  "ex": "I'm torn between the two job offers.",
+  "exKo": "두 회사 제안 사이에서 갈등하고 있다.",
+  "order": [
+   "나는",
+   "[갈등하고] 있다",
+   "두 일자리 제안 사이에서"
+  ],
+  "set": "emotion",
+  "rank": 170,
+  "tag": "doubt"
+ },
+ {
+  "id": "em0171",
+  "w": "indecisive",
+  "pos": "adj.",
+  "ko": "우유부단한",
+  "ex": "I'm so indecisive when I order food.",
+  "exKo": "음식 주문할 때 너무 우유부단하다.",
+  "order": [
+   "나는",
+   "너무 [우유부단하다]",
+   "내가 음식을 주문할 때"
+  ],
+  "set": "emotion",
+  "rank": 171,
+  "tag": "personality"
+ },
+ {
+  "id": "em0172",
+  "w": "adore",
+  "pos": "v.",
+  "ko": "아주 좋아하다; 사랑하다",
+  "ex": "My kids adore their grandmother.",
+  "exKo": "우리 아이들은 할머니를 무척 좋아한다.",
+  "order": [
+   "내 아이들은",
+   "[무척 좋아한다]",
+   "그들의 할머니를"
+  ],
+  "set": "emotion",
+  "rank": 172,
+  "tag": "love",
+  "note": "love보다 강함"
+ },
+ {
+  "id": "em0173",
+  "w": "fond of",
+  "pos": "expr.",
+  "ko": "좋아하는; 애착이 있는",
+  "ex": "I'm very fond of my old neighbors.",
+  "exKo": "나는 예전 이웃들을 무척 좋아한다.",
+  "order": [
+   "나는",
+   "무척 [좋아한다]",
+   "내 예전 이웃들을"
+  ],
+  "set": "emotion",
+  "rank": 173,
+  "tag": "love",
+  "note": "be fond of ~; 오래된 정"
+ },
+ {
+  "id": "em0174",
+  "w": "have a crush on",
+  "pos": "expr.",
+  "ko": "에게 반하다; 짝사랑하다",
+  "ex": "I had a crush on my English teacher in high school.",
+  "f": "had a crush on",
+  "exKo": "고등학교 때 영어 선생님을 짝사랑했다.",
+  "order": [
+   "나는",
+   "[반했었다]",
+   "내 영어 선생님에게",
+   "고등학교 때"
+  ],
+  "set": "emotion",
+  "rank": 174,
+  "tag": "love"
+ },
+ {
+  "id": "em0175",
+  "w": "fall in love",
+  "pos": "expr.",
+  "ko": "사랑에 빠지다",
+  "ex": "They fell in love at first sight.",
+  "f": "fell in love",
+  "exKo": "그들은 첫눈에 사랑에 빠졌다.",
+  "order": [
+   "그들은",
+   "[사랑에 빠졌다]",
+   "첫눈에"
+  ],
+  "set": "emotion",
+  "rank": 175,
+  "tag": "love",
+  "note": "fall in love with ~"
+ },
+ {
+  "id": "em0176",
+  "w": "attracted to",
+  "pos": "expr.",
+  "ko": "에게 끌리는",
+  "ex": "I was attracted to her warm smile.",
+  "exKo": "그녀의 따뜻한 미소에 끌렸다.",
+  "order": [
+   "나는",
+   "[끌렸다]",
+   "그녀의 따뜻한 미소에"
+  ],
+  "set": "emotion",
+  "rank": 176,
+  "tag": "love"
+ },
+ {
+  "id": "em0177",
+  "w": "dislike",
+  "pos": "v. / n.",
+  "ko": "싫어하다; 반감",
+  "ex": "I dislike talking on the phone.",
+  "exKo": "나는 통화하는 걸 싫어한다.",
+  "order": [
+   "나는",
+   "[싫어한다]",
+   "전화로 이야기하는 것을"
+  ],
+  "set": "emotion",
+  "rank": 177,
+  "tag": "love",
+  "note": "hate보다 약하고 정중"
+ },
+ {
+  "id": "em0178",
+  "w": "disgusted",
+  "pos": "adj.",
+  "ko": "역겨운; 넌더리 나는",
+  "ex": "I was disgusted by the dirty kitchen.",
+  "exKo": "더러운 부엌을 보고 역겨웠다.",
+  "order": [
+   "나는",
+   "[역겨웠다]",
+   "더러운 부엌에"
+  ],
+  "set": "emotion",
+  "rank": 178,
+  "tag": "love"
+ },
+ {
+  "id": "em0179",
+  "w": "disgusting",
+  "pos": "adj.",
+  "ko": "역겨운; 구역질 나는",
+  "ex": "The smell in the restroom was disgusting.",
+  "exKo": "화장실 냄새가 역겨웠다.",
+  "order": [
+   "냄새는",
+   "화장실의",
+   "[역겨웠다]"
+  ],
+  "set": "emotion",
+  "rank": 179,
+  "tag": "love"
+ },
+ {
+  "id": "em0180",
+  "w": "sick of",
+  "pos": "expr.",
+  "ko": "질린; 지긋지긋한",
+  "ex": "I'm sick of eating instant noodles.",
+  "exKo": "라면 먹는 것도 이제 질린다.",
+  "order": [
+   "나는",
+   "[질렸다]",
+   "라면 먹는 것에"
+  ],
+  "set": "emotion",
+  "rank": 180,
+  "tag": "anger",
+  "note": "be sick of ~ = be tired of ~"
+ },
+ {
+  "id": "em0181",
+  "w": "care about",
+  "pos": "phr.v.",
+  "ko": "신경 쓰다; 아끼다",
+  "ex": "I really care about my team.",
+  "exKo": "나는 우리 팀을 정말 아낀다.",
+  "order": [
+   "나는",
+   "정말",
+   "[아낀다]",
+   "내 팀을"
+  ],
+  "set": "emotion",
+  "rank": 181,
+  "tag": "love",
+  "note": "care for: 돌보다"
+ },
+ {
+  "id": "em0182",
+  "w": "affectionate",
+  "pos": "adj.",
+  "ko": "다정한; 애정 어린",
+  "ex": "Our cat is very affectionate.",
+  "exKo": "우리 고양이는 애교가 많다.",
+  "order": [
+   "우리 고양이는",
+   "아주",
+   "[다정하다]"
+  ],
+  "set": "emotion",
+  "rank": 182,
+  "tag": "love"
+ },
+ {
+  "id": "em0183",
+  "w": "cherish",
+  "pos": "v.",
+  "ko": "소중히 여기다",
+  "ex": "I cherish the time with my family.",
+  "exKo": "가족과 보내는 시간을 소중히 여긴다.",
+  "order": [
+   "나는",
+   "[소중히 여긴다]",
+   "시간을",
+   "내 가족과의"
+  ],
+  "set": "emotion",
+  "rank": 183,
+  "tag": "love"
+ },
+ {
+  "id": "em0184",
+  "w": "envious",
+  "pos": "adj.",
+  "ko": "부러워하는",
+  "ex": "I'm envious of your long vacation.",
+  "exKo": "네 긴 휴가가 부럽다.",
+  "order": [
+   "나는",
+   "[부럽다]",
+   "네 긴 휴가가"
+  ],
+  "set": "emotion",
+  "rank": 184,
+  "tag": "jealousy",
+  "note": "jealous보다 덜 부정적인 '부러움'"
+ },
+ {
+  "id": "em0185",
+  "w": "fulfilled",
+  "pos": "adj.",
+  "ko": "성취감을 느끼는",
+  "ex": "I feel fulfilled when I help others.",
+  "exKo": "남을 도울 때 보람을 느낀다.",
+  "order": [
+   "나는",
+   "[보람을] 느낀다",
+   "내가 남을 도울 때"
+  ],
+  "set": "emotion",
+  "rank": 185,
+  "tag": "satisfaction"
+ },
+ {
+  "id": "em0186",
+  "w": "rewarding",
+  "pos": "adj.",
+  "ko": "보람 있는",
+  "ex": "Teaching new workers is a rewarding job.",
+  "exKo": "신입 직원을 가르치는 건 보람 있는 일이다.",
+  "order": [
+   "가르치는 것은",
+   "신입 직원을",
+   "[보람 있는] 일이다"
+  ],
+  "set": "emotion",
+  "rank": 186,
+  "tag": "satisfaction"
+ },
+ {
+  "id": "em0187",
+  "w": "regretful",
+  "pos": "adj.",
+  "ko": "후회하는",
+  "ex": "He was regretful about his angry words.",
+  "exKo": "그는 화내며 한 말을 후회했다.",
+  "order": [
+   "그는",
+   "[후회했다]",
+   "그의 화난 말들에 대해"
+  ],
+  "set": "emotion",
+  "rank": 187,
+  "tag": "satisfaction",
+  "note": "regret(v./n.)는 BIG VOCA"
+ },
+ {
+  "id": "em0188",
+  "w": "peaceful",
+  "pos": "adj.",
+  "ko": "평화로운; 고요한",
+  "ex": "The park is peaceful early in the morning.",
+  "exKo": "이른 아침 공원은 고요하다.",
+  "order": [
+   "공원은",
+   "[고요하다]",
+   "이른 아침에"
+  ],
+  "set": "emotion",
+  "rank": 188,
+  "tag": "calm"
+ },
+ {
+  "id": "em0189",
+  "w": "laid-back",
+  "pos": "adj.",
+  "ko": "느긋한; 태평한",
+  "ex": "My new boss is very laid-back.",
+  "exKo": "새 상사는 아주 느긋한 사람이다.",
+  "order": [
+   "내 새 상사는",
+   "아주",
+   "[느긋하다]"
+  ],
+  "set": "emotion",
+  "rank": 189,
+  "tag": "personality"
+ },
+ {
+  "id": "em0190",
+  "w": "at ease",
+  "pos": "expr.",
+  "ko": "마음 편한",
+  "ex": "Her smile put me at ease.",
+  "exKo": "그녀의 미소에 마음이 편해졌다.",
+  "order": [
+   "그녀의 미소가",
+   "나를 두었다",
+   "[마음 편하게]"
+  ],
+  "set": "emotion",
+  "rank": 190,
+  "tag": "calm",
+  "note": "put someone at ease: 안심시키다"
+ },
+ {
+  "id": "em0191",
+  "w": "take it easy",
+  "pos": "expr.",
+  "ko": "쉬엄쉬엄 하다; 진정하다",
+  "ex": "Take it easy this weekend and get some rest.",
+  "exKo": "이번 주말엔 쉬엄쉬엄 하고 좀 쉬어.",
+  "order": [
+   "[쉬엄쉬엄 해]",
+   "이번 주말에",
+   "그리고 좀 쉬어"
+  ],
+  "set": "emotion",
+  "rank": 191,
+  "tag": "phrase",
+  "note": "헤어질 때 인사로도 씀"
+ },
+ {
+  "id": "em0192",
+  "w": "unwind",
+  "pos": "v.",
+  "ko": "(긴장을) 풀다; 쉬다",
+  "ex": "I unwind by walking after work.",
+  "exKo": "퇴근 후 산책하며 긴장을 푼다.",
+  "order": [
+   "나는",
+   "[긴장을 푼다]",
+   "걸으면서",
+   "퇴근 후에"
+  ],
+  "set": "emotion",
+  "rank": 192,
+  "tag": "calm",
+  "note": "relax와 비슷"
+ },
+ {
+  "id": "em0193",
+  "w": "chill out",
+  "pos": "phr.v.",
+  "ko": "느긋하게 쉬다; 진정하다",
+  "ex": "We just chilled out at home on Sunday.",
+  "f": "chilled out",
+  "exKo": "일요일엔 그냥 집에서 뒹굴며 쉬었다.",
+  "order": [
+   "우리는",
+   "그냥",
+   "[느긋하게 쉬었다]",
+   "집에서",
+   "일요일에"
+  ],
+  "set": "emotion",
+  "rank": 193,
+  "tag": "calm",
+  "note": "'Chill out!'은 '진정해!'"
+ },
+ {
+  "id": "em0194",
+  "w": "under pressure",
+  "pos": "expr.",
+  "ko": "압박을 받는",
+  "ex": "The team is under pressure to finish early.",
+  "exKo": "팀은 일찍 끝내라는 압박을 받고 있다.",
+  "order": [
+   "팀은",
+   "[압박을 받고] 있다",
+   "일찍 끝내라는"
+  ],
+  "set": "emotion",
+  "rank": 194,
+  "tag": "stress"
+ },
+ {
+  "id": "em0195",
+  "w": "stressed out",
+  "pos": "adj.",
+  "ko": "스트레스로 지친",
+  "ex": "She's stressed out about her final exams.",
+  "exKo": "그녀는 기말고사 때문에 스트레스가 심하다.",
+  "order": [
+   "그녀는",
+   "[스트레스가 심하다]",
+   "그녀의 기말고사에 대해"
+  ],
+  "set": "emotion",
+  "rank": 195,
+  "tag": "stress",
+  "note": "stressed보다 구어적이고 강함"
+ },
+ {
+  "id": "em0196",
+  "w": "restless",
+  "pos": "adj.",
+  "ko": "안절부절못하는; 들썩이는",
+  "ex": "The children got restless on the long drive.",
+  "exKo": "장거리 운전에 아이들이 들썩거렸다.",
+  "order": [
+   "아이들은",
+   "[들썩거렸다]",
+   "긴 운전에"
+  ],
+  "set": "emotion",
+  "rank": 196,
+  "tag": "calm",
+  "note": "가만히 있지 못하는 상태"
+ },
+ {
+  "id": "em0197",
+  "w": "soothing",
+  "pos": "adj.",
+  "ko": "마음을 달래 주는; 진정시키는",
+  "ex": "The sound of rain is soothing.",
+  "exKo": "빗소리는 마음을 편안하게 해 준다.",
+  "order": [
+   "소리는",
+   "비의",
+   "[마음을 달래 준다]"
+  ],
+  "set": "emotion",
+  "rank": 197,
+  "tag": "calm"
+ },
+ {
+  "id": "em0198",
+  "w": "sympathetic",
+  "pos": "adj.",
+  "ko": "공감하는; 동정적인",
+  "ex": "My manager was sympathetic when my father was sick.",
+  "exKo": "아버지가 아프셨을 때 매니저가 이해해 주었다.",
+  "order": [
+   "내 매니저는",
+   "[공감해 주었다]",
+   "내 아버지가 아팠을 때"
+  ],
+  "set": "emotion",
+  "rank": 198,
+  "tag": "sympathy",
+  "note": "'호감 가는'(×) 뜻이 아님"
+ },
+ {
+  "id": "em0199",
+  "w": "feel sorry for",
+  "pos": "expr.",
+  "ko": "가엾게 여기다; 안됐다고 생각하다",
+  "ex": "I felt sorry for the man waiting in the rain.",
+  "f": "felt sorry for",
+  "exKo": "빗속에서 기다리는 그 남자가 안쓰러웠다.",
+  "order": [
+   "나는",
+   "[안쓰러웠다]",
+   "그 남자가",
+   "빗속에서 기다리는"
+  ],
+  "set": "emotion",
+  "rank": 199,
+  "tag": "sympathy"
+ },
+ {
+  "id": "em0200",
+  "w": "sympathize",
+  "pos": "v.",
+  "ko": "공감하다; 동정하다",
+  "ex": "I sympathize with your situation.",
+  "exKo": "당신 상황에 공감합니다.",
+  "order": [
+   "나는",
+   "[공감한다]",
+   "당신의 상황에"
+  ],
+  "set": "emotion",
+  "rank": 200,
+  "tag": "sympathy"
+ },
+ {
+  "id": "em0201",
+  "w": "empathy",
+  "pos": "n.",
+  "ko": "공감; 감정 이입",
+  "ex": "A good leader shows empathy for the team.",
+  "exKo": "좋은 리더는 팀에 공감을 보여 준다.",
+  "order": [
+   "좋은 리더는",
+   "보여 준다",
+   "[공감]을",
+   "팀에 대해"
+  ],
+  "set": "emotion",
+  "rank": 201,
+  "tag": "sympathy",
+  "note": "sympathy(동정)보다 '같이 느낌'"
+ },
+ {
+  "id": "em0202",
+  "w": "console",
+  "pos": "v.",
+  "ko": "위로하다",
+  "ex": "I tried to console my friend after her breakup.",
+  "exKo": "이별한 친구를 위로하려 했다.",
+  "order": [
+   "나는",
+   "노력했다",
+   "[위로하려고]",
+   "내 친구를",
+   "그녀의 이별 후"
+  ],
+  "set": "emotion",
+  "rank": 202,
+  "tag": "sympathy",
+  "note": "comfort보다 약간 격식"
+ },
+ {
+  "id": "em0203",
+  "w": "compassionate",
+  "pos": "adj.",
+  "ko": "연민 어린; 인정 많은",
+  "ex": "The nurse was kind and compassionate.",
+  "exKo": "그 간호사는 친절하고 인정이 많았다.",
+  "order": [
+   "그 간호사는",
+   "친절하고",
+   "[인정이 많았다]"
+  ],
+  "set": "emotion",
+  "rank": 203,
+  "tag": "personality"
+ },
+ {
+  "id": "em0204",
+  "w": "considerate",
+  "pos": "adj.",
+  "ko": "배려하는; 사려 깊은",
+  "ex": "It was considerate of you to call first.",
+  "exKo": "먼저 전화해 주다니 배려심이 깊네요.",
+  "order": [
+   "[배려심이 깊었다]",
+   "당신이",
+   "먼저 전화한 것은"
+  ],
+  "set": "emotion",
+  "rank": 204,
+  "tag": "personality",
+  "note": "반대: inconsiderate"
+ },
+ {
+  "id": "em0205",
+  "w": "thoughtful",
+  "pos": "adj.",
+  "ko": "사려 깊은; 생각이 깊은",
+  "ex": "Thank you for the thoughtful gift.",
+  "exKo": "마음이 담긴 선물 고마워요.",
+  "order": [
+   "고마워요",
+   "[마음이 담긴] 선물에 대해"
+  ],
+  "set": "emotion",
+  "rank": 205,
+  "tag": "personality"
+ },
+ {
+  "id": "em0206",
+  "w": "caring",
+  "pos": "adj.",
+  "ko": "배려하는; 다정한",
+  "ex": "My husband is very caring when I'm sick.",
+  "exKo": "남편은 내가 아플 때 아주 잘 챙겨 준다.",
+  "order": [
+   "내 남편은",
+   "아주",
+   "[잘 챙겨 준다]",
+   "내가 아플 때"
+  ],
+  "set": "emotion",
+  "rank": 206,
+  "tag": "personality"
+ },
+ {
+  "id": "em0207",
+  "w": "picky",
+  "pos": "adj.",
+  "ko": "까다로운",
+  "ex": "My son is a picky eater.",
+  "exKo": "우리 아들은 편식이 심하다.",
+  "order": [
+   "내 아들은",
+   "[까다로운] 먹는 사람이다"
+  ],
+  "set": "emotion",
+  "rank": 207,
+  "tag": "personality",
+  "note": "picky eater: 편식하는 사람"
+ },
+ {
+  "id": "em0208",
+  "w": "outgoing",
+  "pos": "adj.",
+  "ko": "외향적인; 사교적인",
+  "ex": "She's outgoing and makes friends easily.",
+  "exKo": "그녀는 외향적이라 친구를 쉽게 사귄다.",
+  "order": [
+   "그녀는",
+   "[외향적이다]",
+   "그리고 친구를 사귄다",
+   "쉽게"
+  ],
+  "set": "emotion",
+  "rank": 208,
+  "tag": "personality"
+ },
+ {
+  "id": "em0209",
+  "w": "introverted",
+  "pos": "adj.",
+  "ko": "내성적인; 내향적인",
+  "ex": "I'm a bit introverted, so big parties tire me.",
+  "exKo": "나는 좀 내향적이라 큰 파티는 피곤하다.",
+  "order": [
+   "나는",
+   "약간 [내향적이다]",
+   "그래서 큰 파티는",
+   "나를 피곤하게 한다"
+  ],
+  "set": "emotion",
+  "rank": 209,
+  "tag": "personality",
+  "note": "shy(수줍은)와 다름"
+ },
+ {
+  "id": "em0210",
+  "w": "introvert",
+  "pos": "n.",
+  "ko": "내향적인 사람",
+  "ex": "As an introvert, I need time alone.",
+  "exKo": "나는 내향적인 사람이라 혼자만의 시간이 필요하다.",
+  "order": [
+   "[내향적인 사람]으로서",
+   "나는 필요하다",
+   "혼자만의 시간이"
+  ],
+  "set": "emotion",
+  "rank": 210,
+  "tag": "personality"
+ },
+ {
+  "id": "em0211",
+  "w": "extrovert",
+  "pos": "n.",
+  "ko": "외향적인 사람",
+  "ex": "My wife is an extrovert who loves parties.",
+  "exKo": "아내는 파티를 좋아하는 외향적인 사람이다.",
+  "order": [
+   "내 아내는",
+   "[외향적인 사람]이다",
+   "파티를 좋아하는"
+  ],
+  "set": "emotion",
+  "rank": 211,
+  "tag": "personality"
+ },
+ {
+  "id": "em0212",
+  "w": "sociable",
+  "pos": "adj.",
+  "ko": "사교적인; 붙임성 있는",
+  "ex": "He's very sociable and talks to everyone.",
+  "exKo": "그는 아주 사교적이라 모두와 이야기한다.",
+  "order": [
+   "그는",
+   "아주",
+   "[사교적이다]",
+   "그리고 모두와 이야기한다"
+  ],
+  "set": "emotion",
+  "rank": 212,
+  "tag": "personality"
+ },
+ {
+  "id": "em0213",
+  "w": "talkative",
+  "pos": "adj.",
+  "ko": "수다스러운; 말이 많은",
+  "ex": "My daughter is talkative at dinner.",
+  "exKo": "딸은 저녁 식사 때 말이 많다.",
+  "order": [
+   "내 딸은",
+   "[말이 많다]",
+   "저녁 식사 때"
+  ],
+  "set": "emotion",
+  "rank": 213,
+  "tag": "personality"
+ },
+ {
+  "id": "em0214",
+  "w": "reserved",
+  "pos": "adj.",
+  "ko": "내성적인; 말수가 적은; 예약된",
+  "ex": "He seems reserved, but he's very funny.",
+  "exKo": "그는 말수가 적어 보이지만 아주 재밌다.",
+  "order": [
+   "그는",
+   "[말수가 적어] 보인다",
+   "하지만 그는",
+   "아주 재밌다"
+  ],
+  "set": "emotion",
+  "rank": 214,
+  "tag": "personality",
+  "note": "좌석이 '예약된'의 뜻도 있음"
+ },
+ {
+  "id": "em0215",
+  "w": "stingy",
+  "pos": "adj.",
+  "ko": "인색한; 짠돌이인",
+  "ex": "He's too stingy to buy anyone a coffee.",
+  "exKo": "그는 너무 인색해서 누구에게도 커피 한 잔 안 산다.",
+  "order": [
+   "그는",
+   "너무 [인색해서]",
+   "사지 않는다",
+   "누구에게도 커피를"
+  ],
+  "set": "emotion",
+  "rank": 215,
+  "tag": "personality",
+  "note": "cheap(구어)과 비슷"
+ },
+ {
+  "id": "em0216",
+  "w": "selfish",
+  "pos": "adj.",
+  "ko": "이기적인",
+  "ex": "It's selfish to take the last piece.",
+  "exKo": "마지막 조각을 가져가는 건 이기적이다.",
+  "order": [
+   "[이기적이다]",
+   "가져가는 것은",
+   "마지막 조각을"
+  ],
+  "set": "emotion",
+  "rank": 216,
+  "tag": "personality"
+ },
+ {
+  "id": "em0217",
+  "w": "arrogant",
+  "pos": "adj.",
+  "ko": "거만한; 오만한",
+  "ex": "He's smart, but a little arrogant.",
+  "exKo": "그는 똑똑하지만 좀 거만하다.",
+  "order": [
+   "그는",
+   "똑똑하다",
+   "하지만",
+   "약간 [거만하다]"
+  ],
+  "set": "emotion",
+  "rank": 217,
+  "tag": "personality"
+ },
+ {
+  "id": "em0218",
+  "w": "diligent",
+  "pos": "adj.",
+  "ko": "성실한; 부지런한",
+  "ex": "She is a diligent worker.",
+  "exKo": "그녀는 성실한 직원이다.",
+  "order": [
+   "그녀는",
+   "[성실한] 직원이다"
+  ],
+  "set": "emotion",
+  "rank": 218,
+  "tag": "personality",
+  "note": "hardworking보다 격식"
+ },
+ {
+  "id": "em0219",
+  "w": "hardworking",
+  "pos": "adj.",
+  "ko": "열심히 일하는; 근면한",
+  "ex": "Our team is small but very hardworking.",
+  "exKo": "우리 팀은 작지만 아주 열심히 일한다.",
+  "order": [
+   "우리 팀은",
+   "작다",
+   "하지만 아주",
+   "[열심히 일한다]"
+  ],
+  "set": "emotion",
+  "rank": 219,
+  "tag": "personality"
+ },
+ {
+  "id": "em0220",
+  "w": "easygoing",
+  "pos": "adj.",
+  "ko": "무던한; 성격이 편한",
+  "ex": "My roommate is easygoing and never complains.",
+  "exKo": "룸메이트는 무던해서 불평을 안 한다.",
+  "order": [
+   "내 룸메이트는",
+   "[무던하다]",
+   "그리고 절대 불평하지 않는다"
+  ],
+  "set": "emotion",
+  "rank": 220,
+  "tag": "personality"
+ },
+ {
+  "id": "em0221",
+  "w": "bossy",
+  "pos": "adj.",
+  "ko": "이래라저래라 하는; 우두머리 행세하는",
+  "ex": "My older sister was always bossy.",
+  "exKo": "언니는 항상 이래라저래라 했다.",
+  "order": [
+   "내 언니는",
+   "항상",
+   "[이래라저래라 했다]"
+  ],
+  "set": "emotion",
+  "rank": 221,
+  "tag": "personality"
+ },
+ {
+  "id": "em0222",
+  "w": "nosy",
+  "pos": "adj.",
+  "ko": "참견하기 좋아하는; 오지랖 넓은",
+  "ex": "My neighbor is nosy about my private life.",
+  "exKo": "이웃이 내 사생활에 오지랖이 넓다.",
+  "order": [
+   "내 이웃은",
+   "[오지랖이 넓다]",
+   "내 사생활에 대해"
+  ],
+  "set": "emotion",
+  "rank": 222,
+  "tag": "personality"
+ },
+ {
+  "id": "em0223",
+  "w": "sensitive",
+  "pos": "adj.",
+  "ko": "예민한; 민감한",
+  "ex": "She is sensitive to cold weather.",
+  "exKo": "그녀는 추위에 민감하다.",
+  "order": [
+   "그녀는",
+   "[민감하다]",
+   "추운 날씨에"
+  ],
+  "set": "emotion",
+  "rank": 223,
+  "tag": "personality",
+  "note": "sensible(분별 있는)과 구분"
+ },
+ {
+  "id": "em0224",
+  "w": "insensitive",
+  "pos": "adj.",
+  "ko": "무신경한; 둔감한",
+  "ex": "That joke was insensitive to her feelings.",
+  "exKo": "그 농담은 그녀의 감정에 무신경했다.",
+  "order": [
+   "그 농담은",
+   "[무신경했다]",
+   "그녀의 감정에"
+  ],
+  "set": "emotion",
+  "rank": 224,
+  "tag": "personality"
+ },
+ {
+  "id": "em0225",
+  "w": "immature",
+  "pos": "adj.",
+  "ko": "미성숙한; 유치한",
+  "ex": "Stop being so immature and say sorry.",
+  "exKo": "그만 유치하게 굴고 사과해.",
+  "order": [
+   "그만해",
+   "너무 [유치하게] 구는 것을",
+   "그리고 사과해"
+  ],
+  "set": "emotion",
+  "rank": 225,
+  "tag": "personality"
+ },
+ {
+  "id": "em0226",
+  "w": "punctual",
+  "pos": "adj.",
+  "ko": "시간을 잘 지키는",
+  "ex": "He is always punctual for meetings.",
+  "exKo": "그는 회의 시간을 항상 잘 지킨다.",
+  "order": [
+   "그는",
+   "항상",
+   "[시간을 잘 지킨다]",
+   "회의에"
+  ],
+  "set": "emotion",
+  "rank": 226,
+  "tag": "personality"
+ },
+ {
+  "id": "em0227",
+  "w": "organized",
+  "pos": "adj.",
+  "ko": "정리를 잘하는; 체계적인",
+  "ex": "She is very organized with her files.",
+  "exKo": "그녀는 파일 정리를 아주 잘한다.",
+  "order": [
+   "그녀는",
+   "아주",
+   "[정리를 잘한다]",
+   "그녀의 파일을"
+  ],
+  "set": "emotion",
+  "rank": 227,
+  "tag": "personality"
+ },
+ {
+  "id": "em0228",
+  "w": "messy",
+  "pos": "adj.",
+  "ko": "지저분한; 어질러진",
+  "ex": "My son's room is always messy.",
+  "exKo": "아들 방은 늘 어질러져 있다.",
+  "order": [
+   "내 아들의 방은",
+   "항상",
+   "[어질러져] 있다"
+  ],
+  "set": "emotion",
+  "rank": 228,
+  "tag": "personality",
+  "note": "사람·장소 모두"
+ },
+ {
+  "id": "em0229",
+  "w": "careless",
+  "pos": "adj.",
+  "ko": "부주의한; 덜렁대는",
+  "ex": "I made a careless mistake on the form.",
+  "exKo": "서류에 부주의한 실수를 했다.",
+  "order": [
+   "나는",
+   "했다",
+   "[부주의한] 실수를",
+   "서류에"
+  ],
+  "set": "emotion",
+  "rank": 229,
+  "tag": "personality"
+ },
+ {
+  "id": "em0230",
+  "w": "cautious",
+  "pos": "adj.",
+  "ko": "조심스러운; 신중한",
+  "ex": "Be cautious when you drive at night.",
+  "exKo": "밤에 운전할 때는 조심하세요.",
+  "order": [
+   "[조심하세요]",
+   "당신이 운전할 때",
+   "밤에"
+  ],
+  "set": "emotion",
+  "rank": 230,
+  "tag": "personality",
+  "note": "careful보다 '위험을 피하는'"
+ },
+ {
+  "id": "em0231",
+  "w": "two-faced",
+  "pos": "adj.",
+  "ko": "앞뒤가 다른; 위선적인",
+  "ex": "I don't trust him. He's two-faced.",
+  "exKo": "그는 못 믿겠어. 앞뒤가 달라.",
+  "order": [
+   "나는",
+   "그를 믿지 않는다",
+   "그는",
+   "[앞뒤가 다르다]"
+  ],
+  "set": "emotion",
+  "rank": 231,
+  "tag": "personality"
+ },
+ {
+  "id": "em0232",
+  "w": "open-minded",
+  "pos": "adj.",
+  "ko": "열린 마음의; 편견 없는",
+  "ex": "My boss is open-minded about new ideas.",
+  "exKo": "상사는 새로운 아이디어에 열린 마음이다.",
+  "order": [
+   "내 상사는",
+   "[열린 마음이다]",
+   "새로운 아이디어에 대해"
+  ],
+  "set": "emotion",
+  "rank": 232,
+  "tag": "personality"
+ },
+ {
+  "id": "em0233",
+  "w": "narrow-minded",
+  "pos": "adj.",
+  "ko": "속 좁은; 편협한",
+  "ex": "Don't be so narrow-minded about other cultures.",
+  "exKo": "다른 문화에 대해 너무 편협하게 굴지 마.",
+  "order": [
+   "그렇게 [편협하게] 굴지 마",
+   "다른 문화에 대해"
+  ],
+  "set": "emotion",
+  "rank": 233,
+  "tag": "personality"
+ },
+ {
+  "id": "em0234",
+  "w": "impatient",
+  "pos": "adj.",
+  "ko": "참을성 없는; 조급한",
+  "ex": "I get impatient when the line is long.",
+  "exKo": "줄이 길면 조급해진다.",
+  "order": [
+   "나는",
+   "[조급해진다]",
+   "줄이 길 때"
+  ],
+  "set": "emotion",
+  "rank": 234,
+  "tag": "personality"
+ },
+ {
+  "id": "em0235",
+  "w": "competitive",
+  "pos": "adj.",
+  "ko": "경쟁심이 강한; 경쟁력 있는",
+  "ex": "My brother is very competitive, even in games.",
+  "exKo": "동생은 게임에서도 승부욕이 아주 강하다.",
+  "order": [
+   "내 동생은",
+   "아주",
+   "[승부욕이 강하다]",
+   "게임에서도"
+  ],
+  "set": "emotion",
+  "rank": 235,
+  "tag": "personality",
+  "note": "가격이 '경쟁력 있는'에도 씀"
+ },
+ {
+  "id": "em0236",
+  "w": "ambitious",
+  "pos": "adj.",
+  "ko": "야심 있는; 의욕적인",
+  "ex": "She is ambitious and wants to be a manager.",
+  "exKo": "그녀는 야심이 있어서 관리자가 되고 싶어 한다.",
+  "order": [
+   "그녀는",
+   "[야심이 있다]",
+   "그리고 원한다",
+   "관리자가 되기를"
+  ],
+  "set": "emotion",
+  "rank": 236,
+  "tag": "personality"
+ },
+ {
+  "id": "em0237",
+  "w": "down-to-earth",
+  "pos": "adj.",
+  "ko": "소탈한; 현실적인",
+  "ex": "Our CEO is very down-to-earth.",
+  "exKo": "우리 대표는 아주 소탈하다.",
+  "order": [
+   "우리 대표는",
+   "아주",
+   "[소탈하다]"
+  ],
+  "set": "emotion",
+  "rank": 237,
+  "tag": "personality"
+ },
+ {
+  "id": "em0238",
+  "w": "friendly",
+  "pos": "adj.",
+  "ko": "친절한; 다정한",
+  "ex": "The staff at this hotel are very friendly.",
+  "exKo": "이 호텔 직원들은 아주 친절하다.",
+  "order": [
+   "직원들은",
+   "이 호텔의",
+   "아주",
+   "[친절하다]"
+  ],
+  "set": "emotion",
+  "rank": 238,
+  "tag": "personality"
+ },
+ {
+  "id": "em0239",
+  "w": "perfectionist",
+  "pos": "n.",
+  "ko": "완벽주의자",
+  "ex": "I'm a perfectionist, so I check things twice.",
+  "exKo": "나는 완벽주의자라서 두 번씩 확인한다.",
+  "order": [
+   "나는",
+   "[완벽주의자]다",
+   "그래서 확인한다",
+   "두 번"
+  ],
+  "set": "emotion",
+  "rank": 239,
+  "tag": "personality"
+ },
+ {
+  "id": "em0240",
+  "w": "workaholic",
+  "pos": "n.",
+  "ko": "일 중독자",
+  "ex": "My father was a workaholic who rarely took vacations.",
+  "exKo": "아버지는 휴가를 거의 안 가는 일 중독자였다.",
+  "order": [
+   "내 아버지는",
+   "[일 중독자]였다",
+   "거의 휴가를 가지 않는"
+  ],
+  "set": "emotion",
+  "rank": 240,
+  "tag": "personality"
+ },
+ {
+  "id": "em0241",
+  "w": "witty",
+  "pos": "adj.",
+  "ko": "재치 있는",
+  "ex": "He's a witty speaker who makes everyone laugh.",
+  "exKo": "그는 모두를 웃게 하는 재치 있는 연설자다.",
+  "order": [
+   "그는",
+   "[재치 있는] 연설자다",
+   "모두를 웃게 하는"
+  ],
+  "set": "emotion",
+  "rank": 241,
+  "tag": "personality"
+ },
+ {
+  "id": "em0242",
+  "w": "charming",
+  "pos": "adj.",
+  "ko": "매력적인; 호감 가는",
+  "ex": "She has a charming smile.",
+  "exKo": "그녀는 매력적인 미소를 가졌다.",
+  "order": [
+   "그녀는",
+   "가지고 있다",
+   "[매력적인] 미소를"
+  ],
+  "set": "emotion",
+  "rank": 242,
+  "tag": "personality"
+ },
+ {
+  "id": "em0243",
+  "w": "coward",
+  "pos": "n.",
+  "ko": "겁쟁이",
+  "ex": "Don't be a coward. Just tell her the truth.",
+  "exKo": "겁쟁이처럼 굴지 마. 그녀에게 그냥 사실을 말해.",
+  "order": [
+   "되지 마",
+   "[겁쟁이]가",
+   "그냥 말해",
+   "그녀에게 사실을"
+  ],
+  "set": "emotion",
+  "rank": 243,
+  "tag": "personality"
+ },
+ {
+  "id": "em0244",
+  "w": "tactful",
+  "pos": "adj.",
+  "ko": "눈치 있는; 요령 있는",
+  "ex": "She was tactful when she gave me feedback.",
+  "exKo": "그녀는 나에게 피드백할 때 요령 있게 말했다.",
+  "order": [
+   "그녀는",
+   "[요령 있었다]",
+   "그녀가 나에게 피드백을 줄 때"
+  ],
+  "set": "emotion",
+  "rank": 244,
+  "tag": "personality",
+  "note": "반대: tactless"
+ },
+ {
+  "id": "em0245",
+  "w": "sarcastic",
+  "pos": "adj.",
+  "ko": "비꼬는; 빈정대는",
+  "ex": "Was that a real question or were you being sarcastic?",
+  "exKo": "그거 진짜 질문이야, 아니면 비꼬는 거야?",
+  "order": [
+   "그것은 진짜 질문이었니",
+   "아니면",
+   "너는 [비꼬고] 있었니"
+  ],
+  "set": "emotion",
+  "rank": 245,
+  "tag": "personality",
+  "note": "sarcasm(n.) 비꼼"
+ },
+ {
+  "id": "em0246",
+  "w": "not in the mood",
+  "pos": "expr.",
+  "ko": "그럴 기분이 아닌",
+  "ex": "I'm not in the mood for a party tonight.",
+  "exKo": "오늘 밤은 파티할 기분이 아니다.",
+  "order": [
+   "나는",
+   "[그럴 기분이 아니다]",
+   "파티를 할",
+   "오늘 밤"
+  ],
+  "set": "emotion",
+  "rank": 246,
+  "tag": "phrase",
+  "note": "in the mood for ~: ~할 기분인"
+ },
+ {
+  "id": "em0247",
+  "w": "mixed feelings",
+  "pos": "expr.",
+  "ko": "복잡한 심경; 만감이 교차함",
+  "ex": "I have mixed feelings about moving to Seoul.",
+  "exKo": "서울로 이사하는 것에 대해 마음이 복잡하다.",
+  "order": [
+   "나는",
+   "가지고 있다",
+   "[복잡한 심경을]",
+   "서울로 이사하는 것에 대해"
+  ],
+  "set": "emotion",
+  "rank": 247,
+  "tag": "phrase"
+ },
+ {
+  "id": "em0248",
+  "w": "hurt my feelings",
+  "pos": "expr.",
+  "ko": "내 감정을 상하게 하다; 서운하게 하다",
+  "ex": "Your comment really hurt my feelings.",
+  "f": "hurt my feelings",
+  "exKo": "네 말에 정말 서운했어.",
+  "order": [
+   "네 말이",
+   "정말",
+   "[내 감정을 상하게 했다]"
+  ],
+  "set": "emotion",
+  "rank": 248,
+  "tag": "phrase",
+  "note": "hurt는 과거형도 hurt"
+ },
+ {
+  "id": "em0249",
+  "w": "take it personally",
+  "pos": "expr.",
+  "ko": "기분 나쁘게 받아들이다",
+  "ex": "Don't take it personally. He's rude to everyone.",
+  "exKo": "기분 나쁘게 받아들이지 마. 그는 누구에게나 무례해.",
+  "order": [
+   "[기분 나쁘게 받아들이지] 마",
+   "그는 무례하다",
+   "모두에게"
+  ],
+  "set": "emotion",
+  "rank": 249,
+  "tag": "phrase"
+ },
+ {
+  "id": "em0250",
+  "w": "keep my cool",
+  "pos": "expr.",
+  "ko": "침착함을 유지하다",
+  "ex": "I tried to keep my cool during the argument.",
+  "f": "keep my cool",
+  "exKo": "말다툼 중에 침착함을 유지하려고 했다.",
+  "order": [
+   "나는",
+   "노력했다",
+   "[침착함을 유지하려고]",
+   "말다툼 중에"
+  ],
+  "set": "emotion",
+  "rank": 250,
+  "tag": "phrase",
+  "note": "반대: lose my cool"
+ }
+]

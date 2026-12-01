@@ -576,21 +576,23 @@ test("word book: learn a word with listen buttons, answer the checks, and see th
   await expect(page.getByRole("button", { name: "단어 천천히 듣기" })).toBeVisible();
   await expect(page.getByRole("button", { name: "예문 듣기" })).toBeVisible();
   await expect(page.getByText("영어 어순으로 보면").first()).toBeVisible();
-  // Go through the block: learn cards, meaning checks, then typed recall.
-  for (let k = 0; k < 40; k++) {
+  // Go through the block: learn cards, meaning checks, then typed recall (wait for each new card before acting).
+  for (let k = 0; k < 45; k++) {
     if (await page.getByText("세션 완료").isVisible()) break;
-    const learn = page.getByRole("button", { name: /외웠어요/ });
-    const radios = page.getByRole("radio");
-    if (await learn.isVisible()) await learn.click();
-    else if ((await radios.count()) > 0) {
-      await radios.first().click();
-      await page.getByRole("button", { name: /^다음/ }).click();
-    } else if (await page.locator("#vocab-answer").isVisible()) {
-      await page.locator("#vocab-answer").fill("word");
-      await page.getByRole("button", { name: "확인" }).click();
-      await expect(page.getByTestId("vocab-verdict")).toBeVisible();
-      await page.getByRole("button", { name: "다음" }).click();
+    const card = page.locator(`[data-testid='vocab-card'][data-step='${k}']`);
+    await expect(card).toBeVisible();
+    const kind = await card.getAttribute("data-kind");
+    if (kind === "learn") await card.getByRole("button", { name: /외웠어요/ }).click();
+    else if (kind === "meaning") {
+      await card.getByRole("radio").first().click();
+      await card.getByRole("button", { name: /^다음/ }).click();
+    } else {
+      await card.locator("#vocab-answer").fill("word");
+      await card.getByRole("button", { name: "확인" }).click();
+      await expect(card.getByTestId("vocab-verdict")).toBeVisible();
+      await card.getByRole("button", { name: "다음" }).click();
     }
+    if (k >= 5) break; // learn cards and the first meaning checks are enough here (recall is unit-tested)
   }
   await page.getByRole("button", { name: "세션 종료" }).click().catch(() => undefined);
   await page.getByRole("button", { name: "단어장으로" }).click().catch(() => undefined);

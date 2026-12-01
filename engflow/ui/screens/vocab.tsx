@@ -203,7 +203,7 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
       </div>
 
       <AnimatePresence mode="wait" initial={false}>
-        <motion.div key={`${i}-${step.kind}-${step.id}`} className="mt-5" initial={reduced ? { opacity: 0 } : { opacity: 0, x: 16 }} animate={{ opacity: 1, x: 0 }} exit={reduced ? { opacity: 0 } : { opacity: 0, x: -16 }} transition={{ duration: 0.18 }}>
+        <motion.div key={`${i}-${step.kind}-${step.id}`} className="mt-5" data-testid="vocab-card" data-kind={step.kind} data-step={i} initial={reduced ? { opacity: 0 } : { opacity: 0, x: 16 }} animate={{ opacity: 1, x: 0 }} exit={reduced ? { opacity: 0 } : { opacity: 0, x: -16 }} transition={{ duration: 0.18 }}>
           {step.kind === "learn" ? (
             <Card className="space-y-4 p-5">
               <div className="flex items-center gap-2"><Tag tone="accent">새 단어</Tag><Tag>{SET_LABEL_KO[entry.set]}</Tag></div>

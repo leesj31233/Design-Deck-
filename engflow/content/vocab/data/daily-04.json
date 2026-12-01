@@ -1,0 +1,4273 @@
+[
+ {
+  "id": "dl0751",
+  "w": "headache",
+  "pos": "n.",
+  "ko": "두통",
+  "ex": "I have a terrible headache today.",
+  "exKo": "오늘 머리가 너무 아프다.",
+  "order": [
+   "나는",
+   "있다",
+   "심한 [두통]이",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 751,
+  "tag": "health",
+  "note": "have a headache = 머리가 아프다"
+ },
+ {
+  "id": "dl0752",
+  "w": "sore throat",
+  "pos": "n.",
+  "ko": "인후통; 목 아픔",
+  "ex": "I have a sore throat and a fever.",
+  "exKo": "목이 아프고 열이 난다.",
+  "order": [
+   "나는",
+   "있다",
+   "[목 아픔]과 열이"
+  ],
+  "set": "daily",
+  "rank": 752,
+  "tag": "health",
+  "note": "sore = 쑤시고 아픈"
+ },
+ {
+  "id": "dl0753",
+  "w": "runny nose",
+  "pos": "n.",
+  "ko": "콧물 (흐르는 코)",
+  "ex": "My son has a runny nose again.",
+  "exKo": "아들이 또 콧물을 흘린다.",
+  "order": [
+   "내 아들은",
+   "있다",
+   "[콧물]이",
+   "또"
+  ],
+  "set": "daily",
+  "rank": 753,
+  "tag": "health"
+ },
+ {
+  "id": "dl0754",
+  "w": "stuffy nose",
+  "pos": "n.",
+  "ko": "코막힘",
+  "ex": "I can't sleep with this stuffy nose.",
+  "exKo": "코가 막혀서 잠을 못 자겠다.",
+  "order": [
+   "나는",
+   "잘 수 없다",
+   "이 [막힌 코]로"
+  ],
+  "set": "daily",
+  "rank": 754,
+  "tag": "health",
+  "note": "blocked nose도 씀"
+ },
+ {
+  "id": "dl0755",
+  "w": "sneeze",
+  "pos": "v. / n.",
+  "ko": "재채기(하다)",
+  "ex": "I can't stop sneezing this morning.",
+  "f": "sneezing",
+  "exKo": "오늘 아침 재채기가 멈추지 않는다.",
+  "order": [
+   "나는",
+   "멈출 수 없다",
+   "[재채기하는 것]을",
+   "오늘 아침"
+  ],
+  "set": "daily",
+  "rank": 755,
+  "tag": "health",
+  "note": "재채기한 사람에게 Bless you!"
+ },
+ {
+  "id": "dl0756",
+  "w": "chills",
+  "pos": "n.",
+  "ko": "오한; 으슬으슬함",
+  "ex": "I have chills, so I think I have the flu.",
+  "exKo": "오한이 드는 걸 보니 독감인 것 같다.",
+  "order": [
+   "나는",
+   "있다",
+   "[오한]이",
+   "그래서 생각한다",
+   "독감에 걸렸다고"
+  ],
+  "set": "daily",
+  "rank": 756,
+  "tag": "health"
+ },
+ {
+  "id": "dl0757",
+  "w": "dizzy",
+  "pos": "adj.",
+  "ko": "어지러운",
+  "ex": "I feel dizzy when I stand up fast.",
+  "exKo": "빨리 일어나면 어지럽다.",
+  "order": [
+   "나는",
+   "느낀다",
+   "[어지러움]을",
+   "내가 빨리 일어날 때"
+  ],
+  "set": "daily",
+  "rank": 757,
+  "tag": "health"
+ },
+ {
+  "id": "dl0758",
+  "w": "nauseous",
+  "pos": "adj.",
+  "ko": "메스꺼운; 속이 울렁거리는",
+  "ex": "I feel nauseous on long bus rides.",
+  "exKo": "버스를 오래 타면 속이 메스껍다.",
+  "order": [
+   "나는",
+   "느낀다",
+   "[메스꺼움]을",
+   "긴 버스 여행에서"
+  ],
+  "set": "daily",
+  "rank": 758,
+  "tag": "health",
+  "note": "sick to my stomach도 같은 뜻"
+ },
+ {
+  "id": "dl0759",
+  "w": "vomit",
+  "pos": "v.",
+  "ko": "토하다",
+  "ex": "The baby vomited after drinking milk.",
+  "f": "vomited",
+  "exKo": "아기가 우유를 먹고 토했다.",
+  "order": [
+   "아기가",
+   "[토했다]",
+   "우유를 마신 후"
+  ],
+  "set": "daily",
+  "rank": 759,
+  "tag": "health",
+  "note": "일상 대화에서는 throw up을 더 씀"
+ },
+ {
+  "id": "dl0760",
+  "w": "stomachache",
+  "pos": "n.",
+  "ko": "복통; 배탈",
+  "ex": "I have a stomachache after lunch.",
+  "exKo": "점심 먹고 배가 아프다.",
+  "order": [
+   "나는",
+   "있다",
+   "[복통]이",
+   "점심 후에"
+  ],
+  "set": "daily",
+  "rank": 760,
+  "tag": "health"
+ },
+ {
+  "id": "dl0761",
+  "w": "toothache",
+  "pos": "n.",
+  "ko": "치통",
+  "ex": "I have a toothache, so I need a dentist.",
+  "exKo": "이가 아파서 치과에 가야 한다.",
+  "order": [
+   "나는",
+   "있다",
+   "[치통]이",
+   "그래서 필요하다",
+   "치과 의사가"
+  ],
+  "set": "daily",
+  "rank": 761,
+  "tag": "health"
+ },
+ {
+  "id": "dl0762",
+  "w": "backache",
+  "pos": "n.",
+  "ko": "요통; 허리 통증",
+  "ex": "Sitting all day gives me a backache.",
+  "exKo": "하루 종일 앉아 있으면 허리가 아프다.",
+  "order": [
+   "하루 종일 앉아 있는 것은",
+   "준다",
+   "나에게",
+   "[요통]을"
+  ],
+  "set": "daily",
+  "rank": 762,
+  "tag": "health"
+ },
+ {
+  "id": "dl0763",
+  "w": "back pain",
+  "pos": "n.",
+  "ko": "허리 통증; 등 통증",
+  "ex": "Many office workers have back pain.",
+  "exKo": "많은 사무직 직원이 허리 통증이 있다.",
+  "order": [
+   "많은 사무직 직원들이",
+   "있다",
+   "[허리 통증]이"
+  ],
+  "set": "daily",
+  "rank": 763,
+  "tag": "health",
+  "note": "backache와 비슷함"
+ },
+ {
+  "id": "dl0764",
+  "w": "itchy",
+  "pos": "adj.",
+  "ko": "가려운",
+  "ex": "My eyes are itchy in spring.",
+  "exKo": "봄에는 눈이 가렵다.",
+  "order": [
+   "내 눈은",
+   "[가렵다]",
+   "봄에"
+  ],
+  "set": "daily",
+  "rank": 764,
+  "tag": "health"
+ },
+ {
+  "id": "dl0765",
+  "w": "itch",
+  "pos": "v. / n.",
+  "ko": "가렵다; 가려움",
+  "ex": "This sweater makes my skin itch.",
+  "exKo": "이 스웨터를 입으면 피부가 가렵다.",
+  "order": [
+   "이 스웨터는",
+   "만든다",
+   "내 피부를",
+   "[가렵게]"
+  ],
+  "set": "daily",
+  "rank": 765,
+  "tag": "health"
+ },
+ {
+  "id": "dl0766",
+  "w": "swollen",
+  "pos": "adj.",
+  "ko": "부은; 부어오른",
+  "ex": "My ankle is swollen after the fall.",
+  "exKo": "넘어진 후 발목이 부었다.",
+  "order": [
+   "내 발목이",
+   "[부었다]",
+   "넘어진 후"
+  ],
+  "set": "daily",
+  "rank": 766,
+  "tag": "health"
+ },
+ {
+  "id": "dl0767",
+  "w": "swelling",
+  "pos": "n.",
+  "ko": "부기; 부어오름",
+  "ex": "Put ice on it to reduce the swelling.",
+  "exKo": "부기를 빼려면 얼음을 대.",
+  "order": [
+   "대",
+   "얼음을",
+   "그것에",
+   "줄이려면",
+   "[부기]를"
+  ],
+  "set": "daily",
+  "rank": 767,
+  "tag": "health"
+ },
+ {
+  "id": "dl0768",
+  "w": "bruise",
+  "pos": "n.",
+  "ko": "멍",
+  "ex": "I have a big bruise on my leg.",
+  "exKo": "다리에 큰 멍이 들었다.",
+  "order": [
+   "나는",
+   "있다",
+   "큰 [멍]이",
+   "내 다리에"
+  ],
+  "set": "daily",
+  "rank": 768,
+  "tag": "health"
+ },
+ {
+  "id": "dl0769",
+  "w": "blister",
+  "pos": "n.",
+  "ko": "물집",
+  "ex": "My new shoes gave me a blister.",
+  "exKo": "새 신발 때문에 물집이 생겼다.",
+  "order": [
+   "내 새 신발이",
+   "줬다",
+   "나에게",
+   "[물집]을"
+  ],
+  "set": "daily",
+  "rank": 769,
+  "tag": "health"
+ },
+ {
+  "id": "dl0770",
+  "w": "bleed",
+  "pos": "v.",
+  "ko": "피가 나다; 출혈하다",
+  "ex": "My finger is bleeding; do you have a bandage?",
+  "f": "bleeding",
+  "exKo": "손가락에서 피가 나, 밴드 있어?",
+  "order": [
+   "내 손가락이",
+   "[피가 나고 있다]",
+   "너 반창고 있니"
+  ],
+  "set": "daily",
+  "rank": 770,
+  "tag": "health",
+  "note": "blood(피)의 동사형"
+ },
+ {
+  "id": "dl0771",
+  "w": "nosebleed",
+  "pos": "n.",
+  "ko": "코피",
+  "ex": "My son often gets nosebleeds in winter.",
+  "f": "nosebleeds",
+  "exKo": "아들은 겨울에 코피가 자주 난다.",
+  "order": [
+   "내 아들은",
+   "자주 난다",
+   "[코피]가",
+   "겨울에"
+  ],
+  "set": "daily",
+  "rank": 771,
+  "tag": "health"
+ },
+ {
+  "id": "dl0772",
+  "w": "cramp",
+  "pos": "n.",
+  "ko": "쥐; 경련",
+  "ex": "I got a cramp in my leg while swimming.",
+  "exKo": "수영하다가 다리에 쥐가 났다.",
+  "order": [
+   "나는",
+   "났다",
+   "[쥐]가",
+   "내 다리에",
+   "수영하는 동안"
+  ],
+  "set": "daily",
+  "rank": 772,
+  "tag": "health",
+  "note": "생리통은 cramps (복수)"
+ },
+ {
+  "id": "dl0773",
+  "w": "sprain",
+  "pos": "v. / n.",
+  "ko": "(발목 등을) 삐다",
+  "ex": "I sprained my ankle playing soccer.",
+  "f": "sprained",
+  "exKo": "축구하다가 발목을 삐었다.",
+  "order": [
+   "나는",
+   "[삐었다]",
+   "내 발목을",
+   "축구하다가"
+  ],
+  "set": "daily",
+  "rank": 773,
+  "tag": "health",
+  "note": "twist도 같은 뜻으로 씀"
+ },
+ {
+  "id": "dl0774",
+  "w": "allergy",
+  "pos": "n.",
+  "ko": "알레르기",
+  "ex": "I have an allergy to cats.",
+  "exKo": "나는 고양이 알레르기가 있다.",
+  "order": [
+   "나는",
+   "있다",
+   "[알레르기]가",
+   "고양이에"
+  ],
+  "set": "daily",
+  "rank": 774,
+  "tag": "health",
+  "note": "발음 [앨러지]"
+ },
+ {
+  "id": "dl0775",
+  "w": "allergic",
+  "pos": "adj.",
+  "ko": "알레르기가 있는",
+  "ex": "My wife is allergic to peanuts.",
+  "exKo": "아내는 땅콩 알레르기가 있다.",
+  "order": [
+   "내 아내는",
+   "[알레르기가 있다]",
+   "땅콩에"
+  ],
+  "set": "daily",
+  "rank": 775,
+  "tag": "health",
+  "note": "be allergic to ~"
+ },
+ {
+  "id": "dl0776",
+  "w": "hay fever",
+  "pos": "n.",
+  "ko": "꽃가루 알레르기; 비염",
+  "ex": "My hay fever is bad every April.",
+  "exKo": "매년 4월이면 꽃가루 알레르기가 심하다.",
+  "order": [
+   "나의 [꽃가루 알레르기]는",
+   "심하다",
+   "매년 4월"
+  ],
+  "set": "daily",
+  "rank": 776,
+  "tag": "health"
+ },
+ {
+  "id": "dl0777",
+  "w": "asthma",
+  "pos": "n.",
+  "ko": "천식",
+  "ex": "My daughter uses an inhaler for her asthma.",
+  "exKo": "딸은 천식 때문에 흡입기를 쓴다.",
+  "order": [
+   "내 딸은",
+   "쓴다",
+   "흡입기를",
+   "그녀의 [천식] 때문에"
+  ],
+  "set": "daily",
+  "rank": 777,
+  "tag": "health",
+  "note": "th는 묵음 [애즈마]"
+ },
+ {
+  "id": "dl0778",
+  "w": "flu",
+  "pos": "n.",
+  "ko": "독감",
+  "ex": "I was in bed with the flu all week.",
+  "exKo": "독감으로 일주일 내내 누워 있었다.",
+  "order": [
+   "나는",
+   "누워 있었다",
+   "[독감]으로",
+   "일주일 내내"
+  ],
+  "set": "daily",
+  "rank": 778,
+  "tag": "health",
+  "note": "감기 = cold, 독감 = flu"
+ },
+ {
+  "id": "dl0779",
+  "w": "infection",
+  "pos": "n.",
+  "ko": "감염; 염증",
+  "ex": "The doctor said it's a small infection.",
+  "exKo": "의사가 가벼운 감염이라고 했다.",
+  "order": [
+   "의사가",
+   "말했다",
+   "그것은 작은 [감염]이라고"
+  ],
+  "set": "daily",
+  "rank": 779,
+  "tag": "health"
+ },
+ {
+  "id": "dl0780",
+  "w": "inflamed",
+  "pos": "adj.",
+  "ko": "염증이 생긴; 빨갛게 부은",
+  "ex": "My throat is red and inflamed.",
+  "exKo": "목이 빨갛게 부어 염증이 생겼다.",
+  "order": [
+   "내 목은",
+   "빨갛고",
+   "[염증이 생겼다]"
+  ],
+  "set": "daily",
+  "rank": 780,
+  "tag": "health"
+ },
+ {
+  "id": "dl0781",
+  "w": "hangover",
+  "pos": "n.",
+  "ko": "숙취",
+  "ex": "I have a hangover from last night's dinner party.",
+  "exKo": "어젯밤 회식 때문에 숙취가 있다.",
+  "order": [
+   "나는",
+   "있다",
+   "[숙취]가",
+   "어젯밤 저녁 모임으로"
+  ],
+  "set": "daily",
+  "rank": 781,
+  "tag": "health"
+ },
+ {
+  "id": "dl0782",
+  "w": "insomnia",
+  "pos": "n.",
+  "ko": "불면증",
+  "ex": "Stress gave me insomnia last month.",
+  "exKo": "지난달 스트레스로 불면증이 생겼다.",
+  "order": [
+   "스트레스가",
+   "줬다",
+   "나에게",
+   "[불면증]을",
+   "지난달"
+  ],
+  "set": "daily",
+  "rank": 782,
+  "tag": "health"
+ },
+ {
+  "id": "dl0783",
+  "w": "constipation",
+  "pos": "n.",
+  "ko": "변비",
+  "ex": "Drink more water to help with constipation.",
+  "exKo": "변비에는 물을 더 많이 마셔.",
+  "order": [
+   "마셔",
+   "더 많은 물을",
+   "돕기 위해",
+   "[변비]를"
+  ],
+  "set": "daily",
+  "rank": 783,
+  "tag": "health"
+ },
+ {
+  "id": "dl0784",
+  "w": "indigestion",
+  "pos": "n.",
+  "ko": "소화 불량; 체함",
+  "ex": "Eating too fast gives me indigestion.",
+  "exKo": "너무 빨리 먹으면 체한다.",
+  "order": [
+   "너무 빨리 먹는 것은",
+   "준다",
+   "나에게",
+   "[소화 불량]을"
+  ],
+  "set": "daily",
+  "rank": 784,
+  "tag": "health"
+ },
+ {
+  "id": "dl0785",
+  "w": "heartburn",
+  "pos": "n.",
+  "ko": "속 쓰림",
+  "ex": "Spicy food gives me heartburn.",
+  "exKo": "매운 음식을 먹으면 속이 쓰리다.",
+  "order": [
+   "매운 음식은",
+   "준다",
+   "나에게",
+   "[속 쓰림]을"
+  ],
+  "set": "daily",
+  "rank": 785,
+  "tag": "health",
+  "note": "심장 병이 아님"
+ },
+ {
+  "id": "dl0786",
+  "w": "migraine",
+  "pos": "n.",
+  "ko": "편두통",
+  "ex": "She stayed home with a bad migraine.",
+  "exKo": "그녀는 심한 편두통으로 집에 있었다.",
+  "order": [
+   "그녀는",
+   "집에 있었다",
+   "심한 [편두통]으로"
+  ],
+  "set": "daily",
+  "rank": 786,
+  "tag": "health",
+  "note": "[마이그레인]"
+ },
+ {
+  "id": "dl0787",
+  "w": "numb",
+  "pos": "adj.",
+  "ko": "감각이 없는; 저린",
+  "ex": "My leg went numb after sitting on the floor.",
+  "exKo": "바닥에 앉아 있었더니 다리가 저렸다.",
+  "order": [
+   "내 다리가",
+   "[저렸다]",
+   "바닥에 앉은 후"
+  ],
+  "set": "daily",
+  "rank": 787,
+  "tag": "health",
+  "note": "b는 묵음 [넘]"
+ },
+ {
+  "id": "dl0788",
+  "w": "stiff neck",
+  "pos": "n.",
+  "ko": "목이 뻐근함",
+  "ex": "I woke up with a stiff neck.",
+  "exKo": "자고 일어났더니 목이 뻐근했다.",
+  "order": [
+   "나는",
+   "깼다",
+   "[뻐근한 목]과 함께"
+  ],
+  "set": "daily",
+  "rank": 788,
+  "tag": "health",
+  "note": "stiff = 뻣뻣한"
+ },
+ {
+  "id": "dl0789",
+  "w": "sharp pain",
+  "pos": "n.",
+  "ko": "찌르는 듯한 통증",
+  "ex": "I feel a sharp pain in my side.",
+  "exKo": "옆구리가 찌르는 듯이 아프다.",
+  "order": [
+   "나는",
+   "느낀다",
+   "[찌르는 듯한 통증]을",
+   "내 옆구리에"
+  ],
+  "set": "daily",
+  "rank": 789,
+  "tag": "health",
+  "note": "둔한 통증 = dull pain"
+ },
+ {
+  "id": "dl0790",
+  "w": "throbbing",
+  "pos": "adj.",
+  "ko": "욱신거리는",
+  "ex": "I have a throbbing pain in my tooth.",
+  "exKo": "이가 욱신거린다.",
+  "order": [
+   "나는",
+   "있다",
+   "[욱신거리는] 통증이",
+   "내 이에"
+  ],
+  "set": "daily",
+  "rank": 790,
+  "tag": "health"
+ },
+ {
+  "id": "dl0791",
+  "w": "ache",
+  "pos": "n. / v.",
+  "ko": "아픔; 아프다",
+  "ex": "My whole body aches after the hike.",
+  "f": "aches",
+  "exKo": "등산 후에 온몸이 쑤신다.",
+  "order": [
+   "내 온몸이",
+   "[쑤신다]",
+   "등산 후에"
+  ],
+  "set": "daily",
+  "rank": 791,
+  "tag": "health",
+  "note": "headache, toothache처럼 합쳐 씀"
+ },
+ {
+  "id": "dl0792",
+  "w": "sore muscles",
+  "pos": "n.",
+  "ko": "근육통",
+  "ex": "I have sore muscles after the gym.",
+  "exKo": "헬스장 다녀와서 근육이 뭉쳤다.",
+  "order": [
+   "나는",
+   "있다",
+   "[근육통]이",
+   "헬스장 후에"
+  ],
+  "set": "daily",
+  "rank": 792,
+  "tag": "health"
+ },
+ {
+  "id": "dl0793",
+  "w": "hoarse",
+  "pos": "adj.",
+  "ko": "(목소리가) 쉰",
+  "ex": "My voice is hoarse from singing.",
+  "exKo": "노래를 불렀더니 목이 쉬었다.",
+  "order": [
+   "내 목소리가",
+   "[쉬었다]",
+   "노래해서"
+  ],
+  "set": "daily",
+  "rank": 793,
+  "tag": "health"
+ },
+ {
+  "id": "dl0794",
+  "w": "lose my voice",
+  "pos": "expr.",
+  "ko": "목소리가 안 나오다",
+  "ex": "I lost my voice after the concert.",
+  "f": "lost my voice",
+  "exKo": "콘서트 후에 목소리가 안 나왔다.",
+  "order": [
+   "나는",
+   "[목소리를 잃었다]",
+   "콘서트 후에"
+  ],
+  "set": "daily",
+  "rank": 794,
+  "tag": "health",
+  "note": "주어에 맞게 lose your/his voice"
+ },
+ {
+  "id": "dl0795",
+  "w": "hiccups",
+  "pos": "n.",
+  "ko": "딸꾹질",
+  "ex": "I can't stop these hiccups.",
+  "exKo": "딸꾹질이 안 멈춘다.",
+  "order": [
+   "나는",
+   "멈출 수 없다",
+   "이 [딸꾹질]을"
+  ],
+  "set": "daily",
+  "rank": 795,
+  "tag": "health",
+  "note": "have the hiccups"
+ },
+ {
+  "id": "dl0796",
+  "w": "burp",
+  "pos": "v. / n.",
+  "ko": "트림(하다)",
+  "ex": "It's rude to burp at the table.",
+  "exKo": "식탁에서 트림하는 것은 무례하다.",
+  "order": [
+   "무례하다",
+   "[트림하는 것]은",
+   "식탁에서"
+  ],
+  "set": "daily",
+  "rank": 796,
+  "tag": "health"
+ },
+ {
+  "id": "dl0797",
+  "w": "short of breath",
+  "pos": "adj.",
+  "ko": "숨이 찬",
+  "ex": "I get short of breath when I run.",
+  "exKo": "뛰면 숨이 찬다.",
+  "order": [
+   "나는",
+   "[숨이 차게] 된다",
+   "내가 뛸 때"
+  ],
+  "set": "daily",
+  "rank": 797,
+  "tag": "health"
+ },
+ {
+  "id": "dl0798",
+  "w": "flushed",
+  "pos": "adj.",
+  "ko": "(얼굴이) 붉어진; 상기된",
+  "ex": "Your face looks flushed; do you have a fever?",
+  "exKo": "얼굴이 빨개 보여, 열 있어?",
+  "order": [
+   "너의 얼굴이",
+   "보인다",
+   "[붉어진]",
+   "너는 열이 있니"
+  ],
+  "set": "daily",
+  "rank": 798,
+  "tag": "health"
+ },
+ {
+  "id": "dl0799",
+  "w": "sunburn",
+  "pos": "n.",
+  "ko": "햇볕에 심하게 탐",
+  "ex": "I got a bad sunburn at the beach.",
+  "exKo": "해변에서 햇볕에 심하게 탔다.",
+  "order": [
+   "나는",
+   "얻었다",
+   "심한 [햇볕 화상]을",
+   "해변에서"
+  ],
+  "set": "daily",
+  "rank": 799,
+  "tag": "health",
+  "note": "보기 좋게 탄 것은 tan"
+ },
+ {
+  "id": "dl0800",
+  "w": "food poisoning",
+  "pos": "n.",
+  "ko": "식중독",
+  "ex": "I got food poisoning from bad seafood.",
+  "exKo": "상한 해산물을 먹고 식중독에 걸렸다.",
+  "order": [
+   "나는",
+   "걸렸다",
+   "[식중독]에",
+   "상한 해산물로부터"
+  ],
+  "set": "daily",
+  "rank": 800,
+  "tag": "health"
+ },
+ {
+  "id": "dl0801",
+  "w": "stomach bug",
+  "pos": "n.",
+  "ko": "장염; 배탈",
+  "ex": "There's a stomach bug going around.",
+  "exKo": "요즘 장염이 돌고 있다.",
+  "order": [
+   "있다",
+   "[장염]이",
+   "돌고 있는"
+  ],
+  "set": "daily",
+  "rank": 801,
+  "tag": "health",
+  "note": "going around = 유행하고 있는"
+ },
+ {
+  "id": "dl0802",
+  "w": "pink eye",
+  "pos": "n.",
+  "ko": "결막염; 눈병",
+  "ex": "My son got pink eye at school.",
+  "exKo": "아들이 학교에서 눈병이 옮았다.",
+  "order": [
+   "내 아들은",
+   "걸렸다",
+   "[눈병]에",
+   "학교에서"
+  ],
+  "set": "daily",
+  "rank": 802,
+  "tag": "health"
+ },
+ {
+  "id": "dl0803",
+  "w": "earache",
+  "pos": "n.",
+  "ko": "귀 통증",
+  "ex": "My daughter woke up with an earache.",
+  "exKo": "딸이 귀가 아프다며 깼다.",
+  "order": [
+   "내 딸은",
+   "깼다",
+   "[귀 통증]과 함께"
+  ],
+  "set": "daily",
+  "rank": 803,
+  "tag": "health"
+ },
+ {
+  "id": "dl0804",
+  "w": "eye strain",
+  "pos": "n.",
+  "ko": "눈의 피로",
+  "ex": "Looking at screens all day causes eye strain.",
+  "exKo": "종일 화면을 보면 눈이 피로해진다.",
+  "order": [
+   "화면을 보는 것은",
+   "하루 종일",
+   "일으킨다",
+   "[눈의 피로]를"
+  ],
+  "set": "daily",
+  "rank": 804,
+  "tag": "health"
+ },
+ {
+  "id": "dl0805",
+  "w": "slipped disc",
+  "pos": "n.",
+  "ko": "디스크 (추간판 탈출증)",
+  "ex": "My father has a slipped disc in his back.",
+  "exKo": "아버지는 허리 디스크가 있다.",
+  "order": [
+   "내 아버지는",
+   "있다",
+   "[디스크]가",
+   "그의 허리에"
+  ],
+  "set": "daily",
+  "rank": 805,
+  "tag": "health",
+  "note": "그냥 disc라고 하면 안 통함"
+ },
+ {
+  "id": "dl0806",
+  "w": "splinter",
+  "pos": "n.",
+  "ko": "가시 (나무 조각)",
+  "ex": "I got a splinter in my finger.",
+  "exKo": "손가락에 가시가 박혔다.",
+  "order": [
+   "나는",
+   "박혔다",
+   "[가시]가",
+   "내 손가락에"
+  ],
+  "set": "daily",
+  "rank": 806,
+  "tag": "health"
+ },
+ {
+  "id": "dl0807",
+  "w": "mosquito bite",
+  "pos": "n.",
+  "ko": "모기 물린 곳",
+  "ex": "Don't scratch that mosquito bite.",
+  "exKo": "모기 물린 데 긁지 마.",
+  "order": [
+   "긁지 마",
+   "그 [모기 물린 곳]을"
+  ],
+  "set": "daily",
+  "rank": 807,
+  "tag": "health"
+ },
+ {
+  "id": "dl0808",
+  "w": "eczema",
+  "pos": "n.",
+  "ko": "습진; 아토피",
+  "ex": "My son has eczema on his hands.",
+  "exKo": "아들 손에 습진이 있다.",
+  "order": [
+   "내 아들은",
+   "있다",
+   "[습진]이",
+   "그의 손에"
+  ],
+  "set": "daily",
+  "rank": 808,
+  "tag": "health",
+  "note": "아토피 피부염도 보통 eczema"
+ },
+ {
+  "id": "dl0809",
+  "w": "contagious",
+  "pos": "adj.",
+  "ko": "전염성의; 옮는",
+  "ex": "Don't worry, it's not contagious.",
+  "exKo": "걱정 마, 전염되는 거 아니야.",
+  "order": [
+   "걱정 마",
+   "그것은",
+   "[전염성]이 아니다"
+  ],
+  "set": "daily",
+  "rank": 809,
+  "tag": "health"
+ },
+ {
+  "id": "dl0810",
+  "w": "unconscious",
+  "pos": "adj.",
+  "ko": "의식이 없는",
+  "ex": "The man was unconscious when the ambulance came.",
+  "exKo": "구급차가 왔을 때 그 남자는 의식이 없었다.",
+  "order": [
+   "그 남자는",
+   "[의식이 없었다]",
+   "구급차가 왔을 때"
+  ],
+  "set": "daily",
+  "rank": 810,
+  "tag": "health"
+ },
+ {
+  "id": "dl0811",
+  "w": "pharmacy",
+  "pos": "n.",
+  "ko": "약국",
+  "ex": "Is there a pharmacy open on Sunday?",
+  "exKo": "일요일에 여는 약국이 있나요?",
+  "order": [
+   "있나요",
+   "[약국]이",
+   "열려 있는",
+   "일요일에"
+  ],
+  "set": "daily",
+  "rank": 811,
+  "tag": "health",
+  "note": "미국에서는 drugstore도 씀"
+ },
+ {
+  "id": "dl0812",
+  "w": "pharmacist",
+  "pos": "n.",
+  "ko": "약사",
+  "ex": "Ask the pharmacist how to take this.",
+  "exKo": "이걸 어떻게 먹는지 약사에게 물어봐.",
+  "order": [
+   "물어봐",
+   "[약사]에게",
+   "이걸 어떻게 먹는지"
+  ],
+  "set": "daily",
+  "rank": 812,
+  "tag": "health"
+ },
+ {
+  "id": "dl0813",
+  "w": "prescription",
+  "pos": "n.",
+  "ko": "처방전; 처방약",
+  "ex": "You need a prescription for this medicine.",
+  "exKo": "이 약은 처방전이 필요해요.",
+  "order": [
+   "당신은",
+   "필요하다",
+   "[처방전]이",
+   "이 약을 위해"
+  ],
+  "set": "daily",
+  "rank": 813,
+  "tag": "health"
+ },
+ {
+  "id": "dl0814",
+  "w": "painkiller",
+  "pos": "n.",
+  "ko": "진통제",
+  "ex": "I took a painkiller for my headache.",
+  "exKo": "두통 때문에 진통제를 먹었다.",
+  "order": [
+   "나는",
+   "먹었다",
+   "[진통제]를",
+   "내 두통 때문에"
+  ],
+  "set": "daily",
+  "rank": 814,
+  "tag": "health"
+ },
+ {
+  "id": "dl0815",
+  "w": "pill",
+  "pos": "n.",
+  "ko": "알약",
+  "ex": "Take one pill after each meal.",
+  "exKo": "매 식후 한 알씩 드세요.",
+  "order": [
+   "드세요",
+   "한 [알]을",
+   "매 식사 후에"
+  ],
+  "set": "daily",
+  "rank": 815,
+  "tag": "health",
+  "note": "약을 먹다 = take medicine"
+ },
+ {
+  "id": "dl0816",
+  "w": "tablet",
+  "pos": "n.",
+  "ko": "알약; 태블릿 PC",
+  "ex": "Take two tablets with water.",
+  "f": "tablets",
+  "exKo": "물과 함께 두 알 드세요.",
+  "order": [
+   "드세요",
+   "두 [알]을",
+   "물과 함께"
+  ],
+  "set": "daily",
+  "rank": 816,
+  "tag": "health"
+ },
+ {
+  "id": "dl0817",
+  "w": "cold medicine",
+  "pos": "n.",
+  "ko": "감기약",
+  "ex": "This cold medicine makes me sleepy.",
+  "exKo": "이 감기약은 졸리게 한다.",
+  "order": [
+   "이 [감기약]은",
+   "만든다",
+   "나를",
+   "졸리게"
+  ],
+  "set": "daily",
+  "rank": 817,
+  "tag": "health"
+ },
+ {
+  "id": "dl0818",
+  "w": "cough syrup",
+  "pos": "n.",
+  "ko": "기침 시럽",
+  "ex": "Give the child some cough syrup before bed.",
+  "exKo": "자기 전에 아이에게 기침 시럽을 먹여.",
+  "order": [
+   "줘",
+   "아이에게",
+   "약간의 [기침 시럽]을",
+   "자기 전에"
+  ],
+  "set": "daily",
+  "rank": 818,
+  "tag": "health"
+ },
+ {
+  "id": "dl0819",
+  "w": "antibiotics",
+  "pos": "n.",
+  "ko": "항생제",
+  "ex": "Finish all your antibiotics, even if you feel better.",
+  "exKo": "나아져도 항생제는 다 먹어.",
+  "order": [
+   "끝내",
+   "너의 모든 [항생제]를",
+   "네가 나아져도"
+  ],
+  "set": "daily",
+  "rank": 819,
+  "tag": "health"
+ },
+ {
+  "id": "dl0820",
+  "w": "over-the-counter",
+  "pos": "adj.",
+  "ko": "(처방전 없이) 살 수 있는",
+  "ex": "You can buy this over-the-counter medicine anywhere.",
+  "exKo": "이 일반의약품은 어디서나 살 수 있다.",
+  "order": [
+   "너는",
+   "살 수 있다",
+   "이 [처방전 없이 사는] 약을",
+   "어디서나"
+  ],
+  "set": "daily",
+  "rank": 820,
+  "tag": "health",
+  "note": "OTC로 줄여 씀"
+ },
+ {
+  "id": "dl0821",
+  "w": "eye drops",
+  "pos": "n.",
+  "ko": "안약",
+  "ex": "I use eye drops when my eyes are dry.",
+  "exKo": "눈이 건조할 때 안약을 넣는다.",
+  "order": [
+   "나는",
+   "쓴다",
+   "[안약]을",
+   "내 눈이 건조할 때"
+  ],
+  "set": "daily",
+  "rank": 821,
+  "tag": "health"
+ },
+ {
+  "id": "dl0822",
+  "w": "ointment",
+  "pos": "n.",
+  "ko": "연고",
+  "ex": "Put this ointment on the cut twice a day.",
+  "exKo": "하루 두 번 상처에 이 연고를 바르세요.",
+  "order": [
+   "바르세요",
+   "이 [연고]를",
+   "상처에",
+   "하루 두 번"
+  ],
+  "set": "daily",
+  "rank": 822,
+  "tag": "health"
+ },
+ {
+  "id": "dl0823",
+  "w": "bandage",
+  "pos": "n.",
+  "ko": "붕대",
+  "ex": "The nurse wrapped a bandage around my wrist.",
+  "exKo": "간호사가 내 손목에 붕대를 감아 줬다.",
+  "order": [
+   "간호사가",
+   "감았다",
+   "[붕대]를",
+   "내 손목에"
+  ],
+  "set": "daily",
+  "rank": 823,
+  "tag": "health"
+ },
+ {
+  "id": "dl0824",
+  "w": "band-aid",
+  "pos": "n.",
+  "ko": "반창고; 일회용 밴드",
+  "ex": "Do you have a band-aid? I cut my finger.",
+  "exKo": "밴드 있어? 손가락을 베었어.",
+  "order": [
+   "너 있니",
+   "[반창고]",
+   "나는 베었다",
+   "내 손가락을"
+  ],
+  "set": "daily",
+  "rank": 824,
+  "tag": "health",
+  "note": "상표명에서 온 말, 영국은 plaster"
+ },
+ {
+  "id": "dl0825",
+  "w": "sleeping pill",
+  "pos": "n.",
+  "ko": "수면제",
+  "ex": "Don't take a sleeping pill with alcohol.",
+  "exKo": "수면제를 술과 함께 먹지 마.",
+  "order": [
+   "먹지 마",
+   "[수면제]를",
+   "술과 함께"
+  ],
+  "set": "daily",
+  "rank": 825,
+  "tag": "health"
+ },
+ {
+  "id": "dl0826",
+  "w": "side effect",
+  "pos": "n.",
+  "ko": "부작용",
+  "ex": "Feeling sleepy is a common side effect.",
+  "exKo": "졸린 것은 흔한 부작용이다.",
+  "order": [
+   "졸린 것은",
+   "흔한 [부작용]이다"
+  ],
+  "set": "daily",
+  "rank": 826,
+  "tag": "health",
+  "note": "보통 복수 side effects"
+ },
+ {
+  "id": "dl0827",
+  "w": "vaccine",
+  "pos": "n.",
+  "ko": "백신",
+  "ex": "Did you get the flu vaccine this year?",
+  "exKo": "올해 독감 백신 맞았어?",
+  "order": [
+   "너는 맞았니",
+   "독감 [백신]을",
+   "올해"
+  ],
+  "set": "daily",
+  "rank": 827,
+  "tag": "health"
+ },
+ {
+  "id": "dl0828",
+  "w": "injection",
+  "pos": "n.",
+  "ko": "주사",
+  "ex": "The nurse gave me an injection in my arm.",
+  "exKo": "간호사가 팔에 주사를 놔 줬다.",
+  "order": [
+   "간호사가",
+   "줬다",
+   "나에게",
+   "[주사]를",
+   "내 팔에"
+  ],
+  "set": "daily",
+  "rank": 828,
+  "tag": "health",
+  "note": "일상에서는 shot을 더 씀"
+ },
+ {
+  "id": "dl0829",
+  "w": "checkup",
+  "pos": "n.",
+  "ko": "건강 검진; 정기 검사",
+  "ex": "I go for a checkup once a year.",
+  "exKo": "나는 1년에 한 번 건강 검진을 받는다.",
+  "order": [
+   "나는",
+   "간다",
+   "[건강 검진]에",
+   "1년에 한 번"
+  ],
+  "set": "daily",
+  "rank": 829,
+  "tag": "health",
+  "note": "check-up으로도 씀"
+ },
+ {
+  "id": "dl0830",
+  "w": "blood test",
+  "pos": "n.",
+  "ko": "혈액 검사",
+  "ex": "Don't eat anything before your blood test.",
+  "exKo": "혈액 검사 전에는 아무것도 먹지 마.",
+  "order": [
+   "먹지 마",
+   "아무것도",
+   "너의 [혈액 검사] 전에"
+  ],
+  "set": "daily",
+  "rank": 830,
+  "tag": "health"
+ },
+ {
+  "id": "dl0831",
+  "w": "blood pressure",
+  "pos": "n.",
+  "ko": "혈압",
+  "ex": "The nurse checked my blood pressure.",
+  "exKo": "간호사가 내 혈압을 쟀다.",
+  "order": [
+   "간호사가",
+   "쟀다",
+   "나의 [혈압]을"
+  ],
+  "set": "daily",
+  "rank": 831,
+  "tag": "health"
+ },
+ {
+  "id": "dl0832",
+  "w": "high blood pressure",
+  "pos": "n.",
+  "ko": "고혈압",
+  "ex": "My father takes medicine for high blood pressure.",
+  "exKo": "아버지는 고혈압 약을 드신다.",
+  "order": [
+   "내 아버지는",
+   "드신다",
+   "약을",
+   "[고혈압]을 위해"
+  ],
+  "set": "daily",
+  "rank": 832,
+  "tag": "health"
+ },
+ {
+  "id": "dl0833",
+  "w": "X-ray",
+  "pos": "n.",
+  "ko": "엑스레이",
+  "ex": "The doctor wants to take an X-ray of your knee.",
+  "exKo": "의사가 무릎 엑스레이를 찍으려고 한다.",
+  "order": [
+   "의사가",
+   "원한다",
+   "찍기를",
+   "[엑스레이]를",
+   "너의 무릎의"
+  ],
+  "set": "daily",
+  "rank": 833,
+  "tag": "health"
+ },
+ {
+  "id": "dl0834",
+  "w": "MRI",
+  "pos": "abbr.",
+  "ko": "MRI 검사",
+  "ex": "I'm getting an MRI for my back next week.",
+  "exKo": "다음 주에 허리 MRI를 찍는다.",
+  "order": [
+   "나는",
+   "받는다",
+   "[MRI]를",
+   "내 허리를 위해",
+   "다음 주에"
+  ],
+  "set": "daily",
+  "rank": 834,
+  "tag": "health"
+ },
+ {
+  "id": "dl0835",
+  "w": "CT scan",
+  "pos": "n.",
+  "ko": "CT 촬영",
+  "ex": "The CT scan showed nothing serious.",
+  "exKo": "CT 촬영 결과 심각한 건 없었다.",
+  "order": [
+   "[CT 촬영]은",
+   "보여 줬다",
+   "심각한 것은 없음을"
+  ],
+  "set": "daily",
+  "rank": 835,
+  "tag": "health"
+ },
+ {
+  "id": "dl0836",
+  "w": "ultrasound",
+  "pos": "n.",
+  "ko": "초음파 (검사)",
+  "ex": "We saw our baby on the ultrasound.",
+  "exKo": "초음파로 우리 아기를 봤다.",
+  "order": [
+   "우리는",
+   "봤다",
+   "우리 아기를",
+   "[초음파]로"
+  ],
+  "set": "daily",
+  "rank": 836,
+  "tag": "health"
+ },
+ {
+  "id": "dl0837",
+  "w": "endoscopy",
+  "pos": "n.",
+  "ko": "내시경 검사",
+  "ex": "I had an endoscopy during my health checkup.",
+  "exKo": "건강 검진 때 내시경을 받았다.",
+  "order": [
+   "나는",
+   "받았다",
+   "[내시경 검사]를",
+   "나의 건강 검진 동안"
+  ],
+  "set": "daily",
+  "rank": 837,
+  "tag": "health",
+  "note": "위내시경 = gastroscopy"
+ },
+ {
+  "id": "dl0838",
+  "w": "emergency room",
+  "pos": "n.",
+  "ko": "응급실",
+  "ex": "We took him to the emergency room at midnight.",
+  "exKo": "우리는 자정에 그를 응급실로 데려갔다.",
+  "order": [
+   "우리는",
+   "데려갔다",
+   "그를",
+   "[응급실]로",
+   "자정에"
+  ],
+  "set": "daily",
+  "rank": 838,
+  "tag": "health",
+  "note": "ER로 줄여 씀"
+ },
+ {
+  "id": "dl0839",
+  "w": "clinic",
+  "pos": "n.",
+  "ko": "의원; 병원",
+  "ex": "There's a small clinic near my office.",
+  "exKo": "사무실 근처에 작은 의원이 있다.",
+  "order": [
+   "있다",
+   "작은 [의원]이",
+   "내 사무실 근처에"
+  ],
+  "set": "daily",
+  "rank": 839,
+  "tag": "health",
+  "note": "동네 병원은 clinic"
+ },
+ {
+  "id": "dl0840",
+  "w": "family doctor",
+  "pos": "n.",
+  "ko": "주치의; 동네 의사",
+  "ex": "Talk to your family doctor first.",
+  "exKo": "먼저 주치의와 상의해 봐.",
+  "order": [
+   "이야기해",
+   "너의 [주치의]와",
+   "먼저"
+  ],
+  "set": "daily",
+  "rank": 840,
+  "tag": "health"
+ },
+ {
+  "id": "dl0841",
+  "w": "specialist",
+  "pos": "n.",
+  "ko": "전문의; 전문가",
+  "ex": "My doctor sent me to a heart specialist.",
+  "exKo": "의사가 나를 심장 전문의에게 보냈다.",
+  "order": [
+   "내 의사가",
+   "보냈다",
+   "나를",
+   "심장 [전문의]에게"
+  ],
+  "set": "daily",
+  "rank": 841,
+  "tag": "health"
+ },
+ {
+  "id": "dl0842",
+  "w": "pediatrician",
+  "pos": "n.",
+  "ko": "소아과 의사",
+  "ex": "We take our baby to the pediatrician every month.",
+  "exKo": "매달 아기를 소아과에 데려간다.",
+  "order": [
+   "우리는",
+   "데려간다",
+   "우리 아기를",
+   "[소아과 의사]에게",
+   "매달"
+  ],
+  "set": "daily",
+  "rank": 842,
+  "tag": "health"
+ },
+ {
+  "id": "dl0843",
+  "w": "dermatologist",
+  "pos": "n.",
+  "ko": "피부과 의사",
+  "ex": "I saw a dermatologist about my acne.",
+  "exKo": "여드름 때문에 피부과 의사를 만났다.",
+  "order": [
+   "나는",
+   "만났다",
+   "[피부과 의사]를",
+   "나의 여드름에 대해"
+  ],
+  "set": "daily",
+  "rank": 843,
+  "tag": "health"
+ },
+ {
+  "id": "dl0844",
+  "w": "eye doctor",
+  "pos": "n.",
+  "ko": "안과 의사",
+  "ex": "I need to see an eye doctor; my eyes hurt.",
+  "exKo": "눈이 아파서 안과에 가야겠다.",
+  "order": [
+   "나는",
+   "봐야 한다",
+   "[안과 의사]를",
+   "내 눈이 아프다"
+  ],
+  "set": "daily",
+  "rank": 844,
+  "tag": "health"
+ },
+ {
+  "id": "dl0845",
+  "w": "waiting room",
+  "pos": "n.",
+  "ko": "대기실",
+  "ex": "I waited an hour in the waiting room.",
+  "exKo": "대기실에서 한 시간을 기다렸다.",
+  "order": [
+   "나는",
+   "기다렸다",
+   "한 시간",
+   "[대기실]에서"
+  ],
+  "set": "daily",
+  "rank": 845,
+  "tag": "health"
+ },
+ {
+  "id": "dl0846",
+  "w": "medical history",
+  "pos": "n.",
+  "ko": "병력; 진료 기록",
+  "ex": "The doctor asked about my medical history.",
+  "exKo": "의사가 내 병력을 물었다.",
+  "order": [
+   "의사가",
+   "물었다",
+   "나의 [병력]에 대해"
+  ],
+  "set": "daily",
+  "rank": 846,
+  "tag": "health"
+ },
+ {
+  "id": "dl0847",
+  "w": "hospitalized",
+  "pos": "adj.",
+  "ko": "입원한",
+  "ex": "My grandmother was hospitalized for a week.",
+  "exKo": "할머니가 일주일 동안 입원하셨다.",
+  "order": [
+   "내 할머니는",
+   "[입원하셨다]",
+   "일주일 동안"
+  ],
+  "set": "daily",
+  "rank": 847,
+  "tag": "health",
+  "note": "be in the hospital도 같은 뜻"
+ },
+ {
+  "id": "dl0848",
+  "w": "outpatient",
+  "pos": "n. / adj.",
+  "ko": "외래 환자(의)",
+  "ex": "The surgery is outpatient, so I can go home today.",
+  "exKo": "외래 수술이라서 오늘 집에 갈 수 있다.",
+  "order": [
+   "그 수술은",
+   "[외래]다",
+   "그래서 나는 집에 갈 수 있다",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 848,
+  "tag": "health",
+  "note": "입원 환자 = inpatient"
+ },
+ {
+  "id": "dl0849",
+  "w": "IV",
+  "pos": "abbr.",
+  "ko": "링거; 정맥 주사",
+  "ex": "The nurse put an IV in my arm.",
+  "exKo": "간호사가 팔에 링거를 꽂았다.",
+  "order": [
+   "간호사가",
+   "꽂았다",
+   "[링거]를",
+   "내 팔에"
+  ],
+  "set": "daily",
+  "rank": 849,
+  "tag": "health",
+  "note": "'링거'는 영어로 IV (drip)"
+ },
+ {
+  "id": "dl0850",
+  "w": "stitches",
+  "pos": "n.",
+  "ko": "(상처) 꿰맨 바늘; 봉합",
+  "ex": "I needed five stitches on my chin.",
+  "exKo": "턱을 다섯 바늘 꿰맸다.",
+  "order": [
+   "나는",
+   "필요했다",
+   "다섯 [바늘]이",
+   "내 턱에"
+  ],
+  "set": "daily",
+  "rank": 850,
+  "tag": "health",
+  "note": "get stitches = 꿰매다"
+ },
+ {
+  "id": "dl0851",
+  "w": "crutches",
+  "pos": "n.",
+  "ko": "목발",
+  "ex": "He walked on crutches for a month.",
+  "exKo": "그는 한 달 동안 목발을 짚고 다녔다.",
+  "order": [
+   "그는",
+   "걸었다",
+   "[목발]로",
+   "한 달 동안"
+  ],
+  "set": "daily",
+  "rank": 851,
+  "tag": "health",
+  "note": "보통 복수형"
+ },
+ {
+  "id": "dl0852",
+  "w": "first aid",
+  "pos": "n.",
+  "ko": "응급 처치",
+  "ex": "Everyone should learn basic first aid.",
+  "exKo": "모두가 기본 응급 처치를 배워야 한다.",
+  "order": [
+   "모두가",
+   "배워야 한다",
+   "기본 [응급 처치]를"
+  ],
+  "set": "daily",
+  "rank": 852,
+  "tag": "health"
+ },
+ {
+  "id": "dl0853",
+  "w": "first aid kit",
+  "pos": "n.",
+  "ko": "구급상자",
+  "ex": "The first aid kit is in the office.",
+  "exKo": "구급상자는 사무실에 있다.",
+  "order": [
+   "[구급상자]는",
+   "있다",
+   "사무실에"
+  ],
+  "set": "daily",
+  "rank": 853,
+  "tag": "health"
+ },
+ {
+  "id": "dl0854",
+  "w": "CPR",
+  "pos": "abbr.",
+  "ko": "심폐소생술",
+  "ex": "He saved a life by doing CPR.",
+  "exKo": "그는 심폐소생술을 해서 생명을 구했다.",
+  "order": [
+   "그는",
+   "구했다",
+   "생명을",
+   "[심폐소생술]을 해서"
+  ],
+  "set": "daily",
+  "rank": 854,
+  "tag": "health"
+ },
+ {
+  "id": "dl0855",
+  "w": "paramedic",
+  "pos": "n.",
+  "ko": "구급대원",
+  "ex": "The paramedics arrived in five minutes.",
+  "f": "paramedics",
+  "exKo": "구급대원들이 5분 만에 도착했다.",
+  "order": [
+   "[구급대원]들이",
+   "도착했다",
+   "5분 만에"
+  ],
+  "set": "daily",
+  "rank": 855,
+  "tag": "health"
+ },
+ {
+  "id": "dl0856",
+  "w": "ice pack",
+  "pos": "n.",
+  "ko": "얼음주머니; 아이스팩",
+  "ex": "Put an ice pack on your knee.",
+  "exKo": "무릎에 얼음주머니를 대.",
+  "order": [
+   "대",
+   "[얼음주머니]를",
+   "너의 무릎에"
+  ],
+  "set": "daily",
+  "rank": 856,
+  "tag": "health"
+ },
+ {
+  "id": "dl0857",
+  "w": "heat pack",
+  "pos": "n.",
+  "ko": "핫팩; 찜질팩",
+  "ex": "A heat pack helps my back pain.",
+  "exKo": "찜질팩이 허리 통증에 도움이 된다.",
+  "order": [
+   "[찜질팩]이",
+   "돕는다",
+   "나의 허리 통증을"
+  ],
+  "set": "daily",
+  "rank": 857,
+  "tag": "health",
+  "note": "'핫팩'은 콩글리시"
+ },
+ {
+  "id": "dl0858",
+  "w": "antiseptic",
+  "pos": "n.",
+  "ko": "소독약",
+  "ex": "Clean the cut with antiseptic first.",
+  "exKo": "먼저 소독약으로 상처를 닦아.",
+  "order": [
+   "닦아",
+   "상처를",
+   "[소독약]으로",
+   "먼저"
+  ],
+  "set": "daily",
+  "rank": 858,
+  "tag": "health"
+ },
+ {
+  "id": "dl0859",
+  "w": "health insurance",
+  "pos": "n.",
+  "ko": "건강 보험",
+  "ex": "Does your health insurance cover dental care?",
+  "exKo": "네 건강 보험은 치과 치료도 돼?",
+  "order": [
+   "보장하니",
+   "너의 [건강 보험]이",
+   "치과 치료를"
+  ],
+  "set": "daily",
+  "rank": 859,
+  "tag": "health"
+ },
+ {
+  "id": "dl0860",
+  "w": "medical certificate",
+  "pos": "n.",
+  "ko": "진단서",
+  "ex": "My company needs a medical certificate for sick leave.",
+  "exKo": "회사에서 병가에 진단서를 요구한다.",
+  "order": [
+   "내 회사는",
+   "필요로 한다",
+   "[진단서]를",
+   "병가를 위해"
+  ],
+  "set": "daily",
+  "rank": 860,
+  "tag": "health",
+  "note": "doctor's note도 씀"
+ },
+ {
+  "id": "dl0861",
+  "w": "sick leave",
+  "pos": "n.",
+  "ko": "병가",
+  "ex": "I'm on sick leave until Friday.",
+  "exKo": "나는 금요일까지 병가 중이다.",
+  "order": [
+   "나는",
+   "[병가] 중이다",
+   "금요일까지"
+  ],
+  "set": "daily",
+  "rank": 861,
+  "tag": "health",
+  "note": "call in sick = 아파서 결근 연락하다"
+ },
+ {
+  "id": "dl0862",
+  "w": "recovery",
+  "pos": "n.",
+  "ko": "회복",
+  "ex": "I wish you a quick recovery.",
+  "exKo": "빨리 회복하시길 바랍니다.",
+  "order": [
+   "나는",
+   "바란다",
+   "당신에게",
+   "빠른 [회복]을"
+  ],
+  "set": "daily",
+  "rank": 862,
+  "tag": "health"
+ },
+ {
+  "id": "dl0863",
+  "w": "get well",
+  "pos": "expr.",
+  "ko": "병이 낫다; 회복하다",
+  "ex": "Get well soon! We miss you at work.",
+  "exKo": "빨리 나아! 회사에서 다들 보고 싶어 해.",
+  "order": [
+   "[나아]",
+   "빨리",
+   "우리는 너를 그리워한다",
+   "직장에서"
+  ],
+  "set": "daily",
+  "rank": 863,
+  "tag": "health",
+  "note": "Get well soon! = 쾌유를 빌어요"
+ },
+ {
+  "id": "dl0864",
+  "w": "physical therapy",
+  "pos": "n.",
+  "ko": "물리 치료",
+  "ex": "I go to physical therapy twice a week.",
+  "exKo": "일주일에 두 번 물리 치료를 받는다.",
+  "order": [
+   "나는",
+   "간다",
+   "[물리 치료]에",
+   "일주일에 두 번"
+  ],
+  "set": "daily",
+  "rank": 864,
+  "tag": "health"
+ },
+ {
+  "id": "dl0865",
+  "w": "acupuncture",
+  "pos": "n.",
+  "ko": "침술; 침 치료",
+  "ex": "Acupuncture helped my shoulder pain.",
+  "exKo": "침 치료가 어깨 통증에 도움이 됐다.",
+  "order": [
+   "[침 치료]는",
+   "도왔다",
+   "나의 어깨 통증을"
+  ],
+  "set": "daily",
+  "rank": 865,
+  "tag": "health"
+ },
+ {
+  "id": "dl0866",
+  "w": "mental health",
+  "pos": "n.",
+  "ko": "정신 건강",
+  "ex": "Taking breaks is good for your mental health.",
+  "exKo": "쉬는 시간은 정신 건강에 좋다.",
+  "order": [
+   "휴식을 갖는 것은",
+   "좋다",
+   "너의 [정신 건강]에"
+  ],
+  "set": "daily",
+  "rank": 866,
+  "tag": "health"
+ },
+ {
+  "id": "dl0867",
+  "w": "counseling",
+  "pos": "n.",
+  "ko": "상담",
+  "ex": "The company offers free counseling for workers.",
+  "exKo": "회사가 직원들에게 무료 상담을 제공한다.",
+  "order": [
+   "회사는",
+   "제공한다",
+   "무료 [상담]을",
+   "직원들에게"
+  ],
+  "set": "daily",
+  "rank": 867,
+  "tag": "health"
+ },
+ {
+  "id": "dl0868",
+  "w": "plastic surgery",
+  "pos": "n.",
+  "ko": "성형 수술",
+  "ex": "She had plastic surgery on her nose.",
+  "exKo": "그녀는 코 성형 수술을 했다.",
+  "order": [
+   "그녀는",
+   "했다",
+   "[성형 수술]을",
+   "그녀의 코에"
+  ],
+  "set": "daily",
+  "rank": 868,
+  "tag": "health"
+ },
+ {
+  "id": "dl0869",
+  "w": "thermometer",
+  "pos": "n.",
+  "ko": "체온계; 온도계",
+  "ex": "Use the thermometer to check his fever.",
+  "exKo": "체온계로 그의 열을 재 봐.",
+  "order": [
+   "써",
+   "[체온계]를",
+   "확인하려고",
+   "그의 열을"
+  ],
+  "set": "daily",
+  "rank": 869,
+  "tag": "health"
+ },
+ {
+  "id": "dl0870",
+  "w": "hand sanitizer",
+  "pos": "n.",
+  "ko": "손 소독제",
+  "ex": "There's hand sanitizer at the door.",
+  "exKo": "문 앞에 손 소독제가 있다.",
+  "order": [
+   "있다",
+   "[손 소독제]가",
+   "문에"
+  ],
+  "set": "daily",
+  "rank": 870,
+  "tag": "health"
+ },
+ {
+  "id": "dl0871",
+  "w": "wash hands",
+  "pos": "expr.",
+  "ko": "손을 씻다",
+  "ex": "Always wash your hands before you eat.",
+  "f": "wash your hands",
+  "exKo": "먹기 전에 항상 손을 씻어.",
+  "order": [
+   "항상",
+   "[손을 씻어]",
+   "먹기 전에"
+  ],
+  "set": "daily",
+  "rank": 871,
+  "tag": "health"
+ },
+ {
+  "id": "dl0872",
+  "w": "test positive",
+  "pos": "expr.",
+  "ko": "양성 판정을 받다",
+  "ex": "My coworker tested positive for the flu.",
+  "f": "tested positive",
+  "exKo": "동료가 독감 양성 판정을 받았다.",
+  "order": [
+   "내 동료가",
+   "[양성 판정을 받았다]",
+   "독감에"
+  ],
+  "set": "daily",
+  "rank": 872,
+  "tag": "health",
+  "note": "음성 = test negative"
+ },
+ {
+  "id": "dl0873",
+  "w": "isolation",
+  "pos": "n.",
+  "ko": "격리; 고립",
+  "ex": "He was in isolation for five days.",
+  "exKo": "그는 5일 동안 격리됐다.",
+  "order": [
+   "그는",
+   "있었다",
+   "[격리] 상태에",
+   "5일 동안"
+  ],
+  "set": "daily",
+  "rank": 873,
+  "tag": "health"
+ },
+ {
+  "id": "dl0874",
+  "w": "dentist",
+  "pos": "n.",
+  "ko": "치과 의사; 치과",
+  "ex": "I have an appointment at the dentist tomorrow.",
+  "exKo": "내일 치과 예약이 있다.",
+  "order": [
+   "나는",
+   "있다",
+   "예약이",
+   "[치과]에",
+   "내일"
+  ],
+  "set": "daily",
+  "rank": 874,
+  "tag": "health",
+  "note": "치과에 가다 = go to the dentist"
+ },
+ {
+  "id": "dl0875",
+  "w": "filling",
+  "pos": "n.",
+  "ko": "(치아) 때운 것; 충전재",
+  "ex": "One of my fillings fell out.",
+  "f": "fillings",
+  "exKo": "때운 이 하나가 빠졌다.",
+  "order": [
+   "하나가",
+   "나의 [때운 것] 중",
+   "빠졌다"
+  ],
+  "set": "daily",
+  "rank": 875,
+  "tag": "health"
+ },
+ {
+  "id": "dl0876",
+  "w": "braces",
+  "pos": "n.",
+  "ko": "치아 교정기",
+  "ex": "My daughter has braces on her teeth.",
+  "exKo": "딸은 치아 교정기를 하고 있다.",
+  "order": [
+   "내 딸은",
+   "하고 있다",
+   "[교정기]를",
+   "그녀의 이에"
+  ],
+  "set": "daily",
+  "rank": 876,
+  "tag": "health"
+ },
+ {
+  "id": "dl0877",
+  "w": "gums",
+  "pos": "n.",
+  "ko": "잇몸",
+  "ex": "My gums bleed when I brush my teeth.",
+  "exKo": "이를 닦으면 잇몸에서 피가 난다.",
+  "order": [
+   "내 [잇몸]이",
+   "피가 난다",
+   "내가 이를 닦을 때"
+  ],
+  "set": "daily",
+  "rank": 877,
+  "tag": "health",
+  "note": "씹는 껌 gum과 같은 철자"
+ },
+ {
+  "id": "dl0878",
+  "w": "floss",
+  "pos": "v. / n.",
+  "ko": "치실(질하다)",
+  "ex": "Floss your teeth every night.",
+  "exKo": "매일 밤 치실을 써.",
+  "order": [
+   "[치실질해]",
+   "너의 이를",
+   "매일 밤"
+  ],
+  "set": "daily",
+  "rank": 878,
+  "tag": "health",
+  "note": "dental floss = 치실"
+ },
+ {
+  "id": "dl0879",
+  "w": "mouthwash",
+  "pos": "n.",
+  "ko": "구강 청결제",
+  "ex": "I use mouthwash after lunch.",
+  "exKo": "점심 후에 가글을 한다.",
+  "order": [
+   "나는",
+   "쓴다",
+   "[구강 청결제]를",
+   "점심 후에"
+  ],
+  "set": "daily",
+  "rank": 879,
+  "tag": "health",
+  "note": "'가글'은 콩글리시"
+ },
+ {
+  "id": "dl0880",
+  "w": "scaling",
+  "pos": "n.",
+  "ko": "스케일링; 치석 제거",
+  "ex": "I get scaling at the dentist once a year.",
+  "exKo": "1년에 한 번 치과에서 스케일링을 받는다.",
+  "order": [
+   "나는",
+   "받는다",
+   "[스케일링]을",
+   "치과에서",
+   "1년에 한 번"
+  ],
+  "set": "daily",
+  "rank": 880,
+  "tag": "health",
+  "note": "teeth cleaning이 더 흔한 말"
+ },
+ {
+  "id": "dl0881",
+  "w": "wisdom tooth",
+  "pos": "n.",
+  "ko": "사랑니",
+  "ex": "I had my wisdom tooth pulled yesterday.",
+  "exKo": "어제 사랑니를 뽑았다.",
+  "order": [
+   "나는",
+   "뽑았다",
+   "나의 [사랑니]를",
+   "어제"
+  ],
+  "set": "daily",
+  "rank": 881,
+  "tag": "health",
+  "note": "복수형 wisdom teeth"
+ },
+ {
+  "id": "dl0882",
+  "w": "root canal",
+  "pos": "n.",
+  "ko": "신경 치료",
+  "ex": "I need a root canal on my back tooth.",
+  "exKo": "어금니 신경 치료를 받아야 한다.",
+  "order": [
+   "나는",
+   "필요하다",
+   "[신경 치료]가",
+   "나의 어금니에"
+  ],
+  "set": "daily",
+  "rank": 882,
+  "tag": "health"
+ },
+ {
+  "id": "dl0883",
+  "w": "tooth decay",
+  "pos": "n.",
+  "ko": "충치; 치아 부식",
+  "ex": "Too much sugar causes tooth decay.",
+  "exKo": "설탕을 너무 많이 먹으면 충치가 생긴다.",
+  "order": [
+   "너무 많은 설탕은",
+   "일으킨다",
+   "[충치]를"
+  ],
+  "set": "daily",
+  "rank": 883,
+  "tag": "health",
+  "note": "충치 구멍 하나는 a cavity"
+ },
+ {
+  "id": "dl0884",
+  "w": "sensitive teeth",
+  "pos": "n.",
+  "ko": "시린 이",
+  "ex": "I have sensitive teeth, so cold drinks hurt.",
+  "exKo": "이가 시려서 찬 음료를 마시면 아프다.",
+  "order": [
+   "나는",
+   "있다",
+   "[시린 이]가",
+   "그래서 찬 음료가 아프다"
+  ],
+  "set": "daily",
+  "rank": 884,
+  "tag": "health"
+ },
+ {
+  "id": "dl0885",
+  "w": "toothbrush",
+  "pos": "n.",
+  "ko": "칫솔",
+  "ex": "I forgot my toothbrush at the hotel.",
+  "exKo": "호텔에 칫솔을 두고 왔다.",
+  "order": [
+   "나는",
+   "잊었다",
+   "내 [칫솔]을",
+   "호텔에"
+  ],
+  "set": "daily",
+  "rank": 885,
+  "tag": "health"
+ },
+ {
+  "id": "dl0886",
+  "w": "toothpaste",
+  "pos": "n.",
+  "ko": "치약",
+  "ex": "We're out of toothpaste again.",
+  "exKo": "치약이 또 다 떨어졌다.",
+  "order": [
+   "우리는",
+   "떨어졌다",
+   "[치약]이",
+   "또"
+  ],
+  "set": "daily",
+  "rank": 886,
+  "tag": "health"
+ },
+ {
+  "id": "dl0887",
+  "w": "bad breath",
+  "pos": "n.",
+  "ko": "입 냄새",
+  "ex": "Coffee gives me bad breath.",
+  "exKo": "커피를 마시면 입 냄새가 난다.",
+  "order": [
+   "커피는",
+   "준다",
+   "나에게",
+   "[입 냄새]를"
+  ],
+  "set": "daily",
+  "rank": 887,
+  "tag": "health"
+ },
+ {
+  "id": "dl0888",
+  "w": "eyebrow",
+  "pos": "n.",
+  "ko": "눈썹",
+  "ex": "She raised her eyebrows in surprise.",
+  "f": "eyebrows",
+  "exKo": "그녀는 놀라서 눈썹을 치켜올렸다.",
+  "order": [
+   "그녀는",
+   "올렸다",
+   "그녀의 [눈썹]을",
+   "놀라서"
+  ],
+  "set": "daily",
+  "rank": 888,
+  "tag": "health",
+  "note": "속눈썹 = eyelash"
+ },
+ {
+  "id": "dl0889",
+  "w": "eyelash",
+  "pos": "n.",
+  "ko": "속눈썹",
+  "ex": "I think I have an eyelash in my eye.",
+  "exKo": "눈에 속눈썹이 들어간 것 같다.",
+  "order": [
+   "나는 생각한다",
+   "나는 있다",
+   "[속눈썹]이",
+   "내 눈에"
+  ],
+  "set": "daily",
+  "rank": 889,
+  "tag": "health"
+ },
+ {
+  "id": "dl0890",
+  "w": "eyelid",
+  "pos": "n.",
+  "ko": "눈꺼풀",
+  "ex": "My eyelid is swollen this morning.",
+  "exKo": "오늘 아침 눈꺼풀이 부었다.",
+  "order": [
+   "내 [눈꺼풀]이",
+   "부었다",
+   "오늘 아침"
+  ],
+  "set": "daily",
+  "rank": 890,
+  "tag": "health",
+  "note": "double eyelid = 쌍꺼풀"
+ },
+ {
+  "id": "dl0891",
+  "w": "forehead",
+  "pos": "n.",
+  "ko": "이마",
+  "ex": "Feel his forehead; I think he's hot.",
+  "exKo": "그의 이마를 만져 봐, 열이 있는 것 같아.",
+  "order": [
+   "만져 봐",
+   "그의 [이마]를",
+   "나는 생각한다",
+   "그가 뜨겁다고"
+  ],
+  "set": "daily",
+  "rank": 891,
+  "tag": "health"
+ },
+ {
+  "id": "dl0892",
+  "w": "nostril",
+  "pos": "n.",
+  "ko": "콧구멍",
+  "ex": "My left nostril is blocked.",
+  "exKo": "왼쪽 콧구멍이 막혔다.",
+  "order": [
+   "내 왼쪽 [콧구멍]이",
+   "막혔다"
+  ],
+  "set": "daily",
+  "rank": 892,
+  "tag": "health"
+ },
+ {
+  "id": "dl0893",
+  "w": "armpit",
+  "pos": "n.",
+  "ko": "겨드랑이",
+  "ex": "Put the thermometer under your armpit.",
+  "exKo": "체온계를 겨드랑이에 끼워.",
+  "order": [
+   "넣어",
+   "체온계를",
+   "너의 [겨드랑이] 아래에"
+  ],
+  "set": "daily",
+  "rank": 893,
+  "tag": "health"
+ },
+ {
+  "id": "dl0894",
+  "w": "fingernail",
+  "pos": "n.",
+  "ko": "손톱",
+  "ex": "Please stop biting your fingernails.",
+  "f": "fingernails",
+  "exKo": "손톱 좀 그만 물어뜯어.",
+  "order": [
+   "제발 그만해",
+   "물어뜯는 것을",
+   "너의 [손톱]을"
+  ],
+  "set": "daily",
+  "rank": 894,
+  "tag": "health"
+ },
+ {
+  "id": "dl0895",
+  "w": "toenail",
+  "pos": "n.",
+  "ko": "발톱",
+  "ex": "I cut my toenails too short.",
+  "f": "toenails",
+  "exKo": "발톱을 너무 짧게 잘랐다.",
+  "order": [
+   "나는",
+   "잘랐다",
+   "내 [발톱]을",
+   "너무 짧게"
+  ],
+  "set": "daily",
+  "rank": 895,
+  "tag": "health"
+ },
+ {
+  "id": "dl0896",
+  "w": "belly button",
+  "pos": "n.",
+  "ko": "배꼽",
+  "ex": "The baby laughed when I touched her belly button.",
+  "exKo": "배꼽을 만지자 아기가 웃었다.",
+  "order": [
+   "아기가",
+   "웃었다",
+   "내가 만졌을 때",
+   "그녀의 [배꼽]을"
+  ],
+  "set": "daily",
+  "rank": 896,
+  "tag": "health"
+ },
+ {
+  "id": "dl0897",
+  "w": "lower back",
+  "pos": "n.",
+  "ko": "허리 (등 아래쪽)",
+  "ex": "I have pain in my lower back.",
+  "exKo": "허리 아래쪽이 아프다.",
+  "order": [
+   "나는",
+   "있다",
+   "통증이",
+   "나의 [허리]에"
+  ],
+  "set": "daily",
+  "rank": 897,
+  "tag": "health",
+  "note": "한국어 '허리' 통증은 보통 lower back"
+ },
+ {
+  "id": "dl0898",
+  "w": "rib",
+  "pos": "n.",
+  "ko": "갈비뼈",
+  "ex": "He cracked a rib when he fell.",
+  "exKo": "그는 넘어져서 갈비뼈에 금이 갔다.",
+  "order": [
+   "그는",
+   "금 가게 했다",
+   "[갈비뼈]를",
+   "그가 넘어졌을 때"
+  ],
+  "set": "daily",
+  "rank": 898,
+  "tag": "health"
+ },
+ {
+  "id": "dl0899",
+  "w": "shin",
+  "pos": "n.",
+  "ko": "정강이",
+  "ex": "I hit my shin on the table.",
+  "exKo": "탁자에 정강이를 부딪혔다.",
+  "order": [
+   "나는",
+   "부딪혔다",
+   "내 [정강이]를",
+   "탁자에"
+  ],
+  "set": "daily",
+  "rank": 899,
+  "tag": "health"
+ },
+ {
+  "id": "dl0900",
+  "w": "liver",
+  "pos": "n.",
+  "ko": "간",
+  "ex": "Too much drinking is bad for your liver.",
+  "exKo": "과음은 간에 나쁘다.",
+  "order": [
+   "너무 많은 음주는",
+   "나쁘다",
+   "너의 [간]에"
+  ],
+  "set": "daily",
+  "rank": 900,
+  "tag": "health"
+ },
+ {
+  "id": "dl0901",
+  "w": "abs",
+  "pos": "n.",
+  "ko": "복근",
+  "ex": "He works out every day to get abs.",
+  "exKo": "그는 복근을 만들려고 매일 운동한다.",
+  "order": [
+   "그는",
+   "운동한다",
+   "매일",
+   "얻으려고",
+   "[복근]을"
+  ],
+  "set": "daily",
+  "rank": 901,
+  "tag": "health",
+  "note": "abdominal muscles의 줄임말"
+ },
+ {
+  "id": "dl0902",
+  "w": "workout",
+  "pos": "n.",
+  "ko": "운동; 운동 시간",
+  "ex": "I do a short workout before work.",
+  "exKo": "출근 전에 짧게 운동한다.",
+  "order": [
+   "나는",
+   "한다",
+   "짧은 [운동]을",
+   "출근 전에"
+  ],
+  "set": "daily",
+  "rank": 902,
+  "tag": "health",
+  "note": "동사는 work out"
+ },
+ {
+  "id": "dl0903",
+  "w": "treadmill",
+  "pos": "n.",
+  "ko": "러닝머신",
+  "ex": "I run on the treadmill for 30 minutes.",
+  "exKo": "러닝머신에서 30분 뛴다.",
+  "order": [
+   "나는",
+   "뛴다",
+   "[러닝머신] 위에서",
+   "30분 동안"
+  ],
+  "set": "daily",
+  "rank": 903,
+  "tag": "health",
+  "note": "'러닝머신'은 콩글리시"
+ },
+ {
+  "id": "dl0904",
+  "w": "jogging",
+  "pos": "n.",
+  "ko": "조깅",
+  "ex": "I go jogging along the river in the morning.",
+  "exKo": "아침에 강을 따라 조깅을 한다.",
+  "order": [
+   "나는",
+   "간다",
+   "[조깅]을",
+   "강을 따라",
+   "아침에"
+  ],
+  "set": "daily",
+  "rank": 904,
+  "tag": "health",
+  "note": "go jogging"
+ },
+ {
+  "id": "dl0905",
+  "w": "push-up",
+  "pos": "n.",
+  "ko": "팔굽혀펴기",
+  "ex": "I do fifty push-ups every morning.",
+  "f": "push-ups",
+  "exKo": "매일 아침 팔굽혀펴기를 50개 한다.",
+  "order": [
+   "나는",
+   "한다",
+   "50개의 [팔굽혀펴기]를",
+   "매일 아침"
+  ],
+  "set": "daily",
+  "rank": 905,
+  "tag": "health"
+ },
+ {
+  "id": "dl0906",
+  "w": "sit-up",
+  "pos": "n.",
+  "ko": "윗몸 일으키기",
+  "ex": "Sit-ups are hard for my back.",
+  "f": "Sit-ups",
+  "exKo": "윗몸 일으키기는 허리에 힘들다.",
+  "order": [
+   "[윗몸 일으키기]는",
+   "힘들다",
+   "내 허리에"
+  ],
+  "set": "daily",
+  "rank": 906,
+  "tag": "health"
+ },
+ {
+  "id": "dl0907",
+  "w": "squat",
+  "pos": "n. / v.",
+  "ko": "스쿼트; 쪼그려 앉다",
+  "ex": "Squats make your legs strong.",
+  "f": "Squats",
+  "exKo": "스쿼트는 다리를 튼튼하게 해 준다.",
+  "order": [
+   "[스쿼트]는",
+   "만든다",
+   "너의 다리를",
+   "튼튼하게"
+  ],
+  "set": "daily",
+  "rank": 907,
+  "tag": "health"
+ },
+ {
+  "id": "dl0908",
+  "w": "plank",
+  "pos": "n.",
+  "ko": "플랭크 (엎드려 버티기)",
+  "ex": "Can you hold a plank for one minute?",
+  "exKo": "플랭크를 1분 동안 버틸 수 있어?",
+  "order": [
+   "너는 버틸 수 있니",
+   "[플랭크]를",
+   "1분 동안"
+  ],
+  "set": "daily",
+  "rank": 908,
+  "tag": "health"
+ },
+ {
+  "id": "dl0909",
+  "w": "stretching",
+  "pos": "n.",
+  "ko": "스트레칭",
+  "ex": "Do some stretching before you run.",
+  "exKo": "뛰기 전에 스트레칭을 좀 해.",
+  "order": [
+   "해",
+   "약간의 [스트레칭]을",
+   "뛰기 전에"
+  ],
+  "set": "daily",
+  "rank": 909,
+  "tag": "health"
+ },
+ {
+  "id": "dl0910",
+  "w": "warm-up",
+  "pos": "n.",
+  "ko": "준비 운동",
+  "ex": "A good warm-up prevents injuries.",
+  "exKo": "준비 운동을 잘하면 부상을 막는다.",
+  "order": [
+   "좋은 [준비 운동]은",
+   "막는다",
+   "부상을"
+  ],
+  "set": "daily",
+  "rank": 910,
+  "tag": "health",
+  "note": "동사는 warm up"
+ },
+ {
+  "id": "dl0911",
+  "w": "weightlifting",
+  "pos": "n.",
+  "ko": "역기 운동; 웨이트",
+  "ex": "I do weightlifting three times a week.",
+  "exKo": "나는 일주일에 세 번 웨이트를 한다.",
+  "order": [
+   "나는",
+   "한다",
+   "[웨이트]를",
+   "일주일에 세 번"
+  ],
+  "set": "daily",
+  "rank": 911,
+  "tag": "health",
+  "note": "lift weights라고도 함"
+ },
+ {
+  "id": "dl0912",
+  "w": "dumbbell",
+  "pos": "n.",
+  "ko": "아령",
+  "ex": "I bought a pair of dumbbells for home.",
+  "f": "dumbbells",
+  "exKo": "집에서 쓸 아령 한 쌍을 샀다.",
+  "order": [
+   "나는",
+   "샀다",
+   "한 쌍의 [아령]을",
+   "집을 위해"
+  ],
+  "set": "daily",
+  "rank": 912,
+  "tag": "health",
+  "note": "b는 묵음 [덤벨]"
+ },
+ {
+  "id": "dl0913",
+  "w": "cardio",
+  "pos": "n.",
+  "ko": "유산소 운동",
+  "ex": "I do 20 minutes of cardio after weights.",
+  "exKo": "웨이트 후에 유산소 운동을 20분 한다.",
+  "order": [
+   "나는",
+   "한다",
+   "20분의 [유산소 운동]을",
+   "웨이트 후에"
+  ],
+  "set": "daily",
+  "rank": 913,
+  "tag": "health"
+ },
+ {
+  "id": "dl0914",
+  "w": "yoga",
+  "pos": "n.",
+  "ko": "요가",
+  "ex": "My wife takes a yoga class on Tuesdays.",
+  "exKo": "아내는 화요일마다 요가 수업을 듣는다.",
+  "order": [
+   "내 아내는",
+   "듣는다",
+   "[요가] 수업을",
+   "화요일마다"
+  ],
+  "set": "daily",
+  "rank": 914,
+  "tag": "health"
+ },
+ {
+  "id": "dl0915",
+  "w": "pilates",
+  "pos": "n.",
+  "ko": "필라테스",
+  "ex": "Pilates is good for your core.",
+  "exKo": "필라테스는 코어 근육에 좋다.",
+  "order": [
+   "[필라테스]는",
+   "좋다",
+   "너의 코어에"
+  ],
+  "set": "daily",
+  "rank": 915,
+  "tag": "health"
+ },
+ {
+  "id": "dl0916",
+  "w": "personal trainer",
+  "pos": "n.",
+  "ko": "개인 트레이너; PT 선생님",
+  "ex": "My personal trainer pushes me hard.",
+  "exKo": "개인 트레이너가 나를 강하게 몰아붙인다.",
+  "order": [
+   "나의 [개인 트레이너]는",
+   "몰아붙인다",
+   "나를",
+   "세게"
+  ],
+  "set": "daily",
+  "rank": 916,
+  "tag": "health",
+  "note": "PT 받다 = work with a personal trainer"
+ },
+ {
+  "id": "dl0917",
+  "w": "locker room",
+  "pos": "n.",
+  "ko": "탈의실",
+  "ex": "I left my towel in the locker room.",
+  "exKo": "탈의실에 수건을 두고 왔다.",
+  "order": [
+   "나는",
+   "두고 왔다",
+   "내 수건을",
+   "[탈의실]에"
+  ],
+  "set": "daily",
+  "rank": 917,
+  "tag": "health"
+ },
+ {
+  "id": "dl0918",
+  "w": "in shape",
+  "pos": "adj.",
+  "ko": "몸매가 좋은; 건강한",
+  "ex": "I want to get in shape this year.",
+  "exKo": "올해는 몸을 만들고 싶다.",
+  "order": [
+   "나는",
+   "원한다",
+   "[몸 상태가 좋아지기]를",
+   "올해"
+  ],
+  "set": "daily",
+  "rank": 918,
+  "tag": "health"
+ },
+ {
+  "id": "dl0919",
+  "w": "out of shape",
+  "pos": "adj.",
+  "ko": "몸이 안 좋은; 체력이 떨어진",
+  "ex": "I'm so out of shape; I can't run far.",
+  "exKo": "체력이 너무 떨어져서 멀리 못 뛰겠다.",
+  "order": [
+   "나는",
+   "너무 [체력이 떨어졌다]",
+   "나는 멀리 뛸 수 없다"
+  ],
+  "set": "daily",
+  "rank": 919,
+  "tag": "health"
+ },
+ {
+  "id": "dl0920",
+  "w": "lose weight",
+  "pos": "expr.",
+  "ko": "살을 빼다",
+  "ex": "I want to lose five kilos before summer.",
+  "f": "lose",
+  "exKo": "여름 전에 5킬로를 빼고 싶다.",
+  "order": [
+   "나는",
+   "원한다",
+   "[빼기]를",
+   "5킬로를",
+   "여름 전에"
+  ],
+  "set": "daily",
+  "rank": 920,
+  "tag": "health",
+  "note": "lose weight의 weight 자리에 숫자도 씀"
+ },
+ {
+  "id": "dl0921",
+  "w": "gain weight",
+  "pos": "expr.",
+  "ko": "살이 찌다",
+  "ex": "I gained weight during the holidays.",
+  "f": "gained weight",
+  "exKo": "연휴 동안 살이 쪘다.",
+  "order": [
+   "나는",
+   "[살이 쪘다]",
+   "연휴 동안"
+  ],
+  "set": "daily",
+  "rank": 921,
+  "tag": "health",
+  "note": "put on weight도 같은 뜻"
+ },
+ {
+  "id": "dl0922",
+  "w": "body fat",
+  "pos": "n.",
+  "ko": "체지방",
+  "ex": "My goal is to lower my body fat.",
+  "exKo": "내 목표는 체지방을 줄이는 것이다.",
+  "order": [
+   "나의 목표는",
+   "줄이는 것이다",
+   "나의 [체지방]을"
+  ],
+  "set": "daily",
+  "rank": 922,
+  "tag": "health"
+ },
+ {
+  "id": "dl0923",
+  "w": "BMI",
+  "pos": "abbr.",
+  "ko": "체질량 지수",
+  "ex": "My BMI is in the normal range.",
+  "exKo": "내 체질량 지수는 정상 범위다.",
+  "order": [
+   "나의 [체질량 지수]는",
+   "있다",
+   "정상 범위에"
+  ],
+  "set": "daily",
+  "rank": 923,
+  "tag": "health",
+  "note": "body mass index"
+ },
+ {
+  "id": "dl0924",
+  "w": "step count",
+  "pos": "n.",
+  "ko": "걸음 수",
+  "ex": "My watch shows my step count.",
+  "exKo": "시계가 내 걸음 수를 보여 준다.",
+  "order": [
+   "내 시계는",
+   "보여 준다",
+   "나의 [걸음 수]를"
+  ],
+  "set": "daily",
+  "rank": 924,
+  "tag": "health"
+ },
+ {
+  "id": "dl0925",
+  "w": "heart rate",
+  "pos": "n.",
+  "ko": "심박수",
+  "ex": "Keep your heart rate under 150.",
+  "exKo": "심박수를 150 아래로 유지해.",
+  "order": [
+   "유지해",
+   "너의 [심박수]를",
+   "150 아래로"
+  ],
+  "set": "daily",
+  "rank": 925,
+  "tag": "health"
+ },
+ {
+  "id": "dl0926",
+  "w": "healthy",
+  "pos": "adj.",
+  "ko": "건강한; 건강에 좋은",
+  "ex": "Walking is a healthy habit.",
+  "exKo": "걷기는 건강에 좋은 습관이다.",
+  "order": [
+   "걷기는",
+   "[건강한] 습관이다"
+  ],
+  "set": "daily",
+  "rank": 926,
+  "tag": "health",
+  "note": "healthy food = 건강식"
+ },
+ {
+  "id": "dl0927",
+  "w": "unhealthy",
+  "pos": "adj.",
+  "ko": "건강에 해로운; 건강하지 못한",
+  "ex": "Eating late at night is unhealthy.",
+  "exKo": "밤늦게 먹는 것은 건강에 해롭다.",
+  "order": [
+   "밤늦게 먹는 것은",
+   "[건강에 해롭다]"
+  ],
+  "set": "daily",
+  "rank": 927,
+  "tag": "health"
+ },
+ {
+  "id": "dl0928",
+  "w": "dehydrated",
+  "pos": "adj.",
+  "ko": "탈수된; 수분이 부족한",
+  "ex": "Drink water so you don't get dehydrated.",
+  "exKo": "탈수되지 않게 물을 마셔.",
+  "order": [
+   "마셔",
+   "물을",
+   "그래서 네가 [탈수되지] 않도록"
+  ],
+  "set": "daily",
+  "rank": 928,
+  "tag": "health"
+ },
+ {
+  "id": "dl0929",
+  "w": "hydrated",
+  "pos": "adj.",
+  "ko": "수분이 충분한",
+  "ex": "Stay hydrated on hot days.",
+  "exKo": "더운 날엔 물을 충분히 마셔.",
+  "order": [
+   "유지해",
+   "[수분이 충분한] 상태를",
+   "더운 날에"
+  ],
+  "set": "daily",
+  "rank": 929,
+  "tag": "health",
+  "note": "stay hydrated = 물을 충분히 마시다"
+ },
+ {
+  "id": "dl0930",
+  "w": "nap",
+  "pos": "n. / v.",
+  "ko": "낮잠(을 자다)",
+  "ex": "I take a short nap after lunch.",
+  "exKo": "점심 후에 잠깐 낮잠을 잔다.",
+  "order": [
+   "나는",
+   "잔다",
+   "짧은 [낮잠]을",
+   "점심 후에"
+  ],
+  "set": "daily",
+  "rank": 930,
+  "tag": "health",
+  "note": "take a nap = 낮잠 자다"
+ },
+ {
+  "id": "dl0931",
+  "w": "snore",
+  "pos": "v.",
+  "ko": "코를 골다",
+  "ex": "My husband snores so loudly.",
+  "f": "snores",
+  "exKo": "남편이 코를 너무 크게 곤다.",
+  "order": [
+   "내 남편은",
+   "[코를 곤다]",
+   "아주 크게"
+  ],
+  "set": "daily",
+  "rank": 931,
+  "tag": "health"
+ },
+ {
+  "id": "dl0932",
+  "w": "nightmare",
+  "pos": "n.",
+  "ko": "악몽",
+  "ex": "I had a nightmare last night.",
+  "exKo": "어젯밤 악몽을 꿨다.",
+  "order": [
+   "나는",
+   "꿨다",
+   "[악몽]을",
+   "어젯밤"
+  ],
+  "set": "daily",
+  "rank": 932,
+  "tag": "health"
+ },
+ {
+  "id": "dl0933",
+  "w": "oversleep",
+  "pos": "v.",
+  "ko": "늦잠 자다",
+  "ex": "I overslept and missed the bus.",
+  "f": "overslept",
+  "exKo": "늦잠 자서 버스를 놓쳤다.",
+  "order": [
+   "나는",
+   "[늦잠 잤다]",
+   "그리고 놓쳤다",
+   "버스를"
+  ],
+  "set": "daily",
+  "rank": 933,
+  "tag": "health",
+  "note": "sleep in = 일부러 늦게까지 자다"
+ },
+ {
+  "id": "dl0934",
+  "w": "bedtime",
+  "pos": "n.",
+  "ko": "잘 시간; 취침 시간",
+  "ex": "It's past your bedtime; go to sleep!",
+  "exKo": "잘 시간 지났어, 어서 자!",
+  "order": [
+   "지났다",
+   "너의 [잘 시간]이",
+   "가서 자"
+  ],
+  "set": "daily",
+  "rank": 934,
+  "tag": "health",
+  "note": "bedtime story = 잠자리 동화"
+ },
+ {
+  "id": "dl0935",
+  "w": "light sleeper",
+  "pos": "n.",
+  "ko": "잠귀가 밝은 사람",
+  "ex": "I'm a light sleeper, so I wake up easily.",
+  "exKo": "나는 잠귀가 밝아서 쉽게 깬다.",
+  "order": [
+   "나는",
+   "[잠귀가 밝은 사람]이다",
+   "그래서 쉽게 깬다"
+  ],
+  "set": "daily",
+  "rank": 935,
+  "tag": "health",
+  "note": "잘 깨지 않는 사람 = heavy sleeper"
+ },
+ {
+  "id": "dl0936",
+  "w": "deep sleep",
+  "pos": "n.",
+  "ko": "깊은 잠",
+  "ex": "The baby is in a deep sleep.",
+  "exKo": "아기가 깊이 잠들었다.",
+  "order": [
+   "아기가",
+   "있다",
+   "[깊은 잠]에"
+  ],
+  "set": "daily",
+  "rank": 936,
+  "tag": "health"
+ },
+ {
+  "id": "dl0937",
+  "w": "night owl",
+  "pos": "n.",
+  "ko": "올빼미형 인간",
+  "ex": "I'm a night owl; I work best at night.",
+  "exKo": "나는 올빼미형이라 밤에 일이 제일 잘된다.",
+  "order": [
+   "나는",
+   "[올빼미형 인간]이다",
+   "나는 일한다",
+   "가장 잘",
+   "밤에"
+  ],
+  "set": "daily",
+  "rank": 937,
+  "tag": "health"
+ },
+ {
+  "id": "dl0938",
+  "w": "early bird",
+  "pos": "n.",
+  "ko": "일찍 일어나는 사람; 아침형 인간",
+  "ex": "My father is an early bird.",
+  "exKo": "아버지는 아침형 인간이다.",
+  "order": [
+   "내 아버지는",
+   "[아침형 인간]이다"
+  ],
+  "set": "daily",
+  "rank": 938,
+  "tag": "health",
+  "note": "The early bird catches the worm."
+ },
+ {
+  "id": "dl0939",
+  "w": "toss and turn",
+  "pos": "expr.",
+  "ko": "잠을 못 이루고 뒤척이다",
+  "ex": "I tossed and turned all night.",
+  "f": "tossed and turned",
+  "exKo": "밤새 뒤척였다.",
+  "order": [
+   "나는",
+   "[뒤척였다]",
+   "밤새"
+  ],
+  "set": "daily",
+  "rank": 939,
+  "tag": "health"
+ },
+ {
+  "id": "dl0940",
+  "w": "sleep deprived",
+  "pos": "adj.",
+  "ko": "잠이 부족한",
+  "ex": "New parents are always sleep deprived.",
+  "exKo": "갓 부모가 된 사람들은 늘 잠이 부족하다.",
+  "order": [
+   "새 부모들은",
+   "늘",
+   "[잠이 부족하다]"
+  ],
+  "set": "daily",
+  "rank": 940,
+  "tag": "health"
+ },
+ {
+  "id": "dl0941",
+  "w": "shampoo",
+  "pos": "n. / v.",
+  "ko": "샴푸(로 감다)",
+  "ex": "This shampoo smells really nice.",
+  "exKo": "이 샴푸는 향이 정말 좋다.",
+  "order": [
+   "이 [샴푸]는",
+   "냄새가 난다",
+   "정말 좋은"
+  ],
+  "set": "daily",
+  "rank": 941,
+  "tag": "health"
+ },
+ {
+  "id": "dl0942",
+  "w": "conditioner",
+  "pos": "n.",
+  "ko": "린스; 컨디셔너",
+  "ex": "Use conditioner after you shampoo your hair.",
+  "exKo": "머리를 감은 후에 린스를 써.",
+  "order": [
+   "써",
+   "[린스]를",
+   "네가 머리를 감은 후에"
+  ],
+  "set": "daily",
+  "rank": 942,
+  "tag": "health",
+  "note": "'린스'는 콩글리시"
+ },
+ {
+  "id": "dl0943",
+  "w": "deodorant",
+  "pos": "n.",
+  "ko": "데오드란트 (땀 냄새 제거제)",
+  "ex": "Don't forget to put on deodorant in summer.",
+  "exKo": "여름에는 데오드란트 바르는 거 잊지 마.",
+  "order": [
+   "잊지 마",
+   "바르는 것을",
+   "[데오드란트]를",
+   "여름에"
+  ],
+  "set": "daily",
+  "rank": 943,
+  "tag": "health"
+ },
+ {
+  "id": "dl0944",
+  "w": "body odor",
+  "pos": "n.",
+  "ko": "체취; 몸 냄새",
+  "ex": "Wash every day to prevent body odor.",
+  "exKo": "몸 냄새를 막으려면 매일 씻어.",
+  "order": [
+   "씻어",
+   "매일",
+   "막으려면",
+   "[몸 냄새]를"
+  ],
+  "set": "daily",
+  "rank": 944,
+  "tag": "health",
+  "note": "BO로 줄여 씀"
+ },
+ {
+  "id": "dl0945",
+  "w": "sweaty",
+  "pos": "adj.",
+  "ko": "땀에 젖은; 땀이 나는",
+  "ex": "My shirt is sweaty after the walk.",
+  "exKo": "산책 후에 셔츠가 땀에 젖었다.",
+  "order": [
+   "내 셔츠가",
+   "[땀에 젖었다]",
+   "산책 후에"
+  ],
+  "set": "daily",
+  "rank": 945,
+  "tag": "health"
+ },
+ {
+  "id": "dl0946",
+  "w": "razor",
+  "pos": "n.",
+  "ko": "면도기",
+  "ex": "I need a new razor blade.",
+  "exKo": "새 면도날이 필요하다.",
+  "order": [
+   "나는",
+   "필요하다",
+   "새 [면도]날이"
+  ],
+  "set": "daily",
+  "rank": 946,
+  "tag": "health",
+  "note": "electric razor = 전기면도기"
+ },
+ {
+  "id": "dl0947",
+  "w": "shave",
+  "pos": "v.",
+  "ko": "면도하다; 깎다",
+  "ex": "I shave every morning before work.",
+  "exKo": "나는 매일 아침 출근 전에 면도한다.",
+  "order": [
+   "나는",
+   "[면도한다]",
+   "매일 아침",
+   "출근 전에"
+  ],
+  "set": "daily",
+  "rank": 947,
+  "tag": "health"
+ },
+ {
+  "id": "dl0948",
+  "w": "nail clippers",
+  "pos": "n.",
+  "ko": "손톱깎이",
+  "ex": "Can I borrow your nail clippers?",
+  "exKo": "손톱깎이 좀 빌려도 돼?",
+  "order": [
+   "빌려도 될까",
+   "너의 [손톱깎이]를"
+  ],
+  "set": "daily",
+  "rank": 948,
+  "tag": "health"
+ },
+ {
+  "id": "dl0949",
+  "w": "tweezers",
+  "pos": "n.",
+  "ko": "족집게",
+  "ex": "I pulled out the splinter with tweezers.",
+  "exKo": "족집게로 가시를 뽑았다.",
+  "order": [
+   "나는",
+   "뽑았다",
+   "가시를",
+   "[족집게]로"
+  ],
+  "set": "daily",
+  "rank": 949,
+  "tag": "health"
+ },
+ {
+  "id": "dl0950",
+  "w": "cotton swab",
+  "pos": "n.",
+  "ko": "면봉",
+  "ex": "Don't put a cotton swab deep in your ear.",
+  "exKo": "면봉을 귀 깊이 넣지 마.",
+  "order": [
+   "넣지 마",
+   "[면봉]을",
+   "깊이",
+   "너의 귀에"
+  ],
+  "set": "daily",
+  "rank": 950,
+  "tag": "health",
+  "note": "Q-tip(상표명)도 씀"
+ },
+ {
+  "id": "dl0951",
+  "w": "haircut",
+  "pos": "n.",
+  "ko": "이발; 머리 자르기",
+  "ex": "I need a haircut this weekend.",
+  "exKo": "이번 주말에 머리를 잘라야 한다.",
+  "order": [
+   "나는",
+   "필요하다",
+   "[이발]이",
+   "이번 주말에"
+  ],
+  "set": "daily",
+  "rank": 951,
+  "tag": "health",
+  "note": "get a haircut = 머리 자르다"
+ },
+ {
+  "id": "dl0952",
+  "w": "hair salon",
+  "pos": "n.",
+  "ko": "미용실",
+  "ex": "My wife goes to the hair salon every month.",
+  "exKo": "아내는 매달 미용실에 간다.",
+  "order": [
+   "내 아내는",
+   "간다",
+   "[미용실]에",
+   "매달"
+  ],
+  "set": "daily",
+  "rank": 952,
+  "tag": "health"
+ },
+ {
+  "id": "dl0953",
+  "w": "barbershop",
+  "pos": "n.",
+  "ko": "이발소",
+  "ex": "There's an old barbershop near my house.",
+  "exKo": "우리 집 근처에 오래된 이발소가 있다.",
+  "order": [
+   "있다",
+   "오래된 [이발소]가",
+   "우리 집 근처에"
+  ],
+  "set": "daily",
+  "rank": 953,
+  "tag": "health"
+ },
+ {
+  "id": "dl0954",
+  "w": "barber",
+  "pos": "n.",
+  "ko": "이발사",
+  "ex": "My barber knows exactly how I like it.",
+  "exKo": "이발사는 내가 좋아하는 스타일을 정확히 안다.",
+  "order": [
+   "나의 [이발사]는",
+   "정확히 안다",
+   "내가 어떻게 좋아하는지"
+  ],
+  "set": "daily",
+  "rank": 954,
+  "tag": "health"
+ },
+ {
+  "id": "dl0955",
+  "w": "bangs",
+  "pos": "n.",
+  "ko": "앞머리",
+  "ex": "I think I'll cut my bangs short.",
+  "exKo": "앞머리를 짧게 자를까 봐.",
+  "order": [
+   "나는 생각한다",
+   "나는 자를 것이다",
+   "나의 [앞머리]를",
+   "짧게"
+  ],
+  "set": "daily",
+  "rank": 955,
+  "tag": "health",
+  "note": "영국식 fringe"
+ },
+ {
+  "id": "dl0956",
+  "w": "perm",
+  "pos": "n.",
+  "ko": "파마",
+  "ex": "She got a perm for the wedding.",
+  "exKo": "그녀는 결혼식을 위해 파마를 했다.",
+  "order": [
+   "그녀는",
+   "했다",
+   "[파마]를",
+   "결혼식을 위해"
+  ],
+  "set": "daily",
+  "rank": 956,
+  "tag": "health"
+ },
+ {
+  "id": "dl0957",
+  "w": "highlights",
+  "pos": "n.",
+  "ko": "(머리) 부분 염색",
+  "ex": "She has blond highlights in her hair.",
+  "exKo": "그녀는 머리에 금발 브릿지를 넣었다.",
+  "order": [
+   "그녀는",
+   "있다",
+   "금발 [부분 염색]이",
+   "그녀의 머리에"
+  ],
+  "set": "daily",
+  "rank": 957,
+  "tag": "health",
+  "note": "'브릿지'는 콩글리시"
+ },
+ {
+  "id": "dl0958",
+  "w": "blow-dry",
+  "pos": "v.",
+  "ko": "(드라이어로) 머리를 말리다",
+  "ex": "I blow-dry my hair every morning.",
+  "exKo": "매일 아침 드라이어로 머리를 말린다.",
+  "order": [
+   "나는",
+   "[드라이어로 말린다]",
+   "내 머리를",
+   "매일 아침"
+  ],
+  "set": "daily",
+  "rank": 958,
+  "tag": "health"
+ },
+ {
+  "id": "dl0959",
+  "w": "hair dryer",
+  "pos": "n.",
+  "ko": "헤어드라이어",
+  "ex": "Is there a hair dryer in the room?",
+  "exKo": "방에 헤어드라이어가 있나요?",
+  "order": [
+   "있나요",
+   "[헤어드라이어]가",
+   "방에"
+  ],
+  "set": "daily",
+  "rank": 959,
+  "tag": "health",
+  "note": "'드라이기'는 콩글리시"
+ },
+ {
+  "id": "dl0960",
+  "w": "comb",
+  "pos": "n. / v.",
+  "ko": "빗; 빗다",
+  "ex": "Comb your hair before we leave.",
+  "exKo": "나가기 전에 머리 빗어.",
+  "order": [
+   "[빗어]",
+   "너의 머리를",
+   "우리가 나가기 전에"
+  ],
+  "set": "daily",
+  "rank": 960,
+  "tag": "health",
+  "note": "b는 묵음 [코움]"
+ },
+ {
+  "id": "dl0961",
+  "w": "hairbrush",
+  "pos": "n.",
+  "ko": "머리 솔; 헤어브러시",
+  "ex": "Have you seen my hairbrush?",
+  "exKo": "내 헤어브러시 봤어?",
+  "order": [
+   "너는 봤니",
+   "나의 [헤어브러시]를"
+  ],
+  "set": "daily",
+  "rank": 961,
+  "tag": "health"
+ },
+ {
+  "id": "dl0962",
+  "w": "gray hair",
+  "pos": "n.",
+  "ko": "흰머리",
+  "ex": "I found my first gray hair today.",
+  "exKo": "오늘 첫 흰머리를 발견했다.",
+  "order": [
+   "나는",
+   "발견했다",
+   "나의 첫 [흰머리]를",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 962,
+  "tag": "health",
+  "note": "'흰머리'는 white hair보다 gray hair"
+ },
+ {
+  "id": "dl0963",
+  "w": "hair loss",
+  "pos": "n.",
+  "ko": "탈모",
+  "ex": "This shampoo helps with hair loss.",
+  "exKo": "이 샴푸는 탈모에 도움이 된다.",
+  "order": [
+   "이 샴푸는",
+   "돕는다",
+   "[탈모]에"
+  ],
+  "set": "daily",
+  "rank": 963,
+  "tag": "health"
+ },
+ {
+  "id": "dl0964",
+  "w": "dandruff",
+  "pos": "n.",
+  "ko": "비듬",
+  "ex": "This shampoo is good for dandruff.",
+  "exKo": "이 샴푸는 비듬에 좋다.",
+  "order": [
+   "이 샴푸는",
+   "좋다",
+   "[비듬]에"
+  ],
+  "set": "daily",
+  "rank": 964,
+  "tag": "health"
+ },
+ {
+  "id": "dl0965",
+  "w": "manicure",
+  "pos": "n.",
+  "ko": "매니큐어 (손톱 관리)",
+  "ex": "She gets a manicure every two weeks.",
+  "exKo": "그녀는 2주마다 손톱 관리를 받는다.",
+  "order": [
+   "그녀는",
+   "받는다",
+   "[손톱 관리]를",
+   "2주마다"
+  ],
+  "set": "daily",
+  "rank": 965,
+  "tag": "health",
+  "note": "바르는 매니큐어는 nail polish"
+ },
+ {
+  "id": "dl0966",
+  "w": "nail polish",
+  "pos": "n.",
+  "ko": "매니큐어 (바르는 것)",
+  "ex": "I like your red nail polish.",
+  "exKo": "네 빨간 매니큐어 예쁘다.",
+  "order": [
+   "나는",
+   "좋아한다",
+   "너의 빨간 [매니큐어]를"
+  ],
+  "set": "daily",
+  "rank": 966,
+  "tag": "health"
+ },
+ {
+  "id": "dl0967",
+  "w": "makeup",
+  "pos": "n.",
+  "ko": "화장",
+  "ex": "She doesn't wear much makeup.",
+  "exKo": "그녀는 화장을 진하게 하지 않는다.",
+  "order": [
+   "그녀는",
+   "하지 않는다",
+   "많은 [화장]을"
+  ],
+  "set": "daily",
+  "rank": 967,
+  "tag": "health",
+  "note": "wear/put on makeup"
+ },
+ {
+  "id": "dl0968",
+  "w": "lipstick",
+  "pos": "n.",
+  "ko": "립스틱",
+  "ex": "You have lipstick on your teeth.",
+  "exKo": "이에 립스틱이 묻었어.",
+  "order": [
+   "너는",
+   "있다",
+   "[립스틱]이",
+   "너의 이에"
+  ],
+  "set": "daily",
+  "rank": 968,
+  "tag": "health"
+ },
+ {
+  "id": "dl0969",
+  "w": "foundation",
+  "pos": "n.",
+  "ko": "파운데이션; 기초",
+  "ex": "This foundation is too dark for my skin.",
+  "exKo": "이 파운데이션은 내 피부에 너무 어둡다.",
+  "order": [
+   "이 [파운데이션]은",
+   "너무 어둡다",
+   "내 피부에"
+  ],
+  "set": "daily",
+  "rank": 969,
+  "tag": "health",
+  "note": "원래 뜻은 '기초, 토대'"
+ },
+ {
+  "id": "dl0970",
+  "w": "skincare",
+  "pos": "n.",
+  "ko": "피부 관리; 스킨케어",
+  "ex": "Korean skincare is popular around the world.",
+  "exKo": "한국 스킨케어는 세계적으로 인기다.",
+  "order": [
+   "한국 [스킨케어]는",
+   "인기 있다",
+   "전 세계에서"
+  ],
+  "set": "daily",
+  "rank": 970,
+  "tag": "health"
+ },
+ {
+  "id": "dl0971",
+  "w": "moisturizer",
+  "pos": "n.",
+  "ko": "보습제; 수분 크림",
+  "ex": "Put on moisturizer after you wash your face.",
+  "exKo": "세수 후에 수분 크림을 발라.",
+  "order": [
+   "발라",
+   "[보습제]를",
+   "네가 세수한 후에"
+  ],
+  "set": "daily",
+  "rank": 971,
+  "tag": "health"
+ },
+ {
+  "id": "dl0972",
+  "w": "lotion",
+  "pos": "n.",
+  "ko": "로션",
+  "ex": "Put some lotion on your dry hands.",
+  "exKo": "건조한 손에 로션을 좀 발라.",
+  "order": [
+   "발라",
+   "약간의 [로션]을",
+   "너의 건조한 손에"
+  ],
+  "set": "daily",
+  "rank": 972,
+  "tag": "health"
+ },
+ {
+  "id": "dl0973",
+  "w": "toner",
+  "pos": "n.",
+  "ko": "토너; 스킨",
+  "ex": "I use toner after washing my face.",
+  "exKo": "세수 후에 스킨을 바른다.",
+  "order": [
+   "나는",
+   "쓴다",
+   "[토너]를",
+   "세수한 후에"
+  ],
+  "set": "daily",
+  "rank": 973,
+  "tag": "health",
+  "note": "한국의 '스킨'은 영어로 toner"
+ },
+ {
+  "id": "dl0974",
+  "w": "cleanser",
+  "pos": "n.",
+  "ko": "세안제; 클렌저",
+  "ex": "Wash your face with a gentle cleanser.",
+  "exKo": "순한 세안제로 얼굴을 씻어.",
+  "order": [
+   "씻어",
+   "너의 얼굴을",
+   "순한 [세안제]로"
+  ],
+  "set": "daily",
+  "rank": 974,
+  "tag": "health"
+ },
+ {
+  "id": "dl0975",
+  "w": "sheet mask",
+  "pos": "n.",
+  "ko": "시트 마스크팩",
+  "ex": "I put on a sheet mask before bed.",
+  "exKo": "자기 전에 마스크팩을 붙였다.",
+  "order": [
+   "나는",
+   "붙였다",
+   "[마스크팩]을",
+   "자기 전에"
+  ],
+  "set": "daily",
+  "rank": 975,
+  "tag": "health",
+  "note": "'팩'은 영어로 mask"
+ },
+ {
+  "id": "dl0976",
+  "w": "sunscreen",
+  "pos": "n.",
+  "ko": "선크림; 자외선 차단제",
+  "ex": "Put on sunscreen even on cloudy days.",
+  "exKo": "흐린 날에도 선크림을 발라.",
+  "order": [
+   "발라",
+   "[선크림]을",
+   "흐린 날에도"
+  ],
+  "set": "daily",
+  "rank": 976,
+  "tag": "health",
+  "note": "'선크림'은 콩글리시"
+ },
+ {
+  "id": "dl0977",
+  "w": "dry skin",
+  "pos": "n.",
+  "ko": "건성 피부",
+  "ex": "I have dry skin, especially in winter.",
+  "exKo": "나는 특히 겨울에 피부가 건조하다.",
+  "order": [
+   "나는",
+   "있다",
+   "[건성 피부]가",
+   "특히 겨울에"
+  ],
+  "set": "daily",
+  "rank": 977,
+  "tag": "health"
+ },
+ {
+  "id": "dl0978",
+  "w": "oily skin",
+  "pos": "n.",
+  "ko": "지성 피부",
+  "ex": "This cream is good for oily skin.",
+  "exKo": "이 크림은 지성 피부에 좋다.",
+  "order": [
+   "이 크림은",
+   "좋다",
+   "[지성 피부]에"
+  ],
+  "set": "daily",
+  "rank": 978,
+  "tag": "health"
+ },
+ {
+  "id": "dl0979",
+  "w": "sensitive skin",
+  "pos": "n.",
+  "ko": "민감성 피부",
+  "ex": "My son has very sensitive skin.",
+  "exKo": "아들은 피부가 아주 민감하다.",
+  "order": [
+   "내 아들은",
+   "있다",
+   "아주 [민감한 피부]가"
+  ],
+  "set": "daily",
+  "rank": 979,
+  "tag": "health"
+ },
+ {
+  "id": "dl0980",
+  "w": "dark circles",
+  "pos": "n.",
+  "ko": "다크서클",
+  "ex": "I have dark circles because I didn't sleep.",
+  "exKo": "잠을 못 자서 다크서클이 생겼다.",
+  "order": [
+   "나는",
+   "있다",
+   "[다크서클]이",
+   "내가 자지 않았기 때문에"
+  ],
+  "set": "daily",
+  "rank": 980,
+  "tag": "health"
+ },
+ {
+  "id": "dl0981",
+  "w": "puffy",
+  "pos": "adj.",
+  "ko": "부은; 부석부석한",
+  "ex": "My eyes are puffy in the morning.",
+  "exKo": "아침에는 눈이 붓는다.",
+  "order": [
+   "내 눈은",
+   "[부어 있다]",
+   "아침에"
+  ],
+  "set": "daily",
+  "rank": 981,
+  "tag": "health"
+ },
+ {
+  "id": "dl0982",
+  "w": "pimple",
+  "pos": "n.",
+  "ko": "여드름; 뾰루지",
+  "ex": "Don't touch that pimple on your chin.",
+  "exKo": "턱에 난 그 뾰루지 만지지 마.",
+  "order": [
+   "만지지 마",
+   "그 [뾰루지]를",
+   "너의 턱에 난"
+  ],
+  "set": "daily",
+  "rank": 982,
+  "tag": "health"
+ },
+ {
+  "id": "dl0983",
+  "w": "acne",
+  "pos": "n.",
+  "ko": "여드름 (피부 질환)",
+  "ex": "Many teenagers have acne on their faces.",
+  "exKo": "많은 십대들이 얼굴에 여드름이 있다.",
+  "order": [
+   "많은 십대들이",
+   "있다",
+   "[여드름]이",
+   "그들의 얼굴에"
+  ],
+  "set": "daily",
+  "rank": 983,
+  "tag": "health",
+  "note": "셀 수 없는 명사, 하나는 a pimple"
+ },
+ {
+  "id": "dl0984",
+  "w": "wrinkle",
+  "pos": "n.",
+  "ko": "주름",
+  "ex": "This cream helps with wrinkles.",
+  "f": "wrinkles",
+  "exKo": "이 크림은 주름에 도움이 된다.",
+  "order": [
+   "이 크림은",
+   "돕는다",
+   "[주름]에"
+  ],
+  "set": "daily",
+  "rank": 984,
+  "tag": "health",
+  "note": "옷의 구김도 wrinkle"
+ },
+ {
+  "id": "dl0985",
+  "w": "freckle",
+  "pos": "n.",
+  "ko": "주근깨",
+  "ex": "She has freckles on her nose.",
+  "f": "freckles",
+  "exKo": "그녀는 코에 주근깨가 있다.",
+  "order": [
+   "그녀는",
+   "있다",
+   "[주근깨]가",
+   "그녀의 코에"
+  ],
+  "set": "daily",
+  "rank": 985,
+  "tag": "health"
+ },
+ {
+  "id": "dl0986",
+  "w": "mole",
+  "pos": "n.",
+  "ko": "(피부의) 점; 두더지",
+  "ex": "I have a small mole on my cheek.",
+  "exKo": "뺨에 작은 점이 있다.",
+  "order": [
+   "나는",
+   "있다",
+   "작은 [점]이",
+   "내 뺨에"
+  ],
+  "set": "daily",
+  "rank": 986,
+  "tag": "health"
+ },
+ {
+  "id": "dl0987",
+  "w": "glasses",
+  "pos": "n.",
+  "ko": "안경",
+  "ex": "I can't read without my glasses.",
+  "exKo": "안경 없이는 글을 못 읽는다.",
+  "order": [
+   "나는",
+   "읽을 수 없다",
+   "내 [안경] 없이"
+  ],
+  "set": "daily",
+  "rank": 987,
+  "tag": "health",
+  "note": "늘 복수형 glasses"
+ },
+ {
+  "id": "dl0988",
+  "w": "contact lenses",
+  "pos": "n.",
+  "ko": "콘택트렌즈",
+  "ex": "I wear contact lenses at work.",
+  "exKo": "회사에서는 콘택트렌즈를 낀다.",
+  "order": [
+   "나는",
+   "낀다",
+   "[콘택트렌즈]를",
+   "직장에서"
+  ],
+  "set": "daily",
+  "rank": 988,
+  "tag": "health",
+  "note": "contacts로 줄여 씀"
+ },
+ {
+  "id": "dl0989",
+  "w": "nearsighted",
+  "pos": "adj.",
+  "ko": "근시의",
+  "ex": "I'm nearsighted, so I need glasses to drive.",
+  "exKo": "근시라서 운전할 때 안경이 필요하다.",
+  "order": [
+   "나는",
+   "[근시]다",
+   "그래서 필요하다",
+   "안경이",
+   "운전하려면"
+  ],
+  "set": "daily",
+  "rank": 989,
+  "tag": "health",
+  "note": "원시 = farsighted"
+ },
+ {
+  "id": "dl0990",
+  "w": "eyesight",
+  "pos": "n.",
+  "ko": "시력",
+  "ex": "My eyesight is getting worse.",
+  "exKo": "시력이 점점 나빠지고 있다.",
+  "order": [
+   "나의 [시력]이",
+   "나빠지고 있다"
+  ],
+  "set": "daily",
+  "rank": 990,
+  "tag": "health"
+ },
+ {
+  "id": "dl0991",
+  "w": "blurry",
+  "pos": "adj.",
+  "ko": "흐릿한; 뿌연",
+  "ex": "Everything looks blurry without my glasses.",
+  "exKo": "안경 없으면 다 흐릿하게 보인다.",
+  "order": [
+   "모든 게",
+   "보인다",
+   "[흐릿하게]",
+   "내 안경 없이"
+  ],
+  "set": "daily",
+  "rank": 991,
+  "tag": "health"
+ },
+ {
+  "id": "dl0992",
+  "w": "hearing aid",
+  "pos": "n.",
+  "ko": "보청기",
+  "ex": "My grandfather wears a hearing aid.",
+  "exKo": "할아버지는 보청기를 끼신다.",
+  "order": [
+   "내 할아버지는",
+   "끼신다",
+   "[보청기]를"
+  ],
+  "set": "daily",
+  "rank": 992,
+  "tag": "health"
+ },
+ {
+  "id": "dl0993",
+  "w": "vitamin",
+  "pos": "n.",
+  "ko": "비타민",
+  "ex": "I take vitamin D every morning.",
+  "exKo": "매일 아침 비타민 D를 먹는다.",
+  "order": [
+   "나는",
+   "먹는다",
+   "[비타민] D를",
+   "매일 아침"
+  ],
+  "set": "daily",
+  "rank": 993,
+  "tag": "health",
+  "note": "발음 [바이타민] (미국)"
+ },
+ {
+  "id": "dl0994",
+  "w": "pregnancy",
+  "pos": "n.",
+  "ko": "임신 (기간)",
+  "ex": "She felt sick early in her pregnancy.",
+  "exKo": "그녀는 임신 초기에 입덧을 했다.",
+  "order": [
+   "그녀는",
+   "아팠다",
+   "일찍",
+   "그녀의 [임신] 중"
+  ],
+  "set": "daily",
+  "rank": 994,
+  "tag": "health",
+  "note": "pregnant = 임신한"
+ },
+ {
+  "id": "dl0995",
+  "w": "due date",
+  "pos": "n.",
+  "ko": "출산 예정일; 마감일",
+  "ex": "Her due date is in March.",
+  "exKo": "그녀의 출산 예정일은 3월이다.",
+  "order": [
+   "그녀의 [출산 예정일]은",
+   "3월이다"
+  ],
+  "set": "daily",
+  "rank": 995,
+  "tag": "health",
+  "note": "업무에서는 '마감일'"
+ },
+ {
+  "id": "dl0996",
+  "w": "diabetes",
+  "pos": "n.",
+  "ko": "당뇨병",
+  "ex": "My uncle has diabetes, so he avoids sugar.",
+  "exKo": "삼촌은 당뇨병이 있어서 설탕을 피한다.",
+  "order": [
+   "내 삼촌은",
+   "있다",
+   "[당뇨병]이",
+   "그래서 피한다",
+   "설탕을"
+  ],
+  "set": "daily",
+  "rank": 996,
+  "tag": "health"
+ },
+ {
+  "id": "dl0997",
+  "w": "cholesterol",
+  "pos": "n.",
+  "ko": "콜레스테롤",
+  "ex": "My cholesterol is a little high.",
+  "exKo": "콜레스테롤 수치가 조금 높다.",
+  "order": [
+   "나의 [콜레스테롤]이",
+   "조금 높다"
+  ],
+  "set": "daily",
+  "rank": 997,
+  "tag": "health"
+ },
+ {
+  "id": "dl0998",
+  "w": "heart attack",
+  "pos": "n.",
+  "ko": "심장마비",
+  "ex": "He had a heart attack at the age of fifty.",
+  "exKo": "그는 50세에 심장마비가 왔다.",
+  "order": [
+   "그는",
+   "겪었다",
+   "[심장마비]를",
+   "50세에"
+  ],
+  "set": "daily",
+  "rank": 998,
+  "tag": "health",
+  "note": "'놀라 죽는 줄 알았다'에도 씀"
+ },
+ {
+  "id": "dl0999",
+  "w": "calorie",
+  "pos": "n.",
+  "ko": "칼로리; 열량",
+  "ex": "This drink has a lot of calories.",
+  "f": "calories",
+  "exKo": "이 음료는 칼로리가 높다.",
+  "order": [
+   "이 음료는",
+   "가지고 있다",
+   "많은 [칼로리]를"
+  ],
+  "set": "daily",
+  "rank": 999,
+  "tag": "health"
+ },
+ {
+  "id": "dl1000",
+  "w": "fasting",
+  "pos": "n.",
+  "ko": "단식; 금식",
+  "ex": "You need fasting for eight hours before the test.",
+  "exKo": "검사 전에 8시간 금식해야 한다.",
+  "order": [
+   "당신은",
+   "필요하다",
+   "[금식]이",
+   "8시간 동안",
+   "검사 전에"
+  ],
+  "set": "daily",
+  "rank": 1000,
+  "tag": "health"
+ }
+]
