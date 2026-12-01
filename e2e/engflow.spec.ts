@@ -594,8 +594,8 @@ test("word book: learn a word with listen buttons, answer the checks, and see th
     }
     if (k >= 5) break; // learn cards and the first meaning checks are enough here (recall is unit-tested)
   }
-  await page.getByRole("button", { name: "세션 종료" }).click().catch(() => undefined);
-  await page.getByRole("button", { name: "단어장으로" }).click().catch(() => undefined);
+  await page.getByRole("button", { name: "세션 종료" }).click();
+  await expect(page.getByRole("heading", { name: "단어장" })).toBeVisible();
   await nav(page, "진도");
   const cal = page.getByTestId("study-calendar");
   await expect(cal).toBeVisible();
