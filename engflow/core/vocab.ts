@@ -1,16 +1,18 @@
 /**
  * Word book engine: daily new words, spaced review, retrieval tests.
  *
- * How a word is learned (evidence-based, kept simple):
- * - Learn: the word with its meaning, one easy example, the example's Korean in English word order, and audio.
- * - Recognise (the same block, a few cards later): read the example, pick the meaning — retrieval practice with
- *   low cost, right after encoding (Roediger & Karpicke 2006, "test-enhanced learning").
- * - Recall (end of the block): the Korean sentence with the word's chunk blanked → type the English word.
- *   Productive recall is the stronger test (generation effect; Karpicke & Roediger 2008). A miss is shown and
- *   re-asked a few cards later until it is recalled once (successive relearning; Rawson & Dunlosky 2011).
- * - Review: due words come back on an FSRS schedule (spacing effect; Cepeda et al. 2006), alternating recall and
- *   meaning checks; words missed again and again ("leeches") are tracked and shown first.
- * - Interleaving: new words are taught in blocks of 10 and reviews are mixed across sets.
+ * How a word is learned (evidence-based, kept simple; every step is typed — the word must come out of memory):
+ * - First meeting: only the Korean meaning is shown and the learner types the English word (generation effect:
+ *   trying first, even wrongly, makes the answer stick better — Slamecka & Graf 1978; Kornell et al. 2009).
+ *   Two hints at most: half the letters, then the example sentence. Pass shows the answer.
+ * - A miss or a pass shows the word with its example and audio, and the learner types it once to go on; the word
+ *   comes back a few cards later in the example's context until it is recalled (successive relearning;
+ *   Rawson & Dunlosky 2011).
+ * - End of a block of 10: each word again from its example's Korean, the word's chunk blanked (retrieval practice;
+ *   Roediger & Karpicke 2006). This answer sets the first interval.
+ * - Review: due words on an FSRS schedule (spacing effect; Cepeda et al. 2006), from the meaning or from the
+ *   example in turn; frequently missed words ("leeches") rotate into each day's review even before they are due.
+ * - Basic and advanced words are mixed (interleaving); past the daily goal the mix leans to harder words.
  */
 import type { VocabEntry } from "../content/vocab/types";
 import { DAY_MS, intervalForRetention, newFsrsState, retrievability, reviewFsrs } from "./fsrs";
@@ -52,10 +54,17 @@ export function dayKey(ts: number): string {
 
 /* ───────────── Steps ───────────── */
 
-export type VocabStep =
-  | { kind: "learn"; id: string }
-  | { kind: "meaning"; id: string; options: string[]; answer: number; review?: boolean }
-  | { kind: "recall"; id: string; review?: boolean; retry?: number };
+/** One typed recall: from the Korean meaning, or from the example's Korean with the word's chunk blanked. */
+export type VocabStep = {
+  kind: "recall";
+  id: string;
+  prompt: "meaning" | "context";
+  /** The first meeting with a new word (does not set the schedule). */
+  intro?: boolean;
+  review?: boolean;
+  /** A re-ask after a miss in this session. */
+  retry?: number;
+};
 
 /** Leeches: words missed again and again. */
 export function isLeech(c: VocabCard | undefined): boolean {
@@ -68,43 +77,49 @@ function hash(text: string): number {
   return h;
 }
 
-/** Four meaning options: the right one and three others of the same part of speech, chosen stably. */
-export function meaningOptions(entry: VocabEntry, pool: VocabEntry[], seed: string): { options: string[]; answer: number } {
-  const pos = entry.pos.split(" ")[0];
-  const firstKo = (e: VocabEntry) => e.ko.split(";")[0].trim();
-  const own = firstKo(entry);
-  const same = pool.filter((e) => e.id !== entry.id && e.pos.split(" ")[0] === pos && firstKo(e) !== own);
-  const src = same.length >= 3 ? same : pool.filter((e) => e.id !== entry.id && firstKo(e) !== own);
-  const picks: string[] = [];
-  let h = hash(`${seed}:${entry.id}`);
-  for (let k = 0; picks.length < 3 && k < 50; k++) {
-    h = Math.imul(h ^ (h >>> 13), 1103515245) >>> 0;
-    const ko = firstKo(src[h % src.length]);
-    if (!picks.includes(ko) && ko !== own) picks.push(ko);
-  }
-  const answer = hash(`${seed}:${entry.id}:a`) % 4;
-  const options = [...picks];
-  options.splice(answer, 0, entry.ko);
-  return { options, answer };
+/**
+ * Basic (기초) and advanced (심화) words, about 4,000 each. Basic: everyday words, spoken expressions, the first
+ * half of feelings and phrasal verbs, and the 1,300 most frequent BIG VOCA words. Advanced: the rest of BIG VOCA,
+ * the other feelings and phrasal verbs, business, engineering, science and math.
+ */
+export function tierOf(e: VocabEntry): "basic" | "advanced" {
+  if (e.set === "daily" || e.set === "expression") return "basic";
+  if (e.set === "bigvoca") return e.rank <= 1300 ? "basic" : "advanced";
+  if (e.set === "emotion") return e.rank <= 250 ? "basic" : "advanced";
+  if (e.set === "phrasal") return e.rank <= 200 ? "basic" : "advanced";
+  return "advanced";
+}
+
+/** Inside each tier, everyday conversation first, interleaving kinds (mixing kinds helps them stick). */
+const BASIC_WEAVE: [string, number][] = [["daily", 3], ["expression", 2], ["emotion", 1], ["phrasal", 1], ["bigvoca", 3]];
+const ADVANCED_WEAVE: [string, number][] = [["bigvoca", 4], ["emotion", 1], ["phrasal", 1], ["business", 2], ["engineering", 1], ["science", 1], ["math", 1]];
+
+function weave(list: VocabEntry[], plan: [string, number][]): VocabEntry[] {
+  const lists = plan.map(([set, w]) => ({ items: list.filter((e) => e.set === set).sort((a, b) => a.rank - b.rank), w }));
+  const out: VocabEntry[] = [];
+  while (lists.some((l) => l.items.length)) for (const l of lists) out.push(...l.items.splice(0, l.w));
+  return out;
 }
 
 /**
- * Teaching order for "all": everyday conversation first. Blocks weave everyday words, spoken expressions, feelings,
- * phrasal verbs and BIG VOCA (by frequency) — mixing kinds helps them stick (interleaving) — then work and technical
- * sets follow (business, engineering, science, math).
+ * Words never taught, in teaching order. "all" mixes basic and advanced words: `advancedShare` of each ten are
+ * advanced (default 3 in 10; past the daily goal the caller raises it so extra words get harder). "basic" and
+ * "advanced" keep to one tier; a set name keeps to that set.
  */
-const WEAVE: [string, number][] = [["daily", 3], ["expression", 2], ["emotion", 2], ["phrasal", 1], ["bigvoca", 2]];
-const LATER = ["business", "engineering", "science", "math"];
-
-/** Words never taught, in teaching order: the focus set by rank, or for "all" the conversation-first weave. */
-export function newWordQueue(state: VocabState, entries: VocabEntry[]): VocabEntry[] {
+export function newWordQueue(state: VocabState, entries: VocabEntry[], advancedShare = 0.3): VocabEntry[] {
   const fresh = entries.filter((e) => !state.cards[e.id]);
-  const byRank = (list: VocabEntry[]) => [...list].sort((a, b) => a.rank - b.rank);
-  if (state.focus !== "all") return byRank(fresh.filter((e) => e.set === state.focus));
-  const lists = WEAVE.map(([set, w]) => ({ items: byRank(fresh.filter((e) => e.set === set)), w }));
+  if (state.focus !== "all" && state.focus !== "basic" && state.focus !== "advanced") return fresh.filter((e) => e.set === state.focus).sort((a, b) => a.rank - b.rank);
+  const basic = weave(fresh.filter((e) => tierOf(e) === "basic"), BASIC_WEAVE);
+  const advanced = weave(fresh.filter((e) => tierOf(e) === "advanced"), ADVANCED_WEAVE);
+  if (state.focus === "basic") return basic;
+  if (state.focus === "advanced") return advanced;
   const out: VocabEntry[] = [];
-  while (lists.some((l) => l.items.length)) for (const l of lists) out.push(...l.items.splice(0, l.w));
-  for (const set of LATER) out.push(...byRank(fresh.filter((e) => e.set === set)));
+  const nAdv = Math.round(Math.min(1, Math.max(0, advancedShare)) * 10);
+  while (basic.length || advanced.length) {
+    out.push(...basic.splice(0, 10 - nAdv), ...advanced.splice(0, nAdv));
+    if (!basic.length) out.push(...advanced.splice(0));
+    if (!advanced.length) out.push(...basic.splice(0));
+  }
   return out;
 }
 
@@ -132,39 +147,48 @@ export interface VocabSessionSpec {
   reviewCount: number;
   /** Only the frequently missed words. */
   leechesOnly?: boolean;
+  /** Share of advanced words among new ones (0–1). */
+  advancedShare?: number;
+}
+
+/** Frequently missed words that were not practised in the last two days: they rotate into review before they are due. */
+export function rotatingLeeches(state: VocabState, now: number, limit = 8): string[] {
+  return Object.entries(state.cards)
+    .filter(([, c]) => isLeech(c) && c.due > now && (!c.lastReview || now - c.lastReview > 2 * DAY_MS))
+    .sort(([, a], [, b]) => (a.lastReview ?? 0) - (b.lastReview ?? 0))
+    .slice(0, limit)
+    .map(([id]) => id);
 }
 
 /**
- * Builds the steps: reviews first (mixed recall and meaning checks), then new words in blocks of 10:
- * learn → meaning check (interleaved, 3 cards later) → recall at the end of the block.
+ * Builds the steps: reviews first (due words, then a few rotating leeches), then new words in blocks of 10:
+ * each new word typed from its meaning (first meeting), then the whole block again from the examples.
  */
 export function buildVocabSession(state: VocabState, entries: VocabEntry[], byId: Record<string, VocabEntry>, now: number, spec: VocabSessionSpec): VocabStep[] {
   const steps: VocabStep[] = [];
-  const due = dueCards(state, now).filter((id) => byId[id] && (!spec.leechesOnly || isLeech(state.cards[id])));
-  const reviews = spec.leechesOnly ? Object.keys(state.cards).filter((id) => byId[id] && isLeech(state.cards[id])) : due;
+  const reviews = spec.leechesOnly
+    ? Object.keys(state.cards).filter((id) => byId[id] && isLeech(state.cards[id]))
+    : [...dueCards(state, now), ...rotatingLeeches(state, now)].filter((id, k, all) => byId[id] && all.indexOf(id) === k);
   for (const id of reviews.slice(0, spec.reviewCount)) {
     const c = state.cards[id];
-    // Young words alternate meaning checks and recall; settled words are always recalled (the harder, better test).
-    if (c.stability < 3 && hash(`${id}:${c.reps}`) % 2 === 0) steps.push({ kind: "meaning", id, review: true, ...meaningOptions(byId[id], entries, `${id}:${c.reps}`) });
-    else steps.push({ kind: "recall", id, review: true });
+    steps.push({ kind: "recall", id, review: true, prompt: hash(`${id}:${c.reps}`) % 2 ? "meaning" : "context" });
   }
   if (spec.leechesOnly) return steps;
-  const fresh = newWordQueue(state, entries).slice(0, spec.newCount);
+  const fresh = newWordQueue(state, entries, spec.advancedShare).slice(0, spec.newCount);
   for (let b = 0; b < fresh.length; b += 10) {
     const block = fresh.slice(b, b + 10);
-    const out: VocabStep[] = [];
-    block.forEach((e, i) => {
-      out.push({ kind: "learn", id: e.id });
-      // The meaning check of the word taught three cards earlier: a short delay before the first retrieval.
-      if (i >= 3) out.push({ kind: "meaning", id: block[i - 3].id, ...meaningOptions(block[i - 3], entries, `${block[i - 3].id}:new`) });
-    });
-    for (const e of block.slice(Math.max(0, block.length - 3))) out.push({ kind: "meaning", id: e.id, ...meaningOptions(e, entries, `${e.id}:new`) });
-    // Recall in a shuffled order so position does not give the answer.
-    const recall = [...block].sort((x, y) => hash(`${x.id}:r`) - hash(`${y.id}:r`));
-    for (const e of recall) out.push({ kind: "recall", id: e.id });
-    steps.push(...out);
+    for (const e of block) steps.push({ kind: "recall", id: e.id, prompt: "meaning", intro: true });
+    // The block again from the examples, in a shuffled order so position does not give the answer.
+    for (const e of [...block].sort((x, y) => hash(`${x.id}:r`) - hash(`${y.id}:r`))) steps.push({ kind: "recall", id: e.id, prompt: "context" });
   }
   return steps;
+}
+
+/** Hint 1: about half of the letters, the rest as underscores ("air____" → "a_r_o_t" style keeps the shape). */
+export function halfHint(entry: VocabEntry): string {
+  const word = entry.f ?? entry.w;
+  let k = 0;
+  return word.replace(/[A-Za-z]/g, (ch) => (k++ % 2 === 0 ? ch : "_"));
 }
 
 /* ───────────── Answer checking ───────────── */
@@ -192,15 +216,27 @@ function forms(w: string): string[] {
 
 export type RecallVerdict = "correct" | "close" | "wrong";
 
-/** Typed recall: the headword, the form used in the example, or a simple inflection; one slip on a long word is "close". */
-export function checkRecall(entry: VocabEntry, typed: string): RecallVerdict {
+/**
+ * Typed recall. From the meaning, the headword or any simple form is right. From the example (`context`), the
+ * sentence decides the form: "riding" in "I enjoy riding my bike" — the bare headword or another form is "close"
+ * (right word, wrong form). One slip on a long word is "close" too.
+ */
+export function checkRecall(entry: VocabEntry, typed: string, prompt: "meaning" | "context" = "meaning"): RecallVerdict {
   const t = norm(typed);
   if (!t) return "wrong";
-  const ok = [...forms(entry.w), ...(entry.f ? [norm(entry.f)] : [])];
-  if (ok.includes(t)) return "correct";
-  const target = norm(entry.f ?? entry.w);
-  if (target.length >= 5 && Math.min(lev(t, target), lev(t, norm(entry.w))) <= 1) return "close";
+  const exact = norm(entry.f ?? entry.w);
+  const family = [...forms(entry.w), ...(entry.f ? [norm(entry.f)] : [])];
+  if (prompt === "context") {
+    if (t === exact) return "correct";
+    if (family.includes(t)) return "close";
+  } else if (family.includes(t)) return "correct";
+  if (exact.length >= 5 && Math.min(lev(t, exact), lev(t, norm(entry.w))) <= 1) return "close";
   return "wrong";
+}
+
+/** Why a "close" answer was close: the right word in the wrong form, or a spelling slip. */
+export function closeReason(entry: VocabEntry, typed: string): "form" | "spelling" {
+  return forms(entry.w).includes(norm(typed)) || norm(typed) === norm(entry.w) ? "form" : "spelling";
 }
 
 /* ───────────── Recording ───────────── */
@@ -226,34 +262,28 @@ export function splitOrder(entry: VocabEntry): { text: string; target: boolean }
 }
 
 /**
- * Applies one answer. `firstTry` is false for re-asks inside a session (they never change the schedule twice).
- * Learning steps (learn, the meaning check right after) introduce the card; the block's recall sets the first interval.
+ * Applies one typed answer. The first meeting (`intro`) creates the card and counts as today's new word but does not
+ * set the schedule — the end-of-block recall does. `firstTry` is false for re-asks inside a session, which never
+ * change the schedule twice. A hint turns a right answer into "close" (Hard).
  */
-export function recordVocab(state: VocabState, id: string, step: VocabStep["kind"], verdict: RecallVerdict | "seen", now: number, firstTry = true): VocabState {
+export function recordVocab(state: VocabState, id: string, opts: { intro?: boolean }, verdict: RecallVerdict, now: number, firstTry = true): VocabState {
   const day = dayKey(now);
   const d: VocabDay = { ...(state.days[day] ?? { newCount: 0, reviews: 0, correct: 0, wrong: 0 }) };
   const prev = state.cards[id];
-  let card: VocabCard | undefined = prev;
-  if (!prev) {
-    card = { ...newFsrsState(), due: now, introduced: now, right: 0, wrong: 0 };
-    d.newCount++;
+  let card: VocabCard = prev ?? { ...newFsrsState(), due: now, introduced: now, right: 0, wrong: 0 };
+  if (!prev) d.newCount++;
+  const ok = verdict !== "wrong";
+  if (ok) d.correct++;
+  else d.wrong++;
+  card = { ...card, right: card.right + (ok ? 1 : 0), wrong: card.wrong + (ok ? 0 : 1), lastWrong: ok ? card.lastWrong : now };
+  if (!opts.intro && firstTry) {
+    const g: Grade = verdict === "correct" ? 3 : verdict === "close" ? 2 : 1;
+    const r = reviewFsrs(card, g, now);
+    const days = g === 1 ? 10 / 1440 : intervalForRetention(r.state.stability);
+    card = { ...card, ...r.state, due: now + Math.max(days, g === 1 ? 10 / 1440 : 0.5) * DAY_MS };
+    if (prev && prev.reps > 0) d.reviews++;
   }
-  if (verdict !== "seen" && card) {
-    const ok = verdict !== "wrong";
-    if (ok) d.correct++;
-    else d.wrong++;
-    card = { ...card, right: card.right + (ok ? 1 : 0), wrong: card.wrong + (ok ? 0 : 1), lastWrong: ok ? card.lastWrong : now };
-    // The schedule moves on recall (and on review meaning checks); a block's first meaning check only introduces.
-    const schedules = step === "recall" || (step === "meaning" && prev && prev.reps > 0);
-    if (schedules && firstTry) {
-      const g: Grade = verdict === "correct" ? (step === "recall" ? 3 : 2) : verdict === "close" ? 2 : 1;
-      const r = reviewFsrs(card, g, now);
-      const days = g === 1 ? 10 / 1440 : intervalForRetention(r.state.stability);
-      card = { ...card, ...r.state, due: now + Math.max(days, g === 1 ? 10 / 1440 : 0.5) * DAY_MS };
-      if (prev && prev.reps > 0) d.reviews++;
-    }
-  }
-  return { ...state, cards: card ? { ...state.cards, [id]: card } : state.cards, days: { ...state.days, [day]: d } };
+  return { ...state, cards: { ...state.cards, [id]: card }, days: { ...state.days, [day]: d } };
 }
 
 /* ───────────── Stats ───────────── */

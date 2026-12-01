@@ -146,7 +146,10 @@ export function ExpressionStudy({ skill, onExit }: { skill: string; onExit: () =
   const [gen, setGen] = React.useState(false);
   const idx = STEPS.findIndex((s) => s.id === step);
 
-  React.useEffect(() => window.scrollTo({ top: 0 }), [step]);
+  // Braces: in newer browsers scrollTo returns a Promise, which React would take for a cleanup function.
+  React.useEffect(() => {
+    window.scrollTo({ top: 0 });
+  }, [step]);
 
   const startSpeaking = () => {
     if (!practice.length) {

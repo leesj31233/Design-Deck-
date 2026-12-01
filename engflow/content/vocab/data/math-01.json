@@ -1,0 +1,1701 @@
+[
+ {
+  "id": "ma0001",
+  "w": "decimal point",
+  "pos": "n.",
+  "ko": "소수점",
+  "ex": "Please check the decimal point, it's 0.5, not 5.",
+  "exKo": "소수점 확인해 주세요. 5가 아니라 0.5예요.",
+  "order": [
+   "확인해 주세요",
+   "그 [소수점]을",
+   "그것은 0.5이다",
+   "5가 아니라"
+  ],
+  "set": "math",
+  "rank": 1,
+  "tag": "numbers",
+  "note": "2.5는 'two point five'로 읽음"
+ },
+ {
+  "id": "ma0002",
+  "w": "percent",
+  "pos": "n.",
+  "ko": "퍼센트 (%)",
+  "ex": "The yield went up by five percent.",
+  "exKo": "수율이 5% 올랐다.",
+  "order": [
+   "그 수율은",
+   "올랐다",
+   "5 [퍼센트]만큼"
+  ],
+  "set": "math",
+  "rank": 2,
+  "tag": "numbers",
+  "note": "숫자 뒤에는 percent · 숫자 없이는 percentage"
+ },
+ {
+  "id": "ma0003",
+  "w": "percentage",
+  "pos": "n.",
+  "ko": "백분율; 비율",
+  "ex": "What percentage of the batch was off-spec?",
+  "exKo": "배치의 몇 퍼센트가 규격 외였나요?",
+  "order": [
+   "몇 [퍼센트]가",
+   "배치의",
+   "규격 외였나요"
+  ],
+  "set": "math",
+  "rank": 3,
+  "tag": "numbers",
+  "note": "a high percentage of: ~의 높은 비율"
+ },
+ {
+  "id": "ma0004",
+  "w": "percentage point",
+  "pos": "n.",
+  "ko": "퍼센트포인트 (%p)",
+  "ex": "The yield rose from 80 to 85 percent, so five percentage points.",
+  "f": "percentage points",
+  "exKo": "수율이 80%에서 85%로, 즉 5%p 올랐다.",
+  "order": [
+   "수율은",
+   "올랐다",
+   "80에서 85퍼센트로",
+   "즉 5 [퍼센트포인트]"
+  ],
+  "set": "math",
+  "rank": 4,
+  "tag": "numbers",
+  "note": "80→85%는 5%p 증가, 6.25% 증가"
+ },
+ {
+  "id": "ma0005",
+  "w": "increase by",
+  "pos": "expr.",
+  "ko": "~만큼 늘다",
+  "ex": "Sales increased by 10 tons this month.",
+  "f": "increased by",
+  "exKo": "이번 달 판매가 10톤 늘었다.",
+  "order": [
+   "판매가",
+   "[늘었다 (~만큼)]",
+   "10톤만큼",
+   "이번 달에"
+  ],
+  "set": "math",
+  "rank": 5,
+  "tag": "numbers",
+  "note": "by는 차이 · to는 결과 값"
+ },
+ {
+  "id": "ma0006",
+  "w": "increase to",
+  "pos": "expr.",
+  "ko": "~까지 늘다",
+  "ex": "The flow increased to 12 cubic meters per hour.",
+  "f": "increased to",
+  "exKo": "유량이 시간당 12 m³까지 늘었다.",
+  "order": [
+   "그 유량은",
+   "[늘었다 (~까지)]",
+   "시간당 12 m³까지"
+  ],
+  "set": "math",
+  "rank": 6,
+  "tag": "numbers",
+  "note": "from 10 to 12: 10에서 12로"
+ },
+ {
+  "id": "ma0007",
+  "w": "decrease by",
+  "pos": "expr.",
+  "ko": "~만큼 줄다",
+  "ex": "The cost decreased by 5 percent last year.",
+  "f": "decreased by",
+  "exKo": "작년에 비용이 5% 줄었다.",
+  "order": [
+   "그 비용은",
+   "[줄었다 (~만큼)]",
+   "5%만큼",
+   "작년에"
+  ],
+  "set": "math",
+  "rank": 7,
+  "tag": "numbers",
+  "note": "decrease to: ~까지 줄다"
+ },
+ {
+  "id": "ma0008",
+  "w": "halve",
+  "pos": "v.",
+  "ko": "반으로 줄이다",
+  "ex": "We can halve the batch time with a bigger pump.",
+  "exKo": "더 큰 펌프로 배치 시간을 절반으로 줄일 수 있다.",
+  "order": [
+   "우리는",
+   "[절반으로 줄일] 수 있다",
+   "배치 시간을",
+   "더 큰 펌프로"
+  ],
+  "set": "math",
+  "rank": 8,
+  "tag": "numbers",
+  "note": "발음 [해브] · half: 절반"
+ },
+ {
+  "id": "ma0009",
+  "w": "triple",
+  "pos": "v.",
+  "ko": "세 배가 되다; 세 배로 하다",
+  "ex": "Our sales tripled in three years.",
+  "f": "tripled",
+  "exKo": "판매가 3년 만에 세 배가 되었다.",
+  "order": [
+   "우리 판매는",
+   "[세 배가 되었다]",
+   "3년 만에"
+  ],
+  "set": "math",
+  "rank": 9,
+  "tag": "numbers",
+  "note": "quadruple: 네 배가 되다"
+ },
+ {
+  "id": "ma0010",
+  "w": "squared",
+  "pos": "adj.",
+  "ko": "제곱",
+  "ex": "Five squared is twenty-five.",
+  "exKo": "5의 제곱은 25다.",
+  "order": [
+   "5 [제곱]은",
+   "25이다"
+  ],
+  "set": "math",
+  "rank": 10,
+  "tag": "operations",
+  "note": "x²는 'x squared'로 읽음"
+ },
+ {
+  "id": "ma0011",
+  "w": "cubed",
+  "pos": "adj.",
+  "ko": "세제곱",
+  "ex": "Two cubed is eight.",
+  "exKo": "2의 세제곱은 8이다.",
+  "order": [
+   "2 [세제곱]은",
+   "8이다"
+  ],
+  "set": "math",
+  "rank": 11,
+  "tag": "operations",
+  "note": "x³는 'x cubed'로 읽음"
+ },
+ {
+  "id": "ma0012",
+  "w": "square root",
+  "pos": "n.",
+  "ko": "제곱근; 루트",
+  "ex": "The square root of 16 is 4.",
+  "exKo": "16의 제곱근은 4다.",
+  "order": [
+   "그 [제곱근]은",
+   "16의",
+   "4이다"
+  ],
+  "set": "math",
+  "rank": 12,
+  "tag": "operations",
+  "note": "√ · cube root: 세제곱근"
+ },
+ {
+  "id": "ma0013",
+  "w": "times",
+  "pos": "prep.",
+  "ko": "곱하기; ~배",
+  "ex": "Three times four is twelve.",
+  "exKo": "3 곱하기 4는 12다.",
+  "order": [
+   "3 [곱하기] 4는",
+   "12이다"
+  ],
+  "set": "math",
+  "rank": 13,
+  "tag": "operations",
+  "note": "three times bigger: 세 배 큰"
+ },
+ {
+  "id": "ma0014",
+  "w": "divided by",
+  "pos": "expr.",
+  "ko": "나누기",
+  "ex": "Ten divided by four is two point five.",
+  "exKo": "10 나누기 4는 2.5다.",
+  "order": [
+   "10 [나누기] 4는",
+   "2.5이다"
+  ],
+  "set": "math",
+  "rank": 14,
+  "tag": "operations",
+  "note": "÷ 또는 / 기호"
+ },
+ {
+  "id": "ma0015",
+  "w": "multiplied by",
+  "pos": "expr.",
+  "ko": "곱하기",
+  "ex": "The flow multiplied by the time gives the volume.",
+  "f": "multiplied by",
+  "exKo": "유량 곱하기 시간이 부피다.",
+  "order": [
+   "그 유량",
+   "[곱하기] 시간은",
+   "준다",
+   "부피를"
+  ],
+  "set": "math",
+  "rank": 15,
+  "tag": "operations",
+  "note": "× 기호 · times와 같은 뜻"
+ },
+ {
+  "id": "ma0016",
+  "w": "equals",
+  "pos": "v.",
+  "ko": "~와 같다 (=)",
+  "ex": "Two plus two equals four.",
+  "exKo": "2 더하기 2는 4다.",
+  "order": [
+   "2 더하기 2는",
+   "[같다]",
+   "4와"
+  ],
+  "set": "math",
+  "rank": 16,
+  "tag": "operations",
+  "note": "= 기호 · 말할 때는 'is'도 많이 씀"
+ },
+ {
+  "id": "ma0017",
+  "w": "plus or minus",
+  "pos": "expr.",
+  "ko": "플러스 마이너스 (±)",
+  "ex": "The tolerance is plus or minus 0.5 millimeters.",
+  "exKo": "공차는 ±0.5 mm이다.",
+  "order": [
+   "그 공차는",
+   "[플러스 마이너스] 0.5 mm이다"
+  ],
+  "set": "math",
+  "rank": 17,
+  "tag": "operations",
+  "note": "± 기호"
+ },
+ {
+  "id": "ma0018",
+  "w": "subtract",
+  "pos": "v.",
+  "ko": "빼다",
+  "ex": "Subtract the weight of the empty drum.",
+  "exKo": "빈 드럼 무게를 빼세요.",
+  "order": [
+   "[빼세요]",
+   "무게를",
+   "빈 드럼의"
+  ],
+  "set": "math",
+  "rank": 18,
+  "tag": "operations",
+  "note": "subtract A from B: B에서 A를 빼다"
+ },
+ {
+  "id": "ma0019",
+  "w": "calculation",
+  "pos": "n.",
+  "ko": "계산",
+  "ex": "Please check my calculation.",
+  "exKo": "제 계산 좀 확인해 주세요.",
+  "order": [
+   "확인해 주세요",
+   "제 [계산]을"
+  ],
+  "set": "math",
+  "rank": 19,
+  "tag": "operations",
+  "note": "calculate(동사): 계산하다"
+ },
+ {
+  "id": "ma0020",
+  "w": "numerator",
+  "pos": "n.",
+  "ko": "분자 (분수의 위)",
+  "ex": "In three quarters, three is the numerator.",
+  "exKo": "4분의 3에서 3이 분자다.",
+  "order": [
+   "4분의 3에서",
+   "3이",
+   "[분자]이다"
+  ],
+  "set": "math",
+  "rank": 20,
+  "tag": "numbers",
+  "note": "화학의 분자(molecule)와 다름"
+ },
+ {
+  "id": "ma0021",
+  "w": "denominator",
+  "pos": "n.",
+  "ko": "분모",
+  "ex": "In three quarters, four is the denominator.",
+  "exKo": "4분의 3에서 4가 분모다.",
+  "order": [
+   "4분의 3에서",
+   "4가",
+   "[분모]이다"
+  ],
+  "set": "math",
+  "rank": 21,
+  "tag": "numbers",
+  "note": "common denominator: 공통분모"
+ },
+ {
+  "id": "ma0022",
+  "w": "two thirds",
+  "pos": "n.",
+  "ko": "3분의 2",
+  "ex": "About two thirds of the tank is full.",
+  "exKo": "탱크의 약 3분의 2가 차 있다.",
+  "order": [
+   "약 [3분의 2]가",
+   "탱크의",
+   "차 있다"
+  ],
+  "set": "math",
+  "rank": 22,
+  "tag": "numbers",
+  "note": "1/3 = one third · 2/3 = two thirds"
+ },
+ {
+  "id": "ma0023",
+  "w": "three quarters",
+  "pos": "n.",
+  "ko": "4분의 3",
+  "ex": "The valve is three quarters open.",
+  "exKo": "밸브가 4분의 3 열려 있다.",
+  "order": [
+   "그 밸브는",
+   "[4분의 3] 열려 있다"
+  ],
+  "set": "math",
+  "rank": 23,
+  "tag": "numbers",
+  "note": "1/4 = a quarter · 미국식 three fourths"
+ },
+ {
+  "id": "ma0024",
+  "w": "one and a half",
+  "pos": "num.",
+  "ko": "1.5; 하나 반",
+  "ex": "The job will take one and a half days.",
+  "exKo": "그 작업은 하루 반 걸린다.",
+  "order": [
+   "그 작업은",
+   "걸릴 것이다",
+   "[하루 반]"
+  ],
+  "set": "math",
+  "rank": 24,
+  "tag": "numbers",
+  "note": "뒤 명사는 복수: one and a half hours"
+ },
+ {
+  "id": "ma0025",
+  "w": "approximately",
+  "pos": "adv.",
+  "ko": "대략; 약",
+  "ex": "The tank holds approximately 20 tons.",
+  "exKo": "탱크에는 대략 20톤이 들어간다.",
+  "order": [
+   "그 탱크는",
+   "담는다",
+   "[대략] 20톤을"
+  ],
+  "set": "math",
+  "rank": 25,
+  "tag": "numbers",
+  "note": "about보다 격식 있는 말 · approx.로 줄여 씀"
+ },
+ {
+  "id": "ma0026",
+  "w": "roughly",
+  "pos": "adv.",
+  "ko": "대략; 얼추",
+  "ex": "Roughly half of the samples failed.",
+  "exKo": "샘플의 대략 절반이 불합격이었다.",
+  "order": [
+   "[대략] 절반이",
+   "샘플의",
+   "불합격이었다"
+  ],
+  "set": "math",
+  "rank": 26,
+  "tag": "numbers",
+  "note": "말할 때 about처럼 자주 씀"
+ },
+ {
+  "id": "ma0027",
+  "w": "give or take",
+  "pos": "expr.",
+  "ko": "~정도 차이로; 대략",
+  "ex": "It takes two hours, give or take ten minutes.",
+  "exKo": "10분 정도 차이는 있지만 두 시간 걸린다.",
+  "order": [
+   "그것은",
+   "걸린다",
+   "두 시간",
+   "[더하거나 빼서] 10분"
+  ],
+  "set": "math",
+  "rank": 27,
+  "tag": "numbers"
+ },
+ {
+  "id": "ma0028",
+  "w": "or so",
+  "pos": "expr.",
+  "ko": "~쯤; ~정도",
+  "ex": "We need ten liters or so.",
+  "exKo": "10리터쯤 필요하다.",
+  "order": [
+   "우리는",
+   "필요하다",
+   "10리터 [쯤]"
+  ],
+  "set": "math",
+  "rank": 28,
+  "tag": "numbers",
+  "note": "숫자 뒤에 붙임"
+ },
+ {
+  "id": "ma0029",
+  "w": "just over",
+  "pos": "expr.",
+  "ko": "~을 조금 넘는",
+  "ex": "The batch weighed just over two tons.",
+  "exKo": "배치 무게는 2톤을 조금 넘었다.",
+  "order": [
+   "그 배치는",
+   "무게가 나갔다",
+   "[조금 넘는] 2톤"
+  ],
+  "set": "math",
+  "rank": 29,
+  "tag": "numbers",
+  "note": "just under: ~에 조금 못 미치는"
+ },
+ {
+  "id": "ma0030",
+  "w": "just under",
+  "pos": "expr.",
+  "ko": "~에 조금 못 미치는",
+  "ex": "The yield was just under 90 percent.",
+  "exKo": "수율은 90%에 조금 못 미쳤다.",
+  "order": [
+   "그 수율은",
+   "이었다",
+   "[조금 못 미치는] 90%"
+  ],
+  "set": "math",
+  "rank": 30,
+  "tag": "numbers"
+ },
+ {
+  "id": "ma0031",
+  "w": "round up",
+  "pos": "phr.v.",
+  "ko": "올림하다",
+  "ex": "Round up 2.6 to 3.",
+  "exKo": "2.6을 3으로 올림하세요.",
+  "order": [
+   "[올림하세요]",
+   "2.6을",
+   "3으로"
+  ],
+  "set": "math",
+  "rank": 31,
+  "tag": "numbers",
+  "note": "round down: 내림하다"
+ },
+ {
+  "id": "ma0032",
+  "w": "round down",
+  "pos": "phr.v.",
+  "ko": "내림하다",
+  "ex": "Round down 2.4 to 2.",
+  "exKo": "2.4를 2로 내림하세요.",
+  "order": [
+   "[내림하세요]",
+   "2.4를",
+   "2로"
+  ],
+  "set": "math",
+  "rank": 32,
+  "tag": "numbers",
+  "note": "round to: ~로 반올림하다"
+ },
+ {
+  "id": "ma0033",
+  "w": "rounding",
+  "pos": "n.",
+  "ko": "반올림",
+  "ex": "The small difference comes from rounding.",
+  "exKo": "작은 차이는 반올림 때문이다.",
+  "order": [
+   "그 작은 차이는",
+   "온다",
+   "[반올림]에서"
+  ],
+  "set": "math",
+  "rank": 33,
+  "tag": "numbers",
+  "note": "rounding error: 반올림 오차"
+ },
+ {
+  "id": "ma0034",
+  "w": "decimal place",
+  "pos": "n.",
+  "ko": "소수 자리",
+  "ex": "Give the result to two decimal places.",
+  "f": "decimal places",
+  "exKo": "결과를 소수 둘째 자리까지 주세요.",
+  "order": [
+   "주세요",
+   "결과를",
+   "두 [소수 자리]까지"
+  ],
+  "set": "math",
+  "rank": 34,
+  "tag": "numbers",
+  "note": "3.14 = 소수 두 자리"
+ },
+ {
+  "id": "ma0035",
+  "w": "significant figures",
+  "pos": "n.",
+  "ko": "유효 숫자",
+  "ex": "Report the result with three significant figures.",
+  "exKo": "결과를 유효 숫자 세 자리로 보고하세요.",
+  "order": [
+   "보고하세요",
+   "결과를",
+   "세 자리 [유효 숫자]로"
+  ],
+  "set": "math",
+  "rank": 35,
+  "tag": "numbers",
+  "note": "sig figs로 줄여 말함"
+ },
+ {
+  "id": "ma0036",
+  "w": "digit",
+  "pos": "n.",
+  "ko": "자릿수; 숫자 한 자리",
+  "ex": "The serial number has eight digits.",
+  "f": "digits",
+  "exKo": "일련번호는 여덟 자리이다.",
+  "order": [
+   "그 일련번호는",
+   "가진다",
+   "여덟 [자리]를"
+  ],
+  "set": "math",
+  "rank": 36,
+  "tag": "numbers",
+  "note": "double-digit: 두 자릿수의"
+ },
+ {
+  "id": "ma0037",
+  "w": "order of magnitude",
+  "pos": "n.",
+  "ko": "자릿수 (10배 단위)",
+  "ex": "The new value is an order of magnitude higher.",
+  "exKo": "새 값은 한 자릿수(10배) 더 높다.",
+  "order": [
+   "새 값은",
+   "한 [자릿수] 더 높다"
+  ],
+  "set": "math",
+  "rank": 37,
+  "tag": "numbers",
+  "note": "10배 차이를 말함"
+ },
+ {
+  "id": "ma0038",
+  "w": "scientific notation",
+  "pos": "n.",
+  "ko": "과학적 표기법",
+  "ex": "Write very small numbers in scientific notation.",
+  "exKo": "아주 작은 수는 과학적 표기법으로 쓰세요.",
+  "order": [
+   "쓰세요",
+   "아주 작은 수를",
+   "[과학적 표기법]으로"
+  ],
+  "set": "math",
+  "rank": 38,
+  "tag": "numbers",
+  "note": "3 × 10⁻⁵: three times ten to the minus five"
+ },
+ {
+  "id": "ma0039",
+  "w": "to the power of",
+  "pos": "expr.",
+  "ko": "~의 거듭제곱",
+  "ex": "Ten to the power of three is one thousand.",
+  "exKo": "10의 세제곱은 1,000이다.",
+  "order": [
+   "10의",
+   "[거듭제곱] 3은",
+   "1,000이다"
+  ],
+  "set": "math",
+  "rank": 39,
+  "tag": "operations",
+  "note": "10³ = ten to the third, ten cubed"
+ },
+ {
+  "id": "ma0040",
+  "w": "exponent",
+  "pos": "n.",
+  "ko": "지수",
+  "ex": "In ten to the power of three, three is the exponent.",
+  "exKo": "10의 3제곱에서 3은 지수다.",
+  "order": [
+   "10의 3제곱에서",
+   "3은",
+   "[지수]이다"
+  ],
+  "set": "math",
+  "rank": 40,
+  "tag": "operations"
+ },
+ {
+  "id": "ma0041",
+  "w": "negative number",
+  "pos": "n.",
+  "ko": "음수",
+  "ex": "The result is a negative number, so check the sign.",
+  "exKo": "결과가 음수이니 부호를 확인하세요.",
+  "order": [
+   "그 결과는",
+   "[음수]이다",
+   "그러니 확인하세요",
+   "부호를"
+  ],
+  "set": "math",
+  "rank": 41,
+  "tag": "numbers",
+  "note": "positive number: 양수"
+ },
+ {
+  "id": "ma0042",
+  "w": "zero",
+  "pos": "num.",
+  "ko": "영; 0",
+  "ex": "The pressure gauge reads zero, so the line is empty.",
+  "exKo": "압력계가 0을 가리키니 라인은 비어 있다.",
+  "order": [
+   "그 압력계는",
+   "가리킨다",
+   "[0]을",
+   "그러니 라인은 비어 있다"
+  ],
+  "set": "math",
+  "rank": 42,
+  "tag": "numbers",
+  "note": "0은 zero, oh, nought로도 읽음"
+ },
+ {
+  "id": "ma0043",
+  "w": "even number",
+  "pos": "n.",
+  "ko": "짝수",
+  "ex": "Use an even number of bolts on the flange.",
+  "exKo": "플랜지에는 짝수 개의 볼트를 쓰세요.",
+  "order": [
+   "쓰세요",
+   "[짝수] 개의 볼트를",
+   "플랜지에"
+  ],
+  "set": "math",
+  "rank": 43,
+  "tag": "numbers",
+  "note": "odd number: 홀수"
+ },
+ {
+  "id": "ma0044",
+  "w": "odd number",
+  "pos": "n.",
+  "ko": "홀수",
+  "ex": "Three, five and seven are odd numbers.",
+  "f": "odd numbers",
+  "exKo": "3, 5, 7은 홀수다.",
+  "order": [
+   "3, 5 그리고 7은",
+   "[홀수]이다"
+  ],
+  "set": "math",
+  "rank": 44,
+  "tag": "numbers"
+ },
+ {
+  "id": "ma0045",
+  "w": "whole number",
+  "pos": "n.",
+  "ko": "정수",
+  "ex": "Round the result to a whole number.",
+  "exKo": "결과를 정수로 반올림하세요.",
+  "order": [
+   "반올림하세요",
+   "결과를",
+   "[정수]로"
+  ],
+  "set": "math",
+  "rank": 45,
+  "tag": "numbers",
+  "note": "소수점 없는 수"
+ },
+ {
+  "id": "ma0046",
+  "w": "greater than",
+  "pos": "expr.",
+  "ko": "~보다 큰 (>)",
+  "ex": "The pressure must not be greater than 5 bar.",
+  "exKo": "압력은 5 bar보다 크면 안 된다.",
+  "order": [
+   "그 압력은",
+   "되면 안 된다",
+   "[~보다 큰]",
+   "5 bar"
+  ],
+  "set": "math",
+  "rank": 46,
+  "tag": "operations",
+  "note": "> 기호 · less than: <"
+ },
+ {
+  "id": "ma0047",
+  "w": "less than",
+  "pos": "expr.",
+  "ko": "~보다 작은; ~ 미만 (<)",
+  "ex": "The moisture must be less than 1 percent.",
+  "exKo": "수분은 1% 미만이어야 한다.",
+  "order": [
+   "그 수분은",
+   "이어야 한다",
+   "[미만]",
+   "1%"
+  ],
+  "set": "math",
+  "rank": 47,
+  "tag": "operations",
+  "note": "< 기호 · fewer than: (개수가) ~보다 적은"
+ },
+ {
+  "id": "ma0048",
+  "w": "less than or equal to",
+  "pos": "expr.",
+  "ko": "~ 이하 (≤)",
+  "ex": "The water content must be less than or equal to 0.5 percent.",
+  "exKo": "수분 함량은 0.5% 이하여야 한다.",
+  "order": [
+   "그 수분 함량은",
+   "이어야 한다",
+   "[이하인]",
+   "0.5%"
+  ],
+  "set": "math",
+  "rank": 48,
+  "tag": "operations",
+  "note": "≥: greater than or equal to (이상)"
+ },
+ {
+  "id": "ma0049",
+  "w": "at most",
+  "pos": "expr.",
+  "ko": "많아야; 최대",
+  "ex": "We can run at most three batches a day.",
+  "exKo": "하루에 많아야 세 배치를 돌릴 수 있다.",
+  "order": [
+   "우리는",
+   "돌릴 수 있다",
+   "[많아야] 세 배치를",
+   "하루에"
+  ],
+  "set": "math",
+  "rank": 49,
+  "tag": "numbers",
+  "note": "at least: 적어도"
+ },
+ {
+  "id": "ma0050",
+  "w": "by a factor of",
+  "pos": "expr.",
+  "ko": "~배로",
+  "ex": "The flow increased by a factor of three.",
+  "exKo": "유량이 세 배로 늘었다.",
+  "order": [
+   "그 유량은",
+   "늘었다",
+   "[세 배]로"
+  ],
+  "set": "math",
+  "rank": 50,
+  "tag": "numbers",
+  "note": "by a factor of 10 = 10배"
+ },
+ {
+  "id": "ma0051",
+  "w": "twofold",
+  "pos": "adj.",
+  "ko": "두 배의",
+  "ex": "We saw a twofold increase in output.",
+  "exKo": "생산량이 두 배로 늘었다.",
+  "order": [
+   "우리는",
+   "보았다",
+   "[두 배의] 증가를",
+   "생산량에서"
+  ],
+  "set": "math",
+  "rank": 51,
+  "tag": "numbers",
+  "note": "threefold: 세 배의 · tenfold: 열 배의"
+ },
+ {
+  "id": "ma0052",
+  "w": "three to one",
+  "pos": "expr.",
+  "ko": "3 대 1",
+  "ex": "The ratio is about three to one.",
+  "exKo": "비율은 약 3 대 1이다.",
+  "order": [
+   "그 비율은",
+   "약 [3 대 1]이다"
+  ],
+  "set": "math",
+  "rank": 52,
+  "tag": "numbers",
+  "note": "3:1은 'three to one'으로 읽음"
+ },
+ {
+  "id": "ma0053",
+  "w": "one in ten",
+  "pos": "expr.",
+  "ko": "10개 중 1개",
+  "ex": "About one in ten samples fails the test.",
+  "exKo": "샘플 10개 중 약 1개가 시험에 불합격한다.",
+  "order": [
+   "약 [10개 중 1개의] 샘플이",
+   "불합격한다",
+   "그 시험에"
+  ],
+  "set": "math",
+  "rank": 53,
+  "tag": "numbers"
+ },
+ {
+  "id": "ma0054",
+  "w": "nine out of ten",
+  "pos": "expr.",
+  "ko": "10개 중 9개",
+  "ex": "Nine out of ten operators like the new screen.",
+  "exKo": "운전원 10명 중 9명이 새 화면을 좋아한다.",
+  "order": [
+   "[10명 중 9명의] 운전원이",
+   "좋아한다",
+   "새 화면을"
+  ],
+  "set": "math",
+  "rank": 54,
+  "tag": "numbers",
+  "note": "out of: ~ 중에서"
+ },
+ {
+  "id": "ma0055",
+  "w": "per",
+  "pos": "prep.",
+  "ko": "~당",
+  "ex": "The pump moves 20 cubic meters per hour.",
+  "exKo": "그 펌프는 시간당 20 m³를 보낸다.",
+  "order": [
+   "그 펌프는",
+   "보낸다",
+   "20 m³를",
+   "시간[당]"
+  ],
+  "set": "math",
+  "rank": 55,
+  "tag": "numbers",
+  "note": "m³/h는 'cubic meters per hour'로 읽음"
+ },
+ {
+  "id": "ma0056",
+  "w": "square meter",
+  "pos": "n.",
+  "ko": "제곱미터 (m²)",
+  "ex": "The room is about 50 square meters.",
+  "f": "square meters",
+  "exKo": "그 방은 약 50 m²이다.",
+  "order": [
+   "그 방은",
+   "약 50 [제곱미터]이다"
+  ],
+  "set": "math",
+  "rank": 56,
+  "tag": "numbers",
+  "note": "'meters squared'라고도 읽음"
+ },
+ {
+  "id": "ma0057",
+  "w": "cubic meter",
+  "pos": "n.",
+  "ko": "세제곱미터 (m³)",
+  "ex": "The tank holds 30 cubic meters.",
+  "f": "cubic meters",
+  "exKo": "탱크에는 30 m³가 들어간다.",
+  "order": [
+   "그 탱크는",
+   "담는다",
+   "30 [세제곱미터]를"
+  ],
+  "set": "math",
+  "rank": 57,
+  "tag": "numbers",
+  "note": "'cubes'라고 줄여 말하기도 함"
+ },
+ {
+  "id": "ma0058",
+  "w": "millimeter",
+  "pos": "n.",
+  "ko": "밀리미터 (mm)",
+  "ex": "The gap is two millimeters.",
+  "f": "millimeters",
+  "exKo": "간격은 2 mm이다.",
+  "order": [
+   "그 간격은",
+   "2 [밀리미터]이다"
+  ],
+  "set": "math",
+  "rank": 58,
+  "tag": "numbers",
+  "note": "영국식 millimetre"
+ },
+ {
+  "id": "ma0059",
+  "w": "inch",
+  "pos": "n.",
+  "ko": "인치",
+  "ex": "We use a two-inch hose here.",
+  "exKo": "여기선 2인치 호스를 쓴다.",
+  "order": [
+   "우리는",
+   "쓴다",
+   "2[인치] 호스를",
+   "여기서"
+  ],
+  "set": "math",
+  "rank": 59,
+  "tag": "numbers",
+  "note": "1 inch = 25.4 mm · \" 기호로 씀"
+ },
+ {
+  "id": "ma0060",
+  "w": "gallon",
+  "pos": "n.",
+  "ko": "갤런",
+  "ex": "One US gallon is about 3.8 liters.",
+  "exKo": "1 미국 갤런은 약 3.8리터다.",
+  "order": [
+   "1 미국 [갤런]은",
+   "약 3.8리터이다"
+  ],
+  "set": "math",
+  "rank": 60,
+  "tag": "numbers",
+  "note": "영국 갤런은 약 4.5 L"
+ },
+ {
+  "id": "ma0061",
+  "w": "metric ton",
+  "pos": "n.",
+  "ko": "미터톤 (1,000 kg)",
+  "ex": "We ship 500 metric tons a month.",
+  "f": "metric tons",
+  "exKo": "매달 500 미터톤을 출하한다.",
+  "order": [
+   "우리는",
+   "출하한다",
+   "500 [미터톤]을",
+   "매달"
+  ],
+  "set": "math",
+  "rank": 61,
+  "tag": "numbers",
+  "note": "tonne로도 씀 · 미국 ton(약 907 kg)과 다름"
+ },
+ {
+  "id": "ma0062",
+  "w": "conversion factor",
+  "pos": "n.",
+  "ko": "환산 계수",
+  "ex": "The conversion factor from bar to psi is 14.5.",
+  "exKo": "bar에서 psi로의 환산 계수는 14.5이다.",
+  "order": [
+   "그 [환산 계수]는",
+   "bar에서 psi로의",
+   "14.5이다"
+  ],
+  "set": "math",
+  "rank": 62,
+  "tag": "operations"
+ },
+ {
+  "id": "ma0063",
+  "w": "absolute value",
+  "pos": "n.",
+  "ko": "절댓값",
+  "ex": "Use the absolute value of the difference.",
+  "exKo": "차이의 절댓값을 쓰세요.",
+  "order": [
+   "쓰세요",
+   "그 [절댓값]을",
+   "차이의"
+  ],
+  "set": "math",
+  "rank": 63,
+  "tag": "operations",
+  "note": "기호는 세로 막대 두 개로 x를 감쌈"
+ },
+ {
+  "id": "ma0064",
+  "w": "remainder",
+  "pos": "n.",
+  "ko": "나머지",
+  "ex": "Ten divided by three is three, with a remainder of one.",
+  "exKo": "10 나누기 3은 3이고 나머지는 1이다.",
+  "order": [
+   "10 나누기 3은",
+   "3이다",
+   "[나머지] 1과 함께"
+  ],
+  "set": "math",
+  "rank": 64,
+  "tag": "operations"
+ },
+ {
+  "id": "ma0065",
+  "w": "parentheses",
+  "pos": "n.",
+  "ko": "괄호",
+  "ex": "Do the part in parentheses first.",
+  "exKo": "괄호 안 부분을 먼저 계산하세요.",
+  "order": [
+   "하세요",
+   "그 부분을",
+   "[괄호] 안의",
+   "먼저"
+  ],
+  "set": "math",
+  "rank": 65,
+  "tag": "operations",
+  "note": "( ) · 단수 parenthesis · [ ]는 brackets"
+ },
+ {
+  "id": "ma0066",
+  "w": "logarithm",
+  "pos": "n.",
+  "ko": "로그",
+  "ex": "pH is the negative logarithm of the hydrogen ion concentration.",
+  "exKo": "pH는 수소 이온 농도의 음의 로그다.",
+  "order": [
+   "pH는",
+   "음의 [로그]이다",
+   "수소 이온 농도의"
+  ],
+  "set": "math",
+  "rank": 66,
+  "tag": "operations",
+  "note": "log로 줄여 말함"
+ },
+ {
+  "id": "ma0067",
+  "w": "inversely proportional",
+  "pos": "adj.",
+  "ko": "반비례하는",
+  "ex": "Pressure is inversely proportional to volume.",
+  "exKo": "압력은 부피에 반비례한다.",
+  "order": [
+   "압력은",
+   "[반비례한다]",
+   "부피에"
+  ],
+  "set": "math",
+  "rank": 67,
+  "tag": "operations",
+  "note": "directly proportional: 정비례하는"
+ },
+ {
+  "id": "ma0068",
+  "w": "proportional",
+  "pos": "adj.",
+  "ko": "비례하는",
+  "ex": "The flow is proportional to the valve opening.",
+  "exKo": "유량은 밸브 개도에 비례한다.",
+  "order": [
+   "그 유량은",
+   "[비례한다]",
+   "밸브 개도에"
+  ],
+  "set": "math",
+  "rank": 68,
+  "tag": "operations",
+  "note": "proportion: 비율"
+ },
+ {
+  "id": "ma0069",
+  "w": "on average",
+  "pos": "expr.",
+  "ko": "평균적으로",
+  "ex": "On average, we make 50 tons a day.",
+  "exKo": "평균적으로 하루에 50톤을 만든다.",
+  "order": [
+   "[평균적으로]",
+   "우리는",
+   "만든다",
+   "50톤을",
+   "하루에"
+  ],
+  "set": "math",
+  "rank": 69,
+  "tag": "statistics",
+  "note": "average: 평균"
+ },
+ {
+  "id": "ma0070",
+  "w": "mean value",
+  "pos": "n.",
+  "ko": "평균값",
+  "ex": "The mean value of the five tests is 98.2.",
+  "exKo": "다섯 번 시험의 평균값은 98.2이다.",
+  "order": [
+   "그 [평균값]은",
+   "다섯 번 시험의",
+   "98.2이다"
+  ],
+  "set": "math",
+  "rank": 70,
+  "tag": "statistics",
+  "note": "mean = average (보고서에서 씀)"
+ },
+ {
+  "id": "ma0071",
+  "w": "weighted average",
+  "pos": "n.",
+  "ko": "가중 평균",
+  "ex": "Use the weighted average, not the simple average.",
+  "exKo": "단순 평균이 아니라 가중 평균을 쓰세요.",
+  "order": [
+   "쓰세요",
+   "[가중 평균]을",
+   "단순 평균이 아니라"
+  ],
+  "set": "math",
+  "rank": 71,
+  "tag": "statistics"
+ },
+ {
+  "id": "ma0072",
+  "w": "moving average",
+  "pos": "n.",
+  "ko": "이동 평균",
+  "ex": "The chart shows the seven-day moving average.",
+  "exKo": "그 차트는 7일 이동 평균을 보여 준다.",
+  "order": [
+   "그 차트는",
+   "보여 준다",
+   "7일 [이동 평균]을"
+  ],
+  "set": "math",
+  "rank": 72,
+  "tag": "statistics"
+ },
+ {
+  "id": "ma0073",
+  "w": "standard deviation",
+  "pos": "n.",
+  "ko": "표준 편차",
+  "ex": "The standard deviation is small, so the process is stable.",
+  "exKo": "표준 편차가 작아서 공정이 안정적이다.",
+  "order": [
+   "그 [표준 편차]는",
+   "작다",
+   "그래서 공정은 안정적이다"
+  ],
+  "set": "math",
+  "rank": 73,
+  "tag": "statistics",
+  "note": "σ (sigma)로 표시"
+ },
+ {
+  "id": "ma0074",
+  "w": "sigma",
+  "pos": "n.",
+  "ko": "시그마 (표준 편차)",
+  "ex": "The result is within three sigma.",
+  "exKo": "결과는 3시그마 안에 있다.",
+  "order": [
+   "그 결과는",
+   "있다",
+   "3 [시그마] 안에"
+  ],
+  "set": "math",
+  "rank": 74,
+  "tag": "statistics",
+  "note": "σ · Six Sigma: 품질 관리 기법"
+ },
+ {
+  "id": "ma0075",
+  "w": "percentile",
+  "pos": "n.",
+  "ko": "백분위수",
+  "ex": "The 90th percentile is 12 minutes.",
+  "exKo": "90번째 백분위수는 12분이다.",
+  "order": [
+   "그 90번째 [백분위수]는",
+   "12분이다"
+  ],
+  "set": "math",
+  "rank": 75,
+  "tag": "statistics"
+ },
+ {
+  "id": "ma0076",
+  "w": "sample size",
+  "pos": "n.",
+  "ko": "표본 크기",
+  "ex": "The sample size is too small to be sure.",
+  "exKo": "표본 크기가 너무 작아 확신할 수 없다.",
+  "order": [
+   "그 [표본 크기]는",
+   "너무 작다",
+   "확신하기에는"
+  ],
+  "set": "math",
+  "rank": 76,
+  "tag": "statistics",
+  "note": "n으로 표시"
+ },
+ {
+  "id": "ma0077",
+  "w": "normal distribution",
+  "pos": "n.",
+  "ko": "정규 분포",
+  "ex": "The data follows a normal distribution.",
+  "exKo": "데이터가 정규 분포를 따른다.",
+  "order": [
+   "그 데이터는",
+   "따른다",
+   "[정규 분포]를"
+  ],
+  "set": "math",
+  "rank": 77,
+  "tag": "statistics"
+ },
+ {
+  "id": "ma0078",
+  "w": "bell curve",
+  "pos": "n.",
+  "ko": "종 모양 곡선",
+  "ex": "The results make a nice bell curve.",
+  "exKo": "결과가 깔끔한 종 모양 곡선을 그린다.",
+  "order": [
+   "그 결과들은",
+   "만든다",
+   "깔끔한 [종 모양 곡선]을"
+  ],
+  "set": "math",
+  "rank": 78,
+  "tag": "statistics",
+  "note": "정규 분포 그래프"
+ },
+ {
+  "id": "ma0079",
+  "w": "probability",
+  "pos": "n.",
+  "ko": "확률",
+  "ex": "The probability of failure is very low.",
+  "exKo": "고장 확률은 매우 낮다.",
+  "order": [
+   "그 [확률]은",
+   "고장의",
+   "매우 낮다"
+  ],
+  "set": "math",
+  "rank": 79,
+  "tag": "statistics"
+ },
+ {
+  "id": "ma0080",
+  "w": "margin of error",
+  "pos": "n.",
+  "ko": "오차 범위",
+  "ex": "The margin of error is about 2 percent.",
+  "exKo": "오차 범위는 약 2%이다.",
+  "order": [
+   "그 [오차 범위]는",
+   "약 2%이다"
+  ],
+  "set": "math",
+  "rank": 80,
+  "tag": "statistics"
+ },
+ {
+  "id": "ma0081",
+  "w": "relative error",
+  "pos": "n.",
+  "ko": "상대 오차",
+  "ex": "The relative error is less than 1 percent.",
+  "exKo": "상대 오차는 1% 미만이다.",
+  "order": [
+   "그 [상대 오차]는",
+   "1% 미만이다"
+  ],
+  "set": "math",
+  "rank": 81,
+  "tag": "statistics",
+  "note": "absolute error: 절대 오차"
+ },
+ {
+  "id": "ma0082",
+  "w": "ballpark figure",
+  "pos": "n.",
+  "ko": "대략적인 수치",
+  "ex": "Can you give me a ballpark figure for the cost?",
+  "exKo": "비용을 대략 얼마로 보면 될까요?",
+  "order": [
+   "줄 수 있나요",
+   "저에게",
+   "[대략적인 수치]를",
+   "비용에 대한"
+  ],
+  "set": "math",
+  "rank": 82,
+  "tag": "numbers",
+  "note": "ballpark: 대략적인"
+ },
+ {
+  "id": "ma0083",
+  "w": "rough estimate",
+  "pos": "n.",
+  "ko": "대략적인 추정",
+  "ex": "This is only a rough estimate.",
+  "exKo": "이건 대략적인 추정일 뿐이다.",
+  "order": [
+   "이것은",
+   "단지 [대략적인 추정]이다"
+  ],
+  "set": "math",
+  "rank": 83,
+  "tag": "numbers"
+ },
+ {
+  "id": "ma0084",
+  "w": "back-of-the-envelope",
+  "pos": "adj.",
+  "ko": "대충 어림잡은",
+  "ex": "A back-of-the-envelope calculation says it will work.",
+  "exKo": "대충 계산해 보면 될 것 같다.",
+  "order": [
+   "[대충 어림잡은] 계산은",
+   "말한다",
+   "그것이 될 거라고"
+  ],
+  "set": "math",
+  "rank": 84,
+  "tag": "numbers",
+  "note": "봉투 뒷면에 하는 빠른 계산"
+ },
+ {
+  "id": "ma0085",
+  "w": "data point",
+  "pos": "n.",
+  "ko": "데이터 점; 측정점",
+  "ex": "This data point looks strange.",
+  "exKo": "이 데이터 점은 이상해 보인다.",
+  "order": [
+   "이 [데이터 점]은",
+   "이상해 보인다"
+  ],
+  "set": "math",
+  "rank": 85,
+  "tag": "graphs"
+ },
+ {
+  "id": "ma0086",
+  "w": "scatter plot",
+  "pos": "n.",
+  "ko": "산점도",
+  "ex": "Let's make a scatter plot of temperature and yield.",
+  "exKo": "온도와 수율의 산점도를 만들어 봅시다.",
+  "order": [
+   "만들어 봅시다",
+   "[산점도]를",
+   "온도와 수율의"
+  ],
+  "set": "math",
+  "rank": 86,
+  "tag": "graphs"
+ },
+ {
+  "id": "ma0087",
+  "w": "histogram",
+  "pos": "n.",
+  "ko": "히스토그램",
+  "ex": "The histogram shows most values near 50.",
+  "exKo": "히스토그램을 보면 대부분 값이 50 근처에 있다.",
+  "order": [
+   "그 [히스토그램]은",
+   "보여 준다",
+   "대부분 값이 50 근처에 있음을"
+  ],
+  "set": "math",
+  "rank": 87,
+  "tag": "graphs"
+ },
+ {
+  "id": "ma0088",
+  "w": "x-axis",
+  "pos": "n.",
+  "ko": "x축; 가로축",
+  "ex": "Time is on the x-axis.",
+  "exKo": "시간은 x축에 있다.",
+  "order": [
+   "시간은",
+   "있다",
+   "[x축]에"
+  ],
+  "set": "math",
+  "rank": 88,
+  "tag": "graphs",
+  "note": "'엑스 액시스'로 읽음 · 복수 axes"
+ },
+ {
+  "id": "ma0089",
+  "w": "y-axis",
+  "pos": "n.",
+  "ko": "y축; 세로축",
+  "ex": "The y-axis shows the temperature in degrees Celsius.",
+  "exKo": "y축은 섭씨 온도를 보여 준다.",
+  "order": [
+   "그 [y축]은",
+   "보여 준다",
+   "온도를",
+   "섭씨로"
+  ],
+  "set": "math",
+  "rank": 89,
+  "tag": "graphs",
+  "note": "'와이 액시스'로 읽음"
+ },
+ {
+  "id": "ma0090",
+  "w": "trend line",
+  "pos": "n.",
+  "ko": "추세선",
+  "ex": "Add a trend line to the chart.",
+  "exKo": "차트에 추세선을 추가하세요.",
+  "order": [
+   "추가하세요",
+   "[추세선]을",
+   "차트에"
+  ],
+  "set": "math",
+  "rank": 90,
+  "tag": "graphs"
+ },
+ {
+  "id": "ma0091",
+  "w": "upward trend",
+  "pos": "n.",
+  "ko": "상승 추세",
+  "ex": "The graph shows a clear upward trend.",
+  "exKo": "그래프가 뚜렷한 상승 추세를 보여 준다.",
+  "order": [
+   "그 그래프는",
+   "보여 준다",
+   "뚜렷한 [상승 추세]를"
+  ],
+  "set": "math",
+  "rank": 91,
+  "tag": "graphs",
+  "note": "downward trend: 하락 추세"
+ },
+ {
+  "id": "ma0092",
+  "w": "downward trend",
+  "pos": "n.",
+  "ko": "하락 추세",
+  "ex": "Defects show a downward trend since May.",
+  "exKo": "불량이 5월 이후 하락 추세를 보인다.",
+  "order": [
+   "불량은",
+   "보인다",
+   "[하락 추세]를",
+   "5월 이후로"
+  ],
+  "set": "math",
+  "rank": 92,
+  "tag": "graphs"
+ },
+ {
+  "id": "ma0093",
+  "w": "log scale",
+  "pos": "n.",
+  "ko": "로그 눈금",
+  "ex": "The y-axis uses a log scale.",
+  "exKo": "y축은 로그 눈금을 쓴다.",
+  "order": [
+   "y축은",
+   "쓴다",
+   "[로그 눈금]을"
+  ],
+  "set": "math",
+  "rank": 93,
+  "tag": "graphs"
+ },
+ {
+  "id": "ma0094",
+  "w": "intercept",
+  "pos": "n.",
+  "ko": "절편",
+  "ex": "The intercept on the y-axis is 2.",
+  "exKo": "y축 절편은 2이다.",
+  "order": [
+   "그 [절편]은",
+   "y축 위의",
+   "2이다"
+  ],
+  "set": "math",
+  "rank": 94,
+  "tag": "graphs",
+  "note": "slope: 기울기"
+ },
+ {
+  "id": "ma0095",
+  "w": "interpolate",
+  "pos": "v.",
+  "ko": "보간하다",
+  "ex": "We can interpolate between the two points.",
+  "exKo": "두 점 사이를 보간할 수 있다.",
+  "order": [
+   "우리는",
+   "[보간할] 수 있다",
+   "두 점 사이를"
+  ],
+  "set": "math",
+  "rank": 95,
+  "tag": "graphs",
+  "note": "interpolation: 보간"
+ },
+ {
+  "id": "ma0096",
+  "w": "extrapolate",
+  "pos": "v.",
+  "ko": "외삽하다",
+  "ex": "Be careful when you extrapolate beyond the data.",
+  "exKo": "데이터 범위 밖으로 외삽할 때는 조심하세요.",
+  "order": [
+   "조심하세요",
+   "당신이 [외삽할] 때",
+   "데이터 너머로"
+  ],
+  "set": "math",
+  "rank": 96,
+  "tag": "graphs",
+  "note": "데이터 범위 밖을 추정하는 것"
+ },
+ {
+  "id": "ma0097",
+  "w": "level off",
+  "pos": "phr.v.",
+  "ko": "평평해지다; 안정되다",
+  "ex": "The temperature levels off at 80 degrees.",
+  "f": "levels off",
+  "exKo": "온도는 80도에서 더 오르지 않고 평평해진다.",
+  "order": [
+   "그 온도는",
+   "[평평해진다]",
+   "80도에서"
+  ],
+  "set": "math",
+  "rank": 97,
+  "tag": "graphs",
+  "note": "plateau: 정체 구간"
+ },
+ {
+  "id": "ma0098",
+  "w": "fluctuate",
+  "pos": "v.",
+  "ko": "오르내리다; 변동하다",
+  "ex": "The pressure fluctuates between 2 and 3 bar.",
+  "f": "fluctuates",
+  "exKo": "압력이 2에서 3 bar 사이에서 오르내린다.",
+  "order": [
+   "그 압력은",
+   "[오르내린다]",
+   "2에서 3 bar 사이에서"
+  ],
+  "set": "math",
+  "rank": 98,
+  "tag": "graphs",
+  "note": "fluctuation: 변동"
+ },
+ {
+  "id": "ma0099",
+  "w": "spike",
+  "pos": "n.",
+  "ko": "급등; 순간 급상승",
+  "ex": "There was a spike in the pressure at 3 a.m.",
+  "exKo": "새벽 3시에 압력이 순간 급등했다.",
+  "order": [
+   "있었다",
+   "[급등]이",
+   "압력에",
+   "새벽 3시에"
+  ],
+  "set": "math",
+  "rank": 99,
+  "tag": "graphs"
+ },
+ {
+  "id": "ma0100",
+  "w": "halfway",
+  "pos": "adv.",
+  "ko": "절반쯤; 중간에",
+  "ex": "The tank is halfway full.",
+  "exKo": "탱크가 절반쯤 차 있다.",
+  "order": [
+   "그 탱크는",
+   "[절반쯤] 차 있다"
+  ],
+  "set": "math",
+  "rank": 100,
+  "tag": "numbers",
+  "note": "halfway through: ~의 중간쯤에"
+ }
+]

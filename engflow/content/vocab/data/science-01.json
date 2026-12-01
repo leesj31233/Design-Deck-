@@ -1,0 +1,2579 @@
+[
+ {
+  "id": "sc0001",
+  "w": "pH",
+  "pos": "n.",
+  "ko": "pH; 수소 이온 농도 지수",
+  "ex": "The pH of the water is about 7.",
+  "exKo": "그 물의 pH는 약 7이다.",
+  "order": [
+   "그 [pH]는",
+   "그 물의",
+   "약 7이다"
+  ],
+  "set": "science",
+  "rank": 1,
+  "tag": "chemistry",
+  "note": "'피 에이치'로 읽음 · pH 7 = 중성"
+ },
+ {
+  "id": "sc0002",
+  "w": "measurement",
+  "pos": "n.",
+  "ko": "측정; 측정값",
+  "ex": "We need one more measurement to be sure.",
+  "exKo": "확실히 하려면 측정을 한 번 더 해야 한다.",
+  "order": [
+   "우리는",
+   "필요하다",
+   "한 번 더의 [측정]이",
+   "확실히 하기 위해"
+  ],
+  "set": "science",
+  "rank": 2,
+  "tag": "lab",
+  "note": "measure(동사): 측정하다"
+ },
+ {
+  "id": "sc0003",
+  "w": "oxidation",
+  "pos": "n.",
+  "ko": "산화",
+  "ex": "Oxidation turns the product yellow.",
+  "exKo": "산화되면 제품이 노랗게 변한다.",
+  "order": [
+   "[산화]는",
+   "바꾼다",
+   "제품을",
+   "노랗게"
+  ],
+  "set": "science",
+  "rank": 3,
+  "tag": "chemistry",
+  "note": "oxidize(동사) · antioxidant: 산화 방지제"
+ },
+ {
+  "id": "sc0004",
+  "w": "reduction",
+  "pos": "n.",
+  "ko": "환원; 감소",
+  "ex": "Oxidation and reduction always happen together.",
+  "exKo": "산화와 환원은 항상 함께 일어난다.",
+  "order": [
+   "산화와 [환원]은",
+   "항상 일어난다",
+   "함께"
+  ],
+  "set": "science",
+  "rank": 4,
+  "tag": "chemistry",
+  "note": "redox: 산화환원 · 일상에서는 '감소'"
+ },
+ {
+  "id": "sc0005",
+  "w": "condensation",
+  "pos": "n.",
+  "ko": "응축; 결로",
+  "ex": "You can see condensation on the cold pipe.",
+  "exKo": "차가운 배관에 맺힌 결로를 볼 수 있다.",
+  "order": [
+   "당신은",
+   "볼 수 있다",
+   "[결로]를",
+   "차가운 배관 위의"
+  ],
+  "set": "science",
+  "rank": 5,
+  "tag": "physics",
+  "note": "condense(동사): 응축하다"
+ },
+ {
+  "id": "sc0006",
+  "w": "acidic",
+  "pos": "adj.",
+  "ko": "산성의",
+  "ex": "The wastewater is too acidic to send out.",
+  "exKo": "폐수가 너무 산성이라 내보낼 수 없다.",
+  "order": [
+   "그 폐수는",
+   "너무 [산성]이다",
+   "내보내기에는"
+  ],
+  "set": "science",
+  "rank": 6,
+  "tag": "chemistry",
+  "note": "acidity: 산도"
+ },
+ {
+  "id": "sc0007",
+  "w": "alkaline",
+  "pos": "adj.",
+  "ko": "알칼리성의; 염기성의",
+  "ex": "Add caustic soda to make the water alkaline.",
+  "exKo": "물을 알칼리성으로 만들려면 가성소다를 넣으세요.",
+  "order": [
+   "넣으세요",
+   "가성소다를",
+   "물을 [알칼리성]으로 만들기 위해"
+  ],
+  "set": "science",
+  "rank": 7,
+  "tag": "chemistry",
+  "note": "basic과 같은 뜻 · alkali: 알칼리"
+ },
+ {
+  "id": "sc0008",
+  "w": "neutralization",
+  "pos": "n.",
+  "ko": "중화",
+  "ex": "Neutralization of the acid gives off heat.",
+  "exKo": "산을 중화하면 열이 난다.",
+  "order": [
+   "[중화]는",
+   "산의",
+   "내놓는다",
+   "열을"
+  ],
+  "set": "science",
+  "rank": 8,
+  "tag": "chemistry",
+  "note": "neutralize(동사): 중화하다"
+ },
+ {
+  "id": "sc0009",
+  "w": "titration",
+  "pos": "n.",
+  "ko": "적정",
+  "ex": "We check the acid content by titration.",
+  "exKo": "적정으로 산 함량을 확인한다.",
+  "order": [
+   "우리는",
+   "확인한다",
+   "산 함량을",
+   "[적정]으로"
+  ],
+  "set": "science",
+  "rank": 9,
+  "tag": "lab",
+  "note": "titrate(동사): 적정하다"
+ },
+ {
+  "id": "sc0010",
+  "w": "dilute",
+  "pos": "v. / adj.",
+  "ko": "희석하다; 묽은",
+  "ex": "Dilute the sample ten times with water.",
+  "exKo": "샘플을 물로 10배 희석하세요.",
+  "order": [
+   "[희석하세요]",
+   "샘플을",
+   "10배",
+   "물로"
+  ],
+  "set": "science",
+  "rank": 10,
+  "tag": "chemistry",
+  "note": "concentrated: 진한"
+ },
+ {
+  "id": "sc0011",
+  "w": "dilution",
+  "pos": "n.",
+  "ko": "희석",
+  "ex": "A one to ten dilution is enough for this test.",
+  "exKo": "이 시험에는 1:10 희석이면 충분하다.",
+  "order": [
+   "1 대 10 [희석]이",
+   "충분하다",
+   "이 시험에는"
+  ],
+  "set": "science",
+  "rank": 11,
+  "tag": "lab",
+  "note": "dilution factor: 희석 배수"
+ },
+ {
+  "id": "sc0012",
+  "w": "solute",
+  "pos": "n.",
+  "ko": "용질",
+  "ex": "Salt is the solute and water is the solvent.",
+  "exKo": "소금이 용질이고 물이 용매다.",
+  "order": [
+   "소금은",
+   "[용질]이다",
+   "그리고 물은",
+   "용매이다"
+  ],
+  "set": "science",
+  "rank": 12,
+  "tag": "chemistry",
+  "note": "solvent: 용매"
+ },
+ {
+  "id": "sc0013",
+  "w": "aqueous",
+  "pos": "adj.",
+  "ko": "수성의; 물에 녹은",
+  "ex": "We separate the aqueous layer from the organic layer.",
+  "exKo": "수성 층을 유기 층에서 분리한다.",
+  "order": [
+   "우리는",
+   "분리한다",
+   "[수성] 층을",
+   "유기 층으로부터"
+  ],
+  "set": "science",
+  "rank": 13,
+  "tag": "chemistry",
+  "note": "발음 [에이퀴어스] · aq로 줄여 씀"
+ },
+ {
+  "id": "sc0014",
+  "w": "insoluble",
+  "pos": "adj.",
+  "ko": "녹지 않는; 불용성의",
+  "ex": "This powder is insoluble in water.",
+  "exKo": "이 분말은 물에 녹지 않는다.",
+  "order": [
+   "이 분말은",
+   "[녹지 않는다]",
+   "물에"
+  ],
+  "set": "science",
+  "rank": 14,
+  "tag": "chemistry",
+  "note": "soluble: 잘 녹는"
+ },
+ {
+  "id": "sc0015",
+  "w": "suspension",
+  "pos": "n.",
+  "ko": "현탁액",
+  "ex": "Shake the suspension well before you take a sample.",
+  "exKo": "샘플을 뜨기 전에 현탁액을 잘 흔드세요.",
+  "order": [
+   "흔드세요",
+   "그 [현탁액]을",
+   "잘",
+   "샘플을 뜨기 전에"
+  ],
+  "set": "science",
+  "rank": 15,
+  "tag": "chemistry",
+  "note": "고체가 녹지 않고 떠 있는 액체"
+ },
+ {
+  "id": "sc0016",
+  "w": "emulsion",
+  "pos": "n.",
+  "ko": "에멀션; 유화액",
+  "ex": "Oil and water form an emulsion when you mix them hard.",
+  "exKo": "기름과 물을 세게 섞으면 에멀션이 된다.",
+  "order": [
+   "기름과 물은",
+   "만든다",
+   "[에멀션]을",
+   "세게 섞으면"
+  ],
+  "set": "science",
+  "rank": 16,
+  "tag": "chemistry",
+  "note": "emulsifier: 유화제"
+ },
+ {
+  "id": "sc0017",
+  "w": "molecular weight",
+  "pos": "n.",
+  "ko": "분자량",
+  "ex": "The molecular weight of water is 18.",
+  "exKo": "물의 분자량은 18이다.",
+  "order": [
+   "그 [분자량]은",
+   "물의",
+   "18이다"
+  ],
+  "set": "science",
+  "rank": 17,
+  "tag": "chemistry",
+  "note": "MW로 줄여 씀 · molar mass: 몰 질량"
+ },
+ {
+  "id": "sc0018",
+  "w": "molarity",
+  "pos": "n.",
+  "ko": "몰 농도",
+  "ex": "The molarity of this solution is 0.1 M.",
+  "exKo": "이 용액의 몰 농도는 0.1 M이다.",
+  "order": [
+   "그 [몰 농도]는",
+   "이 용액의",
+   "0.1 M이다"
+  ],
+  "set": "science",
+  "rank": 18,
+  "tag": "chemistry",
+  "note": "0.1 M은 'zero point one molar'로 읽음"
+ },
+ {
+  "id": "sc0019",
+  "w": "periodic table",
+  "pos": "n.",
+  "ko": "주기율표",
+  "ex": "Sodium is in the first group of the periodic table.",
+  "exKo": "나트륨은 주기율표 1족에 있다.",
+  "order": [
+   "나트륨은",
+   "있다",
+   "1족에",
+   "[주기율표]의"
+  ],
+  "set": "science",
+  "rank": 19,
+  "tag": "chemistry"
+ },
+ {
+  "id": "sc0020",
+  "w": "atomic number",
+  "pos": "n.",
+  "ko": "원자 번호",
+  "ex": "The atomic number of carbon is 6.",
+  "exKo": "탄소의 원자 번호는 6이다.",
+  "order": [
+   "그 [원자 번호]는",
+   "탄소의",
+   "6이다"
+  ],
+  "set": "science",
+  "rank": 20,
+  "tag": "chemistry"
+ },
+ {
+  "id": "sc0021",
+  "w": "ion",
+  "pos": "n.",
+  "ko": "이온",
+  "ex": "Salt breaks into sodium ions and chloride ions in water.",
+  "f": "ions",
+  "exKo": "소금은 물에서 나트륨 이온과 염화 이온으로 나뉜다.",
+  "order": [
+   "소금은",
+   "나뉜다",
+   "나트륨 [이온]과 염화 이온으로",
+   "물에서"
+  ],
+  "set": "science",
+  "rank": 21,
+  "tag": "chemistry",
+  "note": "발음 [아이온] · iron[아이언]과 구분"
+ },
+ {
+  "id": "sc0022",
+  "w": "electron",
+  "pos": "n.",
+  "ko": "전자",
+  "ex": "Metals lose electrons easily.",
+  "f": "electrons",
+  "exKo": "금속은 전자를 쉽게 잃는다.",
+  "order": [
+   "금속은",
+   "잃는다",
+   "[전자]를",
+   "쉽게"
+  ],
+  "set": "science",
+  "rank": 22,
+  "tag": "physics",
+  "note": "proton: 양성자 · neutron: 중성자"
+ },
+ {
+  "id": "sc0023",
+  "w": "chemical bond",
+  "pos": "n.",
+  "ko": "화학 결합",
+  "ex": "Heat can break the chemical bond.",
+  "exKo": "열은 화학 결합을 끊을 수 있다.",
+  "order": [
+   "열은",
+   "끊을 수 있다",
+   "그 [화학 결합]을"
+  ],
+  "set": "science",
+  "rank": 23,
+  "tag": "chemistry",
+  "note": "covalent bond: 공유 결합 · ionic bond: 이온 결합"
+ },
+ {
+  "id": "sc0024",
+  "w": "chemical formula",
+  "pos": "n.",
+  "ko": "화학식",
+  "ex": "The chemical formula for water is H2O.",
+  "exKo": "물의 화학식은 H2O이다.",
+  "order": [
+   "그 [화학식]은",
+   "물의",
+   "H2O이다"
+  ],
+  "set": "science",
+  "rank": 24,
+  "tag": "chemistry",
+  "note": "H2O는 'H two O'로 읽음"
+ },
+ {
+  "id": "sc0025",
+  "w": "chemical equation",
+  "pos": "n.",
+  "ko": "화학 반응식",
+  "ex": "Write the chemical equation and balance it.",
+  "exKo": "화학 반응식을 쓰고 계수를 맞추세요.",
+  "order": [
+   "쓰세요",
+   "그 [화학 반응식]을",
+   "그리고 계수를 맞추세요"
+  ],
+  "set": "science",
+  "rank": 25,
+  "tag": "chemistry",
+  "note": "balance: (반응식의) 계수를 맞추다"
+ },
+ {
+  "id": "sc0026",
+  "w": "reactant",
+  "pos": "n.",
+  "ko": "반응물",
+  "ex": "The reactants are added in a one to one ratio.",
+  "f": "reactants",
+  "exKo": "반응물은 1:1 비율로 넣는다.",
+  "order": [
+   "그 [반응물]은",
+   "넣어진다",
+   "1 대 1 비율로"
+  ],
+  "set": "science",
+  "rank": 26,
+  "tag": "chemistry",
+  "note": "product: 생성물"
+ },
+ {
+  "id": "sc0027",
+  "w": "sodium",
+  "pos": "n.",
+  "ko": "나트륨; 소듐",
+  "ex": "This water has a lot of sodium.",
+  "exKo": "이 물에는 나트륨이 많다.",
+  "order": [
+   "이 물은",
+   "가진다",
+   "많은 [나트륨]을"
+  ],
+  "set": "science",
+  "rank": 27,
+  "tag": "chemistry",
+  "note": "원소 기호 Na"
+ },
+ {
+  "id": "sc0028",
+  "w": "potassium",
+  "pos": "n.",
+  "ko": "칼륨; 포타슘",
+  "ex": "Potassium reacts strongly with water.",
+  "exKo": "칼륨은 물과 격렬하게 반응한다.",
+  "order": [
+   "[칼륨]은",
+   "반응한다",
+   "격렬하게",
+   "물과"
+  ],
+  "set": "science",
+  "rank": 28,
+  "tag": "chemistry",
+  "note": "원소 기호 K"
+ },
+ {
+  "id": "sc0029",
+  "w": "chloride",
+  "pos": "n.",
+  "ko": "염화물; 염화 이온",
+  "ex": "Chloride can cause corrosion in stainless steel.",
+  "exKo": "염화물은 스테인리스강에 부식을 일으킬 수 있다.",
+  "order": [
+   "[염화물]은",
+   "일으킬 수 있다",
+   "부식을",
+   "스테인리스강에"
+  ],
+  "set": "science",
+  "rank": 29,
+  "tag": "chemistry",
+  "note": "chlorine: 염소(원소)"
+ },
+ {
+  "id": "sc0030",
+  "w": "chlorine",
+  "pos": "n.",
+  "ko": "염소",
+  "ex": "We add chlorine to kill bacteria in the water.",
+  "exKo": "물속 세균을 죽이려고 염소를 넣는다.",
+  "order": [
+   "우리는",
+   "넣는다",
+   "[염소]를",
+   "세균을 죽이기 위해",
+   "물속의"
+  ],
+  "set": "science",
+  "rank": 30,
+  "tag": "chemistry",
+  "note": "원소 기호 Cl"
+ },
+ {
+  "id": "sc0031",
+  "w": "nitrogen",
+  "pos": "n.",
+  "ko": "질소",
+  "ex": "We use nitrogen to keep oxygen out of the tank.",
+  "exKo": "탱크에 산소가 못 들어가게 질소를 쓴다.",
+  "order": [
+   "우리는",
+   "쓴다",
+   "[질소]를",
+   "산소가 못 들어가게",
+   "탱크에"
+  ],
+  "set": "science",
+  "rank": 31,
+  "tag": "chemistry",
+  "note": "원소 기호 N · N2로 씀"
+ },
+ {
+  "id": "sc0032",
+  "w": "calcium",
+  "pos": "n.",
+  "ko": "칼슘",
+  "ex": "Hard water has a lot of calcium.",
+  "exKo": "센물에는 칼슘이 많다.",
+  "order": [
+   "센물은",
+   "가진다",
+   "많은 [칼슘]을"
+  ],
+  "set": "science",
+  "rank": 32,
+  "tag": "chemistry",
+  "note": "원소 기호 Ca · hard water: 센물(경수)"
+ },
+ {
+  "id": "sc0033",
+  "w": "magnesium",
+  "pos": "n.",
+  "ko": "마그네슘",
+  "ex": "Magnesium and calcium make the water hard.",
+  "exKo": "마그네슘과 칼슘은 물을 센물로 만든다.",
+  "order": [
+   "[마그네슘]과 칼슘은",
+   "만든다",
+   "물을",
+   "센물로"
+  ],
+  "set": "science",
+  "rank": 33,
+  "tag": "chemistry",
+  "note": "원소 기호 Mg"
+ },
+ {
+  "id": "sc0034",
+  "w": "sulfur",
+  "pos": "n.",
+  "ko": "황",
+  "ex": "The fuel contains less than 10 ppm of sulfur.",
+  "exKo": "그 연료에는 황이 10 ppm 미만 들어 있다.",
+  "order": [
+   "그 연료는",
+   "포함한다",
+   "10 ppm 미만의 [황]을"
+  ],
+  "set": "science",
+  "rank": 34,
+  "tag": "chemistry",
+  "note": "원소 기호 S · 영국식 sulphur"
+ },
+ {
+  "id": "sc0035",
+  "w": "zinc",
+  "pos": "n.",
+  "ko": "아연",
+  "ex": "The steel has a zinc coating to stop rust.",
+  "exKo": "그 강철은 녹을 막으려고 아연 도금이 되어 있다.",
+  "order": [
+   "그 강철은",
+   "가진다",
+   "[아연] 도금을",
+   "녹을 막기 위해"
+  ],
+  "set": "science",
+  "rank": 35,
+  "tag": "chemistry",
+  "note": "원소 기호 Zn · galvanized: 아연 도금된"
+ },
+ {
+  "id": "sc0036",
+  "w": "aluminum",
+  "pos": "n.",
+  "ko": "알루미늄",
+  "ex": "Aluminum is light and does not rust.",
+  "exKo": "알루미늄은 가볍고 녹슬지 않는다.",
+  "order": [
+   "[알루미늄]은",
+   "가볍다",
+   "그리고 녹슬지 않는다"
+  ],
+  "set": "science",
+  "rank": 36,
+  "tag": "chemistry",
+  "note": "영국식 aluminium · 원소 기호 Al"
+ },
+ {
+  "id": "sc0037",
+  "w": "nickel",
+  "pos": "n.",
+  "ko": "니켈",
+  "ex": "Stainless steel contains chromium and nickel.",
+  "exKo": "스테인리스강에는 크롬과 니켈이 들어 있다.",
+  "order": [
+   "스테인리스강은",
+   "포함한다",
+   "크롬과 [니켈]을"
+  ],
+  "set": "science",
+  "rank": 37,
+  "tag": "chemistry",
+  "note": "원소 기호 Ni"
+ },
+ {
+  "id": "sc0038",
+  "w": "chromium",
+  "pos": "n.",
+  "ko": "크롬",
+  "ex": "Chromium helps steel resist rust.",
+  "exKo": "크롬은 강철이 녹에 견디도록 돕는다.",
+  "order": [
+   "[크롬]은",
+   "돕는다",
+   "강철이",
+   "녹에 견디도록"
+  ],
+  "set": "science",
+  "rank": 38,
+  "tag": "chemistry",
+  "note": "원소 기호 Cr"
+ },
+ {
+  "id": "sc0039",
+  "w": "titanium",
+  "pos": "n.",
+  "ko": "티타늄",
+  "ex": "Titanium is expensive but very strong against acid.",
+  "exKo": "티타늄은 비싸지만 산에 매우 강하다.",
+  "order": [
+   "[티타늄]은",
+   "비싸다",
+   "하지만 산에 매우 강하다"
+  ],
+  "set": "science",
+  "rank": 39,
+  "tag": "chemistry",
+  "note": "원소 기호 Ti"
+ },
+ {
+  "id": "sc0040",
+  "w": "lithium",
+  "pos": "n.",
+  "ko": "리튬",
+  "ex": "Lithium is used in batteries.",
+  "exKo": "리튬은 배터리에 쓰인다.",
+  "order": [
+   "[리튬]은",
+   "쓰인다",
+   "배터리에"
+  ],
+  "set": "science",
+  "rank": 40,
+  "tag": "chemistry",
+  "note": "원소 기호 Li"
+ },
+ {
+  "id": "sc0041",
+  "w": "silicon",
+  "pos": "n.",
+  "ko": "규소; 실리콘",
+  "ex": "Sand is mostly silicon and oxygen.",
+  "exKo": "모래는 대부분 규소와 산소다.",
+  "order": [
+   "모래는",
+   "대부분 [규소]와 산소이다"
+  ],
+  "set": "science",
+  "rank": 41,
+  "tag": "chemistry",
+  "note": "silicone(실리콘 고무)과 다름"
+ },
+ {
+  "id": "sc0042",
+  "w": "phosphorus",
+  "pos": "n.",
+  "ko": "인",
+  "ex": "Phosphorus in wastewater must be controlled.",
+  "exKo": "폐수 속 인은 관리해야 한다.",
+  "order": [
+   "[인]은",
+   "폐수 속의",
+   "관리되어야 한다"
+  ],
+  "set": "science",
+  "rank": 42,
+  "tag": "chemistry",
+  "note": "원소 기호 P · phosphate: 인산염"
+ },
+ {
+  "id": "sc0043",
+  "w": "mercury",
+  "pos": "n.",
+  "ko": "수은",
+  "ex": "Old thermometers have mercury inside.",
+  "exKo": "옛날 온도계에는 수은이 들어 있다.",
+  "order": [
+   "옛날 온도계는",
+   "가진다",
+   "[수은]을",
+   "안에"
+  ],
+  "set": "science",
+  "rank": 43,
+  "tag": "chemistry",
+  "note": "원소 기호 Hg · 독성이 강함"
+ },
+ {
+  "id": "sc0044",
+  "w": "argon",
+  "pos": "n.",
+  "ko": "아르곤",
+  "ex": "We use argon gas for welding stainless steel.",
+  "exKo": "스테인리스 용접에 아르곤 가스를 쓴다.",
+  "order": [
+   "우리는",
+   "쓴다",
+   "[아르곤] 가스를",
+   "스테인리스 용접에"
+  ],
+  "set": "science",
+  "rank": 44,
+  "tag": "chemistry",
+  "note": "원소 기호 Ar · 불활성 기체"
+ },
+ {
+  "id": "sc0045",
+  "w": "sodium chloride",
+  "pos": "n.",
+  "ko": "염화나트륨",
+  "ex": "Sodium chloride is the chemical name for table salt.",
+  "exKo": "염화나트륨은 식탁 소금의 화학 이름이다.",
+  "order": [
+   "[염화나트륨]은",
+   "화학 이름이다",
+   "식탁 소금의"
+  ],
+  "set": "science",
+  "rank": 45,
+  "tag": "chemistry",
+  "note": "NaCl"
+ },
+ {
+  "id": "sc0046",
+  "w": "sodium hydroxide",
+  "pos": "n.",
+  "ko": "수산화나트륨; 가성소다",
+  "ex": "Sodium hydroxide is a strong base.",
+  "exKo": "수산화나트륨은 강염기다.",
+  "order": [
+   "[수산화나트륨]은",
+   "강염기이다"
+  ],
+  "set": "science",
+  "rank": 46,
+  "tag": "chemistry",
+  "note": "NaOH · caustic soda라고도 함"
+ },
+ {
+  "id": "sc0047",
+  "w": "hydrochloric acid",
+  "pos": "n.",
+  "ko": "염산",
+  "ex": "Hydrochloric acid gives off a sharp smell.",
+  "exKo": "염산은 자극적인 냄새가 난다.",
+  "order": [
+   "[염산]은",
+   "내뿜는다",
+   "자극적인 냄새를"
+  ],
+  "set": "science",
+  "rank": 47,
+  "tag": "chemistry",
+  "note": "HCl"
+ },
+ {
+  "id": "sc0048",
+  "w": "sulfuric acid",
+  "pos": "n.",
+  "ko": "황산",
+  "ex": "Always add sulfuric acid to water, not water to acid.",
+  "exKo": "황산은 항상 물에 넣으세요. 물을 산에 넣지 마세요.",
+  "order": [
+   "항상 넣으세요",
+   "[황산]을",
+   "물에",
+   "물을 산에 말고"
+  ],
+  "set": "science",
+  "rank": 48,
+  "tag": "chemistry",
+  "note": "H2SO4"
+ },
+ {
+  "id": "sc0049",
+  "w": "nitric acid",
+  "pos": "n.",
+  "ko": "질산",
+  "ex": "Nitric acid is used to clean stainless steel.",
+  "exKo": "질산은 스테인리스강 세척에 쓰인다.",
+  "order": [
+   "[질산]은",
+   "쓰인다",
+   "스테인리스강을 세척하는 데"
+  ],
+  "set": "science",
+  "rank": 49,
+  "tag": "chemistry",
+  "note": "HNO3 · passivation: 부동태화"
+ },
+ {
+  "id": "sc0050",
+  "w": "ammonia",
+  "pos": "n.",
+  "ko": "암모니아",
+  "ex": "You can smell ammonia near the leak.",
+  "exKo": "누설 부위 근처에서 암모니아 냄새가 난다.",
+  "order": [
+   "당신은",
+   "냄새 맡을 수 있다",
+   "[암모니아]를",
+   "누설 근처에서"
+  ],
+  "set": "science",
+  "rank": 50,
+  "tag": "chemistry",
+  "note": "NH3"
+ },
+ {
+  "id": "sc0051",
+  "w": "methanol",
+  "pos": "n.",
+  "ko": "메탄올",
+  "ex": "Methanol is toxic, so do not touch it.",
+  "exKo": "메탄올은 독성이 있으니 만지지 마세요.",
+  "order": [
+   "[메탄올]은",
+   "독성이 있다",
+   "그러니 만지지 마세요",
+   "그것을"
+  ],
+  "set": "science",
+  "rank": 51,
+  "tag": "chemistry",
+  "note": "MeOH"
+ },
+ {
+  "id": "sc0052",
+  "w": "ethanol",
+  "pos": "n.",
+  "ko": "에탄올",
+  "ex": "We clean the glass with ethanol.",
+  "exKo": "유리를 에탄올로 닦는다.",
+  "order": [
+   "우리는",
+   "닦는다",
+   "유리를",
+   "[에탄올]로"
+  ],
+  "set": "science",
+  "rank": 52,
+  "tag": "chemistry",
+  "note": "EtOH"
+ },
+ {
+  "id": "sc0053",
+  "w": "acetone",
+  "pos": "n.",
+  "ko": "아세톤",
+  "ex": "Acetone dries very fast.",
+  "exKo": "아세톤은 아주 빨리 마른다.",
+  "order": [
+   "[아세톤]은",
+   "마른다",
+   "아주 빨리"
+  ],
+  "set": "science",
+  "rank": 53,
+  "tag": "chemistry"
+ },
+ {
+  "id": "sc0054",
+  "w": "toluene",
+  "pos": "n.",
+  "ko": "톨루엔",
+  "ex": "Toluene is a common solvent in our plant.",
+  "exKo": "톨루엔은 우리 공장에서 흔한 용제다.",
+  "order": [
+   "[톨루엔]은",
+   "흔한 용제이다",
+   "우리 공장에서"
+  ],
+  "set": "science",
+  "rank": 54,
+  "tag": "chemistry"
+ },
+ {
+  "id": "sc0055",
+  "w": "carbon dioxide",
+  "pos": "n.",
+  "ko": "이산화탄소",
+  "ex": "The reaction gives off carbon dioxide gas.",
+  "exKo": "그 반응은 이산화탄소 가스를 낸다.",
+  "order": [
+   "그 반응은",
+   "낸다",
+   "[이산화탄소] 가스를"
+  ],
+  "set": "science",
+  "rank": 55,
+  "tag": "chemistry",
+  "note": "CO2는 'C O two'로 읽음"
+ },
+ {
+  "id": "sc0056",
+  "w": "carbon monoxide",
+  "pos": "n.",
+  "ko": "일산화탄소",
+  "ex": "Carbon monoxide has no color and no smell.",
+  "exKo": "일산화탄소는 색도 냄새도 없다.",
+  "order": [
+   "[일산화탄소]는",
+   "가지고 있지 않다",
+   "색도 냄새도"
+  ],
+  "set": "science",
+  "rank": 56,
+  "tag": "chemistry",
+  "note": "CO · 매우 위험한 독성 가스"
+ },
+ {
+  "id": "sc0057",
+  "w": "methane",
+  "pos": "n.",
+  "ko": "메탄",
+  "ex": "Natural gas is mostly methane.",
+  "exKo": "천연가스는 대부분 메탄이다.",
+  "order": [
+   "천연가스는",
+   "대부분 [메탄]이다"
+  ],
+  "set": "science",
+  "rank": 57,
+  "tag": "chemistry",
+  "note": "CH4"
+ },
+ {
+  "id": "sc0058",
+  "w": "hydrocarbon",
+  "pos": "n.",
+  "ko": "탄화수소",
+  "ex": "Gasoline is a mixture of hydrocarbons.",
+  "f": "hydrocarbons",
+  "exKo": "휘발유는 탄화수소의 혼합물이다.",
+  "order": [
+   "휘발유는",
+   "혼합물이다",
+   "[탄화수소]의"
+  ],
+  "set": "science",
+  "rank": 58,
+  "tag": "chemistry"
+ },
+ {
+  "id": "sc0059",
+  "w": "oxide",
+  "pos": "n.",
+  "ko": "산화물",
+  "ex": "A thin oxide layer protects the metal.",
+  "exKo": "얇은 산화막이 금속을 보호한다.",
+  "order": [
+   "얇은 [산화물] 층이",
+   "보호한다",
+   "금속을"
+  ],
+  "set": "science",
+  "rank": 59,
+  "tag": "chemistry"
+ },
+ {
+  "id": "sc0060",
+  "w": "carbonate",
+  "pos": "n.",
+  "ko": "탄산염",
+  "ex": "Calcium carbonate forms scale in the boiler.",
+  "exKo": "탄산칼슘이 보일러에 스케일을 만든다.",
+  "order": [
+   "칼슘 [탄산염]이",
+   "만든다",
+   "스케일을",
+   "보일러에"
+  ],
+  "set": "science",
+  "rank": 60,
+  "tag": "chemistry",
+  "note": "CaCO3"
+ },
+ {
+  "id": "sc0061",
+  "w": "polymer",
+  "pos": "n.",
+  "ko": "고분자; 폴리머",
+  "ex": "Plastic is a polymer made of long chains.",
+  "exKo": "플라스틱은 긴 사슬로 된 고분자다.",
+  "order": [
+   "플라스틱은",
+   "[고분자]이다",
+   "긴 사슬로 만들어진"
+  ],
+  "set": "science",
+  "rank": 61,
+  "tag": "chemistry",
+  "note": "monomer: 단량체"
+ },
+ {
+  "id": "sc0062",
+  "w": "polymerization",
+  "pos": "n.",
+  "ko": "중합",
+  "ex": "Polymerization starts when we add the initiator.",
+  "exKo": "개시제를 넣으면 중합이 시작된다.",
+  "order": [
+   "[중합]은",
+   "시작된다",
+   "우리가 개시제를 넣을 때"
+  ],
+  "set": "science",
+  "rank": 62,
+  "tag": "chemistry",
+  "note": "polymerize(동사)"
+ },
+ {
+  "id": "sc0063",
+  "w": "hydrolysis",
+  "pos": "n.",
+  "ko": "가수분해",
+  "ex": "The ester breaks down by hydrolysis in water.",
+  "exKo": "에스터는 물속에서 가수분해로 분해된다.",
+  "order": [
+   "그 에스터는",
+   "분해된다",
+   "[가수분해]로",
+   "물속에서"
+  ],
+  "set": "science",
+  "rank": 63,
+  "tag": "chemistry"
+ },
+ {
+  "id": "sc0064",
+  "w": "fermentation",
+  "pos": "n.",
+  "ko": "발효",
+  "ex": "Fermentation turns sugar into alcohol.",
+  "exKo": "발효는 당을 알코올로 바꾼다.",
+  "order": [
+   "[발효]는",
+   "바꾼다",
+   "당을",
+   "알코올로"
+  ],
+  "set": "science",
+  "rank": 64,
+  "tag": "biology",
+  "note": "ferment(동사): 발효하다"
+ },
+ {
+  "id": "sc0065",
+  "w": "combustion",
+  "pos": "n.",
+  "ko": "연소",
+  "ex": "Combustion needs fuel, oxygen and heat.",
+  "exKo": "연소에는 연료, 산소, 열이 필요하다.",
+  "order": [
+   "[연소]는",
+   "필요하다",
+   "연료, 산소 그리고 열이"
+  ],
+  "set": "science",
+  "rank": 65,
+  "tag": "chemistry",
+  "note": "burning의 전문 용어"
+ },
+ {
+  "id": "sc0066",
+  "w": "enthalpy",
+  "pos": "n.",
+  "ko": "엔탈피",
+  "ex": "We read the enthalpy of steam from the steam table.",
+  "exKo": "스팀의 엔탈피는 증기표에서 읽는다.",
+  "order": [
+   "우리는",
+   "읽는다",
+   "그 [엔탈피]를",
+   "스팀의",
+   "증기표에서"
+  ],
+  "set": "science",
+  "rank": 66,
+  "tag": "physics",
+  "note": "단위 kJ/kg"
+ },
+ {
+  "id": "sc0067",
+  "w": "kinetic energy",
+  "pos": "n.",
+  "ko": "운동 에너지",
+  "ex": "A faster flow has more kinetic energy.",
+  "exKo": "더 빠른 흐름은 운동 에너지가 더 크다.",
+  "order": [
+   "더 빠른 흐름은",
+   "가진다",
+   "더 많은 [운동 에너지]를"
+  ],
+  "set": "science",
+  "rank": 67,
+  "tag": "physics",
+  "note": "potential energy: 위치 에너지"
+ },
+ {
+  "id": "sc0068",
+  "w": "friction",
+  "pos": "n.",
+  "ko": "마찰",
+  "ex": "Friction between the parts makes heat.",
+  "exKo": "부품 사이의 마찰이 열을 만든다.",
+  "order": [
+   "[마찰]은",
+   "부품 사이의",
+   "만든다",
+   "열을"
+  ],
+  "set": "science",
+  "rank": 68,
+  "tag": "physics"
+ },
+ {
+  "id": "sc0069",
+  "w": "conduction",
+  "pos": "n.",
+  "ko": "전도",
+  "ex": "Heat moves through the metal wall by conduction.",
+  "exKo": "열은 전도로 금속 벽을 지나간다.",
+  "order": [
+   "열은",
+   "지나간다",
+   "금속 벽을",
+   "[전도]로"
+  ],
+  "set": "science",
+  "rank": 69,
+  "tag": "physics",
+  "note": "convection: 대류 · radiation: 복사"
+ },
+ {
+  "id": "sc0070",
+  "w": "convection",
+  "pos": "n.",
+  "ko": "대류",
+  "ex": "Hot air rises by convection.",
+  "exKo": "뜨거운 공기는 대류로 올라간다.",
+  "order": [
+   "뜨거운 공기는",
+   "올라간다",
+   "[대류]로"
+  ],
+  "set": "science",
+  "rank": 70,
+  "tag": "physics"
+ },
+ {
+  "id": "sc0071",
+  "w": "radiation",
+  "pos": "n.",
+  "ko": "복사; 방사선",
+  "ex": "The furnace loses heat by radiation.",
+  "exKo": "가열로는 복사로 열을 잃는다.",
+  "order": [
+   "그 가열로는",
+   "잃는다",
+   "열을",
+   "[복사]로"
+  ],
+  "set": "science",
+  "rank": 71,
+  "tag": "physics",
+  "note": "'방사선' 뜻도 있음"
+ },
+ {
+  "id": "sc0072",
+  "w": "wavelength",
+  "pos": "n.",
+  "ko": "파장",
+  "ex": "We measure the absorbance at a wavelength of 254 nanometers.",
+  "exKo": "파장 254 nm에서 흡광도를 측정한다.",
+  "order": [
+   "우리는",
+   "측정한다",
+   "흡광도를",
+   "[파장] 254 nm에서"
+  ],
+  "set": "science",
+  "rank": 72,
+  "tag": "physics",
+  "note": "nm: 나노미터"
+ },
+ {
+  "id": "sc0073",
+  "w": "ultraviolet",
+  "pos": "adj.",
+  "ko": "자외선의",
+  "ex": "Ultraviolet light can damage the plastic.",
+  "exKo": "자외선은 플라스틱을 손상시킬 수 있다.",
+  "order": [
+   "[자외선] 빛은",
+   "손상시킬 수 있다",
+   "플라스틱을"
+  ],
+  "set": "science",
+  "rank": 73,
+  "tag": "physics",
+  "note": "UV로 줄여 씀"
+ },
+ {
+  "id": "sc0074",
+  "w": "voltage",
+  "pos": "n.",
+  "ko": "전압",
+  "ex": "The voltage of this motor is 380 volts.",
+  "exKo": "이 모터의 전압은 380 V다.",
+  "order": [
+   "그 [전압]은",
+   "이 모터의",
+   "380 V이다"
+  ],
+  "set": "science",
+  "rank": 74,
+  "tag": "physics",
+  "note": "volt: 볼트(V)"
+ },
+ {
+  "id": "sc0075",
+  "w": "resistance",
+  "pos": "n.",
+  "ko": "저항",
+  "ex": "Check the resistance of the heater with a multimeter.",
+  "exKo": "멀티미터로 히터 저항을 확인하세요.",
+  "order": [
+   "확인하세요",
+   "그 [저항]을",
+   "히터의",
+   "멀티미터로"
+  ],
+  "set": "science",
+  "rank": 75,
+  "tag": "physics",
+  "note": "ohm(Ω): 옴"
+ },
+ {
+  "id": "sc0076",
+  "w": "conductivity",
+  "pos": "n.",
+  "ko": "전도도",
+  "ex": "The conductivity of pure water is very low.",
+  "exKo": "순수의 전도도는 매우 낮다.",
+  "order": [
+   "그 [전도도]는",
+   "순수의",
+   "매우 낮다"
+  ],
+  "set": "science",
+  "rank": 76,
+  "tag": "chemistry",
+  "note": "μS/cm · 물속 이온의 양을 보여 줌"
+ },
+ {
+  "id": "sc0077",
+  "w": "conductor",
+  "pos": "n.",
+  "ko": "도체",
+  "ex": "Copper is a good conductor of heat.",
+  "exKo": "구리는 열을 잘 전하는 도체다.",
+  "order": [
+   "구리는",
+   "좋은 [도체]이다",
+   "열의"
+  ],
+  "set": "science",
+  "rank": 77,
+  "tag": "physics",
+  "note": "insulator: 절연체"
+ },
+ {
+  "id": "sc0078",
+  "w": "insulator",
+  "pos": "n.",
+  "ko": "절연체; 단열재",
+  "ex": "Rubber is a good insulator.",
+  "exKo": "고무는 좋은 절연체다.",
+  "order": [
+   "고무는",
+   "좋은 [절연체]이다"
+  ],
+  "set": "science",
+  "rank": 78,
+  "tag": "physics"
+ },
+ {
+  "id": "sc0079",
+  "w": "electrode",
+  "pos": "n.",
+  "ko": "전극",
+  "ex": "Clean the pH electrode after each use.",
+  "exKo": "매번 사용 후 pH 전극을 세척하세요.",
+  "order": [
+   "세척하세요",
+   "pH [전극]을",
+   "매번 사용 후에"
+  ],
+  "set": "science",
+  "rank": 79,
+  "tag": "lab",
+  "note": "probe라고도 함"
+ },
+ {
+  "id": "sc0080",
+  "w": "electrolysis",
+  "pos": "n.",
+  "ko": "전기분해",
+  "ex": "Electrolysis splits water into hydrogen and oxygen.",
+  "exKo": "전기분해는 물을 수소와 산소로 나눈다.",
+  "order": [
+   "[전기분해]는",
+   "나눈다",
+   "물을",
+   "수소와 산소로"
+  ],
+  "set": "science",
+  "rank": 80,
+  "tag": "chemistry"
+ },
+ {
+  "id": "sc0081",
+  "w": "electrolyte",
+  "pos": "n.",
+  "ko": "전해질",
+  "ex": "The battery electrolyte is a strong acid.",
+  "exKo": "배터리 전해질은 강산이다.",
+  "order": [
+   "그 배터리 [전해질]은",
+   "강산이다"
+  ],
+  "set": "science",
+  "rank": 81,
+  "tag": "chemistry"
+ },
+ {
+  "id": "sc0082",
+  "w": "absolute zero",
+  "pos": "n.",
+  "ko": "절대 영도",
+  "ex": "Absolute zero is minus 273 degrees Celsius.",
+  "exKo": "절대 영도는 섭씨 영하 273도이다.",
+  "order": [
+   "[절대 영도]는",
+   "섭씨 영하 273도이다"
+  ],
+  "set": "science",
+  "rank": 82,
+  "tag": "physics",
+  "note": "0 K (켈빈)"
+ },
+ {
+  "id": "sc0083",
+  "w": "Kelvin",
+  "pos": "n.",
+  "ko": "켈빈 (온도 단위)",
+  "ex": "Add 273 to the Celsius value to get Kelvin.",
+  "exKo": "섭씨 값에 273을 더하면 켈빈이 된다.",
+  "order": [
+   "더하세요",
+   "273을",
+   "섭씨 값에",
+   "[켈빈]을 얻기 위해"
+  ],
+  "set": "science",
+  "rank": 83,
+  "tag": "physics",
+  "note": "300 K처럼 'degrees'를 붙이지 않음"
+ },
+ {
+  "id": "sc0084",
+  "w": "Fahrenheit",
+  "pos": "n.",
+  "ko": "화씨",
+  "ex": "Our American customer uses Fahrenheit, not Celsius.",
+  "exKo": "미국 고객은 섭씨가 아니라 화씨를 쓴다.",
+  "order": [
+   "우리 미국 고객은",
+   "쓴다",
+   "[화씨]를",
+   "섭씨가 아니라"
+  ],
+  "set": "science",
+  "rank": 84,
+  "tag": "physics",
+  "note": "°F = °C × 1.8 + 32"
+ },
+ {
+  "id": "sc0085",
+  "w": "ambient temperature",
+  "pos": "n.",
+  "ko": "상온; 주변 온도",
+  "ex": "Store the sample at ambient temperature.",
+  "exKo": "샘플을 상온에 보관하세요.",
+  "order": [
+   "보관하세요",
+   "샘플을",
+   "[상온]에"
+  ],
+  "set": "science",
+  "rank": 85,
+  "tag": "physics",
+  "note": "room temperature와 비슷"
+ },
+ {
+  "id": "sc0086",
+  "w": "pascal",
+  "pos": "n.",
+  "ko": "파스칼 (압력 단위)",
+  "ex": "One bar is 100,000 pascals.",
+  "f": "pascals",
+  "exKo": "1 bar는 100,000 파스칼이다.",
+  "order": [
+   "1 bar는",
+   "100,000 [파스칼]이다"
+  ],
+  "set": "science",
+  "rank": 86,
+  "tag": "physics",
+  "note": "Pa · kPa = 1,000 Pa"
+ },
+ {
+  "id": "sc0087",
+  "w": "joule",
+  "pos": "n.",
+  "ko": "줄 (에너지 단위)",
+  "ex": "One calorie is about 4.2 joules.",
+  "f": "joules",
+  "exKo": "1칼로리는 약 4.2 줄이다.",
+  "order": [
+   "1칼로리는",
+   "약 4.2 [줄]이다"
+  ],
+  "set": "science",
+  "rank": 87,
+  "tag": "physics",
+  "note": "J · kJ = 1,000 J"
+ },
+ {
+  "id": "sc0088",
+  "w": "watt",
+  "pos": "n.",
+  "ko": "와트 (전력 단위)",
+  "ex": "This heater uses 2,000 watts.",
+  "f": "watts",
+  "exKo": "이 히터는 2,000 와트를 쓴다.",
+  "order": [
+   "이 히터는",
+   "쓴다",
+   "2,000 [와트]를"
+  ],
+  "set": "science",
+  "rank": 88,
+  "tag": "physics",
+  "note": "W · kW = 1,000 W"
+ },
+ {
+  "id": "sc0089",
+  "w": "physical change",
+  "pos": "n.",
+  "ko": "물리적 변화",
+  "ex": "Melting ice is a physical change, not a chemical one.",
+  "exKo": "얼음이 녹는 것은 화학 변화가 아니라 물리적 변화다.",
+  "order": [
+   "얼음이 녹는 것은",
+   "[물리적 변화]이다",
+   "화학적인 것이 아니라"
+  ],
+  "set": "science",
+  "rank": 89,
+  "tag": "chemistry",
+  "note": "chemical change: 화학 변화"
+ },
+ {
+  "id": "sc0090",
+  "w": "physical property",
+  "pos": "n.",
+  "ko": "물리적 성질",
+  "ex": "Color and boiling point are physical properties.",
+  "f": "physical properties",
+  "exKo": "색과 끓는점은 물리적 성질이다.",
+  "order": [
+   "색과 끓는점은",
+   "[물리적 성질]이다"
+  ],
+  "set": "science",
+  "rank": 90,
+  "tag": "chemistry",
+  "note": "chemical property: 화학적 성질"
+ },
+ {
+  "id": "sc0091",
+  "w": "chemistry",
+  "pos": "n.",
+  "ko": "화학",
+  "ex": "Chemistry was my favorite subject in school.",
+  "exKo": "화학은 학창 시절 내가 제일 좋아한 과목이었다.",
+  "order": [
+   "[화학]은",
+   "내가 제일 좋아한 과목이었다",
+   "학교에서"
+  ],
+  "set": "science",
+  "rank": 91,
+  "tag": "chemistry",
+  "note": "chemist: 화학자 · chemical: 화학 물질"
+ },
+ {
+  "id": "sc0092",
+  "w": "chemist",
+  "pos": "n.",
+  "ko": "화학자; 분석 담당자",
+  "ex": "Ask the lab chemist to check this sample.",
+  "exKo": "실험실 분석 담당자에게 이 샘플 확인을 부탁하세요.",
+  "order": [
+   "부탁하세요",
+   "실험실 [분석 담당자]에게",
+   "이 샘플을 확인하도록"
+  ],
+  "set": "science",
+  "rank": 92,
+  "tag": "lab",
+  "note": "영국에서는 '약사' 뜻도 있음"
+ },
+ {
+  "id": "sc0093",
+  "w": "observation",
+  "pos": "n.",
+  "ko": "관찰; 관찰 내용",
+  "ex": "Write down every observation in your notebook.",
+  "exKo": "모든 관찰 내용을 노트에 적으세요.",
+  "order": [
+   "적으세요",
+   "모든 [관찰 내용]을",
+   "당신의 노트에"
+  ],
+  "set": "science",
+  "rank": 93,
+  "tag": "lab",
+  "note": "observe(동사): 관찰하다"
+ },
+ {
+  "id": "sc0094",
+  "w": "variable",
+  "pos": "n.",
+  "ko": "변수",
+  "ex": "Change only one variable at a time.",
+  "exKo": "한 번에 하나의 변수만 바꾸세요.",
+  "order": [
+   "바꾸세요",
+   "오직 하나의 [변수]만",
+   "한 번에"
+  ],
+  "set": "science",
+  "rank": 94,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0095",
+  "w": "control sample",
+  "pos": "n.",
+  "ko": "대조 시료",
+  "ex": "Run a control sample with every test.",
+  "exKo": "매 시험마다 대조 시료를 같이 돌리세요.",
+  "order": [
+   "돌리세요",
+   "[대조 시료]를",
+   "매 시험과 함께"
+  ],
+  "set": "science",
+  "rank": 95,
+  "tag": "lab",
+  "note": "control group: 대조군"
+ },
+ {
+  "id": "sc0096",
+  "w": "repeatability",
+  "pos": "n.",
+  "ko": "반복성",
+  "ex": "The repeatability of this method is good.",
+  "exKo": "이 방법의 반복성은 좋다.",
+  "order": [
+   "그 [반복성]은",
+   "이 방법의",
+   "좋다"
+  ],
+  "set": "science",
+  "rank": 96,
+  "tag": "lab",
+  "note": "같은 사람·장비로 반복할 때의 일치도"
+ },
+ {
+  "id": "sc0097",
+  "w": "reproducibility",
+  "pos": "n.",
+  "ko": "재현성",
+  "ex": "Another lab checked the reproducibility of our results.",
+  "exKo": "다른 실험실이 우리 결과의 재현성을 확인했다.",
+  "order": [
+   "다른 실험실이",
+   "확인했다",
+   "그 [재현성]을",
+   "우리 결과의"
+  ],
+  "set": "science",
+  "rank": 97,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0098",
+  "w": "accuracy",
+  "pos": "n.",
+  "ko": "정확도",
+  "ex": "The accuracy of the balance is 0.1 milligrams.",
+  "exKo": "그 저울의 정확도는 0.1 mg이다.",
+  "order": [
+   "그 [정확도]는",
+   "그 저울의",
+   "0.1 mg이다"
+  ],
+  "set": "science",
+  "rank": 98,
+  "tag": "lab",
+  "note": "precision(정밀도)과 구분"
+ },
+ {
+  "id": "sc0099",
+  "w": "precision",
+  "pos": "n.",
+  "ko": "정밀도",
+  "ex": "Good precision means the results are close to each other.",
+  "exKo": "정밀도가 좋다는 것은 결과들이 서로 가깝다는 뜻이다.",
+  "order": [
+   "좋은 [정밀도]는",
+   "의미한다",
+   "결과들이 서로 가깝다는 것을"
+  ],
+  "set": "science",
+  "rank": 99,
+  "tag": "lab",
+  "note": "accuracy: 참값에 가까운 정도"
+ },
+ {
+  "id": "sc0100",
+  "w": "uncertainty",
+  "pos": "n.",
+  "ko": "불확도; 불확실성",
+  "ex": "The measurement uncertainty is plus or minus 2 percent.",
+  "exKo": "측정 불확도는 ±2%이다.",
+  "order": [
+   "그 측정 [불확도]는",
+   "±2%이다"
+  ],
+  "set": "science",
+  "rank": 100,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0101",
+  "w": "outlier",
+  "pos": "n.",
+  "ko": "이상값; 특이값",
+  "ex": "This point is an outlier, so we will test again.",
+  "exKo": "이 점은 이상값이라 다시 시험할 것이다.",
+  "order": [
+   "이 점은",
+   "[이상값]이다",
+   "그래서 우리는 다시 시험할 것이다"
+  ],
+  "set": "science",
+  "rank": 101,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0102",
+  "w": "lab notebook",
+  "pos": "n.",
+  "ko": "실험 노트",
+  "ex": "Write the weights in your lab notebook.",
+  "exKo": "무게를 실험 노트에 적으세요.",
+  "order": [
+   "적으세요",
+   "무게를",
+   "당신의 [실험 노트]에"
+  ],
+  "set": "science",
+  "rank": 102,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0103",
+  "w": "replicate",
+  "pos": "n. / v.",
+  "ko": "반복 시료; 반복하다",
+  "ex": "We ran three replicates of each sample.",
+  "f": "replicates",
+  "exKo": "각 샘플을 세 번 반복해서 측정했다.",
+  "order": [
+   "우리는",
+   "돌렸다",
+   "세 개의 [반복 시료]를",
+   "각 샘플의"
+  ],
+  "set": "science",
+  "rank": 103,
+  "tag": "lab",
+  "note": "duplicate: 2회 반복"
+ },
+ {
+  "id": "sc0104",
+  "w": "calibration curve",
+  "pos": "n.",
+  "ko": "검량선",
+  "ex": "Make a new calibration curve with five standards.",
+  "exKo": "표준 용액 다섯 개로 새 검량선을 만드세요.",
+  "order": [
+   "만드세요",
+   "새 [검량선]을",
+   "다섯 개의 표준 용액으로"
+  ],
+  "set": "science",
+  "rank": 104,
+  "tag": "lab",
+  "note": "standard curve라고도 함"
+ },
+ {
+  "id": "sc0105",
+  "w": "reference standard",
+  "pos": "n.",
+  "ko": "표준품",
+  "ex": "Keep the reference standard in the fridge.",
+  "exKo": "표준품은 냉장고에 보관하세요.",
+  "order": [
+   "보관하세요",
+   "그 [표준품]을",
+   "냉장고에"
+  ],
+  "set": "science",
+  "rank": 105,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0106",
+  "w": "stock solution",
+  "pos": "n.",
+  "ko": "원액; 저장 용액",
+  "ex": "Make a stock solution and dilute it later.",
+  "exKo": "원액을 만들고 나중에 희석하세요.",
+  "order": [
+   "만드세요",
+   "[원액]을",
+   "그리고 나중에 희석하세요",
+   "그것을"
+  ],
+  "set": "science",
+  "rank": 106,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0107",
+  "w": "deionized water",
+  "pos": "n.",
+  "ko": "탈이온수",
+  "ex": "Use deionized water to make the solution.",
+  "exKo": "용액은 탈이온수로 만드세요.",
+  "order": [
+   "사용하세요",
+   "[탈이온수]를",
+   "용액을 만들기 위해"
+  ],
+  "set": "science",
+  "rank": 107,
+  "tag": "lab",
+  "note": "DI water로 줄여 씀"
+ },
+ {
+  "id": "sc0108",
+  "w": "distilled water",
+  "pos": "n.",
+  "ko": "증류수",
+  "ex": "Rinse the electrode with distilled water.",
+  "exKo": "전극을 증류수로 헹구세요.",
+  "order": [
+   "헹구세요",
+   "전극을",
+   "[증류수]로"
+  ],
+  "set": "science",
+  "rank": 108,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0109",
+  "w": "beaker",
+  "pos": "n.",
+  "ko": "비커",
+  "ex": "Pour the sample into a clean beaker.",
+  "exKo": "샘플을 깨끗한 비커에 부으세요.",
+  "order": [
+   "부으세요",
+   "샘플을",
+   "깨끗한 [비커]에"
+  ],
+  "set": "science",
+  "rank": 109,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0110",
+  "w": "flask",
+  "pos": "n.",
+  "ko": "플라스크",
+  "ex": "Heat the flask slowly on the hot plate.",
+  "exKo": "핫플레이트 위에서 플라스크를 천천히 가열하세요.",
+  "order": [
+   "가열하세요",
+   "그 [플라스크]를",
+   "천천히",
+   "핫플레이트 위에서"
+  ],
+  "set": "science",
+  "rank": 110,
+  "tag": "lab",
+  "note": "volumetric flask: 부피 플라스크"
+ },
+ {
+  "id": "sc0111",
+  "w": "test tube",
+  "pos": "n.",
+  "ko": "시험관",
+  "ex": "Put 5 milliliters of the sample in a test tube.",
+  "exKo": "샘플 5 mL를 시험관에 넣으세요.",
+  "order": [
+   "넣으세요",
+   "5 mL의 샘플을",
+   "[시험관]에"
+  ],
+  "set": "science",
+  "rank": 111,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0112",
+  "w": "pipette",
+  "pos": "n. / v.",
+  "ko": "피펫; 피펫으로 옮기다",
+  "ex": "Use a pipette to take exactly 10 milliliters.",
+  "exKo": "정확히 10 mL를 취하려면 피펫을 쓰세요.",
+  "order": [
+   "쓰세요",
+   "[피펫]을",
+   "정확히 10 mL를 취하기 위해"
+  ],
+  "set": "science",
+  "rank": 112,
+  "tag": "lab",
+  "note": "pipet으로도 씀"
+ },
+ {
+  "id": "sc0113",
+  "w": "burette",
+  "pos": "n.",
+  "ko": "뷰렛",
+  "ex": "Fill the burette with the sodium hydroxide solution.",
+  "exKo": "뷰렛에 수산화나트륨 용액을 채우세요.",
+  "order": [
+   "채우세요",
+   "그 [뷰렛]을",
+   "수산화나트륨 용액으로"
+  ],
+  "set": "science",
+  "rank": 113,
+  "tag": "lab",
+  "note": "buret으로도 씀"
+ },
+ {
+  "id": "sc0114",
+  "w": "graduated cylinder",
+  "pos": "n.",
+  "ko": "눈금 실린더; 메스실린더",
+  "ex": "Measure 100 milliliters of water with a graduated cylinder.",
+  "exKo": "눈금 실린더로 물 100 mL를 재세요.",
+  "order": [
+   "재세요",
+   "100 mL의 물을",
+   "[눈금 실린더]로"
+  ],
+  "set": "science",
+  "rank": 114,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0115",
+  "w": "funnel",
+  "pos": "n.",
+  "ko": "깔때기",
+  "ex": "Use a funnel to fill the bottle.",
+  "exKo": "병을 채울 때 깔때기를 쓰세요.",
+  "order": [
+   "쓰세요",
+   "[깔때기]를",
+   "병을 채우기 위해"
+  ],
+  "set": "science",
+  "rank": 115,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0116",
+  "w": "analytical balance",
+  "pos": "n.",
+  "ko": "분석용 저울; 정밀 저울",
+  "ex": "Weigh the sample on the analytical balance.",
+  "exKo": "샘플을 분석용 저울로 다세요.",
+  "order": [
+   "다세요",
+   "샘플을",
+   "[분석용 저울]로"
+  ],
+  "set": "science",
+  "rank": 116,
+  "tag": "lab",
+  "note": "balance: 저울"
+ },
+ {
+  "id": "sc0117",
+  "w": "hot plate",
+  "pos": "n.",
+  "ko": "핫플레이트; 가열판",
+  "ex": "Turn off the hot plate when you leave.",
+  "exKo": "자리를 뜰 때는 핫플레이트를 끄세요.",
+  "order": [
+   "끄세요",
+   "그 [핫플레이트]를",
+   "당신이 떠날 때"
+  ],
+  "set": "science",
+  "rank": 117,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0118",
+  "w": "magnetic stirrer",
+  "pos": "n.",
+  "ko": "자석 교반기",
+  "ex": "Put the stir bar in and turn on the magnetic stirrer.",
+  "exKo": "교반 자석을 넣고 자석 교반기를 켜세요.",
+  "order": [
+   "넣으세요",
+   "교반 자석을",
+   "그리고 켜세요",
+   "[자석 교반기]를"
+  ],
+  "set": "science",
+  "rank": 118,
+  "tag": "lab",
+  "note": "stir bar: 교반 자석"
+ },
+ {
+  "id": "sc0119",
+  "w": "desiccator",
+  "pos": "n.",
+  "ko": "데시케이터; 건조 용기",
+  "ex": "Cool the dish in a desiccator before weighing.",
+  "exKo": "무게를 재기 전에 데시케이터에서 접시를 식히세요.",
+  "order": [
+   "식히세요",
+   "접시를",
+   "[데시케이터] 안에서",
+   "무게를 재기 전에"
+  ],
+  "set": "science",
+  "rank": 119,
+  "tag": "lab",
+  "note": "습기 없이 보관하는 유리 용기"
+ },
+ {
+  "id": "sc0120",
+  "w": "microscope",
+  "pos": "n.",
+  "ko": "현미경",
+  "ex": "Look at the crystals under the microscope.",
+  "exKo": "현미경으로 결정을 보세요.",
+  "order": [
+   "보세요",
+   "결정들을",
+   "[현미경] 아래에서"
+  ],
+  "set": "science",
+  "rank": 120,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0121",
+  "w": "lab coat",
+  "pos": "n.",
+  "ko": "실험복",
+  "ex": "Wear a lab coat and safety glasses in the lab.",
+  "exKo": "실험실에서는 실험복과 보안경을 착용하세요.",
+  "order": [
+   "착용하세요",
+   "[실험복]과 보안경을",
+   "실험실에서"
+  ],
+  "set": "science",
+  "rank": 121,
+  "tag": "lab"
+ },
+ {
+  "id": "sc0122",
+  "w": "chromatography",
+  "pos": "n.",
+  "ko": "크로마토그래피",
+  "ex": "We check the purity by chromatography.",
+  "exKo": "크로마토그래피로 순도를 확인한다.",
+  "order": [
+   "우리는",
+   "확인한다",
+   "순도를",
+   "[크로마토그래피]로"
+  ],
+  "set": "science",
+  "rank": 122,
+  "tag": "lab",
+  "note": "HPLC, GC가 대표적"
+ },
+ {
+  "id": "sc0123",
+  "w": "HPLC",
+  "pos": "abbr.",
+  "ko": "고성능 액체 크로마토그래피",
+  "ex": "The HPLC result will be ready this afternoon.",
+  "exKo": "HPLC 결과는 오늘 오후에 나온다.",
+  "order": [
+   "그 [HPLC] 결과는",
+   "준비될 것이다",
+   "오늘 오후에"
+  ],
+  "set": "science",
+  "rank": 123,
+  "tag": "lab",
+  "note": "'에이치 피 엘 씨'로 읽음"
+ },
+ {
+  "id": "sc0124",
+  "w": "GC",
+  "pos": "abbr.",
+  "ko": "가스 크로마토그래피",
+  "ex": "We use GC to check the residual solvent.",
+  "exKo": "잔류 용매는 GC로 확인한다.",
+  "order": [
+   "우리는",
+   "사용한다",
+   "[GC]를",
+   "잔류 용매를 확인하기 위해"
+  ],
+  "set": "science",
+  "rank": 124,
+  "tag": "lab",
+  "note": "Gas Chromatography"
+ },
+ {
+  "id": "sc0125",
+  "w": "spectroscopy",
+  "pos": "n.",
+  "ko": "분광법",
+  "ex": "We identify the compound by infrared spectroscopy.",
+  "exKo": "적외선 분광법으로 그 화합물을 확인한다.",
+  "order": [
+   "우리는",
+   "확인한다",
+   "그 화합물을",
+   "적외선 [분광법]으로"
+  ],
+  "set": "science",
+  "rank": 125,
+  "tag": "lab",
+  "note": "IR, UV, NMR 등"
+ },
+ {
+  "id": "sc0126",
+  "w": "retention time",
+  "pos": "n.",
+  "ko": "머무름 시간",
+  "ex": "The main peak has a retention time of 5.2 minutes.",
+  "exKo": "주 피크의 머무름 시간은 5.2분이다.",
+  "order": [
+   "주 피크는",
+   "가진다",
+   "5.2분의 [머무름 시간]을"
+  ],
+  "set": "science",
+  "rank": 126,
+  "tag": "lab",
+  "note": "RT로 줄여 씀"
+ },
+ {
+  "id": "sc0127",
+  "w": "detection limit",
+  "pos": "n.",
+  "ko": "검출 한계",
+  "ex": "The impurity is below the detection limit.",
+  "exKo": "그 불순물은 검출 한계 미만이다.",
+  "order": [
+   "그 불순물은",
+   "미만이다",
+   "[검출 한계]"
+  ],
+  "set": "science",
+  "rank": 127,
+  "tag": "lab",
+  "note": "이보다 적으면 'not detected'로 보고"
+ },
+ {
+  "id": "sc0128",
+  "w": "residue",
+  "pos": "n.",
+  "ko": "잔류물; 잔사",
+  "ex": "There is a white residue at the bottom of the flask.",
+  "exKo": "플라스크 바닥에 흰 잔류물이 있다.",
+  "order": [
+   "있다",
+   "흰 [잔류물]이",
+   "플라스크 바닥에"
+  ],
+  "set": "science",
+  "rank": 128,
+  "tag": "chemistry",
+  "note": "residual: 남아 있는"
+ },
+ {
+  "id": "sc0129",
+  "w": "supernatant",
+  "pos": "n.",
+  "ko": "상등액",
+  "ex": "Take the supernatant and throw away the solid.",
+  "exKo": "상등액을 취하고 고체는 버리세요.",
+  "order": [
+   "취하세요",
+   "그 [상등액]을",
+   "그리고 버리세요",
+   "고체를"
+  ],
+  "set": "science",
+  "rank": 129,
+  "tag": "lab",
+  "note": "원심분리 후 위에 뜬 맑은 액체"
+ },
+ {
+  "id": "sc0130",
+  "w": "sublimation",
+  "pos": "n.",
+  "ko": "승화",
+  "ex": "Dry ice turns into gas by sublimation.",
+  "exKo": "드라이아이스는 승화로 기체가 된다.",
+  "order": [
+   "드라이아이스는",
+   "변한다",
+   "기체로",
+   "[승화]로"
+  ],
+  "set": "science",
+  "rank": 130,
+  "tag": "physics",
+  "note": "고체 → 기체"
+ },
+ {
+  "id": "sc0131",
+  "w": "state of matter",
+  "pos": "n.",
+  "ko": "물질의 상태",
+  "ex": "Solid, liquid and gas are the three states of matter.",
+  "f": "states of matter",
+  "exKo": "고체, 액체, 기체는 물질의 세 가지 상태다.",
+  "order": [
+   "고체, 액체 그리고 기체는",
+   "세 가지 [물질의 상태]이다"
+  ],
+  "set": "science",
+  "rank": 131,
+  "tag": "physics",
+  "note": "phase: 상"
+ },
+ {
+  "id": "sc0132",
+  "w": "phase change",
+  "pos": "n.",
+  "ko": "상변화",
+  "ex": "Boiling is a phase change from liquid to gas.",
+  "exKo": "끓음은 액체에서 기체로의 상변화다.",
+  "order": [
+   "끓음은",
+   "[상변화]이다",
+   "액체에서 기체로의"
+  ],
+  "set": "science",
+  "rank": 132,
+  "tag": "physics"
+ },
+ {
+  "id": "sc0133",
+  "w": "diffusion",
+  "pos": "n.",
+  "ko": "확산",
+  "ex": "Gas moves through the plastic film by diffusion.",
+  "exKo": "기체는 확산으로 플라스틱 필름을 통과한다.",
+  "order": [
+   "기체는",
+   "이동한다",
+   "플라스틱 필름을 통해",
+   "[확산]으로"
+  ],
+  "set": "science",
+  "rank": 133,
+  "tag": "physics",
+  "note": "diffuse(동사): 퍼지다"
+ },
+ {
+  "id": "sc0134",
+  "w": "osmosis",
+  "pos": "n.",
+  "ko": "삼투",
+  "ex": "Water moves across the cell wall by osmosis.",
+  "exKo": "물은 삼투로 세포벽을 건너 이동한다.",
+  "order": [
+   "물은",
+   "이동한다",
+   "세포벽을 건너",
+   "[삼투]로"
+  ],
+  "set": "science",
+  "rank": 134,
+  "tag": "biology",
+  "note": "reverse osmosis: 역삼투"
+ },
+ {
+  "id": "sc0135",
+  "w": "absorption",
+  "pos": "n.",
+  "ko": "흡수",
+  "ex": "The absorption of water makes the powder sticky.",
+  "exKo": "물을 흡수하면 분말이 끈적해진다.",
+  "order": [
+   "그 [흡수]는",
+   "물의",
+   "만든다",
+   "분말을",
+   "끈적하게"
+  ],
+  "set": "science",
+  "rank": 135,
+  "tag": "chemistry",
+  "note": "absorb(동사): 흡수하다"
+ },
+ {
+  "id": "sc0136",
+  "w": "adsorption",
+  "pos": "n.",
+  "ko": "흡착",
+  "ex": "Activated carbon removes color by adsorption.",
+  "exKo": "활성탄은 흡착으로 색을 제거한다.",
+  "order": [
+   "활성탄은",
+   "제거한다",
+   "색을",
+   "[흡착]으로"
+  ],
+  "set": "science",
+  "rank": 136,
+  "tag": "chemistry",
+  "note": "absorption(흡수)과 철자 한 글자 차이"
+ },
+ {
+  "id": "sc0137",
+  "w": "microorganism",
+  "pos": "n.",
+  "ko": "미생물",
+  "ex": "Microorganisms can grow in the water tank.",
+  "f": "Microorganisms",
+  "exKo": "미생물이 물탱크에서 자랄 수 있다.",
+  "order": [
+   "[미생물]은",
+   "자랄 수 있다",
+   "물탱크 안에서"
+  ],
+  "set": "science",
+  "rank": 137,
+  "tag": "biology",
+  "note": "microbe와 같은 뜻"
+ },
+ {
+  "id": "sc0138",
+  "w": "contamination",
+  "pos": "n.",
+  "ko": "오염",
+  "ex": "We found contamination in the last sample.",
+  "exKo": "지난 샘플에서 오염을 발견했다.",
+  "order": [
+   "우리는",
+   "발견했다",
+   "[오염]을",
+   "지난 샘플에서"
+  ],
+  "set": "science",
+  "rank": 138,
+  "tag": "lab",
+  "note": "contaminate(동사): 오염시키다"
+ },
+ {
+  "id": "sc0139",
+  "w": "sterilize",
+  "pos": "v.",
+  "ko": "멸균하다; 살균하다",
+  "ex": "We sterilize the tools at 121 degrees.",
+  "exKo": "도구를 121도에서 멸균한다.",
+  "order": [
+   "우리는",
+   "[멸균한다]",
+   "도구들을",
+   "121도에서"
+  ],
+  "set": "science",
+  "rank": 139,
+  "tag": "biology",
+  "note": "autoclave: 고압 멸균기"
+ },
+ {
+  "id": "sc0140",
+  "w": "toxicity",
+  "pos": "n.",
+  "ko": "독성",
+  "ex": "The toxicity of this chemical is low.",
+  "exKo": "이 화학물질의 독성은 낮다.",
+  "order": [
+   "그 [독성]은",
+   "이 화학물질의",
+   "낮다"
+  ],
+  "set": "science",
+  "rank": 140,
+  "tag": "chemistry"
+ },
+ {
+  "id": "sc0141",
+  "w": "irritant",
+  "pos": "n.",
+  "ko": "자극성 물질",
+  "ex": "This powder is a skin irritant.",
+  "exKo": "이 분말은 피부 자극성 물질이다.",
+  "order": [
+   "이 분말은",
+   "피부 [자극성 물질]이다"
+  ],
+  "set": "science",
+  "rank": 141,
+  "tag": "chemistry",
+  "note": "irritate: 자극하다"
+ },
+ {
+  "id": "sc0142",
+  "w": "carcinogen",
+  "pos": "n.",
+  "ko": "발암 물질",
+  "ex": "Benzene is a known carcinogen.",
+  "exKo": "벤젠은 알려진 발암 물질이다.",
+  "order": [
+   "벤젠은",
+   "알려진 [발암 물질]이다"
+  ],
+  "set": "science",
+  "rank": 142,
+  "tag": "chemistry",
+  "note": "carcinogenic: 발암성의"
+ },
+ {
+  "id": "sc0143",
+  "w": "reactive",
+  "pos": "adj.",
+  "ko": "반응성이 큰",
+  "ex": "Sodium metal is very reactive with water.",
+  "exKo": "금속 나트륨은 물과 반응성이 매우 크다.",
+  "order": [
+   "금속 나트륨은",
+   "매우 [반응성이 크다]",
+   "물과"
+  ],
+  "set": "science",
+  "rank": 143,
+  "tag": "chemistry",
+  "note": "reactivity: 반응성"
+ },
+ {
+  "id": "sc0144",
+  "w": "inorganic",
+  "pos": "adj.",
+  "ko": "무기(화학)의",
+  "ex": "Salt is an inorganic compound.",
+  "exKo": "소금은 무기 화합물이다.",
+  "order": [
+   "소금은",
+   "[무기] 화합물이다"
+  ],
+  "set": "science",
+  "rank": 144,
+  "tag": "chemistry",
+  "note": "organic: 유기의"
+ },
+ {
+  "id": "sc0145",
+  "w": "benzene",
+  "pos": "n.",
+  "ko": "벤젠",
+  "ex": "Benzene has a ring of six carbon atoms.",
+  "exKo": "벤젠은 탄소 원자 여섯 개로 된 고리를 가진다.",
+  "order": [
+   "[벤젠]은",
+   "가진다",
+   "고리를",
+   "여섯 개의 탄소 원자로 된"
+  ],
+  "set": "science",
+  "rank": 145,
+  "tag": "chemistry"
+ },
+ {
+  "id": "sc0146",
+  "w": "ozone",
+  "pos": "n.",
+  "ko": "오존",
+  "ex": "Ozone is used to treat drinking water.",
+  "exKo": "오존은 음용수 처리에 쓰인다.",
+  "order": [
+   "[오존]은",
+   "쓰인다",
+   "음용수를 처리하는 데"
+  ],
+  "set": "science",
+  "rank": 146,
+  "tag": "chemistry",
+  "note": "O3"
+ },
+ {
+  "id": "sc0147",
+  "w": "greenhouse gas",
+  "pos": "n.",
+  "ko": "온실가스",
+  "ex": "Carbon dioxide is the main greenhouse gas from our plant.",
+  "exKo": "이산화탄소가 우리 공장의 주요 온실가스다.",
+  "order": [
+   "이산화탄소가",
+   "주요 [온실가스]이다",
+   "우리 공장으로부터의"
+  ],
+  "set": "science",
+  "rank": 147,
+  "tag": "chemistry",
+  "note": "GHG로 줄여 씀"
+ },
+ {
+  "id": "sc0148",
+  "w": "COD",
+  "pos": "abbr.",
+  "ko": "화학적 산소 요구량",
+  "ex": "The COD of the wastewater is too high today.",
+  "exKo": "오늘 폐수 COD가 너무 높다.",
+  "order": [
+   "그 [COD]는",
+   "폐수의",
+   "너무 높다",
+   "오늘"
+  ],
+  "set": "science",
+  "rank": 148,
+  "tag": "chemistry",
+  "note": "Chemical Oxygen Demand · BOD: 생물학적 산소 요구량"
+ },
+ {
+  "id": "sc0149",
+  "w": "ppm",
+  "pos": "abbr.",
+  "ko": "백만분율",
+  "ex": "The water content is 200 ppm.",
+  "exKo": "수분 함량은 200 ppm이다.",
+  "order": [
+   "그 수분 함량은",
+   "200 [ppm]이다"
+  ],
+  "set": "science",
+  "rank": 149,
+  "tag": "chemistry",
+  "note": "parts per million · ppb: 10억분율"
+ },
+ {
+  "id": "sc0150",
+  "w": "half-life",
+  "pos": "n.",
+  "ko": "반감기",
+  "ex": "The half-life of this compound in water is ten days.",
+  "exKo": "이 화합물의 물속 반감기는 10일이다.",
+  "order": [
+   "그 [반감기]는",
+   "이 화합물의",
+   "물속에서",
+   "10일이다"
+  ],
+  "set": "science",
+  "rank": 150,
+  "tag": "chemistry"
+ }
+]

@@ -54,7 +54,7 @@ function readHash(): Route {
 const NAV_ITEMS: { id: Route; label: string; icon: React.ElementType; mobile?: boolean }[] = [
   { id: "today", label: "오늘", icon: CalendarCheck2, mobile: true },
   { id: "learn", label: "학습", icon: PenLine, mobile: true },
-  { id: "vocab", label: "단어장", icon: BookA, mobile: true },
+  { id: "vocab", label: "단어", icon: BookA, mobile: true },
   { id: "review", label: "복습", icon: RotateCcw, mobile: true },
   { id: "mistakes", label: "표현 노트", icon: NotebookPen, mobile: true },
   { id: "test", label: "레벨 테스트", icon: ClipboardCheck },

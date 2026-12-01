@@ -1,0 +1,4129 @@
+[
+ {
+  "id": "dl1751",
+  "w": "mom",
+  "pos": "n.",
+  "ko": "엄마",
+  "ex": "My mom calls me every Sunday.",
+  "exKo": "엄마가 일요일마다 전화하셔.",
+  "order": [
+   "나의 [엄마]는",
+   "전화한다",
+   "나에게",
+   "일요일마다"
+  ],
+  "set": "daily",
+  "rank": 1751,
+  "tag": "life",
+  "note": "영국은 mum"
+ },
+ {
+  "id": "dl1752",
+  "w": "dad",
+  "pos": "n.",
+  "ko": "아빠",
+  "ex": "My dad loves fishing.",
+  "exKo": "우리 아빠는 낚시를 정말 좋아하셔.",
+  "order": [
+   "나의 [아빠]는",
+   "아주 좋아한다",
+   "낚시를"
+  ],
+  "set": "daily",
+  "rank": 1752,
+  "tag": "life"
+ },
+ {
+  "id": "dl1753",
+  "w": "app",
+  "pos": "n.",
+  "ko": "앱; 애플리케이션",
+  "ex": "Which app do you use for maps?",
+  "exKo": "지도는 어떤 앱 써?",
+  "order": [
+   "어떤 [앱]을",
+   "너는 쓰니",
+   "지도용으로"
+  ],
+  "set": "daily",
+  "rank": 1753,
+  "tag": "life"
+ },
+ {
+  "id": "dl1754",
+  "w": "password",
+  "pos": "n.",
+  "ko": "비밀번호",
+  "ex": "I forgot my password again.",
+  "exKo": "비밀번호를 또 잊어버렸어.",
+  "order": [
+   "나는",
+   "잊었다",
+   "나의 [비밀번호]를",
+   "또"
+  ],
+  "set": "daily",
+  "rank": 1754,
+  "tag": "life"
+ },
+ {
+  "id": "dl1755",
+  "w": "photo",
+  "pos": "n.",
+  "ko": "사진",
+  "ex": "Can you take a photo of us?",
+  "exKo": "우리 사진 좀 찍어 줄래요?",
+  "order": [
+   "찍어 줄래요",
+   "[사진]을",
+   "우리의"
+  ],
+  "set": "daily",
+  "rank": 1755,
+  "tag": "life"
+ },
+ {
+  "id": "dl1756",
+  "w": "smartphone",
+  "pos": "n.",
+  "ko": "스마트폰",
+  "ex": "My smartphone is three years old.",
+  "exKo": "내 스마트폰은 3년 됐어.",
+  "order": [
+   "나의 [스마트폰]은",
+   "3년 됐다"
+  ],
+  "set": "daily",
+  "rank": 1756,
+  "tag": "life",
+  "note": "구어에선 그냥 phone"
+ },
+ {
+  "id": "dl1757",
+  "w": "notification",
+  "pos": "n.",
+  "ko": "알림",
+  "ex": "I turned off my notifications.",
+  "f": "notifications",
+  "exKo": "알림을 꺼 놨어.",
+  "order": [
+   "나는",
+   "껐다",
+   "나의 [알림]을"
+  ],
+  "set": "daily",
+  "rank": 1757,
+  "tag": "life"
+ },
+ {
+  "id": "dl1758",
+  "w": "errand",
+  "pos": "n.",
+  "ko": "볼일; 심부름",
+  "ex": "I have a few errands to run.",
+  "f": "errands",
+  "exKo": "볼일이 몇 개 있어.",
+  "order": [
+   "나는",
+   "가지고 있다",
+   "몇 가지 [볼일]을",
+   "처리할"
+  ],
+  "set": "daily",
+  "rank": 1758,
+  "tag": "life",
+  "note": "run errands = 볼일을 보다"
+ },
+ {
+  "id": "dl1759",
+  "w": "gym",
+  "pos": "n.",
+  "ko": "헬스장; 체육관",
+  "ex": "I go to the gym after work.",
+  "exKo": "퇴근 후에 헬스장에 가.",
+  "order": [
+   "나는",
+   "간다",
+   "[헬스장]에",
+   "퇴근 후에"
+  ],
+  "set": "daily",
+  "rank": 1759,
+  "tag": "life",
+  "note": "'헬스'는 콩글리시"
+ },
+ {
+  "id": "dl1760",
+  "w": "lunch break",
+  "pos": "n.",
+  "ko": "점심시간",
+  "ex": "Let's talk during the lunch break.",
+  "exKo": "점심시간에 얘기하자.",
+  "order": [
+   "얘기하자",
+   "[점심시간] 동안"
+  ],
+  "set": "daily",
+  "rank": 1760,
+  "tag": "life"
+ },
+ {
+  "id": "dl1761",
+  "w": "coffee break",
+  "pos": "n.",
+  "ko": "커피 타임; 잠깐 휴식",
+  "ex": "Let's take a coffee break.",
+  "exKo": "잠깐 커피 한잔하며 쉬자.",
+  "order": [
+   "갖자",
+   "[커피 타임]을"
+  ],
+  "set": "daily",
+  "rank": 1761,
+  "tag": "life"
+ },
+ {
+  "id": "dl1762",
+  "w": "time off",
+  "pos": "n.",
+  "ko": "휴가; 쉬는 시간",
+  "ex": "I need some time off.",
+  "exKo": "좀 쉬어야겠어.",
+  "order": [
+   "나는",
+   "필요하다",
+   "약간의 [휴가]가"
+  ],
+  "set": "daily",
+  "rank": 1762,
+  "tag": "life"
+ },
+ {
+  "id": "dl1763",
+  "w": "sick day",
+  "pos": "n.",
+  "ko": "병가 (하루)",
+  "ex": "I'm taking a sick day today.",
+  "exKo": "오늘 병가 냈어.",
+  "order": [
+   "나는",
+   "쓴다",
+   "[병가]를",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 1763,
+  "tag": "life"
+ },
+ {
+  "id": "dl1764",
+  "w": "half day",
+  "pos": "n.",
+  "ko": "반차; 반일",
+  "ex": "I'm working a half day on Friday.",
+  "exKo": "금요일엔 반차야.",
+  "order": [
+   "나는",
+   "일한다",
+   "[반일]만",
+   "금요일에"
+  ],
+  "set": "daily",
+  "rank": 1764,
+  "tag": "life",
+  "note": "'반차'는 take a half day off"
+ },
+ {
+  "id": "dl1765",
+  "w": "vacation day",
+  "pos": "n.",
+  "ko": "휴가일; 연차",
+  "ex": "I have five vacation days left.",
+  "f": "vacation days",
+  "exKo": "연차가 5일 남았어.",
+  "order": [
+   "나는",
+   "가지고 있다",
+   "5일의 [연차]를",
+   "남은"
+  ],
+  "set": "daily",
+  "rank": 1765,
+  "tag": "life"
+ },
+ {
+  "id": "dl1766",
+  "w": "paycheck",
+  "pos": "n.",
+  "ko": "급여; 월급",
+  "ex": "I get my paycheck on the 25th.",
+  "exKo": "25일에 월급 받아.",
+  "order": [
+   "나는",
+   "받는다",
+   "나의 [월급]을",
+   "25일에"
+  ],
+  "set": "daily",
+  "rank": 1766,
+  "tag": "life"
+ },
+ {
+  "id": "dl1767",
+  "w": "free time",
+  "pos": "n.",
+  "ko": "여가 시간; 자유 시간",
+  "ex": "What do you do in your free time?",
+  "exKo": "시간 날 때 뭐 해?",
+  "order": [
+   "무엇을",
+   "너는 하니",
+   "너의 [여가 시간]에"
+  ],
+  "set": "daily",
+  "rank": 1767,
+  "tag": "life",
+  "note": "취미를 물을 때 단골 질문"
+ },
+ {
+  "id": "dl1768",
+  "w": "laptop",
+  "pos": "n.",
+  "ko": "노트북",
+  "ex": "I left my laptop at the office.",
+  "exKo": "노트북을 회사에 두고 왔어.",
+  "order": [
+   "나는",
+   "두고 왔다",
+   "나의 [노트북]을",
+   "회사에"
+  ],
+  "set": "daily",
+  "rank": 1768,
+  "tag": "life",
+  "note": "'노트북'은 콩글리시. notebook은 공책"
+ },
+ {
+  "id": "dl1769",
+  "w": "online",
+  "pos": "adv. / adj.",
+  "ko": "온라인으로; 접속 중인",
+  "ex": "I bought it online.",
+  "exKo": "온라인으로 샀어.",
+  "order": [
+   "나는",
+   "샀다",
+   "그것을",
+   "[온라인으로]"
+  ],
+  "set": "daily",
+  "rank": 1769,
+  "tag": "life"
+ },
+ {
+  "id": "dl1770",
+  "w": "broken",
+  "pos": "adj.",
+  "ko": "고장 난; 부러진",
+  "ex": "My washing machine is broken.",
+  "exKo": "세탁기가 고장 났어.",
+  "order": [
+   "나의 세탁기가",
+   "[고장 났다]"
+  ],
+  "set": "daily",
+  "rank": 1770,
+  "tag": "life"
+ },
+ {
+  "id": "dl1771",
+  "w": "sibling",
+  "pos": "n.",
+  "ko": "형제자매",
+  "ex": "Do you have any siblings?",
+  "f": "siblings",
+  "exKo": "형제자매 있어?",
+  "order": [
+   "너는 가지고 있니",
+   "어떤 [형제자매]를"
+  ],
+  "set": "daily",
+  "rank": 1771,
+  "tag": "life",
+  "note": "자기소개 단골 질문"
+ },
+ {
+  "id": "dl1772",
+  "w": "order in",
+  "pos": "phr.v.",
+  "ko": "음식을 시켜 먹다",
+  "ex": "Let's just order in tonight.",
+  "exKo": "오늘은 그냥 시켜 먹자.",
+  "order": [
+   "그냥",
+   "[시켜 먹자]",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 1772,
+  "tag": "life"
+ },
+ {
+  "id": "dl1773",
+  "w": "packed lunch",
+  "pos": "n.",
+  "ko": "도시락",
+  "ex": "I bring a packed lunch to work.",
+  "exKo": "회사에 도시락 싸 가.",
+  "order": [
+   "나는",
+   "가져간다",
+   "[도시락]을",
+   "회사에"
+  ],
+  "set": "daily",
+  "rank": 1773,
+  "tag": "life",
+  "note": "lunch box는 '도시락통'"
+ },
+ {
+  "id": "dl1774",
+  "w": "vitamins",
+  "pos": "n.",
+  "ko": "비타민",
+  "ex": "I take vitamins every morning.",
+  "exKo": "매일 아침 비타민을 먹어.",
+  "order": [
+   "나는",
+   "먹는다",
+   "[비타민]을",
+   "매일 아침"
+  ],
+  "set": "daily",
+  "rank": 1774,
+  "tag": "life",
+  "note": "약은 eat가 아니라 take"
+ },
+ {
+  "id": "dl1775",
+  "w": "trash bag",
+  "pos": "n.",
+  "ko": "쓰레기봉투",
+  "ex": "Can you grab a new trash bag?",
+  "exKo": "새 쓰레기봉투 좀 갖다줄래?",
+  "order": [
+   "가져다줄래",
+   "새 [쓰레기봉투]를"
+  ],
+  "set": "daily",
+  "rank": 1775,
+  "tag": "life",
+  "note": "'종량제 봉투'도 trash bag"
+ },
+ {
+  "id": "dl1776",
+  "w": "walk the dog",
+  "pos": "v.",
+  "ko": "개를 산책시키다",
+  "ex": "I walk the dog every evening.",
+  "exKo": "매일 저녁 개를 산책시켜.",
+  "order": [
+   "나는",
+   "[개를 산책시킨다]",
+   "매일 저녁"
+  ],
+  "set": "daily",
+  "rank": 1776,
+  "tag": "life"
+ },
+ {
+  "id": "dl1777",
+  "w": "grandma",
+  "pos": "n.",
+  "ko": "할머니",
+  "ex": "My grandma lives in the countryside.",
+  "exKo": "우리 할머니는 시골에 사셔.",
+  "order": [
+   "나의 [할머니]는",
+   "사신다",
+   "시골에"
+  ],
+  "set": "daily",
+  "rank": 1777,
+  "tag": "life",
+  "note": "grandmother의 편한 말"
+ },
+ {
+  "id": "dl1778",
+  "w": "grandpa",
+  "pos": "n.",
+  "ko": "할아버지",
+  "ex": "Grandpa loves telling old stories.",
+  "exKo": "할아버지는 옛날이야기 하시는 걸 좋아하셔.",
+  "order": [
+   "[할아버지]는",
+   "아주 좋아한다",
+   "옛날이야기 하는 것을"
+  ],
+  "set": "daily",
+  "rank": 1778,
+  "tag": "life",
+  "note": "grandfather의 편한 말"
+ },
+ {
+  "id": "dl1779",
+  "w": "username",
+  "pos": "n.",
+  "ko": "아이디; 사용자 이름",
+  "ex": "What's your username for this site?",
+  "exKo": "이 사이트 아이디가 뭐야?",
+  "order": [
+   "무엇이니",
+   "너의 [아이디]는",
+   "이 사이트의"
+  ],
+  "set": "daily",
+  "rank": 1779,
+  "tag": "life",
+  "note": "'아이디'는 ID보다 username이 자연스러움"
+ },
+ {
+  "id": "dl1780",
+  "w": "storage",
+  "pos": "n.",
+  "ko": "저장 공간",
+  "ex": "My phone is out of storage.",
+  "exKo": "폰 저장 공간이 꽉 찼어.",
+  "order": [
+   "나의 폰은",
+   "다 떨어졌다",
+   "[저장 공간]이"
+  ],
+  "set": "daily",
+  "rank": 1780,
+  "tag": "life"
+ },
+ {
+  "id": "dl1781",
+  "w": "restart",
+  "pos": "v.",
+  "ko": "다시 시작하다; 재부팅하다",
+  "ex": "Try restarting your phone.",
+  "f": "restarting",
+  "exKo": "폰을 재부팅해 봐.",
+  "order": [
+   "해 봐",
+   "[재부팅하는 것을]",
+   "너의 폰을"
+  ],
+  "set": "daily",
+  "rank": 1781,
+  "tag": "life"
+ },
+ {
+  "id": "dl1782",
+  "w": "elevator",
+  "pos": "n.",
+  "ko": "엘리베이터",
+  "ex": "The elevator is out of order.",
+  "exKo": "엘리베이터가 고장 났어.",
+  "order": [
+   "[엘리베이터]가",
+   "고장 났다"
+  ],
+  "set": "daily",
+  "rank": 1782,
+  "tag": "life",
+  "note": "영국은 lift"
+ },
+ {
+  "id": "dl1783",
+  "w": "download",
+  "pos": "v. / n.",
+  "ko": "다운로드하다",
+  "ex": "I'll download the app now.",
+  "exKo": "지금 그 앱 다운받을게.",
+  "order": [
+   "나는",
+   "[다운로드할] 것이다",
+   "그 앱을",
+   "지금"
+  ],
+  "set": "daily",
+  "rank": 1783,
+  "tag": "life"
+ },
+ {
+  "id": "dl1784",
+  "w": "screenshot",
+  "pos": "n.",
+  "ko": "스크린샷; 화면 캡처",
+  "ex": "Can you send me a screenshot?",
+  "exKo": "스크린샷 좀 보내 줄래?",
+  "order": [
+   "보내 줄래",
+   "나에게",
+   "[스크린샷]을"
+  ],
+  "set": "daily",
+  "rank": 1784,
+  "tag": "life",
+  "note": "'캡처'라고 하지 않음"
+ },
+ {
+  "id": "dl1785",
+  "w": "password reset",
+  "pos": "n.",
+  "ko": "비밀번호 재설정",
+  "ex": "I asked for a password reset.",
+  "exKo": "비밀번호 재설정을 요청했어.",
+  "order": [
+   "나는",
+   "요청했다",
+   "[비밀번호 재설정]을"
+  ],
+  "set": "daily",
+  "rank": 1785,
+  "tag": "life"
+ },
+ {
+  "id": "dl1786",
+  "w": "low battery",
+  "pos": "n.",
+  "ko": "배터리 부족",
+  "ex": "My phone says low battery.",
+  "exKo": "폰에 배터리 부족이라고 떠.",
+  "order": [
+   "나의 폰이",
+   "말한다",
+   "[배터리 부족]이라고"
+  ],
+  "set": "daily",
+  "rank": 1786,
+  "tag": "life"
+ },
+ {
+  "id": "dl1787",
+  "w": "settings",
+  "pos": "n.",
+  "ko": "설정",
+  "ex": "Go to Settings and turn on Wi-Fi.",
+  "exKo": "설정에 가서 와이파이를 켜.",
+  "order": [
+   "가",
+   "[설정]으로",
+   "그리고 켜",
+   "와이파이를"
+  ],
+  "set": "daily",
+  "rank": 1787,
+  "tag": "life"
+ },
+ {
+  "id": "dl1788",
+  "w": "grocery shopping",
+  "pos": "n.",
+  "ko": "장보기",
+  "ex": "I do my grocery shopping on Sundays.",
+  "exKo": "나는 일요일에 장을 봐.",
+  "order": [
+   "나는",
+   "한다",
+   "나의 [장보기]를",
+   "일요일에"
+  ],
+  "set": "daily",
+  "rank": 1788,
+  "tag": "life"
+ },
+ {
+  "id": "dl1789",
+  "w": "grocery list",
+  "pos": "n.",
+  "ko": "장보기 목록",
+  "ex": "Don't forget the grocery list.",
+  "exKo": "장보기 목록 잊지 마.",
+  "order": [
+   "잊지 마",
+   "[장보기 목록]을"
+  ],
+  "set": "daily",
+  "rank": 1789,
+  "tag": "life"
+ },
+ {
+  "id": "dl1790",
+  "w": "dishes",
+  "pos": "n.",
+  "ko": "설거지거리; 접시들",
+  "ex": "I'll do the dishes tonight.",
+  "exKo": "오늘 밤엔 내가 설거지할게.",
+  "order": [
+   "내가",
+   "할 것이다",
+   "[설거지]를",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 1790,
+  "tag": "life",
+  "note": "do the dishes = 설거지하다"
+ },
+ {
+  "id": "dl1791",
+  "w": "to-do list",
+  "pos": "n.",
+  "ko": "할 일 목록",
+  "ex": "My to-do list is so long today.",
+  "exKo": "오늘 할 일 목록이 엄청 길어.",
+  "order": [
+   "나의 [할 일 목록]은",
+   "정말 길다",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 1791,
+  "tag": "life"
+ },
+ {
+  "id": "dl1792",
+  "w": "morning routine",
+  "pos": "n.",
+  "ko": "아침 일과",
+  "ex": "Coffee is part of my morning routine.",
+  "exKo": "커피는 내 아침 일과의 일부야.",
+  "order": [
+   "커피는",
+   "일부다",
+   "나의 [아침 일과]의"
+  ],
+  "set": "daily",
+  "rank": 1792,
+  "tag": "life"
+ },
+ {
+  "id": "dl1793",
+  "w": "set an alarm",
+  "pos": "expr.",
+  "ko": "알람을 맞추다",
+  "ex": "I set an alarm for six.",
+  "exKo": "6시로 알람 맞춰 놨어.",
+  "order": [
+   "나는",
+   "[알람을 맞췄다]",
+   "6시로"
+  ],
+  "set": "daily",
+  "rank": 1793,
+  "tag": "life"
+ },
+ {
+  "id": "dl1794",
+  "w": "snooze",
+  "pos": "v. / n.",
+  "ko": "(알람을) 다시 울림으로 미루다",
+  "ex": "I hit snooze three times.",
+  "exKo": "알람을 세 번이나 미뤘어.",
+  "order": [
+   "나는",
+   "눌렀다",
+   "[다시 알림]을",
+   "세 번"
+  ],
+  "set": "daily",
+  "rank": 1794,
+  "tag": "life"
+ },
+ {
+  "id": "dl1795",
+  "w": "power nap",
+  "pos": "n.",
+  "ko": "짧은 낮잠",
+  "ex": "I need a quick power nap.",
+  "exKo": "잠깐 쪽잠 좀 자야겠어.",
+  "order": [
+   "나는",
+   "필요하다",
+   "짧은 [쪽잠]이"
+  ],
+  "set": "daily",
+  "rank": 1795,
+  "tag": "life",
+  "note": "15~20분 정도의 짧은 낮잠"
+ },
+ {
+  "id": "dl1796",
+  "w": "early night",
+  "pos": "n.",
+  "ko": "일찍 자는 밤",
+  "ex": "I'm having an early night.",
+  "exKo": "오늘은 일찍 잘래.",
+  "order": [
+   "나는",
+   "갖는다",
+   "[일찍 자는 밤]을"
+  ],
+  "set": "daily",
+  "rank": 1796,
+  "tag": "life"
+ },
+ {
+  "id": "dl1797",
+  "w": "get dressed",
+  "pos": "v.",
+  "ko": "옷을 입다",
+  "ex": "Hurry up and get dressed.",
+  "exKo": "얼른 옷 입어.",
+  "order": [
+   "서둘러",
+   "그리고 [옷 입어]"
+  ],
+  "set": "daily",
+  "rank": 1797,
+  "tag": "life"
+ },
+ {
+  "id": "dl1798",
+  "w": "commuter",
+  "pos": "n.",
+  "ko": "통근자",
+  "ex": "The train is full of commuters.",
+  "f": "commuters",
+  "exKo": "기차가 출퇴근하는 사람들로 꽉 찼어.",
+  "order": [
+   "기차는",
+   "가득하다",
+   "[통근자]들로"
+  ],
+  "set": "daily",
+  "rank": 1798,
+  "tag": "life"
+ },
+ {
+  "id": "dl1799",
+  "w": "bus pass",
+  "pos": "n.",
+  "ko": "버스 정기권",
+  "ex": "I need to top up my bus pass.",
+  "exKo": "버스 카드 충전해야 해.",
+  "order": [
+   "나는",
+   "충전해야 한다",
+   "나의 [버스 카드]를"
+  ],
+  "set": "daily",
+  "rank": 1799,
+  "tag": "life"
+ },
+ {
+  "id": "dl1800",
+  "w": "transit card",
+  "pos": "n.",
+  "ko": "교통카드",
+  "ex": "Tap your transit card here.",
+  "exKo": "여기에 교통카드를 찍으세요.",
+  "order": [
+   "찍으세요",
+   "당신의 [교통카드]를",
+   "여기에"
+  ],
+  "set": "daily",
+  "rank": 1800,
+  "tag": "life",
+  "note": "'T-money' 같은 카드"
+ },
+ {
+  "id": "dl1801",
+  "w": "doctor's appointment",
+  "pos": "n.",
+  "ko": "병원 예약",
+  "ex": "I have a doctor's appointment at ten.",
+  "exKo": "10시에 병원 예약 있어.",
+  "order": [
+   "나는",
+   "가지고 있다",
+   "[병원 예약]을",
+   "10시에"
+  ],
+  "set": "daily",
+  "rank": 1801,
+  "tag": "life"
+ },
+ {
+  "id": "dl1802",
+  "w": "cancellation fee",
+  "pos": "n.",
+  "ko": "취소 수수료",
+  "ex": "Is there a cancellation fee?",
+  "exKo": "취소 수수료가 있나요?",
+  "order": [
+   "있나요",
+   "[취소 수수료]가"
+  ],
+  "set": "daily",
+  "rank": 1802,
+  "tag": "life"
+ },
+ {
+  "id": "dl1803",
+  "w": "walk-in",
+  "pos": "n. / adj.",
+  "ko": "예약 없이 온 손님",
+  "ex": "Do you take walk-ins?",
+  "f": "walk-ins",
+  "exKo": "예약 없이 가도 되나요?",
+  "order": [
+   "당신들은 받나요",
+   "[예약 없는 손님]을"
+  ],
+  "set": "daily",
+  "rank": 1803,
+  "tag": "life",
+  "note": "미용실·병원에서 자주 씀"
+ },
+ {
+  "id": "dl1804",
+  "w": "on hold",
+  "pos": "adv.",
+  "ko": "(전화) 대기 중인; 보류된",
+  "ex": "I was on hold for 20 minutes.",
+  "exKo": "20분 동안 통화 대기했어.",
+  "order": [
+   "나는",
+   "[대기 중]이었다",
+   "20분 동안"
+  ],
+  "set": "daily",
+  "rank": 1804,
+  "tag": "life"
+ },
+ {
+  "id": "dl1805",
+  "w": "paperwork",
+  "pos": "n.",
+  "ko": "서류 작업",
+  "ex": "There's so much paperwork for the loan.",
+  "exKo": "대출 서류가 너무 많아.",
+  "order": [
+   "있다",
+   "너무 많은 [서류 작업]이",
+   "대출을 위한"
+  ],
+  "set": "daily",
+  "rank": 1805,
+  "tag": "life"
+ },
+ {
+  "id": "dl1806",
+  "w": "application",
+  "pos": "n.",
+  "ko": "신청서; 지원서; 앱",
+  "ex": "I filled out the application online.",
+  "exKo": "온라인으로 신청서를 작성했어.",
+  "order": [
+   "나는",
+   "작성했다",
+   "[신청서]를",
+   "온라인으로"
+  ],
+  "set": "daily",
+  "rank": 1806,
+  "tag": "life"
+ },
+ {
+  "id": "dl1807",
+  "w": "expire",
+  "pos": "v.",
+  "ko": "만료되다",
+  "ex": "My passport expires next month.",
+  "f": "expires",
+  "exKo": "여권이 다음 달에 만료돼.",
+  "order": [
+   "나의 여권은",
+   "[만료된다]",
+   "다음 달에"
+  ],
+  "set": "daily",
+  "rank": 1807,
+  "tag": "life"
+ },
+ {
+  "id": "dl1808",
+  "w": "automatic payment",
+  "pos": "n.",
+  "ko": "자동 이체; 자동 결제",
+  "ex": "I pay my phone bill by automatic payment.",
+  "exKo": "휴대폰 요금은 자동 이체로 내.",
+  "order": [
+   "나는",
+   "낸다",
+   "나의 폰 요금을",
+   "[자동 이체]로"
+  ],
+  "set": "daily",
+  "rank": 1808,
+  "tag": "life"
+ },
+ {
+  "id": "dl1809",
+  "w": "monthly payment",
+  "pos": "n.",
+  "ko": "월 납입금; 할부금",
+  "ex": "The monthly payment is 300,000 won.",
+  "exKo": "한 달 할부금이 30만 원이야.",
+  "order": [
+   "[월 납입금]은",
+   "30만 원이다"
+  ],
+  "set": "daily",
+  "rank": 1809,
+  "tag": "life"
+ },
+ {
+  "id": "dl1810",
+  "w": "management fee",
+  "pos": "n.",
+  "ko": "관리비",
+  "ex": "The management fee went up this year.",
+  "exKo": "올해 관리비가 올랐어.",
+  "order": [
+   "[관리비]가",
+   "올랐다",
+   "올해"
+  ],
+  "set": "daily",
+  "rank": 1810,
+  "tag": "life",
+  "note": "아파트 '관리비'"
+ },
+ {
+  "id": "dl1811",
+  "w": "building manager",
+  "pos": "n.",
+  "ko": "관리인; 관리소장",
+  "ex": "Call the building manager about the leak.",
+  "exKo": "물 새는 거 관리실에 전화해.",
+  "order": [
+   "전화해",
+   "[관리인]에게",
+   "누수에 대해"
+  ],
+  "set": "daily",
+  "rank": 1811,
+  "tag": "life"
+ },
+ {
+  "id": "dl1812",
+  "w": "floor noise",
+  "pos": "n.",
+  "ko": "층간 소음",
+  "ex": "Floor noise is a big problem in apartments.",
+  "exKo": "아파트에서는 층간 소음이 큰 문제야.",
+  "order": [
+   "[층간 소음]은",
+   "큰 문제다",
+   "아파트에서"
+  ],
+  "set": "daily",
+  "rank": 1812,
+  "tag": "life",
+  "note": "noise from upstairs라고도 함"
+ },
+ {
+  "id": "dl1813",
+  "w": "heating",
+  "pos": "n.",
+  "ko": "난방",
+  "ex": "The heating isn't working.",
+  "exKo": "난방이 안 돼.",
+  "order": [
+   "[난방]이",
+   "작동하지 않는다"
+  ],
+  "set": "daily",
+  "rank": 1813,
+  "tag": "life"
+ },
+ {
+  "id": "dl1814",
+  "w": "mechanic",
+  "pos": "n.",
+  "ko": "정비사",
+  "ex": "The mechanic fixed my car.",
+  "exKo": "정비사가 차를 고쳤어.",
+  "order": [
+   "[정비사]가",
+   "고쳤다",
+   "나의 차를"
+  ],
+  "set": "daily",
+  "rank": 1814,
+  "tag": "life"
+ },
+ {
+  "id": "dl1815",
+  "w": "oil change",
+  "pos": "n.",
+  "ko": "엔진오일 교체",
+  "ex": "My car needs an oil change.",
+  "exKo": "차 엔진오일 갈 때 됐어.",
+  "order": [
+   "나의 차는",
+   "필요하다",
+   "[엔진오일 교체]가"
+  ],
+  "set": "daily",
+  "rank": 1815,
+  "tag": "life"
+ },
+ {
+  "id": "dl1816",
+  "w": "tire",
+  "pos": "n.",
+  "ko": "타이어",
+  "ex": "I have a flat tire.",
+  "exKo": "타이어가 펑크 났어.",
+  "order": [
+   "나는",
+   "가지고 있다",
+   "바람 빠진 [타이어]를"
+  ],
+  "set": "daily",
+  "rank": 1816,
+  "tag": "life",
+  "note": "영국은 tyre. '빵꾸'는 flat"
+ },
+ {
+  "id": "dl1817",
+  "w": "seatbelt",
+  "pos": "n.",
+  "ko": "안전벨트",
+  "ex": "Put on your seatbelt, please.",
+  "exKo": "안전벨트 매세요.",
+  "order": [
+   "매세요",
+   "당신의 [안전벨트]를"
+  ],
+  "set": "daily",
+  "rank": 1817,
+  "tag": "life"
+ },
+ {
+  "id": "dl1818",
+  "w": "parking meter",
+  "pos": "n.",
+  "ko": "주차 요금기",
+  "ex": "I need coins for the parking meter.",
+  "exKo": "주차 요금기에 넣을 동전이 필요해.",
+  "order": [
+   "나는",
+   "필요하다",
+   "동전이",
+   "[주차 요금기]를 위해"
+  ],
+  "set": "daily",
+  "rank": 1818,
+  "tag": "life"
+ },
+ {
+  "id": "dl1819",
+  "w": "speeding ticket",
+  "pos": "n.",
+  "ko": "과속 딱지",
+  "ex": "I got a speeding ticket yesterday.",
+  "exKo": "어제 과속 딱지 끊었어.",
+  "order": [
+   "나는",
+   "받았다",
+   "[과속 딱지]를",
+   "어제"
+  ],
+  "set": "daily",
+  "rank": 1819,
+  "tag": "life"
+ },
+ {
+  "id": "dl1820",
+  "w": "gas price",
+  "pos": "n.",
+  "ko": "기름값",
+  "ex": "Gas prices are so high now.",
+  "f": "Gas prices",
+  "exKo": "요즘 기름값 너무 비싸.",
+  "order": [
+   "[기름값]이",
+   "너무 높다",
+   "요즘"
+  ],
+  "set": "daily",
+  "rank": 1820,
+  "tag": "life",
+  "note": "gas = 휘발유 (미국)"
+ },
+ {
+  "id": "dl1821",
+  "w": "navigation",
+  "pos": "n.",
+  "ko": "내비게이션; 길 안내",
+  "ex": "Turn on the navigation.",
+  "exKo": "내비 켜.",
+  "order": [
+   "켜라",
+   "[내비게이션]을"
+  ],
+  "set": "daily",
+  "rank": 1821,
+  "tag": "life",
+  "note": "GPS라고도 많이 함"
+ },
+ {
+  "id": "dl1822",
+  "w": "verification code",
+  "pos": "n.",
+  "ko": "인증번호",
+  "ex": "Enter the verification code from the text.",
+  "exKo": "문자로 온 인증번호를 입력하세요.",
+  "order": [
+   "입력하세요",
+   "[인증번호]를",
+   "문자에서 온"
+  ],
+  "set": "daily",
+  "rank": 1822,
+  "tag": "life"
+ },
+ {
+  "id": "dl1823",
+  "w": "two-step verification",
+  "pos": "n.",
+  "ko": "2단계 인증",
+  "ex": "Turn on two-step verification for safety.",
+  "exKo": "안전을 위해 2단계 인증을 켜.",
+  "order": [
+   "켜라",
+   "[2단계 인증]을",
+   "안전을 위해"
+  ],
+  "set": "daily",
+  "rank": 1823,
+  "tag": "life"
+ },
+ {
+  "id": "dl1824",
+  "w": "uninstall",
+  "pos": "v.",
+  "ko": "(앱을) 삭제하다",
+  "ex": "I uninstalled that game.",
+  "f": "uninstalled",
+  "exKo": "그 게임 지웠어.",
+  "order": [
+   "나는",
+   "[삭제했다]",
+   "그 게임을"
+  ],
+  "set": "daily",
+  "rank": 1824,
+  "tag": "life"
+ },
+ {
+  "id": "dl1825",
+  "w": "software update",
+  "pos": "n.",
+  "ko": "소프트웨어 업데이트",
+  "ex": "My phone needs a software update.",
+  "exKo": "폰 소프트웨어 업데이트해야 해.",
+  "order": [
+   "나의 폰은",
+   "필요하다",
+   "[소프트웨어 업데이트]가"
+  ],
+  "set": "daily",
+  "rank": 1825,
+  "tag": "life"
+ },
+ {
+  "id": "dl1826",
+  "w": "glitch",
+  "pos": "n.",
+  "ko": "작은 오류; 결함",
+  "ex": "There was a glitch in the app.",
+  "exKo": "앱에 작은 오류가 있었어.",
+  "order": [
+   "있었다",
+   "[작은 오류]가",
+   "앱에"
+  ],
+  "set": "daily",
+  "rank": 1826,
+  "tag": "life"
+ },
+ {
+  "id": "dl1827",
+  "w": "loading",
+  "pos": "n.",
+  "ko": "로딩 중",
+  "ex": "The page is still loading.",
+  "exKo": "페이지가 아직 로딩 중이야.",
+  "order": [
+   "페이지가",
+   "아직",
+   "[로딩 중]이다"
+  ],
+  "set": "daily",
+  "rank": 1827,
+  "tag": "life"
+ },
+ {
+  "id": "dl1828",
+  "w": "offline",
+  "pos": "adv. / adj.",
+  "ko": "오프라인으로; 인터넷이 끊긴",
+  "ex": "The app works offline too.",
+  "exKo": "그 앱은 오프라인에서도 돼.",
+  "order": [
+   "그 앱은",
+   "작동한다",
+   "[오프라인에서도]"
+  ],
+  "set": "daily",
+  "rank": 1828,
+  "tag": "life"
+ },
+ {
+  "id": "dl1829",
+  "w": "sync",
+  "pos": "v.",
+  "ko": "동기화하다",
+  "ex": "My photos sync to my laptop.",
+  "exKo": "사진이 노트북에 동기화돼.",
+  "order": [
+   "나의 사진들은",
+   "[동기화된다]",
+   "나의 노트북에"
+  ],
+  "set": "daily",
+  "rank": 1829,
+  "tag": "life",
+  "note": "synchronize의 줄임"
+ },
+ {
+  "id": "dl1830",
+  "w": "cloud storage",
+  "pos": "n.",
+  "ko": "클라우드 저장 공간",
+  "ex": "I keep my photos in cloud storage.",
+  "exKo": "사진은 클라우드에 저장해 둬.",
+  "order": [
+   "나는",
+   "보관한다",
+   "나의 사진들을",
+   "[클라우드 저장 공간]에"
+  ],
+  "set": "daily",
+  "rank": 1830,
+  "tag": "life"
+ },
+ {
+  "id": "dl1831",
+  "w": "free trial",
+  "pos": "n.",
+  "ko": "무료 체험",
+  "ex": "The app has a one-month free trial.",
+  "exKo": "그 앱은 한 달 무료 체험이 있어.",
+  "order": [
+   "그 앱은",
+   "가지고 있다",
+   "한 달 [무료 체험]을"
+  ],
+  "set": "daily",
+  "rank": 1831,
+  "tag": "life"
+ },
+ {
+  "id": "dl1832",
+  "w": "unsubscribe",
+  "pos": "v.",
+  "ko": "구독을 취소하다",
+  "ex": "I unsubscribed from their emails.",
+  "f": "unsubscribed",
+  "exKo": "그 사람들 이메일 수신 거부했어.",
+  "order": [
+   "나는",
+   "[구독 취소했다]",
+   "그들의 이메일에서"
+  ],
+  "set": "daily",
+  "rank": 1832,
+  "tag": "life"
+ },
+ {
+  "id": "dl1833",
+  "w": "in-app purchase",
+  "pos": "n.",
+  "ko": "앱 내 구매; 인앱 결제",
+  "ex": "My son made an in-app purchase by mistake.",
+  "exKo": "아들이 실수로 인앱 결제를 했어.",
+  "order": [
+   "나의 아들이",
+   "했다",
+   "[앱 내 구매]를",
+   "실수로"
+  ],
+  "set": "daily",
+  "rank": 1833,
+  "tag": "life"
+ },
+ {
+  "id": "dl1834",
+  "w": "group call",
+  "pos": "n.",
+  "ko": "그룹 통화",
+  "ex": "Let's do a group call tonight.",
+  "exKo": "오늘 밤에 그룹 통화하자.",
+  "order": [
+   "하자",
+   "[그룹 통화]를",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 1834,
+  "tag": "life"
+ },
+ {
+  "id": "dl1835",
+  "w": "voice message",
+  "pos": "n.",
+  "ko": "음성 메시지",
+  "ex": "She sent me a long voice message.",
+  "exKo": "그녀가 긴 음성 메시지를 보냈어.",
+  "order": [
+   "그녀가",
+   "보냈다",
+   "나에게",
+   "긴 [음성 메시지]를"
+  ],
+  "set": "daily",
+  "rank": 1835,
+  "tag": "life"
+ },
+ {
+  "id": "dl1836",
+  "w": "read receipt",
+  "pos": "n.",
+  "ko": "읽음 표시",
+  "ex": "I turned off read receipts.",
+  "f": "read receipts",
+  "exKo": "읽음 표시를 꺼 놨어.",
+  "order": [
+   "나는",
+   "껐다",
+   "[읽음 표시]를"
+  ],
+  "set": "daily",
+  "rank": 1836,
+  "tag": "life",
+  "note": "카톡의 '1' 같은 기능"
+ },
+ {
+  "id": "dl1837",
+  "w": "left on read",
+  "pos": "expr.",
+  "ko": "읽씹 당한",
+  "ex": "He left me on read again.",
+  "f": "left me on read",
+  "exKo": "그가 또 읽씹했어.",
+  "order": [
+   "그가",
+   "[나를 읽씹했다]",
+   "또"
+  ],
+  "set": "daily",
+  "rank": 1837,
+  "tag": "life",
+  "note": "구어. leave someone on read"
+ },
+ {
+  "id": "dl1838",
+  "w": "DM",
+  "pos": "n. / v.",
+  "ko": "개인 메시지 (direct message)",
+  "ex": "Just DM me the address.",
+  "exKo": "주소는 그냥 DM으로 보내 줘.",
+  "order": [
+   "그냥",
+   "[DM 보내] 나에게",
+   "주소를"
+  ],
+  "set": "daily",
+  "rank": 1838,
+  "tag": "life",
+  "note": "SNS 개인 메시지"
+ },
+ {
+  "id": "dl1839",
+  "w": "profile picture",
+  "pos": "n.",
+  "ko": "프로필 사진",
+  "ex": "I changed my profile picture.",
+  "exKo": "프로필 사진 바꿨어.",
+  "order": [
+   "나는",
+   "바꿨다",
+   "나의 [프로필 사진]을"
+  ],
+  "set": "daily",
+  "rank": 1839,
+  "tag": "life",
+  "note": "줄여서 profile pic"
+ },
+ {
+  "id": "dl1840",
+  "w": "sticker",
+  "pos": "n.",
+  "ko": "스티커; 이모티콘",
+  "ex": "She replied with a cute sticker.",
+  "exKo": "그녀가 귀여운 이모티콘으로 답했어.",
+  "order": [
+   "그녀가",
+   "답했다",
+   "귀여운 [이모티콘]으로"
+  ],
+  "set": "daily",
+  "rank": 1840,
+  "tag": "life",
+  "note": "채팅의 '이모티콘'은 sticker"
+ },
+ {
+  "id": "dl1841",
+  "w": "unfollow",
+  "pos": "v.",
+  "ko": "팔로우를 끊다",
+  "ex": "Why did you unfollow me?",
+  "exKo": "왜 나 언팔했어?",
+  "order": [
+   "왜",
+   "너는 [언팔했니]",
+   "나를"
+  ],
+  "set": "daily",
+  "rank": 1841,
+  "tag": "life"
+ },
+ {
+  "id": "dl1842",
+  "w": "repost",
+  "pos": "v. / n.",
+  "ko": "다시 게시하다; 리포스트",
+  "ex": "Can I repost your photo?",
+  "exKo": "네 사진 리포스트해도 돼?",
+  "order": [
+   "내가 [다시 올려도] 될까",
+   "너의 사진을"
+  ],
+  "set": "daily",
+  "rank": 1842,
+  "tag": "life"
+ },
+ {
+  "id": "dl1843",
+  "w": "livestream",
+  "pos": "n. / v.",
+  "ko": "라이브 방송",
+  "ex": "She's doing a livestream tonight.",
+  "exKo": "그녀가 오늘 밤 라이브 방송해.",
+  "order": [
+   "그녀는",
+   "한다",
+   "[라이브 방송]을",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 1843,
+  "tag": "life"
+ },
+ {
+  "id": "dl1844",
+  "w": "subscriber",
+  "pos": "n.",
+  "ko": "구독자",
+  "ex": "His channel has a million subscribers.",
+  "f": "subscribers",
+  "exKo": "그의 채널은 구독자가 백만 명이야.",
+  "order": [
+   "그의 채널은",
+   "가지고 있다",
+   "백만 [구독자]를"
+  ],
+  "set": "daily",
+  "rank": 1844,
+  "tag": "life"
+ },
+ {
+  "id": "dl1845",
+  "w": "autocorrect",
+  "pos": "n.",
+  "ko": "자동 수정",
+  "ex": "Sorry, that was autocorrect.",
+  "exKo": "미안, 그거 자동 수정 때문이야.",
+  "order": [
+   "미안",
+   "그것은",
+   "[자동 수정]이었다"
+  ],
+  "set": "daily",
+  "rank": 1845,
+  "tag": "life",
+  "note": "오타 핑계 단골"
+ },
+ {
+  "id": "dl1846",
+  "w": "swipe",
+  "pos": "v.",
+  "ko": "화면을 밀다; 넘기다",
+  "ex": "Swipe left to see more photos.",
+  "exKo": "왼쪽으로 넘기면 사진이 더 있어.",
+  "order": [
+   "[넘겨]",
+   "왼쪽으로",
+   "보려면",
+   "더 많은 사진을"
+  ],
+  "set": "daily",
+  "rank": 1846,
+  "tag": "life"
+ },
+ {
+  "id": "dl1847",
+  "w": "home screen",
+  "pos": "n.",
+  "ko": "홈 화면",
+  "ex": "Put the app on your home screen.",
+  "exKo": "앱을 홈 화면에 둬.",
+  "order": [
+   "둬라",
+   "그 앱을",
+   "너의 [홈 화면]에"
+  ],
+  "set": "daily",
+  "rank": 1847,
+  "tag": "life"
+ },
+ {
+  "id": "dl1848",
+  "w": "lock screen",
+  "pos": "n.",
+  "ko": "잠금 화면",
+  "ex": "My dog is on my lock screen.",
+  "exKo": "내 잠금 화면은 우리 강아지야.",
+  "order": [
+   "나의 개가",
+   "있다",
+   "나의 [잠금 화면]에"
+  ],
+  "set": "daily",
+  "rank": 1848,
+  "tag": "life"
+ },
+ {
+  "id": "dl1849",
+  "w": "dark mode",
+  "pos": "n.",
+  "ko": "다크 모드",
+  "ex": "I always use dark mode at night.",
+  "exKo": "밤에는 항상 다크 모드를 써.",
+  "order": [
+   "나는",
+   "항상",
+   "쓴다",
+   "[다크 모드]를",
+   "밤에"
+  ],
+  "set": "daily",
+  "rank": 1849,
+  "tag": "life"
+ },
+ {
+  "id": "dl1850",
+  "w": "brightness",
+  "pos": "n.",
+  "ko": "밝기",
+  "ex": "Turn down the brightness to save battery.",
+  "exKo": "배터리 아끼려면 밝기를 낮춰.",
+  "order": [
+   "낮춰",
+   "[밝기]를",
+   "배터리를 아끼려면"
+  ],
+  "set": "daily",
+  "rank": 1850,
+  "tag": "life"
+ },
+ {
+  "id": "dl1851",
+  "w": "silent mode",
+  "pos": "n.",
+  "ko": "무음 모드",
+  "ex": "My phone was on silent mode.",
+  "exKo": "폰이 무음 모드였어.",
+  "order": [
+   "나의 폰은",
+   "[무음 모드]였다"
+  ],
+  "set": "daily",
+  "rank": 1851,
+  "tag": "life",
+  "note": "무음은 on silent라고도 함"
+ },
+ {
+  "id": "dl1852",
+  "w": "airplane mode",
+  "pos": "n.",
+  "ko": "비행기 모드",
+  "ex": "Switch to airplane mode, please.",
+  "exKo": "비행기 모드로 바꿔 주세요.",
+  "order": [
+   "바꿔 주세요",
+   "[비행기 모드]로"
+  ],
+  "set": "daily",
+  "rank": 1852,
+  "tag": "life"
+ },
+ {
+  "id": "dl1853",
+  "w": "vibrate",
+  "pos": "v. / n.",
+  "ko": "진동하다; 진동 모드",
+  "ex": "My phone keeps vibrating.",
+  "f": "vibrating",
+  "exKo": "폰이 계속 진동해.",
+  "order": [
+   "나의 폰이",
+   "계속 [진동하고] 있다"
+  ],
+  "set": "daily",
+  "rank": 1853,
+  "tag": "life"
+ },
+ {
+  "id": "dl1854",
+  "w": "ringtone",
+  "pos": "n.",
+  "ko": "벨소리",
+  "ex": "I love your ringtone.",
+  "exKo": "네 벨소리 좋다.",
+  "order": [
+   "나는 아주 좋다",
+   "너의 [벨소리]가"
+  ],
+  "set": "daily",
+  "rank": 1854,
+  "tag": "life"
+ },
+ {
+  "id": "dl1855",
+  "w": "reception",
+  "pos": "n.",
+  "ko": "수신 상태; 신호",
+  "ex": "There's no reception in the elevator.",
+  "exKo": "엘리베이터 안에서는 신호가 안 잡혀.",
+  "order": [
+   "없다",
+   "[신호]가",
+   "엘리베이터 안에서"
+  ],
+  "set": "daily",
+  "rank": 1855,
+  "tag": "life",
+  "note": "호텔 '프런트'도 reception"
+ },
+ {
+  "id": "dl1856",
+  "w": "earbuds",
+  "pos": "n.",
+  "ko": "무선 이어폰",
+  "ex": "I lost one of my earbuds.",
+  "exKo": "이어폰 한 쪽을 잃어버렸어.",
+  "order": [
+   "나는",
+   "잃어버렸다",
+   "하나를",
+   "나의 [이어폰] 중"
+  ],
+  "set": "daily",
+  "rank": 1856,
+  "tag": "life"
+ },
+ {
+  "id": "dl1857",
+  "w": "charging cable",
+  "pos": "n.",
+  "ko": "충전 케이블",
+  "ex": "Can I borrow your charging cable?",
+  "exKo": "충전 케이블 좀 빌려도 돼?",
+  "order": [
+   "빌려도 돼",
+   "너의 [충전 케이블]을"
+  ],
+  "set": "daily",
+  "rank": 1857,
+  "tag": "life"
+ },
+ {
+  "id": "dl1858",
+  "w": "wireless charger",
+  "pos": "n.",
+  "ko": "무선 충전기",
+  "ex": "I put my phone on the wireless charger.",
+  "exKo": "폰을 무선 충전기에 올려놨어.",
+  "order": [
+   "나는",
+   "놓았다",
+   "나의 폰을",
+   "[무선 충전기] 위에"
+  ],
+  "set": "daily",
+  "rank": 1858,
+  "tag": "life"
+ },
+ {
+  "id": "dl1859",
+  "w": "Face ID",
+  "pos": "n.",
+  "ko": "얼굴 인식",
+  "ex": "Face ID doesn't work with my mask on.",
+  "exKo": "마스크를 쓰면 얼굴 인식이 안 돼.",
+  "order": [
+   "[얼굴 인식]은",
+   "작동하지 않는다",
+   "마스크를 쓰면"
+  ],
+  "set": "daily",
+  "rank": 1859,
+  "tag": "life"
+ },
+ {
+  "id": "dl1860",
+  "w": "fingerprint",
+  "pos": "n.",
+  "ko": "지문",
+  "ex": "Unlock it with your fingerprint.",
+  "exKo": "지문으로 잠금 해제해.",
+  "order": [
+   "잠금 해제해",
+   "그것을",
+   "너의 [지문]으로"
+  ],
+  "set": "daily",
+  "rank": 1860,
+  "tag": "life"
+ },
+ {
+  "id": "dl1861",
+  "w": "passcode",
+  "pos": "n.",
+  "ko": "(휴대폰) 비밀번호",
+  "ex": "What's your phone passcode?",
+  "exKo": "폰 비밀번호가 뭐야?",
+  "order": [
+   "무엇이니",
+   "너의 폰 [비밀번호]는"
+  ],
+  "set": "daily",
+  "rank": 1861,
+  "tag": "life",
+  "note": "숫자로 된 잠금 비밀번호"
+ },
+ {
+  "id": "dl1862",
+  "w": "spam call",
+  "pos": "n.",
+  "ko": "스팸 전화",
+  "ex": "I get spam calls every day.",
+  "f": "spam calls",
+  "exKo": "매일 스팸 전화가 와.",
+  "order": [
+   "나는",
+   "받는다",
+   "[스팸 전화]를",
+   "매일"
+  ],
+  "set": "daily",
+  "rank": 1862,
+  "tag": "life"
+ },
+ {
+  "id": "dl1863",
+  "w": "phishing",
+  "pos": "n.",
+  "ko": "피싱 (사기)",
+  "ex": "That text is a phishing scam.",
+  "exKo": "그 문자는 피싱 사기야.",
+  "order": [
+   "그 문자는",
+   "[피싱] 사기다"
+  ],
+  "set": "daily",
+  "rank": 1863,
+  "tag": "life"
+ },
+ {
+  "id": "dl1864",
+  "w": "scam",
+  "pos": "n.",
+  "ko": "사기",
+  "ex": "Be careful, it might be a scam.",
+  "exKo": "조심해, 사기일 수도 있어.",
+  "order": [
+   "조심해",
+   "그것은",
+   "[사기]일 수도 있다"
+  ],
+  "set": "daily",
+  "rank": 1864,
+  "tag": "life"
+ },
+ {
+  "id": "dl1865",
+  "w": "mobile banking",
+  "pos": "n.",
+  "ko": "모바일 뱅킹",
+  "ex": "I do all my banking on mobile banking.",
+  "exKo": "은행 일은 다 모바일 뱅킹으로 해.",
+  "order": [
+   "나는",
+   "한다",
+   "나의 모든 은행 일을",
+   "[모바일 뱅킹]으로"
+  ],
+  "set": "daily",
+  "rank": 1865,
+  "tag": "life"
+ },
+ {
+  "id": "dl1866",
+  "w": "payment app",
+  "pos": "n.",
+  "ko": "결제 앱",
+  "ex": "Can I pay with a payment app?",
+  "exKo": "결제 앱으로 내도 돼요?",
+  "order": [
+   "내가 내도 될까요",
+   "[결제 앱]으로"
+  ],
+  "set": "daily",
+  "rank": 1866,
+  "tag": "life"
+ },
+ {
+  "id": "dl1867",
+  "w": "tap to pay",
+  "pos": "v.",
+  "ko": "터치 결제하다",
+  "ex": "You can just tap to pay here.",
+  "exKo": "여기서는 그냥 터치로 결제하면 돼.",
+  "order": [
+   "당신은",
+   "그냥",
+   "[터치 결제할] 수 있다",
+   "여기서"
+  ],
+  "set": "daily",
+  "rank": 1867,
+  "tag": "life"
+ },
+ {
+  "id": "dl1868",
+  "w": "smart TV",
+  "pos": "n.",
+  "ko": "스마트 TV",
+  "ex": "We watch YouTube on the smart TV.",
+  "exKo": "우리는 스마트 TV로 유튜브를 봐.",
+  "order": [
+   "우리는",
+   "본다",
+   "유튜브를",
+   "[스마트 TV]로"
+  ],
+  "set": "daily",
+  "rank": 1868,
+  "tag": "life"
+ },
+ {
+  "id": "dl1869",
+  "w": "Bluetooth",
+  "pos": "n.",
+  "ko": "블루투스",
+  "ex": "Turn on Bluetooth to connect the speaker.",
+  "exKo": "스피커 연결하려면 블루투스 켜.",
+  "order": [
+   "켜라",
+   "[블루투스]를",
+   "스피커를 연결하려면"
+  ],
+  "set": "daily",
+  "rank": 1869,
+  "tag": "life"
+ },
+ {
+  "id": "dl1870",
+  "w": "router",
+  "pos": "n.",
+  "ko": "공유기; 라우터",
+  "ex": "Try unplugging the router.",
+  "exKo": "공유기 플러그를 뽑아 봐.",
+  "order": [
+   "해 봐",
+   "뽑는 것을",
+   "[공유기]를"
+  ],
+  "set": "daily",
+  "rank": 1870,
+  "tag": "life",
+  "note": "'공유기'는 router"
+ },
+ {
+  "id": "dl1871",
+  "w": "printer",
+  "pos": "n.",
+  "ko": "프린터",
+  "ex": "The printer is out of paper.",
+  "exKo": "프린터에 종이가 없어.",
+  "order": [
+   "[프린터]는",
+   "다 떨어졌다",
+   "종이가"
+  ],
+  "set": "daily",
+  "rank": 1871,
+  "tag": "life"
+ },
+ {
+  "id": "dl1872",
+  "w": "keyboard",
+  "pos": "n.",
+  "ko": "키보드; 자판",
+  "ex": "My keyboard is missing a key.",
+  "exKo": "키보드에 키 하나가 빠졌어.",
+  "order": [
+   "나의 [키보드]는",
+   "빠져 있다",
+   "키 하나가"
+  ],
+  "set": "daily",
+  "rank": 1872,
+  "tag": "life"
+ },
+ {
+  "id": "dl1873",
+  "w": "fitness tracker",
+  "pos": "n.",
+  "ko": "운동량 측정기; 스마트 밴드",
+  "ex": "My fitness tracker counts my steps.",
+  "exKo": "스마트 밴드가 걸음 수를 세 줘.",
+  "order": [
+   "나의 [운동량 측정기]가",
+   "센다",
+   "나의 걸음을"
+  ],
+  "set": "daily",
+  "rank": 1873,
+  "tag": "life"
+ },
+ {
+  "id": "dl1874",
+  "w": "voice assistant",
+  "pos": "n.",
+  "ko": "음성 비서",
+  "ex": "I ask my voice assistant about the weather.",
+  "exKo": "음성 비서한테 날씨를 물어봐.",
+  "order": [
+   "나는",
+   "물어본다",
+   "나의 [음성 비서]에게",
+   "날씨에 대해"
+  ],
+  "set": "daily",
+  "rank": 1874,
+  "tag": "life"
+ },
+ {
+  "id": "dl1875",
+  "w": "pop-up",
+  "pos": "n.",
+  "ko": "팝업 (창)",
+  "ex": "Close the pop-up and try again.",
+  "exKo": "팝업 창 닫고 다시 해 봐.",
+  "order": [
+   "닫아라",
+   "[팝업]을",
+   "그리고 다시 해 봐"
+  ],
+  "set": "daily",
+  "rank": 1875,
+  "tag": "life"
+ },
+ {
+  "id": "dl1876",
+  "w": "app store",
+  "pos": "n.",
+  "ko": "앱스토어; 앱 장터",
+  "ex": "Download it from the app store.",
+  "exKo": "앱스토어에서 다운받아.",
+  "order": [
+   "다운받아",
+   "그것을",
+   "[앱스토어]에서"
+  ],
+  "set": "daily",
+  "rank": 1876,
+  "tag": "life"
+ },
+ {
+  "id": "dl1877",
+  "w": "niece",
+  "pos": "n.",
+  "ko": "조카딸; 여자 조카",
+  "ex": "My niece just started school.",
+  "exKo": "내 조카가 이제 막 학교에 들어갔어.",
+  "order": [
+   "나의 [조카딸]이",
+   "막",
+   "시작했다",
+   "학교를"
+  ],
+  "set": "daily",
+  "rank": 1877,
+  "tag": "life",
+  "note": "남자 조카는 nephew"
+ },
+ {
+  "id": "dl1878",
+  "w": "grandkid",
+  "pos": "n.",
+  "ko": "손주",
+  "ex": "They have five grandkids.",
+  "f": "grandkids",
+  "exKo": "그분들은 손주가 다섯 명이야.",
+  "order": [
+   "그들은",
+   "가지고 있다",
+   "다섯 명의 [손주]를"
+  ],
+  "set": "daily",
+  "rank": 1878,
+  "tag": "life",
+  "note": "grandchild의 편한 말"
+ },
+ {
+  "id": "dl1879",
+  "w": "toddler",
+  "pos": "n.",
+  "ko": "걸음마 하는 아기 (1~3세)",
+  "ex": "Toddlers get into everything.",
+  "f": "Toddlers",
+  "exKo": "아기들은 뭐든 다 만지고 다녀.",
+  "order": [
+   "[걸음마 아기]들은",
+   "손댄다",
+   "모든 것에"
+  ],
+  "set": "daily",
+  "rank": 1879,
+  "tag": "life"
+ },
+ {
+  "id": "dl1880",
+  "w": "newborn",
+  "pos": "n.",
+  "ko": "신생아",
+  "ex": "They just had a newborn.",
+  "exKo": "그 집에 막 아기가 태어났어.",
+  "order": [
+   "그들은",
+   "막",
+   "가졌다",
+   "[신생아]를"
+  ],
+  "set": "daily",
+  "rank": 1880,
+  "tag": "life"
+ },
+ {
+  "id": "dl1881",
+  "w": "stroller",
+  "pos": "n.",
+  "ko": "유모차",
+  "ex": "Can I bring a stroller inside?",
+  "exKo": "유모차 안에 가지고 들어가도 돼요?",
+  "order": [
+   "내가 가지고 들어가도 되나요",
+   "[유모차]를",
+   "안으로"
+  ],
+  "set": "daily",
+  "rank": 1881,
+  "tag": "life",
+  "note": "영국은 pushchair"
+ },
+ {
+  "id": "dl1882",
+  "w": "nanny",
+  "pos": "n.",
+  "ko": "보모; 육아 도우미",
+  "ex": "We hired a nanny for the twins.",
+  "exKo": "쌍둥이 때문에 육아 도우미를 고용했어.",
+  "order": [
+   "우리는",
+   "고용했다",
+   "[보모]를",
+   "쌍둥이를 위해"
+  ],
+  "set": "daily",
+  "rank": 1882,
+  "tag": "life"
+ },
+ {
+  "id": "dl1883",
+  "w": "childcare",
+  "pos": "n.",
+  "ko": "보육; 아이 돌봄",
+  "ex": "Childcare is so expensive.",
+  "exKo": "아이 돌봄 비용이 너무 비싸.",
+  "order": [
+   "[보육]은",
+   "너무 비싸다"
+  ],
+  "set": "daily",
+  "rank": 1883,
+  "tag": "life"
+ },
+ {
+  "id": "dl1884",
+  "w": "parental leave",
+  "pos": "n.",
+  "ko": "육아휴직",
+  "ex": "He's on parental leave this year.",
+  "exKo": "그는 올해 육아휴직 중이야.",
+  "order": [
+   "그는",
+   "[육아휴직] 중이다",
+   "올해"
+  ],
+  "set": "daily",
+  "rank": 1884,
+  "tag": "life"
+ },
+ {
+  "id": "dl1885",
+  "w": "working parent",
+  "pos": "n.",
+  "ko": "일하는 부모; 워킹맘·워킹대디",
+  "ex": "Being a working parent is hard.",
+  "exKo": "일하면서 애 키우는 건 힘들어.",
+  "order": [
+   "되는 것은",
+   "[일하는 부모]가",
+   "힘들다"
+  ],
+  "set": "daily",
+  "rank": 1885,
+  "tag": "life"
+ },
+ {
+  "id": "dl1886",
+  "w": "potty training",
+  "pos": "n.",
+  "ko": "배변 훈련",
+  "ex": "We started potty training last month.",
+  "exKo": "지난달에 배변 훈련을 시작했어.",
+  "order": [
+   "우리는",
+   "시작했다",
+   "[배변 훈련]을",
+   "지난달에"
+  ],
+  "set": "daily",
+  "rank": 1886,
+  "tag": "life"
+ },
+ {
+  "id": "dl1887",
+  "w": "baby food",
+  "pos": "n.",
+  "ko": "이유식",
+  "ex": "I make baby food at home.",
+  "exKo": "이유식은 집에서 만들어.",
+  "order": [
+   "나는",
+   "만든다",
+   "[이유식]을",
+   "집에서"
+  ],
+  "set": "daily",
+  "rank": 1887,
+  "tag": "life"
+ },
+ {
+  "id": "dl1888",
+  "w": "baby bottle",
+  "pos": "n.",
+  "ko": "젖병",
+  "ex": "Did you wash the baby bottles?",
+  "f": "baby bottles",
+  "exKo": "젖병 씻었어?",
+  "order": [
+   "너는 씻었니",
+   "[젖병]들을"
+  ],
+  "set": "daily",
+  "rank": 1888,
+  "tag": "life"
+ },
+ {
+  "id": "dl1889",
+  "w": "teething",
+  "pos": "n.",
+  "ko": "이가 나는 시기",
+  "ex": "The baby is teething and cries a lot.",
+  "exKo": "아기가 이가 나서 많이 울어.",
+  "order": [
+   "아기가",
+   "[이가 나는 중]이다",
+   "그리고 운다",
+   "많이"
+  ],
+  "set": "daily",
+  "rank": 1889,
+  "tag": "life"
+ },
+ {
+  "id": "dl1890",
+  "w": "playdate",
+  "pos": "n.",
+  "ko": "아이들 놀이 약속",
+  "ex": "My son has a playdate on Saturday.",
+  "exKo": "아들이 토요일에 친구랑 놀기로 했어.",
+  "order": [
+   "나의 아들은",
+   "가지고 있다",
+   "[놀이 약속]을",
+   "토요일에"
+  ],
+  "set": "daily",
+  "rank": 1890,
+  "tag": "life"
+ },
+ {
+  "id": "dl1891",
+  "w": "school run",
+  "pos": "n.",
+  "ko": "아이 등하교시키기",
+  "ex": "I do the school run every morning.",
+  "exKo": "매일 아침 내가 애들 학교 데려다줘.",
+  "order": [
+   "나는",
+   "한다",
+   "[등교시키기]를",
+   "매일 아침"
+  ],
+  "set": "daily",
+  "rank": 1891,
+  "tag": "life",
+  "note": "영국 표현"
+ },
+ {
+  "id": "dl1892",
+  "w": "school bus",
+  "pos": "n.",
+  "ko": "스쿨버스",
+  "ex": "The school bus comes at 8:10.",
+  "exKo": "스쿨버스가 8시 10분에 와.",
+  "order": [
+   "[스쿨버스]가",
+   "온다",
+   "8시 10분에"
+  ],
+  "set": "daily",
+  "rank": 1892,
+  "tag": "life"
+ },
+ {
+  "id": "dl1893",
+  "w": "school lunch",
+  "pos": "n.",
+  "ko": "급식",
+  "ex": "The kids love their school lunch.",
+  "exKo": "애들이 학교 급식을 좋아해.",
+  "order": [
+   "아이들이",
+   "아주 좋아한다",
+   "그들의 [급식]을"
+  ],
+  "set": "daily",
+  "rank": 1893,
+  "tag": "life"
+ },
+ {
+  "id": "dl1894",
+  "w": "after-school",
+  "pos": "adj.",
+  "ko": "방과 후의",
+  "ex": "She goes to an after-school art class.",
+  "exKo": "그 애는 방과 후 미술 수업에 다녀.",
+  "order": [
+   "그녀는",
+   "다닌다",
+   "[방과 후] 미술 수업에"
+  ],
+  "set": "daily",
+  "rank": 1894,
+  "tag": "life"
+ },
+ {
+  "id": "dl1895",
+  "w": "academy",
+  "pos": "n.",
+  "ko": "학원",
+  "ex": "My son goes to an English academy.",
+  "exKo": "아들이 영어 학원에 다녀.",
+  "order": [
+   "나의 아들은",
+   "다닌다",
+   "영어 [학원]에"
+  ],
+  "set": "daily",
+  "rank": 1895,
+  "tag": "life",
+  "note": "'학원'은 academy나 cram school"
+ },
+ {
+  "id": "dl1896",
+  "w": "tutoring",
+  "pos": "n.",
+  "ko": "과외",
+  "ex": "She does math tutoring twice a week.",
+  "exKo": "그 애는 일주일에 두 번 수학 과외를 받아.",
+  "order": [
+   "그녀는",
+   "한다",
+   "수학 [과외]를",
+   "일주일에 두 번"
+  ],
+  "set": "daily",
+  "rank": 1896,
+  "tag": "life"
+ },
+ {
+  "id": "dl1897",
+  "w": "school uniform",
+  "pos": "n.",
+  "ko": "교복",
+  "ex": "Her school uniform is too small now.",
+  "exKo": "그 애 교복이 이제 너무 작아.",
+  "order": [
+   "그녀의 [교복]은",
+   "너무 작다",
+   "이제"
+  ],
+  "set": "daily",
+  "rank": 1897,
+  "tag": "life"
+ },
+ {
+  "id": "dl1898",
+  "w": "sports day",
+  "pos": "n.",
+  "ko": "운동회",
+  "ex": "Parents can come to sports day.",
+  "exKo": "운동회에 부모님도 오실 수 있어요.",
+  "order": [
+   "부모들은",
+   "올 수 있다",
+   "[운동회]에"
+  ],
+  "set": "daily",
+  "rank": 1898,
+  "tag": "life"
+ },
+ {
+  "id": "dl1899",
+  "w": "screen time",
+  "pos": "n.",
+  "ko": "화면 보는 시간",
+  "ex": "We limit the kids' screen time.",
+  "exKo": "우리는 애들 스마트폰·TV 시간을 제한해.",
+  "order": [
+   "우리는",
+   "제한한다",
+   "아이들의 [화면 보는 시간]을"
+  ],
+  "set": "daily",
+  "rank": 1899,
+  "tag": "life"
+ },
+ {
+  "id": "dl1900",
+  "w": "pocket money",
+  "pos": "n.",
+  "ko": "용돈",
+  "ex": "How much pocket money do your kids get?",
+  "exKo": "애들 용돈 얼마 줘?",
+  "order": [
+   "얼마나 많은 [용돈]을",
+   "너의 아이들은 받니"
+  ],
+  "set": "daily",
+  "rank": 1900,
+  "tag": "life",
+  "note": "미국은 allowance"
+ },
+ {
+  "id": "dl1901",
+  "w": "time-out",
+  "pos": "n.",
+  "ko": "(벌로) 잠깐 혼자 있게 하기",
+  "ex": "He's in time-out for hitting his sister.",
+  "exKo": "동생을 때려서 생각하는 의자에 있어.",
+  "order": [
+   "그는",
+   "[반성 시간] 중이다",
+   "동생을 때린 것 때문에"
+  ],
+  "set": "daily",
+  "rank": 1901,
+  "tag": "life",
+  "note": "'생각하는 의자' 같은 훈육"
+ },
+ {
+  "id": "dl1902",
+  "w": "grounded",
+  "pos": "adj.",
+  "ko": "외출 금지된",
+  "ex": "You're grounded for a week!",
+  "exKo": "너 일주일 외출 금지야!",
+  "order": [
+   "너는",
+   "[외출 금지]다",
+   "일주일 동안"
+  ],
+  "set": "daily",
+  "rank": 1902,
+  "tag": "life"
+ },
+ {
+  "id": "dl1903",
+  "w": "curfew",
+  "pos": "n.",
+  "ko": "통금 시간",
+  "ex": "My parents gave me a ten o'clock curfew.",
+  "exKo": "부모님이 통금을 10시로 정했어.",
+  "order": [
+   "나의 부모님이",
+   "주었다",
+   "나에게",
+   "10시 [통금]을"
+  ],
+  "set": "daily",
+  "rank": 1903,
+  "tag": "life"
+ },
+ {
+  "id": "dl1904",
+  "w": "sleepover",
+  "pos": "n.",
+  "ko": "친구 집에서 자고 오기",
+  "ex": "My daughter is at a sleepover tonight.",
+  "exKo": "딸이 오늘 밤 친구 집에서 자고 와.",
+  "order": [
+   "나의 딸은",
+   "있다",
+   "[친구 집 외박]에",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 1904,
+  "tag": "life"
+ },
+ {
+  "id": "dl1905",
+  "w": "family trip",
+  "pos": "n.",
+  "ko": "가족 여행",
+  "ex": "We're planning a family trip to Jeju.",
+  "exKo": "제주로 가족 여행을 계획 중이야.",
+  "order": [
+   "우리는",
+   "계획하고 있다",
+   "[가족 여행]을",
+   "제주로"
+  ],
+  "set": "daily",
+  "rank": 1905,
+  "tag": "life"
+ },
+ {
+  "id": "dl1906",
+  "w": "family meal",
+  "pos": "n.",
+  "ko": "가족 식사",
+  "ex": "We have a family meal every Sunday.",
+  "exKo": "일요일마다 가족끼리 밥을 먹어.",
+  "order": [
+   "우리는",
+   "한다",
+   "[가족 식사]를",
+   "일요일마다"
+  ],
+  "set": "daily",
+  "rank": 1906,
+  "tag": "life"
+ },
+ {
+  "id": "dl1907",
+  "w": "get-together",
+  "pos": "n.",
+  "ko": "모임; 친목회",
+  "ex": "We're having a small get-together on Friday.",
+  "exKo": "금요일에 조촐한 모임을 해.",
+  "order": [
+   "우리는",
+   "갖는다",
+   "작은 [모임]을",
+   "금요일에"
+  ],
+  "set": "daily",
+  "rank": 1907,
+  "tag": "life",
+  "note": "party보다 편하고 작은 모임"
+ },
+ {
+  "id": "dl1908",
+  "w": "holiday season",
+  "pos": "n.",
+  "ko": "연말연시; 명절 시즌",
+  "ex": "Stores are busy during the holiday season.",
+  "exKo": "연말 시즌엔 가게들이 바빠.",
+  "order": [
+   "가게들은",
+   "바쁘다",
+   "[연말연시] 동안"
+  ],
+  "set": "daily",
+  "rank": 1908,
+  "tag": "life"
+ },
+ {
+  "id": "dl1909",
+  "w": "memorial service",
+  "pos": "n.",
+  "ko": "추도식; 제사",
+  "ex": "We have a memorial service for my grandfather.",
+  "exKo": "할아버지 제사가 있어.",
+  "order": [
+   "우리는",
+   "가진다",
+   "[추도식]을",
+   "나의 할아버지를 위한"
+  ],
+  "set": "daily",
+  "rank": 1909,
+  "tag": "life",
+  "note": "'제사'를 설명할 때 씀"
+ },
+ {
+  "id": "dl1910",
+  "w": "first birthday",
+  "pos": "n.",
+  "ko": "첫돌; 돌",
+  "ex": "We're throwing a party for her first birthday.",
+  "exKo": "그 아이 돌잔치를 해.",
+  "order": [
+   "우리는",
+   "연다",
+   "파티를",
+   "그녀의 [첫돌]을 위해"
+  ],
+  "set": "daily",
+  "rank": 1910,
+  "tag": "life",
+  "note": "'돌잔치' = first birthday party"
+ },
+ {
+  "id": "dl1911",
+  "w": "wedding invitation",
+  "pos": "n.",
+  "ko": "청첩장",
+  "ex": "I got a wedding invitation from a coworker.",
+  "exKo": "회사 동료한테 청첩장 받았어.",
+  "order": [
+   "나는",
+   "받았다",
+   "[청첩장]을",
+   "동료에게서"
+  ],
+  "set": "daily",
+  "rank": 1911,
+  "tag": "life"
+ },
+ {
+  "id": "dl1912",
+  "w": "cash gift",
+  "pos": "n.",
+  "ko": "축의금; 부조금",
+  "ex": "How much cash gift should I give?",
+  "exKo": "축의금 얼마 내야 해?",
+  "order": [
+   "얼마나 많은 [축의금]을",
+   "내야 하니"
+  ],
+  "set": "daily",
+  "rank": 1912,
+  "tag": "life",
+  "note": "문화 설명 시 유용"
+ },
+ {
+  "id": "dl1913",
+  "w": "condolence",
+  "pos": "n.",
+  "ko": "조의; 애도",
+  "ex": "Please accept my condolences.",
+  "f": "condolences",
+  "exKo": "삼가 조의를 표합니다.",
+  "order": [
+   "받아 주세요",
+   "나의 [조의]를"
+  ],
+  "set": "daily",
+  "rank": 1913,
+  "tag": "life",
+  "note": "보통 복수형으로 씀"
+ },
+ {
+  "id": "dl1914",
+  "w": "elderly parents",
+  "pos": "n.",
+  "ko": "연로하신 부모님",
+  "ex": "He takes care of his elderly parents.",
+  "exKo": "그는 연로하신 부모님을 돌봐.",
+  "order": [
+   "그는",
+   "돌본다",
+   "그의 [연로하신 부모님]을"
+  ],
+  "set": "daily",
+  "rank": 1914,
+  "tag": "life"
+ },
+ {
+  "id": "dl1915",
+  "w": "nursing home",
+  "pos": "n.",
+  "ko": "요양원",
+  "ex": "My grandmother lives in a nursing home.",
+  "exKo": "할머니는 요양원에 계셔.",
+  "order": [
+   "나의 할머니는",
+   "사신다",
+   "[요양원]에"
+  ],
+  "set": "daily",
+  "rank": 1915,
+  "tag": "life"
+ },
+ {
+  "id": "dl1916",
+  "w": "caregiver",
+  "pos": "n.",
+  "ko": "간병인; 돌보는 사람",
+  "ex": "She works as a caregiver.",
+  "exKo": "그녀는 간병인으로 일해.",
+  "order": [
+   "그녀는",
+   "일한다",
+   "[간병인]으로"
+  ],
+  "set": "daily",
+  "rank": 1916,
+  "tag": "life"
+ },
+ {
+  "id": "dl1917",
+  "w": "fiancé",
+  "pos": "n.",
+  "ko": "약혼자",
+  "ex": "This is my fiancé, Minho.",
+  "exKo": "이쪽은 내 약혼자 민호야.",
+  "order": [
+   "이쪽은",
+   "나의 [약혼자] 민호다"
+  ],
+  "set": "daily",
+  "rank": 1917,
+  "tag": "life",
+  "note": "여자는 fiancée (발음 같음)"
+ },
+ {
+  "id": "dl1918",
+  "w": "moving day",
+  "pos": "n.",
+  "ko": "이삿날",
+  "ex": "It rained on moving day.",
+  "exKo": "이삿날 비가 왔어.",
+  "order": [
+   "비가 왔다",
+   "[이삿날]에"
+  ],
+  "set": "daily",
+  "rank": 1918,
+  "tag": "life"
+ },
+ {
+  "id": "dl1919",
+  "w": "movers",
+  "pos": "n.",
+  "ko": "이삿짐센터 직원",
+  "ex": "The movers come at eight tomorrow.",
+  "exKo": "이삿짐센터 사람들이 내일 8시에 와.",
+  "order": [
+   "[이삿짐센터 직원들]이",
+   "온다",
+   "8시에",
+   "내일"
+  ],
+  "set": "daily",
+  "rank": 1919,
+  "tag": "life"
+ },
+ {
+  "id": "dl1920",
+  "w": "moving truck",
+  "pos": "n.",
+  "ko": "이삿짐 트럭",
+  "ex": "The moving truck is too small.",
+  "exKo": "이삿짐 트럭이 너무 작아.",
+  "order": [
+   "[이삿짐 트럭]이",
+   "너무 작다"
+  ],
+  "set": "daily",
+  "rank": 1920,
+  "tag": "life"
+ },
+ {
+  "id": "dl1921",
+  "w": "packing",
+  "pos": "n.",
+  "ko": "짐 싸기",
+  "ex": "I haven't started packing yet.",
+  "exKo": "아직 짐 싸기 시작도 못 했어.",
+  "order": [
+   "나는",
+   "시작하지 못했다",
+   "[짐 싸기]를",
+   "아직"
+  ],
+  "set": "daily",
+  "rank": 1921,
+  "tag": "life"
+ },
+ {
+  "id": "dl1922",
+  "w": "house hunting",
+  "pos": "n.",
+  "ko": "집 구하기",
+  "ex": "We're house hunting this month.",
+  "exKo": "이번 달에 집 보러 다니고 있어.",
+  "order": [
+   "우리는",
+   "[집 구하는] 중이다",
+   "이번 달"
+  ],
+  "set": "daily",
+  "rank": 1922,
+  "tag": "life"
+ },
+ {
+  "id": "dl1923",
+  "w": "move-in date",
+  "pos": "n.",
+  "ko": "입주일",
+  "ex": "When is your move-in date?",
+  "exKo": "입주일이 언제야?",
+  "order": [
+   "언제니",
+   "너의 [입주일]은"
+  ],
+  "set": "daily",
+  "rank": 1923,
+  "tag": "life"
+ },
+ {
+  "id": "dl1924",
+  "w": "change of address",
+  "pos": "n.",
+  "ko": "주소 변경",
+  "ex": "Don't forget to report your change of address.",
+  "exKo": "주소 변경 신고 잊지 마.",
+  "order": [
+   "잊지 마",
+   "신고하는 것을",
+   "너의 [주소 변경]을"
+  ],
+  "set": "daily",
+  "rank": 1924,
+  "tag": "life"
+ },
+ {
+  "id": "dl1925",
+  "w": "meal prep",
+  "pos": "n.",
+  "ko": "식단 미리 준비하기",
+  "ex": "I do meal prep on Sunday nights.",
+  "exKo": "일요일 밤에 일주일 치 식단을 준비해.",
+  "order": [
+   "나는",
+   "한다",
+   "[식단 준비]를",
+   "일요일 밤에"
+  ],
+  "set": "daily",
+  "rank": 1925,
+  "tag": "life"
+ },
+ {
+  "id": "dl1926",
+  "w": "midnight snack",
+  "pos": "n.",
+  "ko": "야식",
+  "ex": "Let's order a midnight snack.",
+  "exKo": "야식 시키자.",
+  "order": [
+   "시키자",
+   "[야식]을"
+  ],
+  "set": "daily",
+  "rank": 1926,
+  "tag": "life",
+  "note": "'야식'은 late-night snack이라고도 함"
+ },
+ {
+  "id": "dl1927",
+  "w": "cook at home",
+  "pos": "v.",
+  "ko": "집에서 요리해 먹다",
+  "ex": "I try to cook at home more.",
+  "exKo": "집밥을 더 해 먹으려고 해.",
+  "order": [
+   "나는",
+   "노력한다",
+   "[집에서 요리하려고]",
+   "더"
+  ],
+  "set": "daily",
+  "rank": 1927,
+  "tag": "life"
+ },
+ {
+  "id": "dl1928",
+  "w": "dinner time",
+  "pos": "n.",
+  "ko": "저녁 식사 시간",
+  "ex": "No phones at dinner time.",
+  "exKo": "저녁 먹을 땐 폰 금지.",
+  "order": [
+   "폰 금지",
+   "[저녁 식사 시간]에는"
+  ],
+  "set": "daily",
+  "rank": 1928,
+  "tag": "life"
+ },
+ {
+  "id": "dl1929",
+  "w": "air fryer",
+  "pos": "n.",
+  "ko": "에어프라이어",
+  "ex": "I cook almost everything in the air fryer.",
+  "exKo": "거의 다 에어프라이어로 요리해.",
+  "order": [
+   "나는",
+   "요리한다",
+   "거의 모든 것을",
+   "[에어프라이어]로"
+  ],
+  "set": "daily",
+  "rank": 1929,
+  "tag": "life"
+ },
+ {
+  "id": "dl1930",
+  "w": "potluck",
+  "pos": "n.",
+  "ko": "각자 음식을 가져오는 파티",
+  "ex": "It's a potluck, so bring a dish.",
+  "exKo": "각자 음식 가져오는 모임이니까 한 가지 가져와.",
+  "order": [
+   "그것은",
+   "[포틀럭]이다",
+   "그러니 가져와",
+   "음식 하나를"
+  ],
+  "set": "daily",
+  "rank": 1930,
+  "tag": "life"
+ },
+ {
+  "id": "dl1931",
+  "w": "doorstep",
+  "pos": "n.",
+  "ko": "문 앞; 현관 계단",
+  "ex": "The package is on your doorstep.",
+  "exKo": "택배가 문 앞에 있어요.",
+  "order": [
+   "택배가",
+   "있다",
+   "당신의 [문 앞]에"
+  ],
+  "set": "daily",
+  "rank": 1931,
+  "tag": "life"
+ },
+ {
+  "id": "dl1932",
+  "w": "detergent",
+  "pos": "n.",
+  "ko": "세제",
+  "ex": "We're out of laundry detergent.",
+  "exKo": "세탁 세제가 다 떨어졌어.",
+  "order": [
+   "우리는",
+   "다 떨어졌다",
+   "세탁 [세제]가"
+  ],
+  "set": "daily",
+  "rank": 1932,
+  "tag": "life"
+ },
+ {
+  "id": "dl1933",
+  "w": "recycling day",
+  "pos": "n.",
+  "ko": "분리수거 날",
+  "ex": "Tuesday is recycling day.",
+  "exKo": "화요일이 분리수거 날이야.",
+  "order": [
+   "화요일이",
+   "[분리수거 날]이다"
+  ],
+  "set": "daily",
+  "rank": 1933,
+  "tag": "life"
+ },
+ {
+  "id": "dl1934",
+  "w": "bulky waste",
+  "pos": "n.",
+  "ko": "대형 폐기물",
+  "ex": "You need a sticker to throw out bulky waste.",
+  "exKo": "대형 폐기물을 버리려면 스티커가 필요해.",
+  "order": [
+   "너는 필요하다",
+   "스티커가",
+   "버리려면",
+   "[대형 폐기물]을"
+  ],
+  "set": "daily",
+  "rank": 1934,
+  "tag": "life"
+ },
+ {
+  "id": "dl1935",
+  "w": "spring cleaning",
+  "pos": "n.",
+  "ko": "대청소",
+  "ex": "We did some spring cleaning this weekend.",
+  "exKo": "이번 주말에 대청소를 했어.",
+  "order": [
+   "우리는",
+   "했다",
+   "[대청소]를",
+   "이번 주말에"
+  ],
+  "set": "daily",
+  "rank": 1935,
+  "tag": "life",
+  "note": "봄이 아니어도 '대청소'로 씀"
+ },
+ {
+  "id": "dl1936",
+  "w": "water the plants",
+  "pos": "v.",
+  "ko": "화분에 물을 주다",
+  "ex": "Can you water the plants while I'm away?",
+  "exKo": "나 없는 동안 화분에 물 좀 줄래?",
+  "order": [
+   "[화분에 물을 줄] 수 있니",
+   "내가 없는 동안"
+  ],
+  "set": "daily",
+  "rank": 1936,
+  "tag": "life"
+ },
+ {
+  "id": "dl1937",
+  "w": "feed the cat",
+  "pos": "v.",
+  "ko": "고양이 밥을 주다",
+  "ex": "Don't forget to feed the cat.",
+  "exKo": "고양이 밥 주는 거 잊지 마.",
+  "order": [
+   "잊지 마",
+   "[고양이 밥 주는 것]을"
+  ],
+  "set": "daily",
+  "rank": 1937,
+  "tag": "life"
+ },
+ {
+  "id": "dl1938",
+  "w": "pet food",
+  "pos": "n.",
+  "ko": "반려동물 사료",
+  "ex": "Pet food is getting expensive.",
+  "exKo": "반려동물 사료가 점점 비싸져.",
+  "order": [
+   "[반려동물 사료]가",
+   "비싸지고 있다"
+  ],
+  "set": "daily",
+  "rank": 1938,
+  "tag": "life"
+ },
+ {
+  "id": "dl1939",
+  "w": "pet sitter",
+  "pos": "n.",
+  "ko": "펫시터",
+  "ex": "We need a pet sitter for the holidays.",
+  "exKo": "연휴 동안 펫시터가 필요해.",
+  "order": [
+   "우리는",
+   "필요하다",
+   "[펫시터]가",
+   "연휴 동안"
+  ],
+  "set": "daily",
+  "rank": 1939,
+  "tag": "life"
+ },
+ {
+  "id": "dl1940",
+  "w": "vet bill",
+  "pos": "n.",
+  "ko": "동물병원비",
+  "ex": "The vet bill was huge.",
+  "exKo": "동물병원비가 엄청 나왔어.",
+  "order": [
+   "[동물병원비]가",
+   "엄청났다"
+  ],
+  "set": "daily",
+  "rank": 1940,
+  "tag": "life"
+ },
+ {
+  "id": "dl1941",
+  "w": "fish tank",
+  "pos": "n.",
+  "ko": "어항",
+  "ex": "We have a fish tank in the living room.",
+  "exKo": "거실에 어항이 있어.",
+  "order": [
+   "우리는",
+   "가지고 있다",
+   "[어항]을",
+   "거실에"
+  ],
+  "set": "daily",
+  "rank": 1941,
+  "tag": "life"
+ },
+ {
+  "id": "dl1942",
+  "w": "mosquito",
+  "pos": "n.",
+  "ko": "모기",
+  "ex": "A mosquito kept me up all night.",
+  "exKo": "모기 때문에 밤새 못 잤어.",
+  "order": [
+   "[모기]가",
+   "깨어 있게 했다",
+   "나를",
+   "밤새"
+  ],
+  "set": "daily",
+  "rank": 1942,
+  "tag": "life"
+ },
+ {
+  "id": "dl1943",
+  "w": "pest",
+  "pos": "n.",
+  "ko": "해충; 귀찮은 사람",
+  "ex": "We called someone to get rid of the pests.",
+  "f": "pests",
+  "exKo": "해충 없애려고 업체를 불렀어.",
+  "order": [
+   "우리는",
+   "불렀다",
+   "누군가를",
+   "없애려고",
+   "[해충]을"
+  ],
+  "set": "daily",
+  "rank": 1943,
+  "tag": "life"
+ },
+ {
+  "id": "dl1944",
+  "w": "blackout",
+  "pos": "n.",
+  "ko": "정전",
+  "ex": "We had a blackout last night.",
+  "exKo": "어젯밤에 정전됐어.",
+  "order": [
+   "우리는",
+   "겪었다",
+   "[정전]을",
+   "어젯밤"
+  ],
+  "set": "daily",
+  "rank": 1944,
+  "tag": "life"
+ },
+ {
+  "id": "dl1945",
+  "w": "utility company",
+  "pos": "n.",
+  "ko": "공공요금 회사 (전기·가스 등)",
+  "ex": "I called the utility company about my bill.",
+  "exKo": "요금 때문에 전기 회사에 전화했어.",
+  "order": [
+   "나는",
+   "전화했다",
+   "[공공요금 회사]에",
+   "나의 요금에 대해"
+  ],
+  "set": "daily",
+  "rank": 1945,
+  "tag": "life"
+ },
+ {
+  "id": "dl1946",
+  "w": "school fees",
+  "pos": "n.",
+  "ko": "학비; 교육비",
+  "ex": "School fees go up every year.",
+  "exKo": "학비가 매년 올라.",
+  "order": [
+   "[학비]가",
+   "오른다",
+   "매년"
+  ],
+  "set": "daily",
+  "rank": 1946,
+  "tag": "life"
+ },
+ {
+  "id": "dl1947",
+  "w": "enroll",
+  "pos": "v.",
+  "ko": "등록하다; 입학시키다",
+  "ex": "We enrolled our son in swimming lessons.",
+  "f": "enrolled",
+  "exKo": "아들을 수영 강습에 등록시켰어.",
+  "order": [
+   "우리는",
+   "[등록시켰다]",
+   "우리 아들을",
+   "수영 강습에"
+  ],
+  "set": "daily",
+  "rank": 1947,
+  "tag": "life"
+ },
+ {
+  "id": "dl1948",
+  "w": "library card",
+  "pos": "n.",
+  "ko": "도서관 카드",
+  "ex": "I got a library card for my daughter.",
+  "exKo": "딸에게 도서관 카드를 만들어 줬어.",
+  "order": [
+   "나는",
+   "만들었다",
+   "[도서관 카드]를",
+   "나의 딸을 위해"
+  ],
+  "set": "daily",
+  "rank": 1948,
+  "tag": "life"
+ },
+ {
+  "id": "dl1949",
+  "w": "study cafe",
+  "pos": "n.",
+  "ko": "스터디 카페",
+  "ex": "I study at a study cafe near my house.",
+  "exKo": "집 근처 스터디 카페에서 공부해.",
+  "order": [
+   "나는",
+   "공부한다",
+   "[스터디 카페]에서",
+   "나의 집 근처"
+  ],
+  "set": "daily",
+  "rank": 1949,
+  "tag": "life"
+ },
+ {
+  "id": "dl1950",
+  "w": "graduation",
+  "pos": "n.",
+  "ko": "졸업; 졸업식",
+  "ex": "My son's graduation is next Friday.",
+  "exKo": "아들 졸업식이 다음 주 금요일이야.",
+  "order": [
+   "나의 아들의 [졸업식]은",
+   "다음 주 금요일이다"
+  ],
+  "set": "daily",
+  "rank": 1950,
+  "tag": "life"
+ },
+ {
+  "id": "dl1951",
+  "w": "birthday cake",
+  "pos": "n.",
+  "ko": "생일 케이크",
+  "ex": "I ordered a birthday cake for my wife.",
+  "exKo": "아내 생일 케이크를 주문했어.",
+  "order": [
+   "나는",
+   "주문했다",
+   "[생일 케이크]를",
+   "나의 아내를 위해"
+  ],
+  "set": "daily",
+  "rank": 1951,
+  "tag": "life"
+ },
+ {
+  "id": "dl1952",
+  "w": "supplements",
+  "pos": "n.",
+  "ko": "영양제",
+  "ex": "Do you take any supplements?",
+  "exKo": "영양제 챙겨 먹어?",
+  "order": [
+   "너는 먹니",
+   "어떤 [영양제]를"
+  ],
+  "set": "daily",
+  "rank": 1952,
+  "tag": "life"
+ },
+ {
+  "id": "dl1953",
+  "w": "flu shot",
+  "pos": "n.",
+  "ko": "독감 주사",
+  "ex": "Did you get your flu shot?",
+  "exKo": "독감 주사 맞았어?",
+  "order": [
+   "너는 맞았니",
+   "너의 [독감 주사]를"
+  ],
+  "set": "daily",
+  "rank": 1953,
+  "tag": "life"
+ },
+ {
+  "id": "dl1954",
+  "w": "vaccination",
+  "pos": "n.",
+  "ko": "예방 접종",
+  "ex": "The baby needs another vaccination.",
+  "exKo": "아기가 예방 접종을 또 맞아야 해.",
+  "order": [
+   "아기는",
+   "필요하다",
+   "또 다른 [예방 접종]이"
+  ],
+  "set": "daily",
+  "rank": 1954,
+  "tag": "life"
+ },
+ {
+  "id": "dl1955",
+  "w": "eye exam",
+  "pos": "n.",
+  "ko": "시력 검사",
+  "ex": "I need an eye exam for new glasses.",
+  "exKo": "새 안경 맞추려면 시력 검사를 해야 해.",
+  "order": [
+   "나는",
+   "필요하다",
+   "[시력 검사]가",
+   "새 안경을 위해"
+  ],
+  "set": "daily",
+  "rank": 1955,
+  "tag": "life"
+ },
+ {
+  "id": "dl1956",
+  "w": "calories",
+  "pos": "n.",
+  "ko": "칼로리",
+  "ex": "How many calories are in this?",
+  "exKo": "이거 칼로리가 얼마야?",
+  "order": [
+   "얼마나 많은 [칼로리]가",
+   "있니",
+   "이것에"
+  ],
+  "set": "daily",
+  "rank": 1956,
+  "tag": "life"
+ },
+ {
+  "id": "dl1957",
+  "w": "burnout",
+  "pos": "n.",
+  "ko": "번아웃; 극도의 피로",
+  "ex": "I'm close to burnout.",
+  "exKo": "나 번아웃 직전이야.",
+  "order": [
+   "나는",
+   "가깝다",
+   "[번아웃]에"
+  ],
+  "set": "daily",
+  "rank": 1957,
+  "tag": "life"
+ },
+ {
+  "id": "dl1958",
+  "w": "side job",
+  "pos": "n.",
+  "ko": "부업",
+  "ex": "He does delivery as a side job.",
+  "exKo": "그는 부업으로 배달을 해.",
+  "order": [
+   "그는",
+   "한다",
+   "배달을",
+   "[부업]으로"
+  ],
+  "set": "daily",
+  "rank": 1958,
+  "tag": "life",
+  "note": "side hustle이라고도 함"
+ },
+ {
+  "id": "dl1959",
+  "w": "clock out",
+  "pos": "phr.v.",
+  "ko": "퇴근 기록을 하다",
+  "ex": "I clock out at six.",
+  "exKo": "나는 6시에 퇴근 찍어.",
+  "order": [
+   "나는",
+   "[퇴근을 찍는다]",
+   "6시에"
+  ],
+  "set": "daily",
+  "rank": 1959,
+  "tag": "life",
+  "note": "출근은 clock in"
+ },
+ {
+  "id": "dl1960",
+  "w": "overtime pay",
+  "pos": "n.",
+  "ko": "야근 수당",
+  "ex": "Do we get overtime pay?",
+  "exKo": "우리 야근 수당 받아?",
+  "order": [
+   "우리는 받니",
+   "[야근 수당]을"
+  ],
+  "set": "daily",
+  "rank": 1960,
+  "tag": "life"
+ },
+ {
+  "id": "dl1961",
+  "w": "planner",
+  "pos": "n.",
+  "ko": "다이어리; 플래너",
+  "ex": "I write everything in my planner.",
+  "exKo": "다 플래너에 적어.",
+  "order": [
+   "나는",
+   "적는다",
+   "모든 것을",
+   "나의 [플래너]에"
+  ],
+  "set": "daily",
+  "rank": 1961,
+  "tag": "life",
+  "note": "'다이어리'는 planner가 자연스러움"
+ },
+ {
+  "id": "dl1962",
+  "w": "reusable bag",
+  "pos": "n.",
+  "ko": "장바구니; 재사용 가방",
+  "ex": "Don't forget your reusable bag.",
+  "exKo": "장바구니 잊지 마.",
+  "order": [
+   "잊지 마",
+   "너의 [장바구니]를"
+  ],
+  "set": "daily",
+  "rank": 1962,
+  "tag": "life"
+ },
+ {
+  "id": "dl1963",
+  "w": "alterations",
+  "pos": "n.",
+  "ko": "옷 수선",
+  "ex": "These pants need alterations.",
+  "exKo": "이 바지 수선해야 해.",
+  "order": [
+   "이 바지는",
+   "필요하다",
+   "[수선]이"
+  ],
+  "set": "daily",
+  "rank": 1963,
+  "tag": "life"
+ },
+ {
+  "id": "dl1964",
+  "w": "hair dye",
+  "pos": "n.",
+  "ko": "염색약",
+  "ex": "I bought hair dye at the drugstore.",
+  "exKo": "약국에서 염색약 샀어.",
+  "order": [
+   "나는",
+   "샀다",
+   "[염색약]을",
+   "약국에서"
+  ],
+  "set": "daily",
+  "rank": 1964,
+  "tag": "life",
+  "note": "'염색하다'는 dye my hair"
+ },
+ {
+  "id": "dl1965",
+  "w": "nail salon",
+  "pos": "n.",
+  "ko": "네일숍",
+  "ex": "She goes to the nail salon every month.",
+  "exKo": "그녀는 매달 네일숍에 가.",
+  "order": [
+   "그녀는",
+   "간다",
+   "[네일숍]에",
+   "매달"
+  ],
+  "set": "daily",
+  "rank": 1965,
+  "tag": "life"
+ },
+ {
+  "id": "dl1966",
+  "w": "sauna",
+  "pos": "n.",
+  "ko": "사우나",
+  "ex": "My dad goes to the sauna on Sundays.",
+  "exKo": "아빠는 일요일마다 사우나 가셔.",
+  "order": [
+   "나의 아빠는",
+   "간다",
+   "[사우나]에",
+   "일요일마다"
+  ],
+  "set": "daily",
+  "rank": 1966,
+  "tag": "life"
+ },
+ {
+  "id": "dl1967",
+  "w": "jjimjilbang",
+  "pos": "n.",
+  "ko": "찜질방",
+  "ex": "Let's go to a jjimjilbang this weekend.",
+  "exKo": "이번 주말에 찜질방 가자.",
+  "order": [
+   "가자",
+   "[찜질방]에",
+   "이번 주말에"
+  ],
+  "set": "daily",
+  "rank": 1967,
+  "tag": "life",
+  "note": "외국인에게 Korean spa라고 설명"
+ },
+ {
+  "id": "dl1968",
+  "w": "weekend trip",
+  "pos": "n.",
+  "ko": "주말여행",
+  "ex": "We took a weekend trip to Gangneung.",
+  "exKo": "강릉으로 주말여행을 다녀왔어.",
+  "order": [
+   "우리는",
+   "다녀왔다",
+   "[주말여행]을",
+   "강릉으로"
+  ],
+  "set": "daily",
+  "rank": 1968,
+  "tag": "life"
+ },
+ {
+  "id": "dl1969",
+  "w": "spare time",
+  "pos": "n.",
+  "ko": "남는 시간; 여가",
+  "ex": "I read in my spare time.",
+  "exKo": "남는 시간엔 책을 읽어.",
+  "order": [
+   "나는",
+   "읽는다",
+   "나의 [남는 시간]에"
+  ],
+  "set": "daily",
+  "rank": 1969,
+  "tag": "life"
+ },
+ {
+  "id": "dl1970",
+  "w": "baking",
+  "pos": "n.",
+  "ko": "베이킹; 빵 굽기",
+  "ex": "Baking is my new hobby.",
+  "exKo": "요즘 베이킹이 새 취미야.",
+  "order": [
+   "[베이킹]은",
+   "나의 새 취미다"
+  ],
+  "set": "daily",
+  "rank": 1970,
+  "tag": "life"
+ },
+ {
+  "id": "dl1971",
+  "w": "cooking class",
+  "pos": "n.",
+  "ko": "요리 교실",
+  "ex": "I'm taking a cooking class on Saturdays.",
+  "exKo": "토요일마다 요리 수업을 들어.",
+  "order": [
+   "나는",
+   "듣는다",
+   "[요리 수업]을",
+   "토요일마다"
+  ],
+  "set": "daily",
+  "rank": 1971,
+  "tag": "life"
+ },
+ {
+  "id": "dl1972",
+  "w": "piano",
+  "pos": "n.",
+  "ko": "피아노",
+  "ex": "My daughter is learning the piano.",
+  "exKo": "딸이 피아노를 배워.",
+  "order": [
+   "나의 딸은",
+   "배우고 있다",
+   "[피아노]를"
+  ],
+  "set": "daily",
+  "rank": 1972,
+  "tag": "life"
+ },
+ {
+  "id": "dl1973",
+  "w": "guitar lessons",
+  "pos": "n.",
+  "ko": "기타 레슨",
+  "ex": "I started guitar lessons last month.",
+  "exKo": "지난달에 기타 레슨을 시작했어.",
+  "order": [
+   "나는",
+   "시작했다",
+   "[기타 레슨]을",
+   "지난달에"
+  ],
+  "set": "daily",
+  "rank": 1973,
+  "tag": "life"
+ },
+ {
+  "id": "dl1974",
+  "w": "journaling",
+  "pos": "n.",
+  "ko": "일기 쓰기; 저널링",
+  "ex": "Journaling helps me sleep better.",
+  "exKo": "일기를 쓰면 잠이 더 잘 와.",
+  "order": [
+   "[일기 쓰기]가",
+   "돕는다",
+   "내가 더 잘 자도록"
+  ],
+  "set": "daily",
+  "rank": 1974,
+  "tag": "life"
+ },
+ {
+  "id": "dl1975",
+  "w": "handmade",
+  "pos": "adj.",
+  "ko": "수제의; 손으로 만든",
+  "ex": "She gave me a handmade card.",
+  "exKo": "그녀가 직접 만든 카드를 줬어.",
+  "order": [
+   "그녀가",
+   "줬다",
+   "나에게",
+   "[손으로 만든] 카드를"
+  ],
+  "set": "daily",
+  "rank": 1975,
+  "tag": "life"
+ },
+ {
+  "id": "dl1976",
+  "w": "collection",
+  "pos": "n.",
+  "ko": "수집품; 모음",
+  "ex": "He has a big sneaker collection.",
+  "exKo": "그는 운동화 수집품이 엄청 많아.",
+  "order": [
+   "그는",
+   "가지고 있다",
+   "큰 운동화 [수집품]을"
+  ],
+  "set": "daily",
+  "rank": 1976,
+  "tag": "life"
+ },
+ {
+  "id": "dl1977",
+  "w": "vinyl",
+  "pos": "n.",
+  "ko": "LP판; 레코드",
+  "ex": "I collect old vinyl.",
+  "exKo": "나는 옛날 LP판을 모아.",
+  "order": [
+   "나는",
+   "모은다",
+   "옛날 [LP판]을"
+  ],
+  "set": "daily",
+  "rank": 1977,
+  "tag": "life",
+  "note": "'바이널'로 발음"
+ },
+ {
+  "id": "dl1978",
+  "w": "coffee beans",
+  "pos": "n.",
+  "ko": "원두",
+  "ex": "I grind my own coffee beans.",
+  "exKo": "원두를 직접 갈아.",
+  "order": [
+   "나는",
+   "간다",
+   "나만의 [원두]를"
+  ],
+  "set": "daily",
+  "rank": 1978,
+  "tag": "life"
+ },
+ {
+  "id": "dl1979",
+  "w": "craft beer",
+  "pos": "n.",
+  "ko": "수제 맥주",
+  "ex": "This bar has great craft beer.",
+  "exKo": "이 술집은 수제 맥주가 맛있어.",
+  "order": [
+   "이 술집은",
+   "가지고 있다",
+   "훌륭한 [수제 맥주]를"
+  ],
+  "set": "daily",
+  "rank": 1979,
+  "tag": "life"
+ },
+ {
+  "id": "dl1980",
+  "w": "camping gear",
+  "pos": "n.",
+  "ko": "캠핑 장비",
+  "ex": "Camping gear is so expensive.",
+  "exKo": "캠핑 장비 진짜 비싸.",
+  "order": [
+   "[캠핑 장비]는",
+   "너무 비싸다"
+  ],
+  "set": "daily",
+  "rank": 1980,
+  "tag": "life"
+ },
+ {
+  "id": "dl1981",
+  "w": "campfire",
+  "pos": "n.",
+  "ko": "모닥불; 캠프파이어",
+  "ex": "We sat around the campfire.",
+  "exKo": "우리는 모닥불 둘레에 앉았어.",
+  "order": [
+   "우리는",
+   "앉았다",
+   "[모닥불] 둘레에"
+  ],
+  "set": "daily",
+  "rank": 1981,
+  "tag": "life"
+ },
+ {
+  "id": "dl1982",
+  "w": "bouldering",
+  "pos": "n.",
+  "ko": "볼더링 (실내 암벽)",
+  "ex": "I go bouldering after work.",
+  "exKo": "퇴근 후에 볼더링 하러 가.",
+  "order": [
+   "나는",
+   "간다",
+   "[볼더링] 하러",
+   "퇴근 후에"
+  ],
+  "set": "daily",
+  "rank": 1982,
+  "tag": "life"
+ },
+ {
+  "id": "dl1983",
+  "w": "running club",
+  "pos": "n.",
+  "ko": "러닝 크루; 달리기 모임",
+  "ex": "I joined a running club.",
+  "exKo": "러닝 크루에 가입했어.",
+  "order": [
+   "나는",
+   "가입했다",
+   "[달리기 모임]에"
+  ],
+  "set": "daily",
+  "rank": 1983,
+  "tag": "life",
+  "note": "'러닝 크루'는 running club"
+ },
+ {
+  "id": "dl1984",
+  "w": "half marathon",
+  "pos": "n.",
+  "ko": "하프 마라톤",
+  "ex": "I'm training for a half marathon.",
+  "exKo": "하프 마라톤 준비하고 있어.",
+  "order": [
+   "나는",
+   "훈련하고 있다",
+   "[하프 마라톤]을 위해"
+  ],
+  "set": "daily",
+  "rank": 1984,
+  "tag": "life"
+ },
+ {
+  "id": "dl1985",
+  "w": "bike lane",
+  "pos": "n.",
+  "ko": "자전거 도로",
+  "ex": "Ride in the bike lane, please.",
+  "exKo": "자전거 도로로 다니세요.",
+  "order": [
+   "타세요",
+   "[자전거 도로]에서"
+  ],
+  "set": "daily",
+  "rank": 1985,
+  "tag": "life"
+ },
+ {
+  "id": "dl1986",
+  "w": "rental bike",
+  "pos": "n.",
+  "ko": "공유 자전거; 대여 자전거",
+  "ex": "I take a rental bike to the station.",
+  "exKo": "역까지 공유 자전거를 타.",
+  "order": [
+   "나는",
+   "탄다",
+   "[공유 자전거]를",
+   "역까지"
+  ],
+  "set": "daily",
+  "rank": 1986,
+  "tag": "life",
+  "note": "서울 '따릉이' 같은 것"
+ },
+ {
+  "id": "dl1987",
+  "w": "e-scooter",
+  "pos": "n.",
+  "ko": "전동 킥보드",
+  "ex": "E-scooters are everywhere now.",
+  "f": "E-scooters",
+  "exKo": "요즘 전동 킥보드가 어디에나 있어.",
+  "order": [
+   "[전동 킥보드]가",
+   "어디에나 있다",
+   "요즘"
+  ],
+  "set": "daily",
+  "rank": 1987,
+  "tag": "life",
+  "note": "'킥보드'는 kickboard가 아님"
+ },
+ {
+  "id": "dl1988",
+  "w": "fishing rod",
+  "pos": "n.",
+  "ko": "낚싯대",
+  "ex": "I bought a new fishing rod.",
+  "exKo": "새 낚싯대를 샀어.",
+  "order": [
+   "나는",
+   "샀다",
+   "새 [낚싯대]를"
+  ],
+  "set": "daily",
+  "rank": 1988,
+  "tag": "life"
+ },
+ {
+  "id": "dl1989",
+  "w": "golf course",
+  "pos": "n.",
+  "ko": "골프장",
+  "ex": "We're going to the golf course on Sunday.",
+  "exKo": "일요일에 골프장 가.",
+  "order": [
+   "우리는",
+   "간다",
+   "[골프장]에",
+   "일요일에"
+  ],
+  "set": "daily",
+  "rank": 1989,
+  "tag": "life"
+ },
+ {
+  "id": "dl1990",
+  "w": "driving range",
+  "pos": "n.",
+  "ko": "골프 연습장",
+  "ex": "I practice at the driving range after work.",
+  "exKo": "퇴근 후에 골프 연습장에서 연습해.",
+  "order": [
+   "나는",
+   "연습한다",
+   "[골프 연습장]에서",
+   "퇴근 후에"
+  ],
+  "set": "daily",
+  "rank": 1990,
+  "tag": "life"
+ },
+ {
+  "id": "dl1991",
+  "w": "screen golf",
+  "pos": "n.",
+  "ko": "스크린 골프",
+  "ex": "Want to play screen golf tonight?",
+  "exKo": "오늘 밤에 스크린 골프 칠래?",
+  "order": [
+   "원하니",
+   "치기를",
+   "[스크린 골프]를",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 1991,
+  "tag": "life"
+ },
+ {
+  "id": "dl1992",
+  "w": "ping-pong",
+  "pos": "n.",
+  "ko": "탁구",
+  "ex": "We play ping-pong at lunch.",
+  "exKo": "점심시간에 탁구 쳐.",
+  "order": [
+   "우리는",
+   "친다",
+   "[탁구]를",
+   "점심에"
+  ],
+  "set": "daily",
+  "rank": 1992,
+  "tag": "life",
+  "note": "table tennis와 같음"
+ },
+ {
+  "id": "dl1993",
+  "w": "escape room",
+  "pos": "n.",
+  "ko": "방탈출 게임",
+  "ex": "Let's try an escape room this weekend.",
+  "exKo": "이번 주말에 방탈출 해 보자.",
+  "order": [
+   "해 보자",
+   "[방탈출]을",
+   "이번 주말에"
+  ],
+  "set": "daily",
+  "rank": 1993,
+  "tag": "life"
+ },
+ {
+  "id": "dl1994",
+  "w": "anime",
+  "pos": "n.",
+  "ko": "(일본) 애니메이션",
+  "ex": "My son watches anime every night.",
+  "exKo": "아들이 매일 밤 애니를 봐.",
+  "order": [
+   "나의 아들은",
+   "본다",
+   "[애니]를",
+   "매일 밤"
+  ],
+  "set": "daily",
+  "rank": 1994,
+  "tag": "life"
+ },
+ {
+  "id": "dl1995",
+  "w": "art gallery",
+  "pos": "n.",
+  "ko": "미술관; 화랑",
+  "ex": "Let's visit the art gallery downtown.",
+  "exKo": "시내 미술관에 가 보자.",
+  "order": [
+   "가 보자",
+   "[미술관]에",
+   "시내의"
+  ],
+  "set": "daily",
+  "rank": 1995,
+  "tag": "life"
+ },
+ {
+  "id": "dl1996",
+  "w": "amusement park",
+  "pos": "n.",
+  "ko": "놀이공원",
+  "ex": "The kids want to go to the amusement park.",
+  "exKo": "애들이 놀이공원에 가고 싶어 해.",
+  "order": [
+   "아이들이",
+   "원한다",
+   "가기를",
+   "[놀이공원]에"
+  ],
+  "set": "daily",
+  "rank": 1996,
+  "tag": "life"
+ },
+ {
+  "id": "dl1997",
+  "w": "water park",
+  "pos": "n.",
+  "ko": "워터파크",
+  "ex": "The water park is crowded in summer.",
+  "exKo": "여름엔 워터파크가 붐벼.",
+  "order": [
+   "[워터파크]는",
+   "붐빈다",
+   "여름에"
+  ],
+  "set": "daily",
+  "rank": 1997,
+  "tag": "life"
+ },
+ {
+  "id": "dl1998",
+  "w": "picnic mat",
+  "pos": "n.",
+  "ko": "돗자리",
+  "ex": "Don't forget the picnic mat.",
+  "exKo": "돗자리 잊지 마.",
+  "order": [
+   "잊지 마",
+   "[돗자리]를"
+  ],
+  "set": "daily",
+  "rank": 1998,
+  "tag": "life"
+ },
+ {
+  "id": "dl1999",
+  "w": "succulent",
+  "pos": "n.",
+  "ko": "다육식물",
+  "ex": "Succulents are easy to take care of.",
+  "f": "Succulents",
+  "exKo": "다육이는 키우기 쉬워.",
+  "order": [
+   "[다육식물]은",
+   "쉽다",
+   "돌보기"
+  ],
+  "set": "daily",
+  "rank": 1999,
+  "tag": "life"
+ },
+ {
+  "id": "dl2000",
+  "w": "seeds",
+  "pos": "n.",
+  "ko": "씨앗",
+  "ex": "I planted tomato seeds on the balcony.",
+  "exKo": "베란다에 토마토 씨를 심었어.",
+  "order": [
+   "나는",
+   "심었다",
+   "토마토 [씨앗]을",
+   "베란다에"
+  ],
+  "set": "daily",
+  "rank": 2000,
+  "tag": "life"
+ }
+]

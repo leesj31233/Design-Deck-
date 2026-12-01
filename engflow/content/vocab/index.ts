@@ -24,15 +24,21 @@ import D_daily_03 from "./data/daily-03.json";
 import D_daily_04 from "./data/daily-04.json";
 import D_daily_05 from "./data/daily-05.json";
 import D_daily_06 from "./data/daily-06.json";
+import D_daily_07 from "./data/daily-07.json";
+import D_daily_08 from "./data/daily-08.json";
 import D_expression_01 from "./data/expression-01.json";
 import D_expression_02 from "./data/expression-02.json";
+import D_expression_03 from "./data/expression-03.json";
 import D_phrasal_01 from "./data/phrasal-01.json";
 import D_phrasal_02 from "./data/phrasal-02.json";
 import D_business_01 from "./data/business-01.json";
 import D_business_02 from "./data/business-02.json";
+import D_engineering_01 from "./data/engineering-01.json";
+import D_science_01 from "./data/science-01.json";
+import D_math_01 from "./data/math-01.json";
 
 /** Every word-book entry (BIG VOCA first, by frequency; later files lose headword duplicates). */
-const all = [D_bigvoca_01, D_bigvoca_02, D_bigvoca_03, D_bigvoca_04, D_bigvoca_05, D_bigvoca_06, D_bigvoca_07, D_bigvoca_08, D_bigvoca_09, D_bigvoca_10, D_bigvoca_11, D_bigvoca_12, D_bigvoca_13, D_bigvoca_14, D_bigvoca_15, D_bigvoca_16, D_emotion_01, D_emotion_02, D_daily_01, D_daily_02, D_daily_03, D_daily_04, D_daily_05, D_daily_06, D_expression_01, D_expression_02, D_phrasal_01, D_phrasal_02, D_business_01, D_business_02].flat() as VocabEntry[];
+const all = [D_bigvoca_01, D_bigvoca_02, D_bigvoca_03, D_bigvoca_04, D_bigvoca_05, D_bigvoca_06, D_bigvoca_07, D_bigvoca_08, D_bigvoca_09, D_bigvoca_10, D_bigvoca_11, D_bigvoca_12, D_bigvoca_13, D_bigvoca_14, D_bigvoca_15, D_bigvoca_16, D_emotion_01, D_emotion_02, D_daily_01, D_daily_02, D_daily_03, D_daily_04, D_daily_05, D_daily_06, D_daily_07, D_daily_08, D_expression_01, D_expression_02, D_expression_03, D_phrasal_01, D_phrasal_02, D_business_01, D_business_02, D_engineering_01, D_science_01, D_math_01].flat() as VocabEntry[];
 const seen = new Set<string>();
 export const VOCAB: VocabEntry[] = all.filter((e) => {
   const k = e.w.toLowerCase();

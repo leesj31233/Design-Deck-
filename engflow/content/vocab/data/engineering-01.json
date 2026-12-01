@@ -1,0 +1,5123 @@
+[
+ {
+  "id": "en0001",
+  "w": "flow rate",
+  "pos": "n.",
+  "ko": "유량",
+  "ex": "Please check the flow rate on the feed line.",
+  "exKo": "피드 라인의 유량을 확인해 주세요.",
+  "order": [
+   "확인해 주세요",
+   "그 [유량]을",
+   "피드 라인의"
+  ],
+  "set": "engineering",
+  "rank": 1,
+  "tag": "flow",
+  "note": "단위 m³/h, kg/h"
+ },
+ {
+  "id": "en0002",
+  "w": "pressure",
+  "pos": "n.",
+  "ko": "압력",
+  "ex": "The pressure in the reactor is too high.",
+  "exKo": "반응기 안의 압력이 너무 높다.",
+  "order": [
+   "그 [압력]은",
+   "반응기 안의",
+   "너무 높다"
+  ],
+  "set": "engineering",
+  "rank": 2,
+  "tag": "properties",
+  "note": "단위 bar, kPa, psi"
+ },
+ {
+  "id": "en0003",
+  "w": "reactor",
+  "pos": "n.",
+  "ko": "반응기",
+  "ex": "We charge the raw materials into the reactor.",
+  "exKo": "우리는 원료를 반응기에 투입한다.",
+  "order": [
+   "우리는",
+   "투입한다",
+   "원료를",
+   "[반응기]에"
+  ],
+  "set": "engineering",
+  "rank": 3,
+  "tag": "equipment",
+  "note": "reaction: 반응 · charge: (원료를) 투입하다"
+ },
+ {
+  "id": "en0004",
+  "w": "heat exchanger",
+  "pos": "n.",
+  "ko": "열교환기",
+  "ex": "The heat exchanger is fouled, so the cooling is poor.",
+  "exKo": "열교환기가 오염되어서 냉각이 잘 안 된다.",
+  "order": [
+   "그 [열교환기]가",
+   "오염되어 있다",
+   "그래서 냉각이",
+   "나쁘다"
+  ],
+  "set": "engineering",
+  "rank": 4,
+  "tag": "heat",
+  "note": "HX로 줄여 씀"
+ },
+ {
+  "id": "en0005",
+  "w": "setpoint",
+  "pos": "n.",
+  "ko": "설정값",
+  "ex": "Change the temperature setpoint to 80 degrees.",
+  "exKo": "온도 설정값을 80도로 바꾸세요.",
+  "order": [
+   "바꾸세요",
+   "온도 [설정값]을",
+   "80도로"
+  ],
+  "set": "engineering",
+  "rank": 5,
+  "tag": "operation",
+  "note": "SP로 줄여 씀 · PV: 현재값"
+ },
+ {
+  "id": "en0006",
+  "w": "density",
+  "pos": "n.",
+  "ko": "밀도",
+  "ex": "The density of this solvent is 0.8 grams per milliliter.",
+  "exKo": "이 용제의 밀도는 0.8 g/mL이다.",
+  "order": [
+   "그 [밀도]는",
+   "이 용제의",
+   "0.8 g/mL이다"
+  ],
+  "set": "engineering",
+  "rank": 6,
+  "tag": "properties",
+  "note": "단위 kg/m³ · dense: 밀도가 높은"
+ },
+ {
+  "id": "en0007",
+  "w": "viscosity",
+  "pos": "n.",
+  "ko": "점도",
+  "ex": "The viscosity of the oil drops when it gets hot.",
+  "exKo": "기름은 뜨거워지면 점도가 떨어진다.",
+  "order": [
+   "그 [점도]는",
+   "기름의",
+   "떨어진다",
+   "그것이 뜨거워지면"
+  ],
+  "set": "engineering",
+  "rank": 7,
+  "tag": "properties",
+  "note": "viscous: 점성이 있는 · 단위 cP, Pa·s"
+ },
+ {
+  "id": "en0008",
+  "w": "mass balance",
+  "pos": "n.",
+  "ko": "물질 수지",
+  "ex": "Let's check the mass balance before the scale-up.",
+  "exKo": "스케일업 전에 물질 수지를 확인해 봅시다.",
+  "order": [
+   "확인해 봅시다",
+   "그 [물질 수지]를",
+   "스케일업 전에"
+  ],
+  "set": "engineering",
+  "rank": 8,
+  "tag": "reaction",
+  "note": "들어간 양 = 나온 양 + 쌓인 양"
+ },
+ {
+  "id": "en0009",
+  "w": "start-up",
+  "pos": "n.",
+  "ko": "가동 시작; 스타트업",
+  "ex": "The start-up of Line 2 is planned for Monday.",
+  "exKo": "2라인 가동은 월요일로 계획되어 있다.",
+  "order": [
+   "그 [가동 시작]은",
+   "2라인의",
+   "계획되어 있다",
+   "월요일로"
+  ],
+  "set": "engineering",
+  "rank": 9,
+  "tag": "operation",
+  "note": "start up(동사): 가동하다"
+ },
+ {
+  "id": "en0010",
+  "w": "shutdown",
+  "pos": "n.",
+  "ko": "가동 정지; 셧다운",
+  "ex": "We have a plant shutdown for two weeks in August.",
+  "exKo": "8월에 2주 동안 공장 셧다운이 있다.",
+  "order": [
+   "우리는",
+   "가진다",
+   "공장 [셧다운]을",
+   "2주 동안",
+   "8월에"
+  ],
+  "set": "engineering",
+  "rank": 10,
+  "tag": "operation",
+  "note": "shut down(동사): 정지하다"
+ },
+ {
+  "id": "en0011",
+  "w": "interlock",
+  "pos": "n.",
+  "ko": "인터록; 연동 차단",
+  "ex": "The interlock stops the pump when the tank is empty.",
+  "exKo": "탱크가 비면 인터록이 펌프를 멈춘다.",
+  "order": [
+   "그 [인터록]은",
+   "멈춘다",
+   "그 펌프를",
+   "탱크가 비어 있을 때"
+  ],
+  "set": "engineering",
+  "rank": 11,
+  "tag": "operation",
+  "note": "위험할 때 장치를 자동으로 멈추게 하는 논리"
+ },
+ {
+  "id": "en0012",
+  "w": "P&ID",
+  "pos": "abbr.",
+  "ko": "배관 계장도",
+  "ex": "Please mark the new valve on the P&ID.",
+  "exKo": "새 밸브를 P&ID에 표시해 주세요.",
+  "order": [
+   "표시해 주세요",
+   "새 밸브를",
+   "[배관 계장도]에"
+  ],
+  "set": "engineering",
+  "rank": 12,
+  "tag": "documents",
+  "note": "Piping and Instrumentation Diagram"
+ },
+ {
+  "id": "en0013",
+  "w": "PFD",
+  "pos": "abbr.",
+  "ko": "공정 흐름도",
+  "ex": "The PFD shows the main streams and equipment.",
+  "exKo": "PFD는 주요 흐름과 장치를 보여 준다.",
+  "order": [
+   "그 [공정 흐름도]는",
+   "보여 준다",
+   "주요 흐름과 장치를"
+  ],
+  "set": "engineering",
+  "rank": 13,
+  "tag": "documents",
+  "note": "Process Flow Diagram · P&ID보다 간단"
+ },
+ {
+  "id": "en0014",
+  "w": "datasheet",
+  "pos": "n.",
+  "ko": "데이터시트; 사양서",
+  "ex": "The pump datasheet says the maximum flow is 20 cubic meters per hour.",
+  "exKo": "펌프 데이터시트에 최대 유량이 시간당 20 m³라고 되어 있다.",
+  "order": [
+   "그 펌프 [데이터시트]는",
+   "말한다",
+   "최대 유량이",
+   "시간당 20 m³라고"
+  ],
+  "set": "engineering",
+  "rank": 14,
+  "tag": "documents"
+ },
+ {
+  "id": "en0015",
+  "w": "commissioning",
+  "pos": "n.",
+  "ko": "시운전; 커미셔닝",
+  "ex": "Commissioning will take about three weeks.",
+  "exKo": "시운전은 약 3주 걸릴 것이다.",
+  "order": [
+   "[시운전]은",
+   "걸릴 것이다",
+   "약 3주"
+  ],
+  "set": "engineering",
+  "rank": 15,
+  "tag": "operation",
+  "note": "commission(동사): 시운전하다"
+ },
+ {
+  "id": "en0016",
+  "w": "residence time",
+  "pos": "n.",
+  "ko": "체류 시간",
+  "ex": "A longer residence time gives a higher conversion.",
+  "exKo": "체류 시간이 길수록 전환율이 높아진다.",
+  "order": [
+   "더 긴 [체류 시간]은",
+   "준다",
+   "더 높은 전환율을"
+  ],
+  "set": "engineering",
+  "rank": 16,
+  "tag": "flow",
+  "note": "= 부피 ÷ 유량"
+ },
+ {
+  "id": "en0017",
+  "w": "conversion",
+  "pos": "n.",
+  "ko": "전환율; 변환",
+  "ex": "The conversion was 95 percent after two hours.",
+  "exKo": "두 시간 후 전환율은 95%였다.",
+  "order": [
+   "그 [전환율]은",
+   "95%였다",
+   "두 시간 후에"
+  ],
+  "set": "engineering",
+  "rank": 17,
+  "tag": "reaction",
+  "note": "yield(수율), selectivity(선택도)와 구분"
+ },
+ {
+  "id": "en0018",
+  "w": "pressure drop",
+  "pos": "n.",
+  "ko": "압력 강하; 차압",
+  "ex": "The pressure drop across the filter is increasing.",
+  "exKo": "필터 전후 압력 강하가 커지고 있다.",
+  "order": [
+   "그 [압력 강하]는",
+   "필터 전후의",
+   "커지고 있다"
+  ],
+  "set": "engineering",
+  "rank": 18,
+  "tag": "flow",
+  "note": "ΔP로 씀 · 필터가 막히는 신호"
+ },
+ {
+  "id": "en0019",
+  "w": "heat transfer",
+  "pos": "n.",
+  "ko": "열전달",
+  "ex": "Dirt on the tubes reduces heat transfer.",
+  "exKo": "튜브에 낀 때는 열전달을 줄인다.",
+  "order": [
+   "때는",
+   "튜브 위의",
+   "줄인다",
+   "[열전달]을"
+  ],
+  "set": "engineering",
+  "rank": 19,
+  "tag": "heat",
+  "note": "heat transfer coefficient: 열전달 계수"
+ },
+ {
+  "id": "en0020",
+  "w": "continuous",
+  "pos": "adj.",
+  "ko": "연속(식)의",
+  "ex": "We want to change from batch to a continuous process.",
+  "exKo": "회분식에서 연속 공정으로 바꾸고 싶다.",
+  "order": [
+   "우리는",
+   "바꾸고 싶다",
+   "회분식에서",
+   "[연속] 공정으로"
+  ],
+  "set": "engineering",
+  "rank": 20,
+  "tag": "reaction",
+  "note": "batch: 회분식"
+ },
+ {
+  "id": "en0021",
+  "w": "feedstock",
+  "pos": "n.",
+  "ko": "원료; 공급 원료",
+  "ex": "The quality of the feedstock changes every month.",
+  "exKo": "원료 품질이 매달 바뀐다.",
+  "order": [
+   "그 품질은",
+   "[원료]의",
+   "바뀐다",
+   "매달"
+  ],
+  "set": "engineering",
+  "rank": 21,
+  "tag": "reaction",
+  "note": "주로 석유화학에서 씀 · raw material과 비슷"
+ },
+ {
+  "id": "en0022",
+  "w": "raw material",
+  "pos": "n.",
+  "ko": "원료; 원자재",
+  "ex": "We received the raw material from a new supplier.",
+  "exKo": "새 공급업체에서 원료를 받았다.",
+  "order": [
+   "우리는",
+   "받았다",
+   "그 [원료]를",
+   "새 공급업체로부터"
+  ],
+  "set": "engineering",
+  "rank": 22,
+  "tag": "reaction",
+  "note": "RM으로 줄여 씀"
+ },
+ {
+  "id": "en0023",
+  "w": "scale-up",
+  "pos": "n.",
+  "ko": "스케일업; 규모 확대",
+  "ex": "The scale-up from lab to pilot went well.",
+  "exKo": "실험실에서 파일럿으로의 스케일업은 잘 되었다.",
+  "order": [
+   "그 [스케일업]은",
+   "실험실에서 파일럿으로의",
+   "잘 되었다"
+  ],
+  "set": "engineering",
+  "rank": 23,
+  "tag": "reaction",
+  "note": "scale up(동사): 규모를 키우다"
+ },
+ {
+  "id": "en0024",
+  "w": "steady state",
+  "pos": "n.",
+  "ko": "정상 상태",
+  "ex": "Take the sample after the unit reaches steady state.",
+  "exKo": "장치가 정상 상태에 도달한 후 샘플을 채취하세요.",
+  "order": [
+   "채취하세요",
+   "샘플을",
+   "장치가 도달한 후에",
+   "[정상 상태]에"
+  ],
+  "set": "engineering",
+  "rank": 24,
+  "tag": "operation",
+  "note": "transient: 과도 상태"
+ },
+ {
+  "id": "en0025",
+  "w": "distillation",
+  "pos": "n.",
+  "ko": "증류",
+  "ex": "We remove the water by distillation.",
+  "exKo": "우리는 증류로 물을 제거한다.",
+  "order": [
+   "우리는",
+   "제거한다",
+   "물을",
+   "[증류]로"
+  ],
+  "set": "engineering",
+  "rank": 25,
+  "tag": "equipment",
+  "note": "distill(동사): 증류하다"
+ },
+ {
+  "id": "en0026",
+  "w": "filtration",
+  "pos": "n.",
+  "ko": "여과",
+  "ex": "Filtration takes longer when the crystals are small.",
+  "exKo": "결정이 작으면 여과가 더 오래 걸린다.",
+  "order": [
+   "[여과]는",
+   "더 오래 걸린다",
+   "결정이 작을 때"
+  ],
+  "set": "engineering",
+  "rank": 26,
+  "tag": "equipment",
+  "note": "filter(동사): 여과하다"
+ },
+ {
+  "id": "en0027",
+  "w": "centrifuge",
+  "pos": "n. / v.",
+  "ko": "원심분리기; 원심분리하다",
+  "ex": "The wet cake comes out of the centrifuge.",
+  "exKo": "젖은 케이크가 원심분리기에서 나온다.",
+  "order": [
+   "젖은 케이크가",
+   "나온다",
+   "[원심분리기]에서"
+  ],
+  "set": "engineering",
+  "rank": 27,
+  "tag": "equipment",
+  "note": "centrifugal: 원심의"
+ },
+ {
+  "id": "en0028",
+  "w": "decanter",
+  "pos": "n.",
+  "ko": "디캔터; 경사 분리기",
+  "ex": "The decanter separates the oil from the water.",
+  "exKo": "디캔터가 기름과 물을 분리한다.",
+  "order": [
+   "그 [디캔터]는",
+   "분리한다",
+   "기름을",
+   "물로부터"
+  ],
+  "set": "engineering",
+  "rank": 28,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0029",
+  "w": "agitator",
+  "pos": "n.",
+  "ko": "교반기",
+  "ex": "Start the agitator before you add the powder.",
+  "exKo": "분말을 넣기 전에 교반기를 켜세요.",
+  "order": [
+   "켜세요",
+   "그 [교반기]를",
+   "분말을 넣기 전에"
+  ],
+  "set": "engineering",
+  "rank": 29,
+  "tag": "equipment",
+  "note": "agitate: 휘젓다 · 속도 단위 rpm"
+ },
+ {
+  "id": "en0030",
+  "w": "boiling point",
+  "pos": "n.",
+  "ko": "끓는점; 비점",
+  "ex": "Ethanol has a lower boiling point than water.",
+  "exKo": "에탄올은 물보다 끓는점이 낮다.",
+  "order": [
+   "에탄올은",
+   "가진다",
+   "더 낮은 [끓는점]을",
+   "물보다"
+  ],
+  "set": "engineering",
+  "rank": 30,
+  "tag": "properties",
+  "note": "bp로 줄여 씀"
+ },
+ {
+  "id": "en0031",
+  "w": "vapor pressure",
+  "pos": "n.",
+  "ko": "증기압",
+  "ex": "This solvent has a high vapor pressure, so keep it closed.",
+  "exKo": "이 용제는 증기압이 높으니 닫아 두세요.",
+  "order": [
+   "이 용제는",
+   "가진다",
+   "높은 [증기압]을",
+   "그러니 닫아 두세요"
+  ],
+  "set": "engineering",
+  "rank": 31,
+  "tag": "properties",
+  "note": "증기압이 높으면 잘 증발함"
+ },
+ {
+  "id": "en0032",
+  "w": "specific gravity",
+  "pos": "n.",
+  "ko": "비중",
+  "ex": "The specific gravity of the solution is 1.2.",
+  "exKo": "그 용액의 비중은 1.2이다.",
+  "order": [
+   "그 [비중]은",
+   "그 용액의",
+   "1.2이다"
+  ],
+  "set": "engineering",
+  "rank": 32,
+  "tag": "properties",
+  "note": "SG로 줄여 씀 · 물 = 1, 단위 없음"
+ },
+ {
+  "id": "en0033",
+  "w": "solubility",
+  "pos": "n.",
+  "ko": "용해도",
+  "ex": "The solubility goes up at higher temperatures.",
+  "exKo": "온도가 높을수록 용해도가 올라간다.",
+  "order": [
+   "그 [용해도]는",
+   "올라간다",
+   "더 높은 온도에서"
+  ],
+  "set": "engineering",
+  "rank": 33,
+  "tag": "properties",
+  "note": "soluble: 잘 녹는 · insoluble: 녹지 않는"
+ },
+ {
+  "id": "en0034",
+  "w": "moisture content",
+  "pos": "n.",
+  "ko": "수분 함량",
+  "ex": "The moisture content must be below 0.5 percent.",
+  "exKo": "수분 함량은 0.5% 미만이어야 한다.",
+  "order": [
+   "그 [수분 함량]은",
+   "0.5% 미만이어야 한다"
+  ],
+  "set": "engineering",
+  "rank": 34,
+  "tag": "properties",
+  "note": "water content라고도 함"
+ },
+ {
+  "id": "en0035",
+  "w": "melting point",
+  "pos": "n.",
+  "ko": "녹는점; 융점",
+  "ex": "We measure the melting point to identify the product.",
+  "exKo": "제품을 확인하기 위해 녹는점을 측정한다.",
+  "order": [
+   "우리는",
+   "측정한다",
+   "그 [녹는점]을",
+   "제품을 확인하기 위해"
+  ],
+  "set": "engineering",
+  "rank": 35,
+  "tag": "properties",
+  "note": "mp로 줄여 씀"
+ },
+ {
+  "id": "en0036",
+  "w": "flash point",
+  "pos": "n.",
+  "ko": "인화점",
+  "ex": "This solvent has a low flash point, so keep it away from sparks.",
+  "exKo": "이 용제는 인화점이 낮으니 불꽃에서 멀리 두세요.",
+  "order": [
+   "이 용제는",
+   "가진다",
+   "낮은 [인화점]을",
+   "그러니 멀리 두세요",
+   "불꽃으로부터"
+  ],
+  "set": "engineering",
+  "rank": 36,
+  "tag": "safety",
+  "note": "인화점이 낮을수록 위험"
+ },
+ {
+  "id": "en0037",
+  "w": "MSDS",
+  "pos": "abbr.",
+  "ko": "물질안전보건자료",
+  "ex": "Read the MSDS before you handle a new chemical.",
+  "exKo": "새 화학물질을 다루기 전에 MSDS를 읽으세요.",
+  "order": [
+   "읽으세요",
+   "그 [물질안전보건자료]를",
+   "새 화학물질을 다루기 전에"
+  ],
+  "set": "engineering",
+  "rank": 37,
+  "tag": "safety",
+  "note": "요즘은 SDS(Safety Data Sheet)라고 함"
+ },
+ {
+  "id": "en0038",
+  "w": "condenser",
+  "pos": "n.",
+  "ko": "응축기; 콘덴서",
+  "ex": "Cooling water flows through the condenser.",
+  "exKo": "냉각수가 응축기를 통해 흐른다.",
+  "order": [
+   "냉각수가",
+   "흐른다",
+   "[응축기]를 통해"
+  ],
+  "set": "engineering",
+  "rank": 38,
+  "tag": "heat",
+  "note": "condense: 응축하다"
+ },
+ {
+  "id": "en0039",
+  "w": "compressor",
+  "pos": "n.",
+  "ko": "압축기",
+  "ex": "The air compressor tripped this morning.",
+  "exKo": "오늘 아침 공기 압축기가 트립됐다.",
+  "order": [
+   "그 공기 [압축기]가",
+   "트립됐다",
+   "오늘 아침"
+  ],
+  "set": "engineering",
+  "rank": 39,
+  "tag": "equipment",
+  "note": "trip: (설비가) 자동 정지하다"
+ },
+ {
+  "id": "en0040",
+  "w": "cooling tower",
+  "pos": "n.",
+  "ko": "냉각탑",
+  "ex": "The cooling tower cannot handle the summer heat.",
+  "exKo": "냉각탑이 여름 더위를 감당하지 못한다.",
+  "order": [
+   "그 [냉각탑]은",
+   "감당하지 못한다",
+   "여름 더위를"
+  ],
+  "set": "engineering",
+  "rank": 40,
+  "tag": "heat"
+ },
+ {
+  "id": "en0041",
+  "w": "cooling water",
+  "pos": "n.",
+  "ko": "냉각수",
+  "ex": "The cooling water temperature is 32 degrees today.",
+  "exKo": "오늘 냉각수 온도가 32도이다.",
+  "order": [
+   "그 [냉각수] 온도는",
+   "32도이다",
+   "오늘"
+  ],
+  "set": "engineering",
+  "rank": 41,
+  "tag": "heat",
+  "note": "CW로 줄여 씀 · CWS 공급 / CWR 회수"
+ },
+ {
+  "id": "en0042",
+  "w": "condensate",
+  "pos": "n.",
+  "ko": "응축수; 콘덴세이트",
+  "ex": "The steam trap removes condensate from the line.",
+  "exKo": "스팀 트랩이 라인에서 응축수를 제거한다.",
+  "order": [
+   "그 스팀 트랩은",
+   "제거한다",
+   "[응축수]를",
+   "라인으로부터"
+  ],
+  "set": "engineering",
+  "rank": 42,
+  "tag": "heat"
+ },
+ {
+  "id": "en0043",
+  "w": "steam trap",
+  "pos": "n.",
+  "ko": "스팀 트랩",
+  "ex": "This steam trap is leaking steam.",
+  "exKo": "이 스팀 트랩에서 스팀이 새고 있다.",
+  "order": [
+   "이 [스팀 트랩]은",
+   "새고 있다",
+   "스팀을"
+  ],
+  "set": "engineering",
+  "rank": 43,
+  "tag": "heat"
+ },
+ {
+  "id": "en0044",
+  "w": "purge",
+  "pos": "v. / n.",
+  "ko": "퍼지하다; (가스로) 치환하다",
+  "ex": "Purge the vessel with nitrogen before you open it.",
+  "exKo": "열기 전에 용기를 질소로 퍼지하세요.",
+  "order": [
+   "[퍼지하세요]",
+   "그 용기를",
+   "질소로",
+   "열기 전에"
+  ],
+  "set": "engineering",
+  "rank": 44,
+  "tag": "safety",
+  "note": "N2 purge: 질소 치환"
+ },
+ {
+  "id": "en0045",
+  "w": "compressed air",
+  "pos": "n.",
+  "ko": "압축 공기",
+  "ex": "The valves stopped because we lost compressed air.",
+  "exKo": "압축 공기가 끊겨서 밸브들이 멈췄다.",
+  "order": [
+   "밸브들이",
+   "멈췄다",
+   "우리가 잃었기 때문에",
+   "[압축 공기]를"
+  ],
+  "set": "engineering",
+  "rank": 45,
+  "tag": "operation",
+  "note": "instrument air: 계장용 공기"
+ },
+ {
+  "id": "en0046",
+  "w": "transmitter",
+  "pos": "n.",
+  "ko": "트랜스미터; 전송기",
+  "ex": "The level transmitter shows the wrong value.",
+  "exKo": "레벨 트랜스미터가 틀린 값을 보여 준다.",
+  "order": [
+   "그 레벨 [트랜스미터]는",
+   "보여 준다",
+   "틀린 값을"
+  ],
+  "set": "engineering",
+  "rank": 46,
+  "tag": "operation",
+  "note": "PT 압력 · TT 온도 · FT 유량 · LT 레벨"
+ },
+ {
+  "id": "en0047",
+  "w": "pressure gauge",
+  "pos": "n.",
+  "ko": "압력계",
+  "ex": "The pressure gauge reads 3 bar.",
+  "exKo": "압력계가 3 bar를 가리킨다.",
+  "order": [
+   "그 [압력계]는",
+   "가리킨다",
+   "3 bar를"
+  ],
+  "set": "engineering",
+  "rank": 47,
+  "tag": "operation",
+  "note": "gauge 발음: [게이지]"
+ },
+ {
+  "id": "en0048",
+  "w": "thermocouple",
+  "pos": "n.",
+  "ko": "열전대",
+  "ex": "Replace the broken thermocouple on the dryer.",
+  "exKo": "건조기의 고장 난 열전대를 교체하세요.",
+  "order": [
+   "교체하세요",
+   "고장 난 [열전대]를",
+   "건조기의"
+  ],
+  "set": "engineering",
+  "rank": 48,
+  "tag": "operation",
+  "note": "TC로 줄여 씀 · RTD: 측온 저항체"
+ },
+ {
+  "id": "en0049",
+  "w": "flow meter",
+  "pos": "n.",
+  "ko": "유량계",
+  "ex": "The flow meter needs calibration.",
+  "exKo": "유량계는 교정이 필요하다.",
+  "order": [
+   "그 [유량계]는",
+   "필요하다",
+   "교정이"
+  ],
+  "set": "engineering",
+  "rank": 49,
+  "tag": "operation"
+ },
+ {
+  "id": "en0050",
+  "w": "calibration",
+  "pos": "n.",
+  "ko": "교정; 캘리브레이션",
+  "ex": "We do a calibration of the pH meter every morning.",
+  "exKo": "매일 아침 pH 미터를 교정한다.",
+  "order": [
+   "우리는",
+   "한다",
+   "[교정]을",
+   "pH 미터의",
+   "매일 아침"
+  ],
+  "set": "engineering",
+  "rank": 50,
+  "tag": "operation",
+  "note": "calibrate(동사): 교정하다"
+ },
+ {
+  "id": "en0051",
+  "w": "control valve",
+  "pos": "n.",
+  "ko": "제어 밸브; 조절 밸브",
+  "ex": "The control valve is 60 percent open.",
+  "exKo": "제어 밸브가 60% 열려 있다.",
+  "order": [
+   "그 [제어 밸브]는",
+   "60% 열려 있다"
+  ],
+  "set": "engineering",
+  "rank": 51,
+  "tag": "equipment",
+  "note": "CV로 줄여 씀"
+ },
+ {
+  "id": "en0052",
+  "w": "check valve",
+  "pos": "n.",
+  "ko": "체크 밸브; 역지 밸브",
+  "ex": "A check valve stops backflow into the pump.",
+  "exKo": "체크 밸브는 펌프로의 역류를 막는다.",
+  "order": [
+   "[체크 밸브]는",
+   "막는다",
+   "역류를",
+   "펌프로의"
+  ],
+  "set": "engineering",
+  "rank": 52,
+  "tag": "equipment",
+  "note": "NRV(non-return valve)라고도 함"
+ },
+ {
+  "id": "en0053",
+  "w": "ball valve",
+  "pos": "n.",
+  "ko": "볼 밸브",
+  "ex": "Close the ball valve slowly.",
+  "exKo": "볼 밸브를 천천히 잠그세요.",
+  "order": [
+   "잠그세요",
+   "그 [볼 밸브]를",
+   "천천히"
+  ],
+  "set": "engineering",
+  "rank": 53,
+  "tag": "equipment",
+  "note": "90도 돌려서 열고 닫음"
+ },
+ {
+  "id": "en0054",
+  "w": "gate valve",
+  "pos": "n.",
+  "ko": "게이트 밸브",
+  "ex": "A gate valve should be fully open or fully closed.",
+  "exKo": "게이트 밸브는 완전히 열거나 완전히 닫아야 한다.",
+  "order": [
+   "[게이트 밸브]는",
+   "완전히 열려 있거나",
+   "완전히 닫혀 있어야 한다"
+  ],
+  "set": "engineering",
+  "rank": 54,
+  "tag": "equipment",
+  "note": "유량 조절용이 아님"
+ },
+ {
+  "id": "en0055",
+  "w": "globe valve",
+  "pos": "n.",
+  "ko": "글로브 밸브",
+  "ex": "We use a globe valve to control the flow.",
+  "exKo": "유량 조절에는 글로브 밸브를 쓴다.",
+  "order": [
+   "우리는",
+   "쓴다",
+   "[글로브 밸브]를",
+   "유량을 조절하기 위해"
+  ],
+  "set": "engineering",
+  "rank": 55,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0056",
+  "w": "butterfly valve",
+  "pos": "n.",
+  "ko": "버터플라이 밸브",
+  "ex": "The butterfly valve on the water line is stuck.",
+  "exKo": "물 배관의 버터플라이 밸브가 꽉 끼어 안 움직인다.",
+  "order": [
+   "그 [버터플라이 밸브]는",
+   "물 배관의",
+   "꽉 끼어 있다"
+  ],
+  "set": "engineering",
+  "rank": 56,
+  "tag": "equipment",
+  "note": "stuck: 꽉 끼어 안 움직이는"
+ },
+ {
+  "id": "en0057",
+  "w": "safety valve",
+  "pos": "n.",
+  "ko": "안전 밸브",
+  "ex": "The safety valve opens at 10 bar.",
+  "exKo": "안전 밸브는 10 bar에서 열린다.",
+  "order": [
+   "그 [안전 밸브]는",
+   "열린다",
+   "10 bar에서"
+  ],
+  "set": "engineering",
+  "rank": 57,
+  "tag": "safety",
+  "note": "PSV로 줄여 씀"
+ },
+ {
+  "id": "en0058",
+  "w": "relief valve",
+  "pos": "n.",
+  "ko": "릴리프 밸브; 압력 방출 밸브",
+  "ex": "The relief valve lifted during the reaction.",
+  "exKo": "반응 중에 릴리프 밸브가 열렸다.",
+  "order": [
+   "그 [릴리프 밸브]가",
+   "열렸다",
+   "반응 중에"
+  ],
+  "set": "engineering",
+  "rank": 58,
+  "tag": "safety",
+  "note": "lift: (밸브가) 열리다"
+ },
+ {
+  "id": "en0059",
+  "w": "rupture disc",
+  "pos": "n.",
+  "ko": "파열판",
+  "ex": "The rupture disc broke because of overpressure.",
+  "exKo": "과압 때문에 파열판이 터졌다.",
+  "order": [
+   "그 [파열판]이",
+   "터졌다",
+   "과압 때문에"
+  ],
+  "set": "engineering",
+  "rank": 59,
+  "tag": "safety",
+  "note": "rupture disk로도 씀"
+ },
+ {
+  "id": "en0060",
+  "w": "overpressure",
+  "pos": "n.",
+  "ko": "과압",
+  "ex": "The relief valve protects the vessel from overpressure.",
+  "exKo": "릴리프 밸브는 용기를 과압으로부터 보호한다.",
+  "order": [
+   "그 릴리프 밸브는",
+   "보호한다",
+   "용기를",
+   "[과압]으로부터"
+  ],
+  "set": "engineering",
+  "rank": 60,
+  "tag": "safety"
+ },
+ {
+  "id": "en0061",
+  "w": "actuator",
+  "pos": "n.",
+  "ko": "구동기; 액추에이터",
+  "ex": "The valve actuator needs air to move.",
+  "exKo": "밸브 액추에이터는 움직이려면 공기가 필요하다.",
+  "order": [
+   "그 밸브 [액추에이터]는",
+   "필요하다",
+   "공기가",
+   "움직이기 위해"
+  ],
+  "set": "engineering",
+  "rank": 61,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0062",
+  "w": "solenoid valve",
+  "pos": "n.",
+  "ko": "솔레노이드 밸브; 전자 밸브",
+  "ex": "The solenoid valve opens when the signal comes in.",
+  "exKo": "신호가 들어오면 솔레노이드 밸브가 열린다.",
+  "order": [
+   "그 [솔레노이드 밸브]는",
+   "열린다",
+   "신호가 들어올 때"
+  ],
+  "set": "engineering",
+  "rank": 62,
+  "tag": "equipment",
+  "note": "SOV로 줄여 씀"
+ },
+ {
+  "id": "en0063",
+  "w": "centrifugal pump",
+  "pos": "n.",
+  "ko": "원심 펌프",
+  "ex": "Most of our pumps are centrifugal pumps.",
+  "f": "centrifugal pumps",
+  "exKo": "우리 펌프 대부분은 원심 펌프다.",
+  "order": [
+   "대부분은",
+   "우리 펌프의",
+   "[원심 펌프]이다"
+  ],
+  "set": "engineering",
+  "rank": 63,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0064",
+  "w": "cavitation",
+  "pos": "n.",
+  "ko": "캐비테이션; 공동 현상",
+  "ex": "The noise from the pump is caused by cavitation.",
+  "exKo": "펌프 소음은 캐비테이션 때문이다.",
+  "order": [
+   "그 소음은",
+   "펌프로부터의",
+   "생긴다",
+   "[캐비테이션] 때문에"
+  ],
+  "set": "engineering",
+  "rank": 64,
+  "tag": "equipment",
+  "note": "흡입 압력이 부족하면 생김"
+ },
+ {
+  "id": "en0065",
+  "w": "NPSH",
+  "pos": "abbr.",
+  "ko": "유효 흡입 수두",
+  "ex": "We do not have enough NPSH, so the pump cavitates.",
+  "exKo": "NPSH가 부족해서 펌프에 캐비테이션이 생긴다.",
+  "order": [
+   "우리는",
+   "가지고 있지 않다",
+   "충분한 [유효 흡입 수두]를",
+   "그래서 펌프에 캐비테이션이 생긴다"
+  ],
+  "set": "engineering",
+  "rank": 65,
+  "tag": "equipment",
+  "note": "Net Positive Suction Head"
+ },
+ {
+  "id": "en0066",
+  "w": "suction",
+  "pos": "n.",
+  "ko": "흡입(측)",
+  "ex": "Check the strainer on the pump suction.",
+  "exKo": "펌프 흡입 측 스트레이너를 점검하세요.",
+  "order": [
+   "점검하세요",
+   "스트레이너를",
+   "펌프 [흡입] 측의"
+  ],
+  "set": "engineering",
+  "rank": 66,
+  "tag": "flow",
+  "note": "discharge: 토출(측)"
+ },
+ {
+  "id": "en0067",
+  "w": "mechanical seal",
+  "pos": "n.",
+  "ko": "메커니컬 실",
+  "ex": "The mechanical seal is leaking, so we need to change it.",
+  "exKo": "메커니컬 실이 새서 교체해야 한다.",
+  "order": [
+   "그 [메커니컬 실]이",
+   "새고 있다",
+   "그래서 우리는 교체해야 한다",
+   "그것을"
+  ],
+  "set": "engineering",
+  "rank": 67,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0068",
+  "w": "impeller",
+  "pos": "n.",
+  "ko": "임펠러; 회전 날개",
+  "ex": "The impeller was damaged by a small stone.",
+  "exKo": "작은 돌 때문에 임펠러가 손상됐다.",
+  "order": [
+   "그 [임펠러]는",
+   "손상됐다",
+   "작은 돌에 의해"
+  ],
+  "set": "engineering",
+  "rank": 68,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0069",
+  "w": "inlet",
+  "pos": "n.",
+  "ko": "입구; 유입구",
+  "ex": "The inlet temperature is 25 degrees.",
+  "exKo": "입구 온도는 25도이다.",
+  "order": [
+   "그 [입구] 온도는",
+   "25도이다"
+  ],
+  "set": "engineering",
+  "rank": 69,
+  "tag": "flow",
+  "note": "outlet: 출구"
+ },
+ {
+  "id": "en0070",
+  "w": "header",
+  "pos": "n.",
+  "ko": "헤더; 주 배관",
+  "ex": "All the steam lines come from the main header.",
+  "exKo": "모든 스팀 라인은 메인 헤더에서 나온다.",
+  "order": [
+   "모든 스팀 라인은",
+   "나온다",
+   "메인 [헤더]로부터"
+  ],
+  "set": "engineering",
+  "rank": 70,
+  "tag": "flow",
+  "note": "문서의 '머리글' 뜻도 있음"
+ },
+ {
+  "id": "en0071",
+  "w": "flange",
+  "pos": "n.",
+  "ko": "플랜지",
+  "ex": "Tighten the bolts on the flange evenly.",
+  "exKo": "플랜지 볼트를 고르게 조이세요.",
+  "order": [
+   "조이세요",
+   "볼트들을",
+   "[플랜지]의",
+   "고르게"
+  ],
+  "set": "engineering",
+  "rank": 71,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0072",
+  "w": "gasket",
+  "pos": "n.",
+  "ko": "개스킷",
+  "ex": "We replaced the gasket, but the flange still leaks.",
+  "exKo": "개스킷을 교체했지만 플랜지에서 아직 샌다.",
+  "order": [
+   "우리는",
+   "교체했다",
+   "그 [개스킷]을",
+   "하지만 플랜지가 아직 샌다"
+  ],
+  "set": "engineering",
+  "rank": 72,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0073",
+  "w": "nozzle",
+  "pos": "n.",
+  "ko": "노즐",
+  "ex": "Connect the hose to the bottom nozzle.",
+  "exKo": "호스를 하단 노즐에 연결하세요.",
+  "order": [
+   "연결하세요",
+   "호스를",
+   "하단 [노즐]에"
+  ],
+  "set": "engineering",
+  "rank": 73,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0074",
+  "w": "piping",
+  "pos": "n.",
+  "ko": "배관",
+  "ex": "The piping around the pump needs better support.",
+  "exKo": "펌프 주변 배관은 지지를 보강해야 한다.",
+  "order": [
+   "그 [배관]은",
+   "펌프 주변의",
+   "필요하다",
+   "더 나은 지지가"
+  ],
+  "set": "engineering",
+  "rank": 74,
+  "tag": "equipment",
+  "note": "pipe: 관 하나 · piping: 배관 전체"
+ },
+ {
+  "id": "en0075",
+  "w": "insulation",
+  "pos": "n.",
+  "ko": "보온재; 단열(재)",
+  "ex": "The insulation on the steam line is damaged.",
+  "exKo": "스팀 라인의 보온재가 손상됐다.",
+  "order": [
+   "그 [보온재]는",
+   "스팀 라인의",
+   "손상됐다"
+  ],
+  "set": "engineering",
+  "rank": 75,
+  "tag": "heat",
+  "note": "insulate(동사) · 전기 '절연'도 같은 단어"
+ },
+ {
+  "id": "en0076",
+  "w": "baffle",
+  "pos": "n.",
+  "ko": "배플; 방해판",
+  "ex": "Baffles in the tank help the mixing.",
+  "f": "Baffles",
+  "exKo": "탱크 안 배플이 혼합을 돕는다.",
+  "order": [
+   "[배플]은",
+   "탱크 안의",
+   "돕는다",
+   "혼합을"
+  ],
+  "set": "engineering",
+  "rank": 76,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0077",
+  "w": "evaporator",
+  "pos": "n.",
+  "ko": "증발기",
+  "ex": "We concentrate the solution in the evaporator.",
+  "exKo": "증발기에서 용액을 농축한다.",
+  "order": [
+   "우리는",
+   "농축한다",
+   "용액을",
+   "[증발기]에서"
+  ],
+  "set": "engineering",
+  "rank": 77,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0078",
+  "w": "crystallization",
+  "pos": "n.",
+  "ko": "결정화",
+  "ex": "Slow cooling gives better crystallization.",
+  "exKo": "천천히 냉각하면 결정화가 잘 된다.",
+  "order": [
+   "느린 냉각은",
+   "준다",
+   "더 좋은 [결정화]를"
+  ],
+  "set": "engineering",
+  "rank": 78,
+  "tag": "equipment",
+  "note": "crystallize(동사) · crystallizer: 결정화기"
+ },
+ {
+  "id": "en0079",
+  "w": "extraction",
+  "pos": "n.",
+  "ko": "추출",
+  "ex": "We use extraction to remove the impurity.",
+  "exKo": "불순물을 제거하기 위해 추출을 한다.",
+  "order": [
+   "우리는",
+   "사용한다",
+   "[추출]을",
+   "불순물을 제거하기 위해"
+  ],
+  "set": "engineering",
+  "rank": 79,
+  "tag": "equipment",
+  "note": "extract(동사): 추출하다"
+ },
+ {
+  "id": "en0080",
+  "w": "impurity",
+  "pos": "n.",
+  "ko": "불순물",
+  "ex": "The main impurity comes from the raw material.",
+  "exKo": "주요 불순물은 원료에서 온다.",
+  "order": [
+   "그 주요 [불순물]은",
+   "온다",
+   "원료로부터"
+  ],
+  "set": "engineering",
+  "rank": 80,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0081",
+  "w": "purity",
+  "pos": "n.",
+  "ko": "순도",
+  "ex": "The purity of the final product is 99.5 percent.",
+  "exKo": "최종 제품의 순도는 99.5%이다.",
+  "order": [
+   "그 [순도]는",
+   "최종 제품의",
+   "99.5%이다"
+  ],
+  "set": "engineering",
+  "rank": 81,
+  "tag": "properties",
+  "note": "pure: 순수한"
+ },
+ {
+  "id": "en0082",
+  "w": "byproduct",
+  "pos": "n.",
+  "ko": "부산물",
+  "ex": "We can sell this byproduct to another company.",
+  "exKo": "이 부산물은 다른 회사에 팔 수 있다.",
+  "order": [
+   "우리는",
+   "팔 수 있다",
+   "이 [부산물]을",
+   "다른 회사에"
+  ],
+  "set": "engineering",
+  "rank": 82,
+  "tag": "reaction",
+  "note": "by-product로도 씀"
+ },
+ {
+  "id": "en0083",
+  "w": "solvent",
+  "pos": "n.",
+  "ko": "용매; 용제",
+  "ex": "We recover the solvent and use it again.",
+  "exKo": "용제를 회수해서 다시 사용한다.",
+  "order": [
+   "우리는",
+   "회수한다",
+   "그 [용제]를",
+   "그리고 다시 사용한다"
+  ],
+  "set": "engineering",
+  "rank": 83,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0084",
+  "w": "reagent",
+  "pos": "n.",
+  "ko": "시약",
+  "ex": "Add the reagent slowly over 30 minutes.",
+  "exKo": "시약을 30분에 걸쳐 천천히 넣으세요.",
+  "order": [
+   "넣으세요",
+   "그 [시약]을",
+   "천천히",
+   "30분에 걸쳐"
+  ],
+  "set": "engineering",
+  "rank": 84,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0085",
+  "w": "additive",
+  "pos": "n.",
+  "ko": "첨가제",
+  "ex": "We add a small amount of additive to stop foaming.",
+  "exKo": "거품을 막기 위해 첨가제를 소량 넣는다.",
+  "order": [
+   "우리는",
+   "넣는다",
+   "소량의 [첨가제]를",
+   "거품을 막기 위해"
+  ],
+  "set": "engineering",
+  "rank": 85,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0086",
+  "w": "selectivity",
+  "pos": "n.",
+  "ko": "선택도; 선택성",
+  "ex": "The new catalyst gives better selectivity.",
+  "exKo": "새 촉매는 선택도가 더 좋다.",
+  "order": [
+   "새 촉매는",
+   "준다",
+   "더 좋은 [선택도]를"
+  ],
+  "set": "engineering",
+  "rank": 86,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0087",
+  "w": "reaction time",
+  "pos": "n.",
+  "ko": "반응 시간",
+  "ex": "We cut the reaction time from 8 to 6 hours.",
+  "exKo": "반응 시간을 8시간에서 6시간으로 줄였다.",
+  "order": [
+   "우리는",
+   "줄였다",
+   "그 [반응 시간]을",
+   "8시간에서 6시간으로"
+  ],
+  "set": "engineering",
+  "rank": 87,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0088",
+  "w": "reaction rate",
+  "pos": "n.",
+  "ko": "반응 속도",
+  "ex": "The reaction rate doubles with every 10 degrees.",
+  "exKo": "반응 속도는 10도마다 두 배가 된다.",
+  "order": [
+   "그 [반응 속도]는",
+   "두 배가 된다",
+   "10도마다"
+  ],
+  "set": "engineering",
+  "rank": 88,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0089",
+  "w": "exothermic",
+  "pos": "adj.",
+  "ko": "발열의",
+  "ex": "This reaction is very exothermic, so add the acid slowly.",
+  "exKo": "이 반응은 발열이 심하니 산을 천천히 넣으세요.",
+  "order": [
+   "이 반응은",
+   "매우 [발열성]이다",
+   "그러니 넣으세요",
+   "산을 천천히"
+  ],
+  "set": "engineering",
+  "rank": 89,
+  "tag": "reaction",
+  "note": "endothermic: 흡열의"
+ },
+ {
+  "id": "en0090",
+  "w": "endothermic",
+  "pos": "adj.",
+  "ko": "흡열의",
+  "ex": "The reaction is endothermic, so we need to heat it.",
+  "exKo": "반응이 흡열이라서 가열해야 한다.",
+  "order": [
+   "그 반응은",
+   "[흡열성]이다",
+   "그래서 우리는 가열해야 한다",
+   "그것을"
+  ],
+  "set": "engineering",
+  "rank": 90,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0091",
+  "w": "runaway reaction",
+  "pos": "n.",
+  "ko": "폭주 반응",
+  "ex": "Good cooling prevents a runaway reaction.",
+  "exKo": "냉각을 잘하면 폭주 반응을 막을 수 있다.",
+  "order": [
+   "좋은 냉각은",
+   "막는다",
+   "[폭주 반응]을"
+  ],
+  "set": "engineering",
+  "rank": 91,
+  "tag": "safety"
+ },
+ {
+  "id": "en0092",
+  "w": "quench",
+  "pos": "v.",
+  "ko": "급랭하다; (반응을) 정지시키다",
+  "ex": "Quench the reaction with cold water.",
+  "exKo": "찬물로 반응을 정지시키세요.",
+  "order": [
+   "[정지시키세요]",
+   "그 반응을",
+   "찬물로"
+  ],
+  "set": "engineering",
+  "rank": 92,
+  "tag": "reaction",
+  "note": "quenching: 켄칭"
+ },
+ {
+  "id": "en0093",
+  "w": "stoichiometry",
+  "pos": "n.",
+  "ko": "화학량론; 몰비 계산",
+  "ex": "Check the stoichiometry before you order the raw materials.",
+  "exKo": "원료를 주문하기 전에 화학량론을 확인하세요.",
+  "order": [
+   "확인하세요",
+   "그 [화학량론]을",
+   "원료를 주문하기 전에"
+  ],
+  "set": "engineering",
+  "rank": 93,
+  "tag": "reaction",
+  "note": "stoichiometric ratio: 당량비"
+ },
+ {
+  "id": "en0094",
+  "w": "limiting reagent",
+  "pos": "n.",
+  "ko": "한계 시약",
+  "ex": "The acid is the limiting reagent in this reaction.",
+  "exKo": "이 반응에서 산이 한계 시약이다.",
+  "order": [
+   "그 산이",
+   "[한계 시약]이다",
+   "이 반응에서"
+  ],
+  "set": "engineering",
+  "rank": 94,
+  "tag": "reaction",
+  "note": "먼저 다 써 버리는 원료"
+ },
+ {
+  "id": "en0095",
+  "w": "batch size",
+  "pos": "n.",
+  "ko": "배치 크기",
+  "ex": "The batch size is 2 tons.",
+  "exKo": "배치 크기는 2톤이다.",
+  "order": [
+   "그 [배치 크기]는",
+   "2톤이다"
+  ],
+  "set": "engineering",
+  "rank": 95,
+  "tag": "operation"
+ },
+ {
+  "id": "en0096",
+  "w": "batch record",
+  "pos": "n.",
+  "ko": "배치 기록서",
+  "ex": "The operator fills in the batch record during the run.",
+  "exKo": "운전원이 운전 중에 배치 기록서를 작성한다.",
+  "order": [
+   "그 운전원이",
+   "작성한다",
+   "그 [배치 기록서]를",
+   "운전 중에"
+  ],
+  "set": "engineering",
+  "rank": 96,
+  "tag": "documents",
+  "note": "BMR(Batch Manufacturing Record)"
+ },
+ {
+  "id": "en0097",
+  "w": "logbook",
+  "pos": "n.",
+  "ko": "운전 일지; 기록부",
+  "ex": "Write the event in the shift logbook.",
+  "exKo": "그 일을 교대 일지에 적으세요.",
+  "order": [
+   "적으세요",
+   "그 일을",
+   "교대 [일지]에"
+  ],
+  "set": "engineering",
+  "rank": 97,
+  "tag": "documents"
+ },
+ {
+  "id": "en0098",
+  "w": "operating manual",
+  "pos": "n.",
+  "ko": "운전 매뉴얼",
+  "ex": "Follow the operating manual for the start-up steps.",
+  "exKo": "가동 단계는 운전 매뉴얼을 따르세요.",
+  "order": [
+   "따르세요",
+   "그 [운전 매뉴얼]을",
+   "가동 단계를 위해"
+  ],
+  "set": "engineering",
+  "rank": 98,
+  "tag": "documents"
+ },
+ {
+  "id": "en0099",
+  "w": "PLC",
+  "pos": "abbr.",
+  "ko": "PLC 제어기",
+  "ex": "The PLC sends a signal to stop the motor.",
+  "exKo": "PLC가 모터를 멈추라는 신호를 보낸다.",
+  "order": [
+   "그 [PLC]가",
+   "보낸다",
+   "신호를",
+   "모터를 멈추라는"
+  ],
+  "set": "engineering",
+  "rank": 99,
+  "tag": "operation",
+  "note": "Programmable Logic Controller"
+ },
+ {
+  "id": "en0100",
+  "w": "DCS",
+  "pos": "abbr.",
+  "ko": "분산 제어 시스템",
+  "ex": "The operator watches the plant on the DCS screen.",
+  "exKo": "운전원이 DCS 화면으로 공장을 감시한다.",
+  "order": [
+   "그 운전원은",
+   "감시한다",
+   "공장을",
+   "[DCS] 화면으로"
+  ],
+  "set": "engineering",
+  "rank": 100,
+  "tag": "operation",
+  "note": "Distributed Control System"
+ },
+ {
+  "id": "en0101",
+  "w": "control room",
+  "pos": "n.",
+  "ko": "조정실; 제어실",
+  "ex": "Call the control room before you start the pump.",
+  "exKo": "펌프를 켜기 전에 조정실에 연락하세요.",
+  "order": [
+   "연락하세요",
+   "[조정실]에",
+   "펌프를 켜기 전에"
+  ],
+  "set": "engineering",
+  "rank": 101,
+  "tag": "operation"
+ },
+ {
+  "id": "en0102",
+  "w": "field operator",
+  "pos": "n.",
+  "ko": "현장 운전원",
+  "ex": "The field operator checks the pumps every two hours.",
+  "exKo": "현장 운전원이 2시간마다 펌프를 점검한다.",
+  "order": [
+   "그 [현장 운전원]은",
+   "점검한다",
+   "펌프들을",
+   "2시간마다"
+  ],
+  "set": "engineering",
+  "rank": 102,
+  "tag": "operation",
+  "note": "board operator: 조정실 운전원"
+ },
+ {
+  "id": "en0103",
+  "w": "manual mode",
+  "pos": "n.",
+  "ko": "수동 모드",
+  "ex": "Put the valve in manual mode and open it to 30 percent.",
+  "exKo": "밸브를 수동 모드로 놓고 30%까지 여세요.",
+  "order": [
+   "놓으세요",
+   "밸브를",
+   "[수동 모드]로",
+   "그리고 30%까지 여세요"
+  ],
+  "set": "engineering",
+  "rank": 103,
+  "tag": "operation",
+  "note": "auto mode: 자동 모드"
+ },
+ {
+  "id": "en0104",
+  "w": "control loop",
+  "pos": "n.",
+  "ko": "제어 루프",
+  "ex": "This control loop is not stable, so we need to tune it.",
+  "exKo": "이 제어 루프는 불안정해서 튜닝이 필요하다.",
+  "order": [
+   "이 [제어 루프]는",
+   "안정적이지 않다",
+   "그래서 우리는 튜닝해야 한다",
+   "그것을"
+  ],
+  "set": "engineering",
+  "rank": 104,
+  "tag": "operation",
+  "note": "tune: (PID 값을) 조정하다"
+ },
+ {
+  "id": "en0105",
+  "w": "high alarm",
+  "pos": "n.",
+  "ko": "상한 경보",
+  "ex": "The tank level hit the high alarm.",
+  "exKo": "탱크 레벨이 상한 경보에 도달했다.",
+  "order": [
+   "탱크 레벨이",
+   "도달했다",
+   "[상한 경보]에"
+  ],
+  "set": "engineering",
+  "rank": 105,
+  "tag": "operation",
+  "note": "HH: 상상한 경보"
+ },
+ {
+  "id": "en0106",
+  "w": "low alarm",
+  "pos": "n.",
+  "ko": "하한 경보",
+  "ex": "The low alarm on the cooling water came on.",
+  "exKo": "냉각수 하한 경보가 울렸다.",
+  "order": [
+   "그 [하한 경보]가",
+   "냉각수의",
+   "울렸다"
+  ],
+  "set": "engineering",
+  "rank": 106,
+  "tag": "operation",
+  "note": "LL: 하하한 경보"
+ },
+ {
+  "id": "en0107",
+  "w": "emergency stop",
+  "pos": "n.",
+  "ko": "비상 정지",
+  "ex": "Press the emergency stop if anything goes wrong.",
+  "exKo": "문제가 생기면 비상 정지 버튼을 누르세요.",
+  "order": [
+   "누르세요",
+   "[비상 정지]를",
+   "무엇이든 잘못되면"
+  ],
+  "set": "engineering",
+  "rank": 107,
+  "tag": "safety",
+  "note": "E-stop으로 줄여 씀"
+ },
+ {
+  "id": "en0108",
+  "w": "lockout",
+  "pos": "n.",
+  "ko": "잠금 (장치)",
+  "ex": "Put a lockout on the breaker before maintenance.",
+  "exKo": "정비 전에 차단기에 잠금 장치를 하세요.",
+  "order": [
+   "하세요",
+   "[잠금 장치]를",
+   "차단기에",
+   "정비 전에"
+  ],
+  "set": "engineering",
+  "rank": 108,
+  "tag": "safety",
+  "note": "lock out(동사): 잠가서 못 쓰게 하다"
+ },
+ {
+  "id": "en0109",
+  "w": "LOTO",
+  "pos": "abbr.",
+  "ko": "잠금·표지 부착",
+  "ex": "Do LOTO on the pump before you open it.",
+  "exKo": "펌프를 열기 전에 LOTO를 하세요.",
+  "order": [
+   "하세요",
+   "[잠금·표지 부착]을",
+   "펌프에",
+   "열기 전에"
+  ],
+  "set": "engineering",
+  "rank": 109,
+  "tag": "safety",
+  "note": "lockout/tagout"
+ },
+ {
+  "id": "en0110",
+  "w": "permit to work",
+  "pos": "n.",
+  "ko": "작업 허가(서)",
+  "ex": "You need a permit to work for this job.",
+  "exKo": "이 작업에는 작업 허가서가 필요하다.",
+  "order": [
+   "당신은",
+   "필요하다",
+   "[작업 허가서]가",
+   "이 작업을 위해"
+  ],
+  "set": "engineering",
+  "rank": 110,
+  "tag": "safety",
+  "note": "PTW로 줄여 씀"
+ },
+ {
+  "id": "en0111",
+  "w": "hot work",
+  "pos": "n.",
+  "ko": "화기 작업",
+  "ex": "Hot work is not allowed near the solvent tank.",
+  "exKo": "용제 탱크 근처에서는 화기 작업이 금지다.",
+  "order": [
+   "[화기 작업]은",
+   "허용되지 않는다",
+   "용제 탱크 근처에서"
+  ],
+  "set": "engineering",
+  "rank": 111,
+  "tag": "safety",
+  "note": "용접·절단처럼 불꽃이 생기는 작업"
+ },
+ {
+  "id": "en0112",
+  "w": "confined space",
+  "pos": "n.",
+  "ko": "밀폐 공간",
+  "ex": "Check the oxygen level before you enter a confined space.",
+  "exKo": "밀폐 공간에 들어가기 전에 산소 농도를 확인하세요.",
+  "order": [
+   "확인하세요",
+   "산소 농도를",
+   "들어가기 전에",
+   "[밀폐 공간]에"
+  ],
+  "set": "engineering",
+  "rank": 112,
+  "tag": "safety"
+ },
+ {
+  "id": "en0113",
+  "w": "flammable",
+  "pos": "adj.",
+  "ko": "인화성의; 가연성의",
+  "ex": "Keep flammable liquids in the yellow cabinet.",
+  "exKo": "인화성 액체는 노란 캐비닛에 보관하세요.",
+  "order": [
+   "보관하세요",
+   "[인화성] 액체를",
+   "노란 캐비닛에"
+  ],
+  "set": "engineering",
+  "rank": 113,
+  "tag": "safety",
+  "note": "inflammable도 같은 뜻 (불연성 아님!)"
+ },
+ {
+  "id": "en0114",
+  "w": "explosive",
+  "pos": "adj. / n.",
+  "ko": "폭발성의; 폭발물",
+  "ex": "This dust can be explosive in the air.",
+  "exKo": "이 분진은 공기 중에서 폭발할 수 있다.",
+  "order": [
+   "이 분진은",
+   "[폭발성]일 수 있다",
+   "공기 중에서"
+  ],
+  "set": "engineering",
+  "rank": 114,
+  "tag": "safety",
+  "note": "explosion: 폭발"
+ },
+ {
+  "id": "en0115",
+  "w": "near miss",
+  "pos": "n.",
+  "ko": "아차 사고",
+  "ex": "Please report every near miss to the safety team.",
+  "exKo": "모든 아차 사고를 안전팀에 보고하세요.",
+  "order": [
+   "보고하세요",
+   "모든 [아차 사고]를",
+   "안전팀에"
+  ],
+  "set": "engineering",
+  "rank": 115,
+  "tag": "safety"
+ },
+ {
+  "id": "en0116",
+  "w": "spill",
+  "pos": "n. / v.",
+  "ko": "유출; 엎지르다",
+  "ex": "Clean up the spill with the absorbent pads.",
+  "exKo": "흡착 패드로 유출물을 치우세요.",
+  "order": [
+   "치우세요",
+   "그 [유출물]을",
+   "흡착 패드로"
+  ],
+  "set": "engineering",
+  "rank": 116,
+  "tag": "safety",
+  "note": "spill kit: 유출 대응 키트"
+ },
+ {
+  "id": "en0117",
+  "w": "safety shower",
+  "pos": "n.",
+  "ko": "안전 샤워기",
+  "ex": "The safety shower is next to the acid tank.",
+  "exKo": "안전 샤워기는 산 탱크 옆에 있다.",
+  "order": [
+   "그 [안전 샤워기]는",
+   "있다",
+   "산 탱크 옆에"
+  ],
+  "set": "engineering",
+  "rank": 117,
+  "tag": "safety"
+ },
+ {
+  "id": "en0118",
+  "w": "eyewash",
+  "pos": "n.",
+  "ko": "세안기",
+  "ex": "If acid gets in your eyes, use the eyewash right away.",
+  "exKo": "산이 눈에 들어가면 바로 세안기를 쓰세요.",
+  "order": [
+   "만약 산이 눈에 들어가면",
+   "쓰세요",
+   "그 [세안기]를",
+   "바로"
+  ],
+  "set": "engineering",
+  "rank": 118,
+  "tag": "safety",
+  "note": "eyewash station"
+ },
+ {
+  "id": "en0119",
+  "w": "respirator",
+  "pos": "n.",
+  "ko": "방독면; 호흡 보호구",
+  "ex": "Wear a respirator when you open the drum.",
+  "exKo": "드럼을 열 때 방독면을 착용하세요.",
+  "order": [
+   "착용하세요",
+   "[방독면]을",
+   "드럼을 열 때"
+  ],
+  "set": "engineering",
+  "rank": 119,
+  "tag": "safety",
+  "note": "dust mask: 방진 마스크"
+ },
+ {
+  "id": "en0120",
+  "w": "safety goggles",
+  "pos": "n.",
+  "ko": "보안경",
+  "ex": "Safety goggles are required in the plant.",
+  "exKo": "공장에서는 보안경 착용이 필수다.",
+  "order": [
+   "[보안경]은",
+   "필수이다",
+   "공장 안에서"
+  ],
+  "set": "engineering",
+  "rank": 120,
+  "tag": "safety",
+  "note": "safety glasses: 안경형 보안경"
+ },
+ {
+  "id": "en0121",
+  "w": "hard hat",
+  "pos": "n.",
+  "ko": "안전모",
+  "ex": "Don't forget your hard hat.",
+  "exKo": "안전모 잊지 마세요.",
+  "order": [
+   "잊지 마세요",
+   "당신의 [안전모]를"
+  ],
+  "set": "engineering",
+  "rank": 121,
+  "tag": "safety",
+  "note": "helmet이라고도 함"
+ },
+ {
+  "id": "en0122",
+  "w": "HAZOP",
+  "pos": "abbr.",
+  "ko": "위험과 운전성 분석",
+  "ex": "The HAZOP for the new line is next week.",
+  "exKo": "새 라인 HAZOP은 다음 주다.",
+  "order": [
+   "그 [HAZOP]은",
+   "새 라인을 위한",
+   "다음 주이다"
+  ],
+  "set": "engineering",
+  "rank": 122,
+  "tag": "safety",
+  "note": "Hazard and Operability study"
+ },
+ {
+  "id": "en0123",
+  "w": "leak test",
+  "pos": "n.",
+  "ko": "누설 시험",
+  "ex": "We did a leak test with nitrogen at 5 bar.",
+  "exKo": "5 bar 질소로 누설 시험을 했다.",
+  "order": [
+   "우리는",
+   "했다",
+   "[누설 시험]을",
+   "질소로",
+   "5 bar에서"
+  ],
+  "set": "engineering",
+  "rank": 123,
+  "tag": "operation"
+ },
+ {
+  "id": "en0124",
+  "w": "pressure test",
+  "pos": "n.",
+  "ko": "압력 시험; 내압 시험",
+  "ex": "The new piping passed the pressure test.",
+  "exKo": "새 배관이 압력 시험을 통과했다.",
+  "order": [
+   "새 배관이",
+   "통과했다",
+   "그 [압력 시험]을"
+  ],
+  "set": "engineering",
+  "rank": 124,
+  "tag": "operation",
+  "note": "hydrotest: 수압 시험"
+ },
+ {
+  "id": "en0125",
+  "w": "design pressure",
+  "pos": "n.",
+  "ko": "설계 압력",
+  "ex": "The design pressure of this vessel is 6 bar.",
+  "exKo": "이 용기의 설계 압력은 6 bar이다.",
+  "order": [
+   "그 [설계 압력]은",
+   "이 용기의",
+   "6 bar이다"
+  ],
+  "set": "engineering",
+  "rank": 125,
+  "tag": "equipment",
+  "note": "operating pressure: 운전 압력"
+ },
+ {
+  "id": "en0126",
+  "w": "operating temperature",
+  "pos": "n.",
+  "ko": "운전 온도",
+  "ex": "The normal operating temperature is 120 degrees.",
+  "exKo": "정상 운전 온도는 120도이다.",
+  "order": [
+   "정상 [운전 온도]는",
+   "120도이다"
+  ],
+  "set": "engineering",
+  "rank": 126,
+  "tag": "operation",
+  "note": "design temperature: 설계 온도"
+ },
+ {
+  "id": "en0127",
+  "w": "turnaround",
+  "pos": "n.",
+  "ko": "정기 보수; 대정비",
+  "ex": "We will replace the trays during the turnaround.",
+  "exKo": "정기 보수 때 트레이를 교체할 것이다.",
+  "order": [
+   "우리는",
+   "교체할 것이다",
+   "트레이들을",
+   "[정기 보수] 동안"
+  ],
+  "set": "engineering",
+  "rank": 127,
+  "tag": "operation",
+  "note": "TA로 줄여 씀 · turnaround time과 다름"
+ },
+ {
+  "id": "en0128",
+  "w": "preventive maintenance",
+  "pos": "n.",
+  "ko": "예방 정비",
+  "ex": "Preventive maintenance is cheaper than a breakdown.",
+  "exKo": "예방 정비가 고장보다 싸다.",
+  "order": [
+   "[예방 정비]는",
+   "더 싸다",
+   "고장보다"
+  ],
+  "set": "engineering",
+  "rank": 128,
+  "tag": "operation",
+  "note": "PM으로 줄여 씀"
+ },
+ {
+  "id": "en0129",
+  "w": "fouling",
+  "pos": "n.",
+  "ko": "파울링; 표면 오염",
+  "ex": "Fouling in the tubes lowers the heat transfer.",
+  "exKo": "튜브 안 파울링이 열전달을 낮춘다.",
+  "order": [
+   "[파울링]은",
+   "튜브 안의",
+   "낮춘다",
+   "열전달을"
+  ],
+  "set": "engineering",
+  "rank": 129,
+  "tag": "heat",
+  "note": "foul: 오염시키다"
+ },
+ {
+  "id": "en0130",
+  "w": "clog",
+  "pos": "v.",
+  "ko": "막히다; 막다",
+  "ex": "The filter is clogged again.",
+  "f": "clogged",
+  "exKo": "필터가 또 막혔다.",
+  "order": [
+   "그 필터가",
+   "[막혀] 있다",
+   "또"
+  ],
+  "set": "engineering",
+  "rank": 130,
+  "tag": "flow",
+  "note": "plugged와 같은 뜻"
+ },
+ {
+  "id": "en0131",
+  "w": "blockage",
+  "pos": "n.",
+  "ko": "막힘; 폐색",
+  "ex": "There is a blockage in the drain line.",
+  "exKo": "드레인 라인에 막힘이 있다.",
+  "order": [
+   "있다",
+   "[막힘]이",
+   "드레인 라인 안에"
+  ],
+  "set": "engineering",
+  "rank": 131,
+  "tag": "flow"
+ },
+ {
+  "id": "en0132",
+  "w": "backflow",
+  "pos": "n.",
+  "ko": "역류",
+  "ex": "Install a check valve to prevent backflow.",
+  "exKo": "역류를 막으려면 체크 밸브를 설치하세요.",
+  "order": [
+   "설치하세요",
+   "체크 밸브를",
+   "[역류]를 막기 위해"
+  ],
+  "set": "engineering",
+  "rank": 132,
+  "tag": "flow"
+ },
+ {
+  "id": "en0133",
+  "w": "laminar flow",
+  "pos": "n.",
+  "ko": "층류",
+  "ex": "At low speed, we get laminar flow.",
+  "exKo": "낮은 속도에서는 층류가 된다.",
+  "order": [
+   "낮은 속도에서",
+   "우리는",
+   "얻는다",
+   "[층류]를"
+  ],
+  "set": "engineering",
+  "rank": 133,
+  "tag": "flow",
+  "note": "Re가 약 2,100 미만"
+ },
+ {
+  "id": "en0134",
+  "w": "turbulent flow",
+  "pos": "n.",
+  "ko": "난류",
+  "ex": "Turbulent flow gives better heat transfer.",
+  "exKo": "난류가 열전달이 더 좋다.",
+  "order": [
+   "[난류]는",
+   "준다",
+   "더 좋은 열전달을"
+  ],
+  "set": "engineering",
+  "rank": 134,
+  "tag": "flow"
+ },
+ {
+  "id": "en0135",
+  "w": "Reynolds number",
+  "pos": "n.",
+  "ko": "레이놀즈 수",
+  "ex": "The Reynolds number tells us if the flow is turbulent.",
+  "exKo": "레이놀즈 수로 흐름이 난류인지 알 수 있다.",
+  "order": [
+   "그 [레이놀즈 수]는",
+   "알려 준다",
+   "우리에게",
+   "흐름이 난류인지"
+  ],
+  "set": "engineering",
+  "rank": 135,
+  "tag": "flow",
+  "note": "Re로 씀 · 단위 없음"
+ },
+ {
+  "id": "en0136",
+  "w": "mass flow",
+  "pos": "n.",
+  "ko": "질량 유량",
+  "ex": "We measure the mass flow with a Coriolis meter.",
+  "exKo": "코리올리 유량계로 질량 유량을 측정한다.",
+  "order": [
+   "우리는",
+   "측정한다",
+   "그 [질량 유량]을",
+   "코리올리 유량계로"
+  ],
+  "set": "engineering",
+  "rank": 136,
+  "tag": "flow",
+  "note": "volumetric flow: 부피 유량"
+ },
+ {
+  "id": "en0137",
+  "w": "line size",
+  "pos": "n.",
+  "ko": "배관 크기; 관경",
+  "ex": "The line size is too small for this flow.",
+  "exKo": "이 유량에 비해 관경이 너무 작다.",
+  "order": [
+   "그 [관경]은",
+   "너무 작다",
+   "이 유량에 비해"
+  ],
+  "set": "engineering",
+  "rank": 137,
+  "tag": "flow",
+  "note": "DN 또는 인치로 표시"
+ },
+ {
+  "id": "en0138",
+  "w": "heat duty",
+  "pos": "n.",
+  "ko": "열부하; 열량",
+  "ex": "The heat duty of the condenser is 500 kilowatts.",
+  "exKo": "응축기의 열부하는 500 kW이다.",
+  "order": [
+   "그 [열부하]는",
+   "응축기의",
+   "500 kW이다"
+  ],
+  "set": "engineering",
+  "rank": 138,
+  "tag": "heat",
+  "note": "duty: 장치가 처리하는 열량"
+ },
+ {
+  "id": "en0139",
+  "w": "specific heat",
+  "pos": "n.",
+  "ko": "비열",
+  "ex": "Water has a high specific heat.",
+  "exKo": "물은 비열이 높다.",
+  "order": [
+   "물은",
+   "가진다",
+   "높은 [비열]을"
+  ],
+  "set": "engineering",
+  "rank": 139,
+  "tag": "properties",
+  "note": "단위 kJ/kg·K · heat capacity: 열용량"
+ },
+ {
+  "id": "en0140",
+  "w": "latent heat",
+  "pos": "n.",
+  "ko": "잠열",
+  "ex": "Steam gives off latent heat when it condenses.",
+  "exKo": "스팀은 응축할 때 잠열을 내놓는다.",
+  "order": [
+   "스팀은",
+   "내놓는다",
+   "[잠열]을",
+   "응축할 때"
+  ],
+  "set": "engineering",
+  "rank": 140,
+  "tag": "heat",
+  "note": "sensible heat: 현열"
+ },
+ {
+  "id": "en0141",
+  "w": "thermal conductivity",
+  "pos": "n.",
+  "ko": "열전도도",
+  "ex": "Stainless steel has low thermal conductivity.",
+  "exKo": "스테인리스강은 열전도도가 낮다.",
+  "order": [
+   "스테인리스강은",
+   "가진다",
+   "낮은 [열전도도]를"
+  ],
+  "set": "engineering",
+  "rank": 141,
+  "tag": "properties"
+ },
+ {
+  "id": "en0142",
+  "w": "thermal expansion",
+  "pos": "n.",
+  "ko": "열팽창",
+  "ex": "Leave room for thermal expansion in long pipes.",
+  "exKo": "긴 배관에는 열팽창 여유를 두세요.",
+  "order": [
+   "두세요",
+   "여유를",
+   "[열팽창]을 위해",
+   "긴 배관에"
+  ],
+  "set": "engineering",
+  "rank": 142,
+  "tag": "heat",
+  "note": "expansion joint: 신축 이음"
+ },
+ {
+  "id": "en0143",
+  "w": "preheater",
+  "pos": "n.",
+  "ko": "예열기",
+  "ex": "The preheater warms the feed to 60 degrees.",
+  "exKo": "예열기가 피드를 60도로 데운다.",
+  "order": [
+   "그 [예열기]는",
+   "데운다",
+   "피드를",
+   "60도로"
+  ],
+  "set": "engineering",
+  "rank": 143,
+  "tag": "heat",
+  "note": "preheat(동사): 예열하다"
+ },
+ {
+  "id": "en0144",
+  "w": "superheated steam",
+  "pos": "n.",
+  "ko": "과열 증기",
+  "ex": "We use saturated steam, not superheated steam.",
+  "exKo": "과열 증기가 아니라 포화 증기를 쓴다.",
+  "order": [
+   "우리는",
+   "쓴다",
+   "포화 증기를",
+   "[과열 증기]가 아니라"
+  ],
+  "set": "engineering",
+  "rank": 144,
+  "tag": "heat",
+  "note": "saturated steam: 포화 증기"
+ },
+ {
+  "id": "en0145",
+  "w": "saturated",
+  "pos": "adj.",
+  "ko": "포화된",
+  "ex": "The solution is saturated at 20 degrees.",
+  "exKo": "그 용액은 20도에서 포화된다.",
+  "order": [
+   "그 용액은",
+   "[포화]된다",
+   "20도에서"
+  ],
+  "set": "engineering",
+  "rank": 145,
+  "tag": "properties",
+  "note": "saturation: 포화"
+ },
+ {
+  "id": "en0146",
+  "w": "dew point",
+  "pos": "n.",
+  "ko": "이슬점",
+  "ex": "The dew point of the instrument air must be minus 40 degrees.",
+  "exKo": "계장 공기의 이슬점은 영하 40도여야 한다.",
+  "order": [
+   "그 [이슬점]은",
+   "계장 공기의",
+   "영하 40도여야 한다"
+  ],
+  "set": "engineering",
+  "rank": 146,
+  "tag": "properties"
+ },
+ {
+  "id": "en0147",
+  "w": "particle size",
+  "pos": "n.",
+  "ko": "입자 크기; 입도",
+  "ex": "The particle size affects the filtration time.",
+  "exKo": "입자 크기는 여과 시간에 영향을 준다.",
+  "order": [
+   "그 [입자 크기]는",
+   "영향을 준다",
+   "여과 시간에"
+  ],
+  "set": "engineering",
+  "rank": 147,
+  "tag": "properties",
+  "note": "PSD: 입도 분포"
+ },
+ {
+  "id": "en0148",
+  "w": "bulk density",
+  "pos": "n.",
+  "ko": "겉보기 밀도; 부피 밀도",
+  "ex": "The bulk density of the powder is 0.5 kilograms per liter.",
+  "exKo": "그 분말의 겉보기 밀도는 0.5 kg/L이다.",
+  "order": [
+   "그 [겉보기 밀도]는",
+   "그 분말의",
+   "0.5 kg/L이다"
+  ],
+  "set": "engineering",
+  "rank": 148,
+  "tag": "properties",
+  "note": "tapped density: 탭 밀도"
+ },
+ {
+  "id": "en0149",
+  "w": "freezing point",
+  "pos": "n.",
+  "ko": "어는점; 빙점",
+  "ex": "Add glycol to lower the freezing point.",
+  "exKo": "어는점을 낮추려면 글리콜을 넣으세요.",
+  "order": [
+   "넣으세요",
+   "글리콜을",
+   "[어는점]을 낮추기 위해"
+  ],
+  "set": "engineering",
+  "rank": 149,
+  "tag": "properties"
+ },
+ {
+  "id": "en0150",
+  "w": "loss on drying",
+  "pos": "n.",
+  "ko": "건조 감량",
+  "ex": "Loss on drying must be less than 1 percent.",
+  "exKo": "건조 감량은 1% 미만이어야 한다.",
+  "order": [
+   "[건조 감량]은",
+   "1% 미만이어야 한다"
+  ],
+  "set": "engineering",
+  "rank": 150,
+  "tag": "properties",
+  "note": "LOD로 줄여 씀"
+ },
+ {
+  "id": "en0151",
+  "w": "corrosive",
+  "pos": "adj.",
+  "ko": "부식성의",
+  "ex": "This acid is very corrosive to carbon steel.",
+  "exKo": "이 산은 탄소강을 심하게 부식시킨다.",
+  "order": [
+   "이 산은",
+   "매우 [부식성]이다",
+   "탄소강에"
+  ],
+  "set": "engineering",
+  "rank": 151,
+  "tag": "safety",
+  "note": "corrosion: 부식"
+ },
+ {
+  "id": "en0152",
+  "w": "hygroscopic",
+  "pos": "adj.",
+  "ko": "흡습성의",
+  "ex": "The powder is hygroscopic, so keep the bag closed.",
+  "exKo": "분말이 흡습성이 있어서 봉지를 닫아 두세요.",
+  "order": [
+   "그 분말은",
+   "[흡습성]이다",
+   "그러니 닫아 두세요",
+   "봉지를"
+  ],
+  "set": "engineering",
+  "rank": 152,
+  "tag": "properties",
+  "note": "공기 중 수분을 빨아들임"
+ },
+ {
+  "id": "en0153",
+  "w": "slurry",
+  "pos": "n.",
+  "ko": "슬러리",
+  "ex": "The slurry is pumped to the filter.",
+  "exKo": "슬러리는 필터로 펌핑된다.",
+  "order": [
+   "그 [슬러리]는",
+   "펌핑된다",
+   "필터로"
+  ],
+  "set": "engineering",
+  "rank": 153,
+  "tag": "properties",
+  "note": "고체가 섞인 걸쭉한 액체"
+ },
+ {
+  "id": "en0154",
+  "w": "filter cake",
+  "pos": "n.",
+  "ko": "여과 케이크; 필터 케이크",
+  "ex": "Wash the filter cake with cold water.",
+  "exKo": "여과 케이크를 찬물로 세척하세요.",
+  "order": [
+   "세척하세요",
+   "그 [여과 케이크]를",
+   "찬물로"
+  ],
+  "set": "engineering",
+  "rank": 154,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0155",
+  "w": "filtrate",
+  "pos": "n.",
+  "ko": "여액",
+  "ex": "Send the filtrate back to the tank.",
+  "exKo": "여액을 탱크로 다시 보내세요.",
+  "order": [
+   "보내세요",
+   "그 [여액]을",
+   "다시 탱크로"
+  ],
+  "set": "engineering",
+  "rank": 155,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0156",
+  "w": "mother liquor",
+  "pos": "n.",
+  "ko": "모액",
+  "ex": "We recycle the mother liquor to get more product.",
+  "exKo": "제품을 더 얻으려고 모액을 재순환한다.",
+  "order": [
+   "우리는",
+   "재순환한다",
+   "그 [모액]을",
+   "더 많은 제품을 얻기 위해"
+  ],
+  "set": "engineering",
+  "rank": 156,
+  "tag": "reaction",
+  "note": "결정을 걸러 내고 남은 액"
+ },
+ {
+  "id": "en0157",
+  "w": "recycle",
+  "pos": "v. / n.",
+  "ko": "재순환하다; 재활용하다",
+  "ex": "We recycle the unreacted gas back to the reactor.",
+  "exKo": "미반응 가스를 반응기로 재순환한다.",
+  "order": [
+   "우리는",
+   "[재순환한다]",
+   "미반응 가스를",
+   "다시 반응기로"
+  ],
+  "set": "engineering",
+  "rank": 157,
+  "tag": "flow",
+  "note": "recycle stream: 재순환 흐름"
+ },
+ {
+  "id": "en0158",
+  "w": "filter press",
+  "pos": "n.",
+  "ko": "필터 프레스",
+  "ex": "Open the filter press and remove the cake.",
+  "exKo": "필터 프레스를 열고 케이크를 꺼내세요.",
+  "order": [
+   "여세요",
+   "그 [필터 프레스]를",
+   "그리고 꺼내세요",
+   "케이크를"
+  ],
+  "set": "engineering",
+  "rank": 158,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0159",
+  "w": "spray dryer",
+  "pos": "n.",
+  "ko": "분무 건조기",
+  "ex": "The spray dryer makes a fine powder.",
+  "exKo": "분무 건조기는 고운 분말을 만든다.",
+  "order": [
+   "그 [분무 건조기]는",
+   "만든다",
+   "고운 분말을"
+  ],
+  "set": "engineering",
+  "rank": 159,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0160",
+  "w": "fluidized bed",
+  "pos": "n.",
+  "ko": "유동층",
+  "ex": "The fluidized bed dryer works well for granules.",
+  "exKo": "유동층 건조기는 과립에 잘 맞는다.",
+  "order": [
+   "그 [유동층] 건조기는",
+   "잘 작동한다",
+   "과립에"
+  ],
+  "set": "engineering",
+  "rank": 160,
+  "tag": "equipment",
+  "note": "FBD: 유동층 건조기"
+ },
+ {
+  "id": "en0161",
+  "w": "granulator",
+  "pos": "n.",
+  "ko": "과립기",
+  "ex": "The granulator turns the powder into small granules.",
+  "exKo": "과립기는 분말을 작은 과립으로 만든다.",
+  "order": [
+   "그 [과립기]는",
+   "바꾼다",
+   "분말을",
+   "작은 과립으로"
+  ],
+  "set": "engineering",
+  "rank": 161,
+  "tag": "equipment",
+  "note": "granule: 과립"
+ },
+ {
+  "id": "en0162",
+  "w": "mixer",
+  "pos": "n.",
+  "ko": "믹서; 혼합기",
+  "ex": "Load the powder into the mixer.",
+  "exKo": "분말을 혼합기에 넣으세요.",
+  "order": [
+   "넣으세요",
+   "분말을",
+   "[혼합기]에"
+  ],
+  "set": "engineering",
+  "rank": 162,
+  "tag": "equipment",
+  "note": "agitator는 탱크 속 교반기"
+ },
+ {
+  "id": "en0163",
+  "w": "extruder",
+  "pos": "n.",
+  "ko": "압출기",
+  "ex": "The resin melts inside the extruder.",
+  "exKo": "수지는 압출기 안에서 녹는다.",
+  "order": [
+   "그 수지는",
+   "녹는다",
+   "[압출기] 안에서"
+  ],
+  "set": "engineering",
+  "rank": 163,
+  "tag": "equipment",
+  "note": "extrude: 압출하다"
+ },
+ {
+  "id": "en0164",
+  "w": "storage tank",
+  "pos": "n.",
+  "ko": "저장 탱크",
+  "ex": "The storage tank is almost full.",
+  "exKo": "저장 탱크가 거의 찼다.",
+  "order": [
+   "그 [저장 탱크]는",
+   "거의 차 있다"
+  ],
+  "set": "engineering",
+  "rank": 164,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0165",
+  "w": "reflux",
+  "pos": "n. / v.",
+  "ko": "환류; 환류하다",
+  "ex": "Increase the reflux to get a purer product.",
+  "exKo": "더 순수한 제품을 얻으려면 환류를 늘리세요.",
+  "order": [
+   "늘리세요",
+   "그 [환류]를",
+   "더 순수한 제품을 얻기 위해"
+  ],
+  "set": "engineering",
+  "rank": 165,
+  "tag": "equipment",
+  "note": "reflux ratio: 환류비"
+ },
+ {
+  "id": "en0166",
+  "w": "reboiler",
+  "pos": "n.",
+  "ko": "리보일러; 재비기",
+  "ex": "The reboiler at the bottom of the column uses steam.",
+  "exKo": "탑 하부의 리보일러는 스팀을 쓴다.",
+  "order": [
+   "그 [리보일러]는",
+   "탑 하부의",
+   "쓴다",
+   "스팀을"
+  ],
+  "set": "engineering",
+  "rank": 166,
+  "tag": "heat"
+ },
+ {
+  "id": "en0167",
+  "w": "vacuum pump",
+  "pos": "n.",
+  "ko": "진공 펌프",
+  "ex": "The vacuum pump cannot reach 50 millibar.",
+  "exKo": "진공 펌프가 50 mbar까지 도달하지 못한다.",
+  "order": [
+   "그 [진공 펌프]는",
+   "도달하지 못한다",
+   "50 mbar까지"
+  ],
+  "set": "engineering",
+  "rank": 167,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0168",
+  "w": "blower",
+  "pos": "n.",
+  "ko": "송풍기; 블로어",
+  "ex": "The blower sends air to the dryer.",
+  "exKo": "송풍기가 건조기로 공기를 보낸다.",
+  "order": [
+   "그 [송풍기]는",
+   "보낸다",
+   "공기를",
+   "건조기로"
+  ],
+  "set": "engineering",
+  "rank": 168,
+  "tag": "equipment",
+  "note": "fan보다 압력이 높음"
+ },
+ {
+  "id": "en0169",
+  "w": "dust collector",
+  "pos": "n.",
+  "ko": "집진기",
+  "ex": "Empty the dust collector every shift.",
+  "exKo": "매 교대마다 집진기를 비우세요.",
+  "order": [
+   "비우세요",
+   "그 [집진기]를",
+   "매 교대마다"
+  ],
+  "set": "engineering",
+  "rank": 169,
+  "tag": "equipment",
+  "note": "bag filter: 백필터"
+ },
+ {
+  "id": "en0170",
+  "w": "hopper",
+  "pos": "n.",
+  "ko": "호퍼",
+  "ex": "Fill the hopper with pellets.",
+  "exKo": "호퍼를 펠릿으로 채우세요.",
+  "order": [
+   "채우세요",
+   "그 [호퍼]를",
+   "펠릿으로"
+  ],
+  "set": "engineering",
+  "rank": 170,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0171",
+  "w": "silo",
+  "pos": "n.",
+  "ko": "사일로",
+  "ex": "The silo holds 50 tons of resin.",
+  "exKo": "사일로에는 수지 50톤이 들어간다.",
+  "order": [
+   "그 [사일로]는",
+   "담는다",
+   "50톤의 수지를"
+  ],
+  "set": "engineering",
+  "rank": 171,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0172",
+  "w": "screw conveyor",
+  "pos": "n.",
+  "ko": "스크루 컨베이어",
+  "ex": "The screw conveyor moves the powder to the mixer.",
+  "exKo": "스크루 컨베이어가 분말을 믹서로 옮긴다.",
+  "order": [
+   "그 [스크루 컨베이어]는",
+   "옮긴다",
+   "분말을",
+   "믹서로"
+  ],
+  "set": "engineering",
+  "rank": 172,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0173",
+  "w": "load cell",
+  "pos": "n.",
+  "ko": "로드셀; 하중 센서",
+  "ex": "The load cell shows the weight of the tank.",
+  "exKo": "로드셀이 탱크 무게를 보여 준다.",
+  "order": [
+   "그 [로드셀]은",
+   "보여 준다",
+   "무게를",
+   "탱크의"
+  ],
+  "set": "engineering",
+  "rank": 173,
+  "tag": "operation"
+ },
+ {
+  "id": "en0174",
+  "w": "level gauge",
+  "pos": "n.",
+  "ko": "액면계; 레벨 게이지",
+  "ex": "Check the level gauge on the side of the tank.",
+  "exKo": "탱크 옆의 레벨 게이지를 확인하세요.",
+  "order": [
+   "확인하세요",
+   "그 [레벨 게이지]를",
+   "탱크 옆의"
+  ],
+  "set": "engineering",
+  "rank": 174,
+  "tag": "operation"
+ },
+ {
+  "id": "en0175",
+  "w": "sight glass",
+  "pos": "n.",
+  "ko": "사이트 글라스; 투시창",
+  "ex": "You can see the flow through the sight glass.",
+  "exKo": "사이트 글라스로 흐름을 볼 수 있다.",
+  "order": [
+   "당신은",
+   "볼 수 있다",
+   "흐름을",
+   "[사이트 글라스]를 통해"
+  ],
+  "set": "engineering",
+  "rank": 175,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0176",
+  "w": "sample point",
+  "pos": "n.",
+  "ko": "샘플 채취구",
+  "ex": "The sample point is at the pump discharge.",
+  "exKo": "샘플 채취구는 펌프 토출 쪽에 있다.",
+  "order": [
+   "그 [샘플 채취구]는",
+   "있다",
+   "펌프 토출 쪽에"
+  ],
+  "set": "engineering",
+  "rank": 176,
+  "tag": "operation"
+ },
+ {
+  "id": "en0177",
+  "w": "in-process control",
+  "pos": "n.",
+  "ko": "공정 중 검사",
+  "ex": "We do an in-process control every hour.",
+  "exKo": "매시간 공정 중 검사를 한다.",
+  "order": [
+   "우리는",
+   "한다",
+   "[공정 중 검사]를",
+   "매시간"
+  ],
+  "set": "engineering",
+  "rank": 177,
+  "tag": "operation",
+  "note": "IPC로 줄여 씀"
+ },
+ {
+  "id": "en0178",
+  "w": "ramp-up",
+  "pos": "n.",
+  "ko": "생산 증대; 램프업",
+  "ex": "The ramp-up to full capacity will take a month.",
+  "exKo": "최대 용량까지 올리는 데 한 달 걸린다.",
+  "order": [
+   "그 [생산 증대]는",
+   "최대 용량까지의",
+   "걸릴 것이다",
+   "한 달"
+  ],
+  "set": "engineering",
+  "rank": 178,
+  "tag": "operation",
+  "note": "ramp up(동사): 점차 올리다"
+ },
+ {
+  "id": "en0179",
+  "w": "design capacity",
+  "pos": "n.",
+  "ko": "설계 용량",
+  "ex": "We are running at 80 percent of design capacity.",
+  "exKo": "설계 용량의 80%로 운전 중이다.",
+  "order": [
+   "우리는",
+   "운전 중이다",
+   "80%로",
+   "[설계 용량]의"
+  ],
+  "set": "engineering",
+  "rank": 179,
+  "tag": "operation",
+  "note": "nameplate capacity: 명판 용량"
+ },
+ {
+  "id": "en0180",
+  "w": "process engineer",
+  "pos": "n.",
+  "ko": "공정 엔지니어",
+  "ex": "The process engineer is looking at the trend data.",
+  "exKo": "공정 엔지니어가 트렌드 데이터를 보고 있다.",
+  "order": [
+   "그 [공정 엔지니어]가",
+   "보고 있다",
+   "트렌드 데이터를"
+  ],
+  "set": "engineering",
+  "rank": 180,
+  "tag": "operation"
+ },
+ {
+  "id": "en0181",
+  "w": "unit operation",
+  "pos": "n.",
+  "ko": "단위 조작",
+  "ex": "Distillation is the most common unit operation here.",
+  "exKo": "증류가 여기서 가장 흔한 단위 조작이다.",
+  "order": [
+   "증류는",
+   "가장 흔한 [단위 조작]이다",
+   "여기서"
+  ],
+  "set": "engineering",
+  "rank": 181,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0182",
+  "w": "process stream",
+  "pos": "n.",
+  "ko": "공정 흐름; 스트림",
+  "ex": "This process stream contains 5 percent water.",
+  "exKo": "이 공정 스트림에는 물이 5% 들어 있다.",
+  "order": [
+   "이 [공정 스트림]은",
+   "포함한다",
+   "5%의 물을"
+  ],
+  "set": "engineering",
+  "rank": 182,
+  "tag": "flow",
+  "note": "PFD에서 번호로 표시"
+ },
+ {
+  "id": "en0183",
+  "w": "distillate",
+  "pos": "n.",
+  "ko": "증류액; 탑정 제품",
+  "ex": "The distillate is 98 percent pure.",
+  "exKo": "증류액은 순도 98%이다.",
+  "order": [
+   "그 [증류액]은",
+   "98% 순수하다"
+  ],
+  "set": "engineering",
+  "rank": 183,
+  "tag": "equipment",
+  "note": "bottoms: 탑저액"
+ },
+ {
+  "id": "en0184",
+  "w": "bottoms",
+  "pos": "n.",
+  "ko": "탑저액; 하부 제품",
+  "ex": "We send the bottoms to the waste tank.",
+  "exKo": "탑저액은 폐액 탱크로 보낸다.",
+  "order": [
+   "우리는",
+   "보낸다",
+   "그 [탑저액]을",
+   "폐액 탱크로"
+  ],
+  "set": "engineering",
+  "rank": 184,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0185",
+  "w": "effluent",
+  "pos": "n.",
+  "ko": "방류수; 배출수",
+  "ex": "The effluent must meet the local limits.",
+  "exKo": "방류수는 지역 기준을 맞춰야 한다.",
+  "order": [
+   "그 [방류수]는",
+   "맞춰야 한다",
+   "지역 기준을"
+  ],
+  "set": "engineering",
+  "rank": 185,
+  "tag": "safety"
+ },
+ {
+  "id": "en0186",
+  "w": "wastewater",
+  "pos": "n.",
+  "ko": "폐수",
+  "ex": "The wastewater goes to the treatment plant.",
+  "exKo": "폐수는 처리장으로 간다.",
+  "order": [
+   "그 [폐수]는",
+   "간다",
+   "처리장으로"
+  ],
+  "set": "engineering",
+  "rank": 186,
+  "tag": "safety",
+  "note": "WWTP: 폐수 처리장"
+ },
+ {
+  "id": "en0187",
+  "w": "sludge",
+  "pos": "n.",
+  "ko": "슬러지; 찌꺼기",
+  "ex": "Sludge collects at the bottom of the tank.",
+  "exKo": "슬러지가 탱크 바닥에 모인다.",
+  "order": [
+   "[슬러지]가",
+   "모인다",
+   "탱크 바닥에"
+  ],
+  "set": "engineering",
+  "rank": 187,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0188",
+  "w": "off-spec",
+  "pos": "adj.",
+  "ko": "규격 외의; 불합격의",
+  "ex": "This batch is off-spec, so we need to rework it.",
+  "exKo": "이 배치는 규격 외라 재작업해야 한다.",
+  "order": [
+   "이 배치는",
+   "[규격 외]이다",
+   "그래서 우리는 재작업해야 한다",
+   "그것을"
+  ],
+  "set": "engineering",
+  "rank": 188,
+  "tag": "operation",
+  "note": "on-spec: 규격 내"
+ },
+ {
+  "id": "en0189",
+  "w": "hold time",
+  "pos": "n.",
+  "ko": "유지 시간",
+  "ex": "The hold time at 90 degrees is two hours.",
+  "exKo": "90도에서 유지 시간은 2시간이다.",
+  "order": [
+   "그 [유지 시간]은",
+   "90도에서",
+   "2시간이다"
+  ],
+  "set": "engineering",
+  "rank": 189,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0190",
+  "w": "heat-up",
+  "pos": "n.",
+  "ko": "승온",
+  "ex": "The heat-up from 20 to 80 degrees takes one hour.",
+  "exKo": "20도에서 80도로 승온하는 데 한 시간 걸린다.",
+  "order": [
+   "그 [승온]은",
+   "20도에서 80도까지",
+   "걸린다",
+   "한 시간"
+  ],
+  "set": "engineering",
+  "rank": 190,
+  "tag": "heat",
+  "note": "cool-down: 냉각"
+ },
+ {
+  "id": "en0191",
+  "w": "cooling rate",
+  "pos": "n.",
+  "ko": "냉각 속도",
+  "ex": "Keep the cooling rate at 10 degrees per hour.",
+  "exKo": "냉각 속도를 시간당 10도로 유지하세요.",
+  "order": [
+   "유지하세요",
+   "그 [냉각 속도]를",
+   "시간당 10도로"
+  ],
+  "set": "engineering",
+  "rank": 191,
+  "tag": "heat",
+  "note": "heating rate: 승온 속도"
+ },
+ {
+  "id": "en0192",
+  "w": "dosing pump",
+  "pos": "n.",
+  "ko": "정량 펌프; 도징 펌프",
+  "ex": "The dosing pump adds 2 liters per hour.",
+  "exKo": "정량 펌프가 시간당 2 L를 넣는다.",
+  "order": [
+   "그 [정량 펌프]는",
+   "넣는다",
+   "시간당 2 L를"
+  ],
+  "set": "engineering",
+  "rank": 192,
+  "tag": "equipment",
+  "note": "metering pump와 같은 뜻"
+ },
+ {
+  "id": "en0193",
+  "w": "positive displacement pump",
+  "pos": "n.",
+  "ko": "용적식 펌프",
+  "ex": "A positive displacement pump gives the same flow at any pressure.",
+  "exKo": "용적식 펌프는 압력과 상관없이 같은 유량을 낸다.",
+  "order": [
+   "[용적식 펌프]는",
+   "낸다",
+   "같은 유량을",
+   "어떤 압력에서도"
+  ],
+  "set": "engineering",
+  "rank": 193,
+  "tag": "equipment",
+  "note": "PD pump · 기어·다이어프램 펌프 등"
+ },
+ {
+  "id": "en0194",
+  "w": "diaphragm pump",
+  "pos": "n.",
+  "ko": "다이어프램 펌프",
+  "ex": "We use an air diaphragm pump for the drums.",
+  "exKo": "드럼에는 공기 구동 다이어프램 펌프를 쓴다.",
+  "order": [
+   "우리는",
+   "쓴다",
+   "공기 [다이어프램 펌프]를",
+   "드럼에"
+  ],
+  "set": "engineering",
+  "rank": 194,
+  "tag": "equipment",
+  "note": "AODD pump"
+ },
+ {
+  "id": "en0195",
+  "w": "run dry",
+  "pos": "expr.",
+  "ko": "액 없이 돌다; 공회전하다",
+  "ex": "Never let the pump run dry.",
+  "exKo": "펌프가 절대 액 없이 돌지 않게 하세요.",
+  "order": [
+   "절대 두지 마세요",
+   "펌프가",
+   "[액 없이 돌게]"
+  ],
+  "set": "engineering",
+  "rank": 195,
+  "tag": "equipment",
+  "note": "dry running: 공회전"
+ },
+ {
+  "id": "en0196",
+  "w": "priming",
+  "pos": "n.",
+  "ko": "프라이밍; 마중물 채우기",
+  "ex": "This pump needs priming before the start-up.",
+  "exKo": "이 펌프는 가동 전에 프라이밍이 필요하다.",
+  "order": [
+   "이 펌프는",
+   "필요하다",
+   "[프라이밍]이",
+   "가동 전에"
+  ],
+  "set": "engineering",
+  "rank": 196,
+  "tag": "equipment",
+  "note": "prime(동사): 마중물을 채우다"
+ },
+ {
+  "id": "en0197",
+  "w": "RPM",
+  "pos": "abbr.",
+  "ko": "분당 회전수",
+  "ex": "Set the agitator to 120 RPM.",
+  "exKo": "교반기를 120 RPM으로 맞추세요.",
+  "order": [
+   "맞추세요",
+   "교반기를",
+   "120 [분당 회전수]로"
+  ],
+  "set": "engineering",
+  "rank": 197,
+  "tag": "equipment",
+  "note": "revolutions per minute"
+ },
+ {
+  "id": "en0198",
+  "w": "inverter",
+  "pos": "n.",
+  "ko": "인버터",
+  "ex": "We control the pump speed with an inverter.",
+  "exKo": "인버터로 펌프 속도를 조절한다.",
+  "order": [
+   "우리는",
+   "조절한다",
+   "펌프 속도를",
+   "[인버터]로"
+  ],
+  "set": "engineering",
+  "rank": 198,
+  "tag": "equipment",
+  "note": "VFD(가변 주파수 드라이브)라고도 함"
+ },
+ {
+  "id": "en0199",
+  "w": "gearbox",
+  "pos": "n.",
+  "ko": "기어박스; 감속기",
+  "ex": "The gearbox on the agitator is making noise.",
+  "exKo": "교반기 감속기에서 소음이 난다.",
+  "order": [
+   "그 [감속기]가",
+   "교반기의",
+   "내고 있다",
+   "소음을"
+  ],
+  "set": "engineering",
+  "rank": 199,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0200",
+  "w": "coupling",
+  "pos": "n.",
+  "ko": "커플링; 축이음",
+  "ex": "Check the alignment of the pump coupling.",
+  "exKo": "펌프 커플링의 정렬을 확인하세요.",
+  "order": [
+   "확인하세요",
+   "정렬을",
+   "펌프 [커플링]의"
+  ],
+  "set": "engineering",
+  "rank": 200,
+  "tag": "equipment",
+  "note": "alignment: 축 정렬"
+ },
+ {
+  "id": "en0201",
+  "w": "lubrication",
+  "pos": "n.",
+  "ko": "윤활",
+  "ex": "Poor lubrication damaged the bearing.",
+  "exKo": "윤활 불량으로 베어링이 손상됐다.",
+  "order": [
+   "나쁜 [윤활]이",
+   "손상시켰다",
+   "베어링을"
+  ],
+  "set": "engineering",
+  "rank": 201,
+  "tag": "equipment",
+  "note": "lube oil: 윤활유"
+ },
+ {
+  "id": "en0202",
+  "w": "bearing",
+  "pos": "n.",
+  "ko": "베어링",
+  "ex": "The pump bearing is too hot.",
+  "exKo": "펌프 베어링이 너무 뜨겁다.",
+  "order": [
+   "그 펌프 [베어링]이",
+   "너무 뜨겁다"
+  ],
+  "set": "engineering",
+  "rank": 202,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0203",
+  "w": "overheat",
+  "pos": "v.",
+  "ko": "과열되다",
+  "ex": "The motor overheated because the fan was blocked.",
+  "f": "overheated",
+  "exKo": "팬이 막혀서 모터가 과열됐다.",
+  "order": [
+   "그 모터가",
+   "[과열됐다]",
+   "팬이 막혀 있었기 때문에"
+  ],
+  "set": "engineering",
+  "rank": 203,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0204",
+  "w": "plate heat exchanger",
+  "pos": "n.",
+  "ko": "판형 열교환기",
+  "ex": "The plate heat exchanger is easy to clean.",
+  "exKo": "판형 열교환기는 청소하기 쉽다.",
+  "order": [
+   "그 [판형 열교환기]는",
+   "쉽다",
+   "청소하기"
+  ],
+  "set": "engineering",
+  "rank": 204,
+  "tag": "heat",
+  "note": "PHE로 줄여 씀"
+ },
+ {
+  "id": "en0205",
+  "w": "chiller",
+  "pos": "n.",
+  "ko": "칠러; 냉동기",
+  "ex": "The chiller supplies water at 7 degrees.",
+  "exKo": "칠러는 7도의 물을 공급한다.",
+  "order": [
+   "그 [칠러]는",
+   "공급한다",
+   "7도의 물을"
+  ],
+  "set": "engineering",
+  "rank": 205,
+  "tag": "heat",
+  "note": "chilled water: 냉수"
+ },
+ {
+  "id": "en0206",
+  "w": "hot oil",
+  "pos": "n.",
+  "ko": "열매유; 핫오일",
+  "ex": "The hot oil system heats the reactor to 200 degrees.",
+  "exKo": "열매유 시스템이 반응기를 200도로 가열한다.",
+  "order": [
+   "그 [열매유] 시스템은",
+   "가열한다",
+   "반응기를",
+   "200도로"
+  ],
+  "set": "engineering",
+  "rank": 206,
+  "tag": "heat",
+  "note": "thermal oil이라고도 함"
+ },
+ {
+  "id": "en0207",
+  "w": "heat loss",
+  "pos": "n.",
+  "ko": "열손실",
+  "ex": "Good insulation reduces heat loss.",
+  "exKo": "보온을 잘하면 열손실이 줄어든다.",
+  "order": [
+   "좋은 보온은",
+   "줄인다",
+   "[열손실]을"
+  ],
+  "set": "engineering",
+  "rank": 207,
+  "tag": "heat"
+ },
+ {
+  "id": "en0208",
+  "w": "deactivation",
+  "pos": "n.",
+  "ko": "비활성화; 활성 저하",
+  "ex": "Catalyst deactivation lowers the conversion over time.",
+  "exKo": "촉매 비활성화는 시간이 지나며 전환율을 낮춘다.",
+  "order": [
+   "촉매 [비활성화]는",
+   "낮춘다",
+   "전환율을",
+   "시간이 지나면서"
+  ],
+  "set": "engineering",
+  "rank": 208,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0209",
+  "w": "regeneration",
+  "pos": "n.",
+  "ko": "재생",
+  "ex": "Catalyst regeneration is done every six months.",
+  "exKo": "촉매 재생은 6개월마다 한다.",
+  "order": [
+   "촉매 [재생]은",
+   "이루어진다",
+   "6개월마다"
+  ],
+  "set": "engineering",
+  "rank": 209,
+  "tag": "reaction",
+  "note": "regenerate(동사): 재생하다"
+ },
+ {
+  "id": "en0210",
+  "w": "side reaction",
+  "pos": "n.",
+  "ko": "부반응",
+  "ex": "A high temperature causes a side reaction.",
+  "exKo": "온도가 높으면 부반응이 생긴다.",
+  "order": [
+   "높은 온도는",
+   "일으킨다",
+   "[부반응]을"
+  ],
+  "set": "engineering",
+  "rank": 210,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0211",
+  "w": "reaction mixture",
+  "pos": "n.",
+  "ko": "반응 혼합물",
+  "ex": "Take a sample of the reaction mixture every hour.",
+  "exKo": "매시간 반응 혼합물 샘플을 채취하세요.",
+  "order": [
+   "채취하세요",
+   "샘플을",
+   "[반응 혼합물]의",
+   "매시간"
+  ],
+  "set": "engineering",
+  "rank": 211,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0212",
+  "w": "end point",
+  "pos": "n.",
+  "ko": "종말점; 반응 종료 시점",
+  "ex": "We use HPLC to find the end point of the reaction.",
+  "exKo": "HPLC로 반응 종료 시점을 확인한다.",
+  "order": [
+   "우리는",
+   "사용한다",
+   "HPLC를",
+   "찾기 위해",
+   "[종료 시점]을",
+   "반응의"
+  ],
+  "set": "engineering",
+  "rank": 212,
+  "tag": "reaction",
+  "note": "endpoint로 붙여 쓰기도 함"
+ },
+ {
+  "id": "en0213",
+  "w": "work-up",
+  "pos": "n.",
+  "ko": "후처리",
+  "ex": "The work-up includes washing and drying.",
+  "exKo": "후처리에는 세척과 건조가 포함된다.",
+  "order": [
+   "그 [후처리]는",
+   "포함한다",
+   "세척과 건조를"
+  ],
+  "set": "engineering",
+  "rank": 213,
+  "tag": "reaction",
+  "note": "workup으로도 씀"
+ },
+ {
+  "id": "en0214",
+  "w": "batch time",
+  "pos": "n.",
+  "ko": "배치 시간",
+  "ex": "The batch time is 12 hours from charging to discharge.",
+  "exKo": "배치 시간은 투입부터 배출까지 12시간이다.",
+  "order": [
+   "그 [배치 시간]은",
+   "12시간이다",
+   "투입부터 배출까지"
+  ],
+  "set": "engineering",
+  "rank": 214,
+  "tag": "operation"
+ },
+ {
+  "id": "en0215",
+  "w": "semi-batch",
+  "pos": "adj.",
+  "ko": "반회분식의",
+  "ex": "We run the reaction in semi-batch mode.",
+  "exKo": "반응을 반회분식으로 운전한다.",
+  "order": [
+   "우리는",
+   "운전한다",
+   "반응을",
+   "[반회분식] 모드로"
+  ],
+  "set": "engineering",
+  "rank": 215,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0216",
+  "w": "pilot plant",
+  "pos": "n.",
+  "ko": "파일럿 플랜트; 시험 설비",
+  "ex": "We will test the new recipe in the pilot plant.",
+  "exKo": "새 레시피를 파일럿 플랜트에서 시험할 것이다.",
+  "order": [
+   "우리는",
+   "시험할 것이다",
+   "새 레시피를",
+   "[파일럿 플랜트]에서"
+  ],
+  "set": "engineering",
+  "rank": 216,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0217",
+  "w": "lab scale",
+  "pos": "n.",
+  "ko": "실험실 규모",
+  "ex": "It worked at lab scale, but not in the plant.",
+  "exKo": "실험실 규모에서는 됐지만 공장에서는 안 됐다.",
+  "order": [
+   "그것은",
+   "됐다",
+   "[실험실 규모]에서는",
+   "하지만 공장에서는 안 됐다"
+  ],
+  "set": "engineering",
+  "rank": 217,
+  "tag": "reaction",
+  "note": "bench scale과 같은 뜻"
+ },
+ {
+  "id": "en0218",
+  "w": "process parameter",
+  "pos": "n.",
+  "ko": "공정 변수; 공정 파라미터",
+  "ex": "Temperature is the most important process parameter here.",
+  "exKo": "여기서는 온도가 가장 중요한 공정 변수다.",
+  "order": [
+   "온도가",
+   "가장 중요한 [공정 변수]이다",
+   "여기서"
+  ],
+  "set": "engineering",
+  "rank": 218,
+  "tag": "operation",
+  "note": "CPP: 핵심 공정 변수"
+ },
+ {
+  "id": "en0219",
+  "w": "operating window",
+  "pos": "n.",
+  "ko": "운전 범위",
+  "ex": "Keep the pressure inside the operating window.",
+  "exKo": "압력을 운전 범위 안에 유지하세요.",
+  "order": [
+   "유지하세요",
+   "압력을",
+   "[운전 범위] 안에"
+  ],
+  "set": "engineering",
+  "rank": 219,
+  "tag": "operation"
+ },
+ {
+  "id": "en0220",
+  "w": "process upset",
+  "pos": "n.",
+  "ko": "공정 이상; 공정 교란",
+  "ex": "A power dip caused a process upset last night.",
+  "exKo": "어젯밤 순간 정전으로 공정 이상이 생겼다.",
+  "order": [
+   "순간 정전이",
+   "일으켰다",
+   "[공정 이상]을",
+   "어젯밤"
+  ],
+  "set": "engineering",
+  "rank": 220,
+  "tag": "operation",
+  "note": "upset만 쓰면 '속상한' 뜻도 있음"
+ },
+ {
+  "id": "en0221",
+  "w": "power failure",
+  "pos": "n.",
+  "ko": "정전",
+  "ex": "After a power failure, restart the cooling first.",
+  "exKo": "정전 후에는 냉각부터 재가동하세요.",
+  "order": [
+   "[정전] 후에",
+   "재가동하세요",
+   "냉각을",
+   "먼저"
+  ],
+  "set": "engineering",
+  "rank": 221,
+  "tag": "operation",
+  "note": "power outage와 같은 뜻"
+ },
+ {
+  "id": "en0222",
+  "w": "manual valve",
+  "pos": "n.",
+  "ko": "수동 밸브",
+  "ex": "Open the manual valve next to the pump.",
+  "exKo": "펌프 옆 수동 밸브를 여세요.",
+  "order": [
+   "여세요",
+   "그 [수동 밸브]를",
+   "펌프 옆의"
+  ],
+  "set": "engineering",
+  "rank": 222,
+  "tag": "equipment",
+  "note": "hand valve라고도 함"
+ },
+ {
+  "id": "en0223",
+  "w": "isolation valve",
+  "pos": "n.",
+  "ko": "차단 밸브",
+  "ex": "Close the isolation valves before you remove the pump.",
+  "f": "isolation valves",
+  "exKo": "펌프를 떼기 전에 차단 밸브들을 잠그세요.",
+  "order": [
+   "잠그세요",
+   "[차단 밸브]들을",
+   "펌프를 떼기 전에"
+  ],
+  "set": "engineering",
+  "rank": 223,
+  "tag": "equipment",
+  "note": "isolate: (배관을) 차단하다"
+ },
+ {
+  "id": "en0224",
+  "w": "blind flange",
+  "pos": "n.",
+  "ko": "맹판; 블라인드 플랜지",
+  "ex": "Install a blind flange before you work on the line.",
+  "exKo": "라인 작업 전에 맹판을 설치하세요.",
+  "order": [
+   "설치하세요",
+   "[맹판]을",
+   "라인 작업 전에"
+  ],
+  "set": "engineering",
+  "rank": 224,
+  "tag": "safety",
+  "note": "spectacle blind: 안경형 맹판"
+ },
+ {
+  "id": "en0225",
+  "w": "drain valve",
+  "pos": "n.",
+  "ko": "드레인 밸브",
+  "ex": "Open the drain valve to empty the line.",
+  "exKo": "라인을 비우려면 드레인 밸브를 여세요.",
+  "order": [
+   "여세요",
+   "[드레인 밸브]를",
+   "라인을 비우기 위해"
+  ],
+  "set": "engineering",
+  "rank": 225,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0226",
+  "w": "nitrogen blanket",
+  "pos": "n.",
+  "ko": "질소 봉입; 질소 블랭킷",
+  "ex": "The solvent tank has a nitrogen blanket.",
+  "exKo": "용제 탱크는 질소로 봉입되어 있다.",
+  "order": [
+   "그 용제 탱크는",
+   "가진다",
+   "[질소 봉입]을"
+  ],
+  "set": "engineering",
+  "rank": 226,
+  "tag": "safety",
+  "note": "blanketing: 봉입"
+ },
+ {
+  "id": "en0227",
+  "w": "inert",
+  "pos": "adj.",
+  "ko": "불활성의",
+  "ex": "We keep the reactor inert with nitrogen.",
+  "exKo": "질소로 반응기를 불활성 상태로 유지한다.",
+  "order": [
+   "우리는",
+   "유지한다",
+   "반응기를",
+   "[불활성] 상태로",
+   "질소로"
+  ],
+  "set": "engineering",
+  "rank": 227,
+  "tag": "safety",
+  "note": "inerting: 불활성화"
+ },
+ {
+  "id": "en0228",
+  "w": "oxygen content",
+  "pos": "n.",
+  "ko": "산소 농도",
+  "ex": "The oxygen content must be below 5 percent.",
+  "exKo": "산소 농도는 5% 미만이어야 한다.",
+  "order": [
+   "그 [산소 농도]는",
+   "5% 미만이어야 한다"
+  ],
+  "set": "engineering",
+  "rank": 228,
+  "tag": "safety",
+  "note": "O2 analyzer: 산소 분석기"
+ },
+ {
+  "id": "en0229",
+  "w": "explosion-proof",
+  "pos": "adj.",
+  "ko": "방폭의",
+  "ex": "Use only explosion-proof tools in this area.",
+  "exKo": "이 구역에서는 방폭 공구만 쓰세요.",
+  "order": [
+   "쓰세요",
+   "오직 [방폭] 공구만",
+   "이 구역에서"
+  ],
+  "set": "engineering",
+  "rank": 229,
+  "tag": "safety",
+  "note": "Ex 등급 표시"
+ },
+ {
+  "id": "en0230",
+  "w": "hazardous area",
+  "pos": "n.",
+  "ko": "위험 구역; 방폭 구역",
+  "ex": "Mobile phones are not allowed in the hazardous area.",
+  "exKo": "위험 구역에서는 휴대폰이 금지다.",
+  "order": [
+   "휴대폰은",
+   "허용되지 않는다",
+   "[위험 구역]에서"
+  ],
+  "set": "engineering",
+  "rank": 230,
+  "tag": "safety",
+  "note": "Zone 0, 1, 2로 구분"
+ },
+ {
+  "id": "en0231",
+  "w": "static electricity",
+  "pos": "n.",
+  "ko": "정전기",
+  "ex": "Ground the drum to avoid static electricity.",
+  "exKo": "정전기를 막으려면 드럼을 접지하세요.",
+  "order": [
+   "접지하세요",
+   "드럼을",
+   "[정전기]를 막기 위해"
+  ],
+  "set": "engineering",
+  "rank": 231,
+  "tag": "safety"
+ },
+ {
+  "id": "en0232",
+  "w": "grounding",
+  "pos": "n.",
+  "ko": "접지",
+  "ex": "Check the grounding cable before you transfer the solvent.",
+  "exKo": "용제 이송 전에 접지선을 확인하세요.",
+  "order": [
+   "확인하세요",
+   "[접지]선을",
+   "용제를 이송하기 전에"
+  ],
+  "set": "engineering",
+  "rank": 232,
+  "tag": "safety",
+  "note": "영국식: earthing"
+ },
+ {
+  "id": "en0233",
+  "w": "exposure limit",
+  "pos": "n.",
+  "ko": "노출 기준",
+  "ex": "The exposure limit for this solvent is 50 ppm.",
+  "exKo": "이 용제의 노출 기준은 50 ppm이다.",
+  "order": [
+   "그 [노출 기준]은",
+   "이 용제의",
+   "50 ppm이다"
+  ],
+  "set": "engineering",
+  "rank": 233,
+  "tag": "safety",
+  "note": "TLV, OEL이라고도 함"
+ },
+ {
+  "id": "en0234",
+  "w": "fume hood",
+  "pos": "n.",
+  "ko": "흄 후드",
+  "ex": "Open the bottle only inside the fume hood.",
+  "exKo": "병은 흄 후드 안에서만 여세요.",
+  "order": [
+   "여세요",
+   "병을",
+   "오직 [흄 후드] 안에서만"
+  ],
+  "set": "engineering",
+  "rank": 234,
+  "tag": "safety"
+ },
+ {
+  "id": "en0235",
+  "w": "chemical burn",
+  "pos": "n.",
+  "ko": "화학 화상",
+  "ex": "Acid can cause a serious chemical burn.",
+  "exKo": "산은 심한 화학 화상을 일으킬 수 있다.",
+  "order": [
+   "산은",
+   "일으킬 수 있다",
+   "심한 [화학 화상]을"
+  ],
+  "set": "engineering",
+  "rank": 235,
+  "tag": "safety"
+ },
+ {
+  "id": "en0236",
+  "w": "secondary containment",
+  "pos": "n.",
+  "ko": "방유제; 2차 방지 설비",
+  "ex": "The tank sits inside a secondary containment.",
+  "exKo": "그 탱크는 방유제 안에 있다.",
+  "order": [
+   "그 탱크는",
+   "있다",
+   "[방유제] 안에"
+  ],
+  "set": "engineering",
+  "rank": 236,
+  "tag": "safety",
+  "note": "bund, dike라고도 함"
+ },
+ {
+  "id": "en0237",
+  "w": "emergency response",
+  "pos": "n.",
+  "ko": "비상 대응",
+  "ex": "Everyone must know the emergency response plan.",
+  "exKo": "모두가 비상 대응 계획을 알아야 한다.",
+  "order": [
+   "모두가",
+   "알아야 한다",
+   "그 [비상 대응] 계획을"
+  ],
+  "set": "engineering",
+  "rank": 237,
+  "tag": "safety"
+ },
+ {
+  "id": "en0238",
+  "w": "muster point",
+  "pos": "n.",
+  "ko": "비상 집결지",
+  "ex": "Go to the muster point when the siren sounds.",
+  "exKo": "사이렌이 울리면 비상 집결지로 가세요.",
+  "order": [
+   "가세요",
+   "[비상 집결지]로",
+   "사이렌이 울릴 때"
+  ],
+  "set": "engineering",
+  "rank": 238,
+  "tag": "safety",
+  "note": "assembly point와 같은 뜻"
+ },
+ {
+  "id": "en0239",
+  "w": "MOC",
+  "pos": "abbr.",
+  "ko": "변경 관리",
+  "ex": "Any change to the process needs an MOC.",
+  "exKo": "공정을 바꾸려면 변경 관리 절차가 필요하다.",
+  "order": [
+   "어떤 변경이든",
+   "공정에 대한",
+   "필요하다",
+   "[변경 관리]가"
+  ],
+  "set": "engineering",
+  "rank": 239,
+  "tag": "documents",
+  "note": "Management of Change"
+ },
+ {
+  "id": "en0240",
+  "w": "work instruction",
+  "pos": "n.",
+  "ko": "작업 지시서; 작업 표준",
+  "ex": "Follow the work instruction step by step.",
+  "exKo": "작업 지시서를 단계별로 따르세요.",
+  "order": [
+   "따르세요",
+   "그 [작업 지시서]를",
+   "단계별로"
+  ],
+  "set": "engineering",
+  "rank": 240,
+  "tag": "documents",
+  "note": "WI로 줄여 씀"
+ },
+ {
+  "id": "en0241",
+  "w": "equipment list",
+  "pos": "n.",
+  "ko": "장비 목록",
+  "ex": "Add the new pump to the equipment list.",
+  "exKo": "새 펌프를 장비 목록에 추가하세요.",
+  "order": [
+   "추가하세요",
+   "새 펌프를",
+   "[장비 목록]에"
+  ],
+  "set": "engineering",
+  "rank": 241,
+  "tag": "documents"
+ },
+ {
+  "id": "en0242",
+  "w": "isometric drawing",
+  "pos": "n.",
+  "ko": "아이소 도면; 배관 입체도",
+  "ex": "The fitter needs the isometric drawing to build the pipe.",
+  "exKo": "배관공은 배관을 만들려면 아이소 도면이 필요하다.",
+  "order": [
+   "그 배관공은",
+   "필요하다",
+   "[아이소 도면]이",
+   "배관을 만들기 위해"
+  ],
+  "set": "engineering",
+  "rank": 242,
+  "tag": "documents",
+  "note": "iso로 줄여 말함"
+ },
+ {
+  "id": "en0243",
+  "w": "as-built",
+  "pos": "adj.",
+  "ko": "준공(도면)의; 실제 시공된",
+  "ex": "Please update the as-built drawings after the change.",
+  "exKo": "변경 후 준공 도면을 업데이트해 주세요.",
+  "order": [
+   "업데이트해 주세요",
+   "그 [준공] 도면을",
+   "변경 후에"
+  ],
+  "set": "engineering",
+  "rank": 243,
+  "tag": "documents",
+  "note": "as-built drawing: 준공도"
+ },
+ {
+  "id": "en0244",
+  "w": "cause and effect",
+  "pos": "n.",
+  "ko": "원인-결과 표; C&E",
+  "ex": "The cause and effect chart shows which alarm closes which valve.",
+  "exKo": "C&E 표에는 어떤 경보가 어떤 밸브를 닫는지 나와 있다.",
+  "order": [
+   "그 [원인-결과] 표는",
+   "보여 준다",
+   "어떤 경보가",
+   "어떤 밸브를 닫는지"
+  ],
+  "set": "engineering",
+  "rank": 244,
+  "tag": "documents",
+  "note": "C&E matrix로도 부름"
+ },
+ {
+  "id": "en0245",
+  "w": "operating procedure",
+  "pos": "n.",
+  "ko": "운전 절차",
+  "ex": "Read the operating procedure before your first shift.",
+  "exKo": "첫 근무 전에 운전 절차를 읽으세요.",
+  "order": [
+   "읽으세요",
+   "그 [운전 절차]를",
+   "당신의 첫 근무 전에"
+  ],
+  "set": "engineering",
+  "rank": 245,
+  "tag": "documents",
+  "note": "SOP와 비슷"
+ },
+ {
+  "id": "en0246",
+  "w": "basic design",
+  "pos": "n.",
+  "ko": "기본 설계",
+  "ex": "The basic design will be finished in March.",
+  "exKo": "기본 설계는 3월에 끝난다.",
+  "order": [
+   "그 [기본 설계]는",
+   "끝날 것이다",
+   "3월에"
+  ],
+  "set": "engineering",
+  "rank": 246,
+  "tag": "documents"
+ },
+ {
+  "id": "en0247",
+  "w": "detailed design",
+  "pos": "n.",
+  "ko": "상세 설계",
+  "ex": "The contractor is doing the detailed design now.",
+  "exKo": "시공사가 지금 상세 설계를 하고 있다.",
+  "order": [
+   "그 시공사가",
+   "하고 있다",
+   "[상세 설계]를",
+   "지금"
+  ],
+  "set": "engineering",
+  "rank": 247,
+  "tag": "documents"
+ },
+ {
+  "id": "en0248",
+  "w": "factory acceptance test",
+  "pos": "n.",
+  "ko": "공장 인수 시험",
+  "ex": "We will attend the factory acceptance test at the vendor's shop.",
+  "exKo": "벤더 공장에서 하는 공장 인수 시험에 참석할 것이다.",
+  "order": [
+   "우리는",
+   "참석할 것이다",
+   "그 [공장 인수 시험]에",
+   "벤더의 공장에서"
+  ],
+  "set": "engineering",
+  "rank": 248,
+  "tag": "operation",
+  "note": "FAT로 줄여 씀 · SAT: 현장 인수 시험"
+ },
+ {
+  "id": "en0249",
+  "w": "pre-commissioning",
+  "pos": "n.",
+  "ko": "사전 시운전",
+  "ex": "Pre-commissioning includes flushing and leak tests.",
+  "exKo": "사전 시운전에는 플러싱과 누설 시험이 포함된다.",
+  "order": [
+   "[사전 시운전]은",
+   "포함한다",
+   "플러싱과 누설 시험을"
+  ],
+  "set": "engineering",
+  "rank": 249,
+  "tag": "operation"
+ },
+ {
+  "id": "en0250",
+  "w": "performance test",
+  "pos": "n.",
+  "ko": "성능 시험",
+  "ex": "The plant must run for 72 hours in the performance test.",
+  "exKo": "성능 시험에서 공장은 72시간 운전해야 한다.",
+  "order": [
+   "공장은",
+   "운전해야 한다",
+   "72시간 동안",
+   "[성능 시험]에서"
+  ],
+  "set": "engineering",
+  "rank": 250,
+  "tag": "operation",
+  "note": "guarantee test라고도 함"
+ },
+ {
+  "id": "en0251",
+  "w": "trial run",
+  "pos": "n.",
+  "ko": "시험 운전",
+  "ex": "The first trial run will use water only.",
+  "exKo": "첫 시험 운전은 물만 사용한다.",
+  "order": [
+   "첫 [시험 운전]은",
+   "사용할 것이다",
+   "물만"
+  ],
+  "set": "engineering",
+  "rank": 251,
+  "tag": "operation",
+  "note": "water run: 물 운전"
+ },
+ {
+  "id": "en0252",
+  "w": "CIP",
+  "pos": "abbr.",
+  "ko": "정위치 세정; 자동 세정",
+  "ex": "We run CIP after every batch.",
+  "exKo": "매 배치 후 CIP를 한다.",
+  "order": [
+   "우리는",
+   "한다",
+   "[정위치 세정]을",
+   "매 배치 후에"
+  ],
+  "set": "engineering",
+  "rank": 252,
+  "tag": "operation",
+  "note": "Cleaning In Place"
+ },
+ {
+  "id": "en0253",
+  "w": "cross-contamination",
+  "pos": "n.",
+  "ko": "교차 오염",
+  "ex": "Clean the line well to avoid cross-contamination.",
+  "exKo": "교차 오염을 막으려면 라인을 잘 세척하세요.",
+  "order": [
+   "세척하세요",
+   "라인을",
+   "잘",
+   "[교차 오염]을 막기 위해"
+  ],
+  "set": "engineering",
+  "rank": 253,
+  "tag": "operation"
+ },
+ {
+  "id": "en0254",
+  "w": "changeover",
+  "pos": "n.",
+  "ko": "제품 전환; 교체 작업",
+  "ex": "A product changeover takes about four hours.",
+  "exKo": "제품 전환에는 약 4시간 걸린다.",
+  "order": [
+   "제품 [전환]은",
+   "걸린다",
+   "약 4시간"
+  ],
+  "set": "engineering",
+  "rank": 254,
+  "tag": "operation"
+ },
+ {
+  "id": "en0255",
+  "w": "working volume",
+  "pos": "n.",
+  "ko": "유효 용량; 작업 부피",
+  "ex": "The working volume of the reactor is 8 cubic meters.",
+  "exKo": "반응기의 유효 용량은 8 m³이다.",
+  "order": [
+   "그 [유효 용량]은",
+   "반응기의",
+   "8 m³이다"
+  ],
+  "set": "engineering",
+  "rank": 255,
+  "tag": "equipment",
+  "note": "총용량과 구분"
+ },
+ {
+  "id": "en0256",
+  "w": "headspace",
+  "pos": "n.",
+  "ko": "상부 공간; 헤드스페이스",
+  "ex": "Purge the headspace with nitrogen.",
+  "exKo": "상부 공간을 질소로 퍼지하세요.",
+  "order": [
+   "퍼지하세요",
+   "그 [상부 공간]을",
+   "질소로"
+  ],
+  "set": "engineering",
+  "rank": 256,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0257",
+  "w": "manhole",
+  "pos": "n.",
+  "ko": "맨홀",
+  "ex": "Do not open the manhole while the reactor is under pressure.",
+  "exKo": "반응기에 압력이 있을 때 맨홀을 열지 마세요.",
+  "order": [
+   "열지 마세요",
+   "[맨홀]을",
+   "반응기에 압력이 있는 동안"
+  ],
+  "set": "engineering",
+  "rank": 257,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0258",
+  "w": "glass-lined",
+  "pos": "adj.",
+  "ko": "글라스라이닝된",
+  "ex": "Do not hit the glass-lined reactor with metal tools.",
+  "exKo": "글라스라이닝 반응기를 금속 공구로 치지 마세요.",
+  "order": [
+   "치지 마세요",
+   "그 [글라스라이닝] 반응기를",
+   "금속 공구로"
+  ],
+  "set": "engineering",
+  "rank": 258,
+  "tag": "equipment",
+  "note": "GL reactor"
+ },
+ {
+  "id": "en0259",
+  "w": "stainless steel",
+  "pos": "n.",
+  "ko": "스테인리스강",
+  "ex": "The tank is made of stainless steel.",
+  "exKo": "그 탱크는 스테인리스강으로 만들어졌다.",
+  "order": [
+   "그 탱크는",
+   "만들어졌다",
+   "[스테인리스강]으로"
+  ],
+  "set": "engineering",
+  "rank": 259,
+  "tag": "equipment",
+  "note": "SS304, SS316 · SUS는 일본식 표기"
+ },
+ {
+  "id": "en0260",
+  "w": "carbon steel",
+  "pos": "n.",
+  "ko": "탄소강",
+  "ex": "Carbon steel is cheap, but it rusts easily.",
+  "exKo": "탄소강은 싸지만 쉽게 녹슨다.",
+  "order": [
+   "[탄소강]은",
+   "싸다",
+   "하지만 쉽게 녹슨다"
+  ],
+  "set": "engineering",
+  "rank": 260,
+  "tag": "equipment",
+  "note": "CS로 줄여 씀"
+ },
+ {
+  "id": "en0261",
+  "w": "material of construction",
+  "pos": "n.",
+  "ko": "재질; 구성 재료",
+  "ex": "What is the material of construction for this valve?",
+  "exKo": "이 밸브 재질이 뭐예요?",
+  "order": [
+   "무엇인가요",
+   "그 [재질]은",
+   "이 밸브의"
+  ],
+  "set": "engineering",
+  "rank": 261,
+  "tag": "equipment",
+  "note": "MOC로 줄여 씀 (변경 관리 MOC와 다름)"
+ },
+ {
+  "id": "en0262",
+  "w": "weld",
+  "pos": "n. / v.",
+  "ko": "용접부; 용접하다",
+  "ex": "There is a crack in the weld.",
+  "exKo": "용접부에 균열이 있다.",
+  "order": [
+   "있다",
+   "균열이",
+   "[용접부]에"
+  ],
+  "set": "engineering",
+  "rank": 262,
+  "tag": "equipment",
+  "note": "welder: 용접공"
+ },
+ {
+  "id": "en0263",
+  "w": "wall thickness",
+  "pos": "n.",
+  "ko": "벽 두께; 두께",
+  "ex": "We measure the wall thickness every year.",
+  "exKo": "매년 벽 두께를 측정한다.",
+  "order": [
+   "우리는",
+   "측정한다",
+   "그 [벽 두께]를",
+   "매년"
+  ],
+  "set": "engineering",
+  "rank": 263,
+  "tag": "equipment",
+  "note": "UT: 초음파 두께 측정"
+ },
+ {
+  "id": "en0264",
+  "w": "fitting",
+  "pos": "n.",
+  "ko": "피팅; 배관 부속",
+  "ex": "We need more fittings to finish the line.",
+  "f": "fittings",
+  "exKo": "라인을 끝내려면 피팅이 더 필요하다.",
+  "order": [
+   "우리는",
+   "필요하다",
+   "더 많은 [피팅]이",
+   "라인을 끝내기 위해"
+  ],
+  "set": "engineering",
+  "rank": 264,
+  "tag": "equipment",
+  "note": "elbow, tee, reducer 등"
+ },
+ {
+  "id": "en0265",
+  "w": "reducer",
+  "pos": "n.",
+  "ko": "리듀서; 이경관",
+  "ex": "Put a reducer between the 4-inch and 2-inch pipes.",
+  "exKo": "4인치와 2인치 배관 사이에 리듀서를 넣으세요.",
+  "order": [
+   "넣으세요",
+   "[리듀서]를",
+   "4인치와 2인치 배관 사이에"
+  ],
+  "set": "engineering",
+  "rank": 265,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0266",
+  "w": "flexible hose",
+  "pos": "n.",
+  "ko": "플렉시블 호스",
+  "ex": "Check the flexible hose for cracks before use.",
+  "exKo": "사용 전에 플렉시블 호스에 균열이 있는지 확인하세요.",
+  "order": [
+   "확인하세요",
+   "그 [플렉시블 호스]를",
+   "균열이 있는지",
+   "사용 전에"
+  ],
+  "set": "engineering",
+  "rank": 266,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0267",
+  "w": "debottlenecking",
+  "pos": "n.",
+  "ko": "병목 해소",
+  "ex": "Debottlenecking can raise capacity by 20 percent.",
+  "exKo": "병목 해소로 용량을 20% 늘릴 수 있다.",
+  "order": [
+   "[병목 해소]는",
+   "올릴 수 있다",
+   "용량을",
+   "20%만큼"
+  ],
+  "set": "engineering",
+  "rank": 267,
+  "tag": "operation"
+ },
+ {
+  "id": "en0268",
+  "w": "utility consumption",
+  "pos": "n.",
+  "ko": "유틸리티 사용량",
+  "ex": "Utility consumption went up 10 percent this month.",
+  "exKo": "이번 달 유틸리티 사용량이 10% 늘었다.",
+  "order": [
+   "[유틸리티 사용량]이",
+   "늘었다",
+   "10%",
+   "이번 달에"
+  ],
+  "set": "engineering",
+  "rank": 268,
+  "tag": "operation",
+  "note": "steam, power, water, N2 등"
+ },
+ {
+  "id": "en0269",
+  "w": "energy balance",
+  "pos": "n.",
+  "ko": "에너지 수지; 열수지",
+  "ex": "The energy balance shows where we lose heat.",
+  "exKo": "에너지 수지를 보면 어디서 열을 잃는지 알 수 있다.",
+  "order": [
+   "그 [에너지 수지]는",
+   "보여 준다",
+   "어디서 우리가 열을 잃는지"
+  ],
+  "set": "engineering",
+  "rank": 269,
+  "tag": "heat"
+ },
+ {
+  "id": "en0270",
+  "w": "recovery rate",
+  "pos": "n.",
+  "ko": "회수율",
+  "ex": "The solvent recovery rate is 95 percent.",
+  "exKo": "용제 회수율은 95%이다.",
+  "order": [
+   "용제 [회수율]은",
+   "95%이다"
+  ],
+  "set": "engineering",
+  "rank": 270,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0271",
+  "w": "overall yield",
+  "pos": "n.",
+  "ko": "총수율",
+  "ex": "The overall yield of the three steps is 70 percent.",
+  "exKo": "세 단계의 총수율은 70%이다.",
+  "order": [
+   "그 [총수율]은",
+   "세 단계의",
+   "70%이다"
+  ],
+  "set": "engineering",
+  "rank": 271,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0272",
+  "w": "assay",
+  "pos": "n.",
+  "ko": "함량; 순도 분석",
+  "ex": "The assay of the product is 99.2 percent.",
+  "exKo": "제품 함량은 99.2%이다.",
+  "order": [
+   "그 [함량]은",
+   "제품의",
+   "99.2%이다"
+  ],
+  "set": "engineering",
+  "rank": 272,
+  "tag": "properties"
+ },
+ {
+  "id": "en0273",
+  "w": "surface tension",
+  "pos": "n.",
+  "ko": "표면 장력",
+  "ex": "The additive lowers the surface tension of the water.",
+  "exKo": "첨가제가 물의 표면 장력을 낮춘다.",
+  "order": [
+   "그 첨가제는",
+   "낮춘다",
+   "[표면 장력]을",
+   "물의"
+  ],
+  "set": "engineering",
+  "rank": 273,
+  "tag": "properties"
+ },
+ {
+  "id": "en0274",
+  "w": "heat of reaction",
+  "pos": "n.",
+  "ko": "반응열",
+  "ex": "The cooling jacket removes the heat of reaction.",
+  "exKo": "냉각 재킷이 반응열을 제거한다.",
+  "order": [
+   "냉각 재킷이",
+   "제거한다",
+   "[반응열]을"
+  ],
+  "set": "engineering",
+  "rank": 274,
+  "tag": "reaction"
+ },
+ {
+  "id": "en0275",
+  "w": "agitation speed",
+  "pos": "n.",
+  "ko": "교반 속도",
+  "ex": "Increase the agitation speed to 150 RPM.",
+  "exKo": "교반 속도를 150 RPM으로 올리세요.",
+  "order": [
+   "올리세요",
+   "그 [교반 속도]를",
+   "150 RPM으로"
+  ],
+  "set": "engineering",
+  "rank": 275,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0276",
+  "w": "sampling",
+  "pos": "n.",
+  "ko": "샘플링; 시료 채취",
+  "ex": "Wear gloves and goggles during sampling.",
+  "exKo": "샘플링 중에는 장갑과 보안경을 착용하세요.",
+  "order": [
+   "착용하세요",
+   "장갑과 보안경을",
+   "[샘플링] 중에"
+  ],
+  "set": "engineering",
+  "rank": 276,
+  "tag": "operation"
+ },
+ {
+  "id": "en0277",
+  "w": "retain sample",
+  "pos": "n.",
+  "ko": "보관 샘플",
+  "ex": "Keep a retain sample of every batch for two years.",
+  "exKo": "모든 배치의 보관 샘플을 2년간 보관하세요.",
+  "order": [
+   "보관하세요",
+   "[보관 샘플]을",
+   "모든 배치의",
+   "2년 동안"
+  ],
+  "set": "engineering",
+  "rank": 277,
+  "tag": "operation"
+ },
+ {
+  "id": "en0278",
+  "w": "certificate of analysis",
+  "pos": "n.",
+  "ko": "시험 성적서",
+  "ex": "The supplier sends a certificate of analysis with each lot.",
+  "exKo": "공급업체는 로트마다 시험 성적서를 보낸다.",
+  "order": [
+   "그 공급업체는",
+   "보낸다",
+   "[시험 성적서]를",
+   "각 로트와 함께"
+  ],
+  "set": "engineering",
+  "rank": 278,
+  "tag": "documents",
+  "note": "CoA로 줄여 씀"
+ },
+ {
+  "id": "en0279",
+  "w": "buffer tank",
+  "pos": "n.",
+  "ko": "버퍼 탱크; 완충 탱크",
+  "ex": "The buffer tank keeps the flow steady.",
+  "exKo": "버퍼 탱크는 유량을 일정하게 유지해 준다.",
+  "order": [
+   "그 [버퍼 탱크]는",
+   "유지한다",
+   "유량을",
+   "일정하게"
+  ],
+  "set": "engineering",
+  "rank": 279,
+  "tag": "equipment",
+  "note": "surge tank와 비슷"
+ },
+ {
+  "id": "en0280",
+  "w": "packed column",
+  "pos": "n.",
+  "ko": "충전탑",
+  "ex": "The packed column has a low pressure drop.",
+  "exKo": "충전탑은 압력 강하가 낮다.",
+  "order": [
+   "그 [충전탑]은",
+   "가진다",
+   "낮은 압력 강하를"
+  ],
+  "set": "engineering",
+  "rank": 280,
+  "tag": "equipment",
+  "note": "packing: 충전물 · tray column: 단탑"
+ },
+ {
+  "id": "en0281",
+  "w": "vacuum dryer",
+  "pos": "n.",
+  "ko": "진공 건조기",
+  "ex": "We dry the product in a vacuum dryer at 50 degrees.",
+  "exKo": "제품을 50도 진공 건조기에서 건조한다.",
+  "order": [
+   "우리는",
+   "건조한다",
+   "제품을",
+   "[진공 건조기]에서",
+   "50도에서"
+  ],
+  "set": "engineering",
+  "rank": 281,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0282",
+  "w": "activated carbon",
+  "pos": "n.",
+  "ko": "활성탄",
+  "ex": "We use activated carbon to remove the color.",
+  "exKo": "색을 없애려고 활성탄을 쓴다.",
+  "order": [
+   "우리는",
+   "쓴다",
+   "[활성탄]을",
+   "색을 없애기 위해"
+  ],
+  "set": "engineering",
+  "rank": 282,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0283",
+  "w": "membrane",
+  "pos": "n.",
+  "ko": "막; 멤브레인",
+  "ex": "The membrane needs cleaning every week.",
+  "exKo": "멤브레인은 매주 세척이 필요하다.",
+  "order": [
+   "그 [멤브레인]은",
+   "필요하다",
+   "세척이",
+   "매주"
+  ],
+  "set": "engineering",
+  "rank": 283,
+  "tag": "equipment",
+  "note": "RO: 역삼투 막"
+ },
+ {
+  "id": "en0284",
+  "w": "ion exchange",
+  "pos": "n.",
+  "ko": "이온 교환",
+  "ex": "We make pure water by ion exchange.",
+  "exKo": "이온 교환으로 순수를 만든다.",
+  "order": [
+   "우리는",
+   "만든다",
+   "순수를",
+   "[이온 교환]으로"
+  ],
+  "set": "engineering",
+  "rank": 284,
+  "tag": "equipment",
+  "note": "resin: 수지"
+ },
+ {
+  "id": "en0285",
+  "w": "settling",
+  "pos": "n.",
+  "ko": "침강; 가라앉음",
+  "ex": "Give the slurry two hours of settling.",
+  "exKo": "슬러리를 두 시간 동안 가라앉히세요.",
+  "order": [
+   "주세요",
+   "슬러리에",
+   "두 시간의 [침강]을"
+  ],
+  "set": "engineering",
+  "rank": 285,
+  "tag": "equipment",
+  "note": "settle(동사): 가라앉다"
+ },
+ {
+  "id": "en0286",
+  "w": "clarifier",
+  "pos": "n.",
+  "ko": "침전조; 청징기",
+  "ex": "The clarifier removes solids from the wastewater.",
+  "exKo": "침전조가 폐수에서 고형물을 제거한다.",
+  "order": [
+   "그 [침전조]는",
+   "제거한다",
+   "고형물을",
+   "폐수로부터"
+  ],
+  "set": "engineering",
+  "rank": 286,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0287",
+  "w": "sieve",
+  "pos": "n. / v.",
+  "ko": "체; 체로 거르다",
+  "ex": "Pass the powder through a 1 mm sieve.",
+  "exKo": "분말을 1 mm 체에 통과시키세요.",
+  "order": [
+   "통과시키세요",
+   "분말을",
+   "1 mm [체]에"
+  ],
+  "set": "engineering",
+  "rank": 287,
+  "tag": "equipment",
+  "note": "mesh: 체 눈 크기"
+ },
+ {
+  "id": "en0288",
+  "w": "antifoam",
+  "pos": "n.",
+  "ko": "소포제",
+  "ex": "Add a little antifoam if the foam gets too high.",
+  "exKo": "거품이 너무 많이 올라오면 소포제를 조금 넣으세요.",
+  "order": [
+   "넣으세요",
+   "약간의 [소포제]를",
+   "거품이 너무 높아지면"
+  ],
+  "set": "engineering",
+  "rank": 288,
+  "tag": "reaction",
+  "note": "defoamer와 같은 뜻"
+ },
+ {
+  "id": "en0289",
+  "w": "gauge pressure",
+  "pos": "n.",
+  "ko": "게이지 압력",
+  "ex": "The gauge pressure is 2 bar, so the absolute pressure is about 3 bar.",
+  "exKo": "게이지 압력이 2 bar이니 절대 압력은 약 3 bar다.",
+  "order": [
+   "그 [게이지 압력]은",
+   "2 bar이다",
+   "그래서 절대 압력은",
+   "약 3 bar이다"
+  ],
+  "set": "engineering",
+  "rank": 289,
+  "tag": "properties",
+  "note": "barg로 표시"
+ },
+ {
+  "id": "en0290",
+  "w": "absolute pressure",
+  "pos": "n.",
+  "ko": "절대 압력",
+  "ex": "Vacuum is usually given as absolute pressure.",
+  "exKo": "진공은 보통 절대 압력으로 표시한다.",
+  "order": [
+   "진공은",
+   "보통 주어진다",
+   "[절대 압력]으로"
+  ],
+  "set": "engineering",
+  "rank": 290,
+  "tag": "properties",
+  "note": "bara로 표시 · 절대 = 게이지 + 대기압"
+ },
+ {
+  "id": "en0291",
+  "w": "psi",
+  "pos": "abbr.",
+  "ko": "제곱인치당 파운드 (압력 단위)",
+  "ex": "The gauge shows 50 psi, which is about 3.4 bar.",
+  "exKo": "게이지는 50 psi, 즉 약 3.4 bar를 가리킨다.",
+  "order": [
+   "그 게이지는",
+   "보여 준다",
+   "50 [psi]를",
+   "그것은 약 3.4 bar이다"
+  ],
+  "set": "engineering",
+  "rank": 291,
+  "tag": "properties",
+  "note": "pounds per square inch · 1 bar ≈ 14.5 psi"
+ },
+ {
+  "id": "en0292",
+  "w": "operating pressure",
+  "pos": "n.",
+  "ko": "운전 압력",
+  "ex": "The operating pressure is 4 bar.",
+  "exKo": "운전 압력은 4 bar이다.",
+  "order": [
+   "그 [운전 압력]은",
+   "4 bar이다"
+  ],
+  "set": "engineering",
+  "rank": 292,
+  "tag": "operation",
+  "note": "design pressure보다 낮아야 함"
+ },
+ {
+  "id": "en0293",
+  "w": "hydrotest",
+  "pos": "n.",
+  "ko": "수압 시험",
+  "ex": "We filled the tank with water for the hydrotest.",
+  "exKo": "수압 시험을 위해 탱크를 물로 채웠다.",
+  "order": [
+   "우리는",
+   "채웠다",
+   "탱크를",
+   "물로",
+   "[수압 시험]을 위해"
+  ],
+  "set": "engineering",
+  "rank": 293,
+  "tag": "operation",
+  "note": "hydrostatic test의 줄임말"
+ },
+ {
+  "id": "en0294",
+  "w": "leakage",
+  "pos": "n.",
+  "ko": "누설; 누설량",
+  "ex": "We found a small leakage at the pump seal.",
+  "exKo": "펌프 실에서 작은 누설을 발견했다.",
+  "order": [
+   "우리는",
+   "발견했다",
+   "작은 [누설]을",
+   "펌프 실에서"
+  ],
+  "set": "engineering",
+  "rank": 294,
+  "tag": "safety",
+  "note": "leak와 같은 뜻 (양을 말할 때)"
+ },
+ {
+  "id": "en0295",
+  "w": "o-ring",
+  "pos": "n.",
+  "ko": "오링",
+  "ex": "The O-ring is swollen because of the solvent.",
+  "exKo": "용제 때문에 오링이 부풀었다.",
+  "order": [
+   "그 [오링]이",
+   "부풀었다",
+   "용제 때문에"
+  ],
+  "set": "engineering",
+  "rank": 295,
+  "tag": "equipment",
+  "note": "O-ring으로도 씀"
+ },
+ {
+  "id": "en0296",
+  "w": "torque wrench",
+  "pos": "n.",
+  "ko": "토크 렌치",
+  "ex": "Use a torque wrench to tighten the flange bolts.",
+  "exKo": "플랜지 볼트는 토크 렌치로 조이세요.",
+  "order": [
+   "쓰세요",
+   "[토크 렌치]를",
+   "플랜지 볼트를 조이기 위해"
+  ],
+  "set": "engineering",
+  "rank": 296,
+  "tag": "equipment"
+ },
+ {
+  "id": "en0297",
+  "w": "scaffold",
+  "pos": "n.",
+  "ko": "비계",
+  "ex": "Do not work on the scaffold without a harness.",
+  "exKo": "안전벨트 없이 비계 위에서 일하지 마세요.",
+  "order": [
+   "일하지 마세요",
+   "[비계] 위에서",
+   "안전벨트 없이"
+  ],
+  "set": "engineering",
+  "rank": 297,
+  "tag": "safety",
+  "note": "harness: 안전대"
+ },
+ {
+  "id": "en0298",
+  "w": "forklift",
+  "pos": "n.",
+  "ko": "지게차",
+  "ex": "Move the pallets with the forklift.",
+  "exKo": "지게차로 팔레트를 옮기세요.",
+  "order": [
+   "옮기세요",
+   "팔레트를",
+   "[지게차]로"
+  ],
+  "set": "engineering",
+  "rank": 298,
+  "tag": "operation"
+ },
+ {
+  "id": "en0299",
+  "w": "overshoot",
+  "pos": "n. / v.",
+  "ko": "오버슈트; 목표를 넘다",
+  "ex": "The temperature had an overshoot of 5 degrees.",
+  "exKo": "온도가 목표보다 5도 넘었다.",
+  "order": [
+   "그 온도는",
+   "가졌다",
+   "5도의 [오버슈트]를"
+  ],
+  "set": "engineering",
+  "rank": 299,
+  "tag": "operation"
+ },
+ {
+  "id": "en0300",
+  "w": "fluctuation",
+  "pos": "n.",
+  "ko": "변동; 흔들림",
+  "ex": "We see a big fluctuation in the feed pressure.",
+  "exKo": "피드 압력에 큰 변동이 보인다.",
+  "order": [
+   "우리는",
+   "본다",
+   "큰 [변동]을",
+   "피드 압력에서"
+  ],
+  "set": "engineering",
+  "rank": 300,
+  "tag": "operation",
+  "note": "fluctuate(동사): 오르락내리락하다"
+ }
+]

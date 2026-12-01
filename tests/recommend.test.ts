@@ -33,8 +33,8 @@ describe("recommendations from the learner's record", () => {
   it("puts frequently missed and due words before new ones", () => {
     const s = createInitialState(NOW);
     let v = createVocabState();
-    v = recordVocab(v, "bv0001", "learn", "seen", NOW - 5 * DAY);
-    for (let k = 0; k < 4; k++) v = recordVocab(v, "bv0001", "recall", "wrong", NOW - (4 - k) * DAY);
+    v = recordVocab(v, "bv0001", { intro: true }, "wrong", NOW - 5 * DAY);
+    for (let k = 0; k < 4; k++) v = recordVocab(v, "bv0001", {}, "wrong", NOW - (4 - k) * DAY);
     s.vocab = v;
     const kinds = recommendations(s, [entry("bv0001", "bigvoca", 1), entry("dl0001", "daily", 1)], NOW).map((r) => r.kind);
     expect(kinds.indexOf("vocabLeech")).toBeLessThan(kinds.indexOf("vocabNew"));
@@ -43,7 +43,7 @@ describe("recommendations from the learner's record", () => {
 });
 
 describe("word order and 'I know this'", () => {
-  it("teaches everyday words first, mixing everyday, expressions, feelings, phrasal verbs and BIG VOCA; work sets later", () => {
+  it("teaches everyday words first among basic words, with about 3 advanced words in every 10", () => {
     const list = [
       ...Array.from({ length: 4 }, (_, i) => entry(`bv${i}`, "bigvoca", i + 1)),
       ...Array.from({ length: 4 }, (_, i) => entry(`dl${i}`, "daily", i + 1)),
@@ -53,7 +53,9 @@ describe("word order and 'I know this'", () => {
     const order = newWordQueue(createVocabState(), list).map((e) => e.id);
     expect(order.slice(0, 3)).toEqual(["dl0", "dl1", "dl2"]);
     expect(order.indexOf("xp0")).toBeLessThan(order.indexOf("bv0"));
-    expect(order.slice(-2)).toEqual(["bz0", "en0"]);
+    // business and engineering are advanced: mixed into the first ten, after the basic words of that ten.
+    expect(order.indexOf("bz0")).toBeGreaterThanOrEqual(7);
+    expect(order.indexOf("bz0")).toBeLessThan(10);
   });
   it("a known word leaves the new-word queue and is checked again only weeks later", () => {
     const v = markKnown(createVocabState(), "dl0", NOW);

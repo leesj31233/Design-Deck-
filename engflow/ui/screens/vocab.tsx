@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { ArrowRight, BookOpen, Check, Flame, Lightbulb, RotateCcw, Search, Target, X } from "lucide-react";
 import { VOCAB, VOCAB_BY_ID, SET_LABEL_KO, type VocabEntry } from "../../content/vocab";
 import {
-  blankOrder, buildVocabSession, markKnown, checkRecall, clozeSentence, createVocabState, isLeech, recordVocab, splitOrder, vocabStats,
+  blankOrder, buildVocabSession, checkRecall, closeReason, clozeSentence, createVocabState, halfHint, isLeech, recordVocab, splitOrder, tierOf, vocabStats,
   type RecallVerdict, type VocabStep,
 } from "../../core/vocab";
 import { useApp } from "../store";
@@ -13,7 +13,8 @@ import {
   Button, Card, EmptyState, Eyebrow, IconButton, NumberTicker, Pressable, Progress, ProgressRing, RevealGroup, RevealItem, Tag, cn, useReduced,
 } from "../kit";
 
-const SETS = ["all", "bigvoca", "emotion", "daily", "expression", "phrasal", "business", "engineering", "science", "math"] as const;
+const SETS = ["all", "basic", "advanced", "daily", "expression", "emotion", "phrasal", "bigvoca", "business", "engineering", "science", "math"] as const;
+const SET_TITLE: Record<string, string> = { all: "전체 (기초+심화 섞어서)", basic: "기초 4000", advanced: "심화 4000" };
 
 /* ───────────── Pieces ───────────── */
 
@@ -71,21 +72,27 @@ function ExampleBlock({ entry, blank }: { entry: VocabEntry; blank?: boolean }) 
 
 interface Answered {
   id: string;
-  kind: VocabStep["kind"];
-  verdict: RecallVerdict | "seen";
+  intro: boolean;
+  verdict: RecallVerdict;
 }
 
+/**
+ * One typed recall at a time: the Korean meaning (or the example's Korean with the word's chunk blanked) → type the
+ * English word. Two hints at most (half the letters; the example), pass shows the answer. After a miss or a pass the
+ * learner types the word once to go on, and it comes back four cards later from its example.
+ */
 function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; title: string; onDone: () => void }) {
   const app = useApp();
   const reduced = useReduced();
   const [steps, setSteps] = React.useState(initial);
   const [i, setI] = React.useState(0);
   const [typed, setTyped] = React.useState("");
-  const [picked, setPicked] = React.useState<number | null>(null);
-  const [verdict, setVerdict] = React.useState<RecallVerdict | null>(null);
-  const [hint, setHint] = React.useState(false);
+  const [copy, setCopy] = React.useState("");
+  const [verdict, setVerdict] = React.useState<RecallVerdict | "pass" | null>(null);
+  const [hints, setHints] = React.useState(0);
   const [log, setLog] = React.useState<Answered[]>([]);
   const inputRef = React.useRef<HTMLInputElement>(null);
+  const copyRef = React.useRef<HTMLInputElement>(null);
   const step = steps[i];
   const entry = step ? VOCAB_BY_ID[step.id] : undefined;
   const done = !step;
@@ -97,66 +104,58 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
 
   React.useEffect(() => {
     setTyped("");
-    setPicked(null);
+    setCopy("");
     setVerdict(null);
-    setHint(false);
-    if (step?.kind === "recall" && window.matchMedia("(hover: hover) and (pointer: fine)").matches) setTimeout(() => inputRef.current?.focus(), 60);
-    if (step?.kind === "learn" && entry && app.state.settings.autoSpeak) speak(entry.w);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    setHints(0);
+    if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) setTimeout(() => inputRef.current?.focus(), 60);
   }, [i]);
 
-  const record = (v: RecallVerdict | "seen") => {
+  const requeue = () =>
+    setSteps((s) => {
+      if (!step || (step.retry ?? 0) >= 2) return s;
+      const at = Math.min(s.length, i + 5);
+      return [...s.slice(0, at), { kind: "recall", id: step.id, prompt: "context", retry: (step.retry ?? 0) + 1 }, ...s.slice(at)];
+    });
+
+  const record = (v: RecallVerdict) => {
     if (!step) return;
-    const firstTry = step.kind !== "recall" || !step.retry;
-    app.updateVocab((s) => recordVocab(s, step.id, step.kind, v, app.now(), firstTry));
-    setLog((l) => [...l, { id: step.id, kind: step.kind, verdict: v }]);
+    app.updateVocab((s) => recordVocab(s, step.id, { intro: step.intro }, v, app.now(), !step.retry));
+    setLog((l) => [...l, { id: step.id, intro: !!step.intro, verdict: v }]);
   };
 
-  const next = () => setI((k) => k + 1);
-
-  const submitRecall = () => {
+  const submit = () => {
     if (!entry || verdict) return;
-    const v = checkRecall(entry, typed);
-    const shown: RecallVerdict = hint && v === "correct" ? "close" : v;
-    setVerdict(shown);
-    record(shown);
-    if (shown === "wrong" && (step.kind !== "recall" || (step.retry ?? 0) < 2)) {
-      // Re-ask a few cards later until it is recalled once (successive relearning).
-      setSteps((s) => {
-        const at = Math.min(s.length, i + 4);
-        return [...s.slice(0, at), { kind: "recall", id: step.id, retry: (step.kind === "recall" ? step.retry ?? 0 : 0) + 1 }, ...s.slice(at)];
-      });
+    const raw = checkRecall(entry, typed, step.prompt);
+    const v: RecallVerdict = hints && raw === "correct" ? "close" : raw;
+    setVerdict(v);
+    record(v);
+    if (v === "wrong") {
+      requeue();
+      setTimeout(() => copyRef.current?.focus(), 60);
     }
     speak(entry.f ?? entry.w);
   };
 
-  const choose = (k: number) => {
-    if (!step || step.kind !== "meaning" || picked !== null) return;
-    setPicked(k);
-    record(k === step.answer ? "correct" : "wrong");
+  const pass = () => {
+    if (!entry || verdict) return;
+    setVerdict("pass");
+    record("wrong");
+    requeue();
+    speak(entry.f ?? entry.w);
+    setTimeout(() => copyRef.current?.focus(), 60);
   };
 
-  React.useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (!step || e.isComposing) return;
-      if (step.kind === "meaning" && picked === null && /^Digit[1-4]$/.test(e.code)) choose(Number(e.code.slice(5)) - 1);
-      else if (e.key === "Enter" && !(e.target instanceof HTMLInputElement)) {
-        if (step.kind === "learn") {
-          record("seen");
-          next();
-        } else if (step.kind === "meaning" && picked !== null) next();
-        else if (step.kind === "recall" && verdict) next();
-      }
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  });
+  // After a miss the word must be typed once to go on (writing it out is part of learning it).
+  const missed = verdict === "wrong" || verdict === "pass";
+  const copied = !!entry && checkRecall(entry, copy, step?.prompt ?? "meaning") === "correct";
+  const canNext = !!verdict && (!missed || copied);
+  const next = () => canNext && setI((k) => k + 1);
 
   if (done) {
-    const tests = log.filter((a) => a.kind !== "learn");
+    const tests = log;
     const right = tests.filter((a) => a.verdict !== "wrong").length;
-    const missed = [...new Set(log.filter((a) => a.verdict === "wrong").map((a) => a.id))];
-    const learned = new Set(log.filter((a) => a.kind === "learn").map((a) => a.id)).size;
+    const missedIds = [...new Set(log.filter((a) => a.verdict === "wrong").map((a) => a.id))];
+    const learned = new Set(log.filter((a) => a.intro).map((a) => a.id)).size;
     return (
       <div className="mx-auto max-w-2xl space-y-4">
         <Card className="p-5 text-center">
@@ -165,14 +164,14 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
           <div className="mt-4 grid grid-cols-3 gap-2">
             <div className="rounded-xl bg-[var(--background)] p-3"><div className="text-[11px] text-[var(--muted)]">새 단어</div><div className="ef-num text-[22px] font-semibold"><NumberTicker value={learned} /></div></div>
             <div className="rounded-xl bg-[var(--background)] p-3"><div className="text-[11px] text-[var(--muted)]">정답률</div><div className="ef-num text-[22px] font-semibold"><NumberTicker value={tests.length ? Math.round((right / tests.length) * 100) : 0} />%</div></div>
-            <div className="rounded-xl bg-[var(--background)] p-3"><div className="text-[11px] text-[var(--muted)]">틀린 단어</div><div className="ef-num text-[22px] font-semibold"><NumberTicker value={missed.length} /></div></div>
+            <div className="rounded-xl bg-[var(--background)] p-3"><div className="text-[11px] text-[var(--muted)]">틀린 단어</div><div className="ef-num text-[22px] font-semibold"><NumberTicker value={missedIds.length} /></div></div>
           </div>
         </Card>
-        {missed.length ? (
+        {missedIds.length ? (
           <Card className="p-4">
             <Eyebrow>이번에 틀린 단어 · 다음 복습에 먼저 나옵니다</Eyebrow>
             <RevealGroup as="ul" className="mt-2 divide-y divide-[var(--line)]">
-              {missed.map((id) => (
+              {missedIds.map((id) => (
                 <RevealItem as="li" key={id} className="flex items-baseline justify-between gap-3 py-2">
                   <span className="ef-en font-semibold">{VOCAB_BY_ID[id]?.w}</span>
                   <span className="ef-ko text-right text-[13px] text-[var(--ef-ink-2)]">{VOCAB_BY_ID[id]?.ko}</span>
@@ -181,14 +180,14 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
             </RevealGroup>
           </Card>
         ) : null}
-        <Button variant="primary" size="lg" className="w-full" onClick={onDone}>단어장으로</Button>
+        <Button variant="primary" size="lg" className="w-full" onClick={onDone}>단어 학습으로</Button>
       </div>
     );
   }
 
   if (!entry) return null;
-
-  const progress = (i / steps.length) * 100;
+  const card = app.state.vocab?.cards[entry.id];
+  const context = step.prompt === "context";
   return (
     <div className="mx-auto max-w-2xl">
       <div className="flex items-center gap-3">
@@ -198,124 +197,107 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
             <span className="font-semibold">{title}</span>
             <span className="ef-num text-[var(--muted)]" data-testid="vocab-progress">{i + 1} / {steps.length}</span>
           </div>
-          <Progress value={progress} className="mt-1.5" />
+          <Progress value={(i / steps.length) * 100} className="mt-1.5" />
         </div>
       </div>
 
       <AnimatePresence mode="wait" initial={false}>
-        <motion.div key={`${i}-${step.kind}-${step.id}`} className="mt-5" data-testid="vocab-card" data-kind={step.kind} data-step={i} initial={reduced ? { opacity: 0 } : { opacity: 0, x: 16 }} animate={{ opacity: 1, x: 0 }} exit={reduced ? { opacity: 0 } : { opacity: 0, x: -16 }} transition={{ duration: 0.18 }}>
-          {step.kind === "learn" ? (
-            <Card className="space-y-4 p-5">
-              <div className="flex items-center gap-2"><Tag tone="accent">새 단어</Tag><Tag>{SET_LABEL_KO[entry.set]}</Tag></div>
-              <WordHead entry={entry} />
-              <ExampleBlock entry={entry} />
-              <div className="grid grid-cols-[auto_1fr] gap-2">
-                <Button
-                  variant="secondary"
-                  size="lg"
-                  onClick={() => {
-                    app.updateVocab((v) => markKnown(v, step.id, app.now()));
-                    // Its checks in this block are dropped: the word is already known.
-                    setSteps((s) => s.filter((x, k) => k <= i || x.id !== step.id));
-                    next();
-                  }}
-                >
-                  알아요
-                </Button>
-                <Button variant="primary" size="lg" onClick={() => { record("seen"); next(); }}>
-                  외웠어요 <ArrowRight className="size-4" />
-                </Button>
-              </div>
-            </Card>
-          ) : step.kind === "meaning" ? (
-            <Card className="space-y-4 p-5">
-              <div className="flex items-center gap-2"><Tag tone="violet">뜻 맞히기</Tag>{step.review ? <Tag tone="warn">복습</Tag> : null}</div>
-              <Example entry={entry} />
-              <p className="ef-ko text-[14px] text-[var(--muted)]">굵은 단어 <b className="ef-en text-[var(--foreground)]">{entry.f ?? entry.w}</b>의 뜻은?</p>
-              <div className="grid gap-2" role="radiogroup" aria-label="뜻 보기">
-                {step.options.map((o, k) => {
-                  const state = picked === null ? "idle" : k === step.answer ? "right" : k === picked ? "wrong" : "idle";
-                  return (
-                    <Pressable
-                      key={o + k}
-                      role="radio"
-                      aria-checked={picked === k}
-                      onClick={() => choose(k)}
-                      className={cn(
-                        "flex min-h-12 items-center gap-3 rounded-2xl border px-4 py-3",
-                        state === "right" ? "border-[var(--ef-ok-fill)] bg-[var(--ef-ok-soft)]" : state === "wrong" ? "border-[var(--ef-bad-fill)] bg-[var(--ef-bad-soft)]" : "border-[var(--line)] bg-[var(--surface-strong)]",
-                      )}
-                    >
-                      <span className="ef-num grid size-6 shrink-0 place-items-center rounded-full bg-[var(--ef-track)] text-[12px]">{k + 1}</span>
-                      <span className="ef-ko text-[15px]">{o}</span>
-                    </Pressable>
-                  );
-                })}
-              </div>
-              {picked !== null ? (
-                <>
-                  <ExampleBlock entry={entry} />
-                  <Button variant="primary" size="lg" className="w-full" onClick={next}>다음 <ArrowRight className="size-4" /></Button>
-                </>
-              ) : null}
-            </Card>
-          ) : (
-            <Card className="space-y-4 p-5">
-              <div className="flex items-center gap-2">
-                <Tag tone="accent">단어 쓰기</Tag>
-                {step.review ? <Tag tone="warn">복습</Tag> : null}
-                {step.retry ? <Tag tone="bad">다시 · {step.retry}</Tag> : null}
-                {isLeech(app.state.vocab?.cards[entry.id]) ? <Tag tone="bad">자주 틀림</Tag> : null}
-              </div>
+        <motion.div key={`${i}-${step.id}`} className="mt-5" data-testid="vocab-card" data-step={i} data-prompt={step.prompt} initial={reduced ? { opacity: 0 } : { opacity: 0, x: 16 }} animate={{ opacity: 1, x: 0 }} exit={reduced ? { opacity: 0 } : { opacity: 0, x: -16 }} transition={{ duration: 0.18 }}>
+          <Card className="space-y-4 p-5">
+            <div className="flex flex-wrap items-center gap-1.5">
+              {step.intro ? <Tag tone="accent">새 단어</Tag> : step.review ? <Tag tone="warn">복습</Tag> : step.retry ? <Tag tone="bad">다시 · {step.retry}</Tag> : <Tag tone="violet">예문으로 확인</Tag>}
+              <Tag>{tierOf(entry) === "basic" ? "기초" : "심화"} · {SET_LABEL_KO[entry.set]}</Tag>
+              {isLeech(card) ? <Tag tone="bad">자주 틀림</Tag> : null}
+            </div>
+
+            {context ? (
               <div>
-                <p className="ef-ko text-[18px] font-semibold leading-snug">{entry.exKo}</p>
+                <p className="ef-ko text-[19px] font-semibold leading-snug">{entry.exKo}</p>
                 <div className="mt-2.5"><OrderLine entry={entry} blank={!verdict} /></div>
+                {!verdict ? <p className="ef-en mt-2.5 text-[16px] text-[var(--ef-ink-2)]">{clozeSentence(entry)}</p> : null}
               </div>
-              <p className="ef-en text-[16px] text-[var(--ef-ink-2)]">{clozeSentence(entry)}</p>
-              {hint && !verdict ? <p className="ef-ko text-[13px] text-[var(--muted)]">힌트: <b className="ef-en text-[var(--foreground)]">{(entry.f ?? entry.w)[0]}</b>로 시작 · {(entry.f ?? entry.w).length}글자 · 뜻 {entry.ko}</p> : null}
-              <form
-                onSubmit={(e) => {
-                  e.preventDefault();
-                  if (verdict) next();
-                  else submitRecall();
-                }}
-                className="flex gap-2"
-              >
-                <input
-                  ref={inputRef}
-                  value={typed}
-                  onChange={(e) => setTyped(e.target.value)}
-                  readOnly={!!verdict}
-                  aria-label="영어 단어"
-                  id="vocab-answer"
-                  autoCapitalize="off"
-                  autoCorrect="off"
-                  spellCheck={false}
-                  lang="en"
-                  placeholder="( )에 들어갈 영어 단어"
-                  className={cn(
-                    "dd-focus ef-en h-12 min-w-0 flex-1 rounded-xl border bg-[var(--surface-strong)] px-4 text-[17px]",
-                    verdict === "correct" ? "border-[var(--ef-ok-fill)]" : verdict === "close" ? "border-[var(--ef-warn-fill)]" : verdict === "wrong" ? "border-[var(--ef-bad-fill)]" : "border-[var(--line)]",
-                  )}
-                />
-                <Button type="submit" variant="primary" size="lg" disabled={!verdict && !typed.trim()}>{verdict ? "다음" : "확인"}</Button>
-              </form>
-              {!verdict ? (
-                <div className="flex gap-2">
-                  <Button variant="ghost" size="sm" onClick={() => setHint(true)} disabled={hint}><Lightbulb className="size-3.5" /> 힌트</Button>
-                  <Button variant="ghost" size="sm" onClick={() => { setTyped(""); setVerdict("wrong"); record("wrong"); setSteps((s) => { const at = Math.min(s.length, i + 4); return [...s.slice(0, at), { kind: "recall", id: step.id, retry: (step.retry ?? 0) + 1 }, ...s.slice(at)]; }); }}>모르겠어요</Button>
-                </div>
+            ) : (
+              <div>
+                <div className="text-[12px] text-[var(--muted)]">이 뜻의 영어 단어는? <span className="ml-1">{entry.pos}</span></div>
+                <p className="ef-ko mt-1 text-[26px] font-semibold leading-tight tracking-[-.02em]" data-testid="vocab-meaning">{entry.ko}</p>
+              </div>
+            )}
+
+            {!verdict && hints >= 1 ? <p className="ef-en text-[22px] tracking-[.18em] text-[var(--ef-accent-ink)]" data-testid="vocab-hint-half" aria-label="절반 힌트">{halfHint(entry)}</p> : null}
+            {!verdict && hints >= 2 ? (
+              context ? (
+                <p className="ef-ko text-[14px] text-[var(--ef-ink-2)]">뜻: <b>{entry.ko}</b></p>
               ) : (
-                <div className="space-y-3" data-testid="vocab-verdict">
-                  <p className={cn("ef-ko text-[15px] font-semibold", verdict === "correct" ? "text-[var(--ef-ok)]" : verdict === "close" ? "text-[var(--ef-warn)]" : "text-[var(--ef-bad)]")}>
-                    {verdict === "correct" ? "정답!" : verdict === "close" ? `거의 맞았어요 · 철자: ${entry.f ?? entry.w}` : `정답은 ${entry.f ?? entry.w} · 조금 뒤에 다시 나옵니다`}
-                  </p>
-                  <WordHead entry={entry} />
-                  <ExampleBlock entry={entry} />
+                <div className="rounded-2xl bg-[var(--background)] p-3" data-testid="vocab-hint-example">
+                  <p className="ef-en text-[16px]">{clozeSentence(entry)}</p>
+                  <p className="ef-ko mt-0.5 text-[13px] text-[var(--ef-ink-2)]">{entry.exKo}</p>
+                  <div className="mt-2"><OrderLine entry={entry} blank /></div>
                 </div>
-              )}
-            </Card>
-          )}
+              )
+            ) : null}
+
+            <form onSubmit={(e) => { e.preventDefault(); if (verdict) next(); else submit(); }} className="flex gap-2">
+              <input
+                ref={inputRef}
+                value={typed}
+                onChange={(e) => setTyped(e.target.value)}
+                readOnly={!!verdict}
+                aria-label="영어 단어"
+                id="vocab-answer"
+                autoCapitalize="off"
+                autoCorrect="off"
+                autoComplete="off"
+                spellCheck={false}
+                lang="en"
+                placeholder="영어로 쓰세요"
+                className={cn(
+                  "dd-focus ef-en h-12 min-w-0 flex-1 rounded-xl border bg-[var(--surface-strong)] px-4 text-[18px]",
+                  verdict === "correct" ? "border-[var(--ef-ok-fill)]" : verdict === "close" ? "border-[var(--ef-warn-fill)]" : missed ? "border-[var(--ef-bad-fill)]" : "border-[var(--line)]",
+                )}
+              />
+              {!verdict ? <Button type="submit" variant="primary" size="lg" disabled={!typed.trim()}>확인</Button> : null}
+            </form>
+
+            {!verdict ? (
+              <div className="flex flex-wrap gap-2">
+                <Button variant="secondary" size="sm" onClick={() => setHints((h) => Math.min(2, h + 1))} disabled={hints >= 2}>
+                  <Lightbulb className="size-3.5" /> {hints === 0 ? "힌트 1 · 절반 보기" : context ? "힌트 2 · 뜻 보기" : "힌트 2 · 예문 보기"}
+                </Button>
+                <Button variant="ghost" size="sm" onClick={pass}>패스</Button>
+              </div>
+            ) : (
+              <div className="space-y-3" data-testid="vocab-verdict">
+                <p className={cn("ef-ko text-[15px] font-semibold", verdict === "correct" ? "text-[var(--ef-ok)]" : verdict === "close" ? "text-[var(--ef-warn)]" : "text-[var(--ef-bad)]")}>
+                  {verdict === "correct" ? "정답!" : verdict === "close" ? (hints && checkRecall(entry, typed, step.prompt) === "correct" ? "정답 · 힌트를 봤으니 조금 일찍 다시 나옵니다" : closeReason(entry, typed) === "form" ? `단어는 맞아요 · 이 문장에서는 형태를 바꿔 ${entry.f ?? entry.w}` : `거의 맞았어요 · 철자: ${entry.f ?? entry.w}`) : `정답은 ${entry.f ?? entry.w} · 조금 뒤에 예문으로 다시 나옵니다`}
+                </p>
+                <WordHead entry={entry} />
+                <ExampleBlock entry={entry} />
+                {missed ? (
+                  <label className="block">
+                    <span className="ef-ko text-[13px] text-[var(--muted)]">정답을 한 번 써 보세요</span>
+                    <input
+                      ref={copyRef}
+                      value={copy}
+                      onChange={(e) => setCopy(e.target.value)}
+                      onKeyDown={(e) => { if (e.key === "Enter" && !e.nativeEvent.isComposing) { e.preventDefault(); next(); } }}
+                      aria-label="정답 따라 쓰기"
+                      id="vocab-copy"
+                      autoCapitalize="off"
+                      autoCorrect="off"
+                      autoComplete="off"
+                      spellCheck={false}
+                      lang="en"
+                      placeholder={entry.f ?? entry.w}
+                      className={cn("dd-focus ef-en mt-1 h-12 w-full rounded-xl border bg-[var(--surface-strong)] px-4 text-[18px]", copied ? "border-[var(--ef-ok-fill)]" : "border-[var(--line)]")}
+                    />
+                  </label>
+                ) : null}
+                <Button variant="primary" size="lg" className="w-full" disabled={!canNext} onClick={next}>
+                  다음 <ArrowRight className="size-4" />
+                </Button>
+              </div>
+            )}
+          </Card>
         </motion.div>
       </AnimatePresence>
     </div>
@@ -360,10 +342,23 @@ export function VocabScreen() {
   const [session, setSession] = React.useState<{ steps: VocabStep[]; title: string } | null>(null);
   const [query, setQuery] = React.useState("");
 
+  // The mix of advanced words follows the learner's level; past the daily goal the extra words get harder.
+  const level = app.state.diagnostics[app.state.diagnostics.length - 1]?.cefrPoint ?? app.state.profile.startLevel;
+  const baseShare = level === "A1" || level === "A2" ? 0.2 : level === "B1" ? 0.3 : level === "B2" ? 0.4 : 0.5;
+  const advancedShare = stats.today.newCount >= stats.goal ? Math.min(0.8, baseShare + 0.3) : baseShare;
   const start = (title: string, spec: Parameters<typeof buildVocabSession>[4]) => {
-    const steps = buildVocabSession(vocab, VOCAB, VOCAB_BY_ID, app.now(), spec);
+    const steps = buildVocabSession(vocab, VOCAB, VOCAB_BY_ID, app.now(), { advancedShare, ...spec });
     if (steps.length) setSession({ steps, title });
   };
+  const tierCount = React.useMemo(() => {
+    const c = { basic: { total: 0, learned: 0 }, advanced: { total: 0, learned: 0 } };
+    for (const e of VOCAB) {
+      const t = c[tierOf(e)];
+      t.total++;
+      if (vocab.cards[e.id]) t.learned++;
+    }
+    return c;
+  }, [vocab]);
 
   if (session) return <VocabSession steps={session.steps} title={session.title} onDone={() => setSession(null)} />;
 
@@ -371,9 +366,9 @@ export function VocabScreen() {
   return (
     <div className="space-y-4">
       <div>
-        <Eyebrow>Word book · {VOCAB.length.toLocaleString()} words</Eyebrow>
-        <h1 className="mt-1.5 text-[26px] font-semibold tracking-[-.04em]">단어장</h1>
-        <p className="ef-ko mt-1 text-[14px] text-[var(--muted)]">예문 속에서 배우고, 영어 어순으로 뜻을 보고, 직접 떠올려 씁니다. 틀린 단어는 간격을 두고 다시 나옵니다.</p>
+        <Eyebrow>{VOCAB.length.toLocaleString()} words · 기초 {tierCount.basic.total.toLocaleString()} + 심화 {tierCount.advanced.total.toLocaleString()}</Eyebrow>
+        <h1 className="mt-1.5 text-[26px] font-semibold tracking-[-.04em]">단어 학습</h1>
+        <p className="ef-ko mt-1 text-[14px] text-[var(--muted)]">뜻을 보고 영어 단어를 직접 씁니다. 막히면 힌트(절반·예문)나 패스, 틀린 단어는 한 번 따라 쓰고 예문으로 다시 나옵니다.</p>
       </div>
 
       <Card className="p-4 md:p-5">
@@ -390,8 +385,8 @@ export function VocabScreen() {
           </div>
         </div>
         <div className="mt-4 grid gap-2 sm:grid-cols-3">
-          <Button variant="primary" size="lg" onClick={() => start("새 단어 10개", { newCount: 10, reviewCount: Math.min(stats.due, 20) })}>
-            <BookOpen className="size-4" /> {left ? `새 단어 10개 (오늘 ${left}개 남음)` : "새 단어 10개 더"}
+          <Button variant="primary" size="lg" onClick={() => start(left ? "오늘의 단어" : "추가 단어 (더 어려운 단어)", { newCount: 10, reviewCount: Math.min(stats.due, 20) })}>
+            <BookOpen className="size-4" /> {left ? `단어 10개 (오늘 ${left}개 남음)` : "10개 더 · 더 어려운 단어"}
           </Button>
           <Button variant="secondary" size="lg" disabled={!stats.due} onClick={() => start("복습", { newCount: 0, reviewCount: 50 })}>
             <RotateCcw className="size-4" /> 복습 {stats.due}개
@@ -418,7 +413,7 @@ export function VocabScreen() {
         <Eyebrow>단어 묶음 · 새 단어를 어디서 가져올지</Eyebrow>
         <div className="mt-3 grid gap-2 sm:grid-cols-2" role="radiogroup" aria-label="단어 묶음">
           {SETS.map((s) => {
-            const b = s === "all" ? { total: VOCAB.length, learned: stats.learned, mastered: stats.mastered } : stats.bySet[s] ?? { total: 0, learned: 0, mastered: 0 };
+            const b = s === "all" ? { total: VOCAB.length, learned: stats.learned } : s === "basic" || s === "advanced" ? tierCount[s] : stats.bySet[s] ?? { total: 0, learned: 0 };
             const active = vocab.focus === s;
             return (
               <Pressable
@@ -429,7 +424,7 @@ export function VocabScreen() {
                 className={cn("rounded-2xl border p-3", active ? "border-[var(--foreground)] bg-[var(--surface-strong)] ring-2 ring-[var(--foreground)]/10" : "border-[var(--line)] bg-[var(--surface-strong)]")}
               >
                 <div className="flex items-baseline justify-between gap-2">
-                  <span className="text-[14px] font-semibold">{s === "all" ? "전체 (일상 회화부터)" : SET_LABEL_KO[s]}</span>
+                  <span className="text-[14px] font-semibold">{SET_TITLE[s] ?? SET_LABEL_KO[s as keyof typeof SET_LABEL_KO]}</span>
                   <span className="ef-num text-[12px] text-[var(--muted)]">{b.learned} / {b.total}</span>
                 </div>
                 <Progress value={b.total ? (b.learned / b.total) * 100 : 0} className="mt-2" />
@@ -464,10 +459,12 @@ export function VocabScreen() {
       <Card className="p-4 md:p-5">
         <Eyebrow>어떻게 외우나요</Eyebrow>
         <ul className="ef-ko mt-2 list-disc space-y-1 pl-5 text-[13px] text-[var(--ef-ink-2)]">
-          <li><b>예문 속에서 배우기</b> — 단어 하나만이 아니라 쉬운 예문, 한국어 뜻, 영어 어순으로 본 뜻을 함께 봅니다.</li>
-          <li><b>바로 떠올리기</b> — 배운 직후 뜻을 고르고, 블록이 끝나면 한국어 문장을 보고 영어 단어를 직접 씁니다 (인출 연습).</li>
-          <li><b>맞힐 때까지 다시</b> — 틀린 단어는 몇 장 뒤에 다시 나와 한 번 맞혀야 넘어갑니다 (연속 재학습).</li>
-          <li><b>간격 복습</b> — 잊어버릴 즈음에 다시 나옵니다 (FSRS 간격 반복). 자주 틀리는 단어는 먼저, 따로 모아 볼 수 있습니다.</li>
+          <li><b>먼저 떠올려 쓰기</b> — 뜻만 보고 영어 단어를 직접 씁니다. 틀려도 먼저 떠올려 본 단어가 더 오래 남습니다 (생성 효과).</li>
+          <li><b>힌트는 두 번까지</b> — 절반 글자, 그다음 예문. 힌트로 맞히면 조금 일찍 다시 나옵니다.</li>
+          <li><b>틀리면 따라 쓰고, 예문으로 다시</b> — 정답을 한 번 써야 넘어가고, 몇 장 뒤 예문 문장으로 다시 나와 맞힐 때까지 반복합니다 (연속 재학습).</li>
+          <li><b>10개가 끝나면 예문으로 한 번 더</b> — 한국어 예문에서 빈칸의 영어 단어를 씁니다. 이 답으로 첫 복습 날짜가 정해집니다.</li>
+          <li><b>간격 복습과 자주 틀리는 단어</b> — 잊어버릴 즈음에 다시 나오고(FSRS), 자주 틀리는 단어는 매일 복습에 몇 개씩 돌아가며 섞입니다.</li>
+          <li><b>기초+심화 섞기</b> — 수준에 맞춰 기초와 심화를 섞고, 하루 목표 50개를 넘기면 더 어려운 단어가 나옵니다.</li>
         </ul>
       </Card>
     </div>

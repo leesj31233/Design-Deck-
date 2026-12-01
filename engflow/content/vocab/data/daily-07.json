@@ -1,0 +1,4170 @@
+[
+ {
+  "id": "dl1501",
+  "w": "actually",
+  "pos": "adv.",
+  "ko": "사실은; 실제로",
+  "ex": "Actually, I've never been to Busan.",
+  "exKo": "사실 나 부산에 한 번도 안 가 봤어.",
+  "order": [
+   "[사실은]",
+   "나는",
+   "한 번도 가 본 적 없다",
+   "부산에"
+  ],
+  "set": "daily",
+  "rank": 1501,
+  "tag": "talk",
+  "note": "상대 말을 부드럽게 정정할 때도 씀"
+ },
+ {
+  "id": "dl1502",
+  "w": "really",
+  "pos": "adv.",
+  "ko": "정말; 진짜",
+  "ex": "I really like this place.",
+  "exKo": "나 이 장소 정말 좋아.",
+  "order": [
+   "나는",
+   "[정말]",
+   "좋아한다",
+   "이 장소를"
+  ],
+  "set": "daily",
+  "rank": 1502,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1503",
+  "w": "probably",
+  "pos": "adv.",
+  "ko": "아마",
+  "ex": "I'll probably stay home tonight.",
+  "exKo": "나 오늘 밤엔 아마 집에 있을 거야.",
+  "order": [
+   "나는",
+   "[아마]",
+   "집에 있을 것이다",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 1503,
+  "tag": "talk",
+  "note": "maybe보다 가능성이 높은 느낌"
+ },
+ {
+  "id": "dl1504",
+  "w": "definitely",
+  "pos": "adv.",
+  "ko": "확실히; 꼭",
+  "ex": "I'm definitely coming to your party.",
+  "exKo": "네 파티에 꼭 갈게.",
+  "order": [
+   "나는",
+   "[꼭]",
+   "갈 것이다",
+   "너의 파티에"
+  ],
+  "set": "daily",
+  "rank": 1504,
+  "tag": "talk",
+  "note": "대답으로 \"Definitely!\"는 '당연하지!'"
+ },
+ {
+  "id": "dl1505",
+  "w": "honestly",
+  "pos": "adv.",
+  "ko": "솔직히",
+  "ex": "Honestly, I didn't like the movie.",
+  "exKo": "솔직히 그 영화 별로였어.",
+  "order": [
+   "[솔직히]",
+   "나는",
+   "좋아하지 않았다",
+   "그 영화를"
+  ],
+  "set": "daily",
+  "rank": 1505,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1506",
+  "w": "basically",
+  "pos": "adv.",
+  "ko": "기본적으로; 그러니까 요점은",
+  "ex": "Basically, we need more time.",
+  "exKo": "요점은 시간이 더 필요하다는 거야.",
+  "order": [
+   "[그러니까 요점은]",
+   "우리는",
+   "필요하다",
+   "더 많은 시간이"
+  ],
+  "set": "daily",
+  "rank": 1506,
+  "tag": "talk",
+  "note": "말을 정리할 때 자주 씀"
+ },
+ {
+  "id": "dl1507",
+  "w": "seriously",
+  "pos": "adv.",
+  "ko": "진지하게; 진짜로",
+  "ex": "Seriously, you should see a doctor.",
+  "exKo": "진짜로, 병원에 가 봐.",
+  "order": [
+   "[진짜로]",
+   "너는",
+   "가 봐야 한다",
+   "의사에게"
+  ],
+  "set": "daily",
+  "rank": 1507,
+  "tag": "talk",
+  "note": "\"Seriously?\"는 '진짜야?'"
+ },
+ {
+  "id": "dl1508",
+  "w": "totally",
+  "pos": "adv.",
+  "ko": "완전히; 완전",
+  "ex": "I totally forgot about the meeting.",
+  "exKo": "회의를 완전히 잊어버렸어.",
+  "order": [
+   "나는",
+   "[완전히]",
+   "잊었다",
+   "회의에 대해"
+  ],
+  "set": "daily",
+  "rank": 1508,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1509",
+  "w": "kind of",
+  "pos": "adv.",
+  "ko": "좀; 약간",
+  "ex": "I'm kind of tired today.",
+  "exKo": "오늘 좀 피곤해.",
+  "order": [
+   "나는",
+   "[좀]",
+   "피곤하다",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 1509,
+  "tag": "talk",
+  "note": "말할 때 kinda로 줄여 발음"
+ },
+ {
+  "id": "dl1510",
+  "w": "a bit",
+  "pos": "adv.",
+  "ko": "조금; 약간",
+  "ex": "Can you speak a bit slower?",
+  "exKo": "조금 더 천천히 말해 줄래요?",
+  "order": [
+   "당신은 말해 줄 수 있나요",
+   "[조금]",
+   "더 천천히"
+  ],
+  "set": "daily",
+  "rank": 1510,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1511",
+  "w": "a little",
+  "pos": "adv.",
+  "ko": "조금; 약간",
+  "ex": "I'm a little nervous about tomorrow.",
+  "exKo": "내일 일이 조금 긴장돼.",
+  "order": [
+   "나는",
+   "[조금]",
+   "긴장된다",
+   "내일에 대해"
+  ],
+  "set": "daily",
+  "rank": 1511,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1512",
+  "w": "a lot",
+  "pos": "adv.",
+  "ko": "많이",
+  "ex": "Thanks, that helps a lot.",
+  "exKo": "고마워, 그게 많이 도움이 돼.",
+  "order": [
+   "고마워",
+   "그것은",
+   "도움이 된다",
+   "[많이]"
+  ],
+  "set": "daily",
+  "rank": 1512,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1513",
+  "w": "a few",
+  "pos": "det.",
+  "ko": "몇몇의; 조금 있는",
+  "ex": "I have a few questions.",
+  "exKo": "질문이 몇 가지 있어요.",
+  "order": [
+   "나는",
+   "가지고 있다",
+   "[몇 가지] 질문을"
+  ],
+  "set": "daily",
+  "rank": 1513,
+  "tag": "talk",
+  "note": "few(거의 없는)와 뜻이 다름"
+ },
+ {
+  "id": "dl1514",
+  "w": "a couple of",
+  "pos": "det.",
+  "ko": "두어 개의; 몇몇의",
+  "ex": "I'll be there in a couple of minutes.",
+  "exKo": "2~3분 안에 거기 갈게.",
+  "order": [
+   "나는",
+   "거기 있을 것이다",
+   "[2~3]분 안에"
+  ],
+  "set": "daily",
+  "rank": 1514,
+  "tag": "talk",
+  "note": "정확히 2가 아니라 '두어 개'"
+ },
+ {
+  "id": "dl1515",
+  "w": "lots",
+  "pos": "pron.",
+  "ko": "많음; 많이",
+  "ex": "We have lots of time.",
+  "exKo": "우리 시간 많아.",
+  "order": [
+   "우리는",
+   "가지고 있다",
+   "[많은] 시간을"
+  ],
+  "set": "daily",
+  "rank": 1515,
+  "tag": "talk",
+  "note": "lots of = a lot of"
+ },
+ {
+  "id": "dl1516",
+  "w": "recently",
+  "pos": "adv.",
+  "ko": "최근에",
+  "ex": "I recently started running.",
+  "exKo": "최근에 달리기를 시작했어.",
+  "order": [
+   "나는",
+   "[최근에]",
+   "시작했다",
+   "달리기를"
+  ],
+  "set": "daily",
+  "rank": 1516,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1517",
+  "w": "usually",
+  "pos": "adv.",
+  "ko": "보통; 대개",
+  "ex": "I usually get up at seven.",
+  "exKo": "나는 보통 7시에 일어나.",
+  "order": [
+   "나는",
+   "[보통]",
+   "일어난다",
+   "7시에"
+  ],
+  "set": "daily",
+  "rank": 1517,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1518",
+  "w": "sometimes",
+  "pos": "adv.",
+  "ko": "가끔; 때때로",
+  "ex": "Sometimes I work from home.",
+  "exKo": "가끔 집에서 일해.",
+  "order": [
+   "[가끔]",
+   "나는",
+   "일한다",
+   "집에서"
+  ],
+  "set": "daily",
+  "rank": 1518,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1519",
+  "w": "later",
+  "pos": "adv.",
+  "ko": "나중에",
+  "ex": "Can I call you back later?",
+  "exKo": "나중에 다시 전화해도 될까?",
+  "order": [
+   "내가 다시 전화해도 될까",
+   "너에게",
+   "[나중에]"
+  ],
+  "set": "daily",
+  "rank": 1519,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1520",
+  "w": "right now",
+  "pos": "adv.",
+  "ko": "지금 당장; 지금",
+  "ex": "I'm busy right now.",
+  "exKo": "나 지금 바빠.",
+  "order": [
+   "나는",
+   "바쁘다",
+   "[지금]"
+  ],
+  "set": "daily",
+  "rank": 1520,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1521",
+  "w": "yeah",
+  "pos": "int.",
+  "ko": "응; 그래",
+  "ex": "Yeah, that sounds great.",
+  "exKo": "응, 그거 좋다.",
+  "order": [
+   "[응]",
+   "그거",
+   "좋게 들린다"
+  ],
+  "set": "daily",
+  "rank": 1521,
+  "tag": "talk",
+  "note": "yes의 편한 말"
+ },
+ {
+  "id": "dl1522",
+  "w": "oh",
+  "pos": "int.",
+  "ko": "아; 오",
+  "ex": "Oh, I didn't know that.",
+  "exKo": "아, 그건 몰랐어.",
+  "order": [
+   "[아]",
+   "나는",
+   "몰랐다",
+   "그것을"
+  ],
+  "set": "daily",
+  "rank": 1522,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1523",
+  "w": "okay",
+  "pos": "adj.",
+  "ko": "괜찮은; 좋아",
+  "ex": "Are you okay? You look tired.",
+  "exKo": "괜찮아? 피곤해 보여.",
+  "order": [
+   "너는",
+   "[괜찮니]",
+   "너는 피곤해 보인다"
+  ],
+  "set": "daily",
+  "rank": 1523,
+  "tag": "talk",
+  "note": "OK로도 씀"
+ },
+ {
+  "id": "dl1524",
+  "w": "you know",
+  "pos": "expr.",
+  "ko": "있잖아; 알잖아",
+  "ex": "It's, you know, a bit expensive.",
+  "exKo": "그게, 있잖아, 좀 비싸.",
+  "order": [
+   "그것은",
+   "[있잖아]",
+   "좀 비싸다"
+  ],
+  "set": "daily",
+  "rank": 1524,
+  "tag": "talk",
+  "note": "말을 고를 때 쓰는 습관어. 너무 자주 쓰면 어색"
+ },
+ {
+  "id": "dl1525",
+  "w": "I mean",
+  "pos": "expr.",
+  "ko": "내 말은; 그러니까",
+  "ex": "I like it. I mean, it's not bad.",
+  "exKo": "좋아. 내 말은, 나쁘지 않다고.",
+  "order": [
+   "나는 좋다",
+   "[내 말은]",
+   "그것은 나쁘지 않다"
+  ],
+  "set": "daily",
+  "rank": 1525,
+  "tag": "talk",
+  "note": "앞 말을 고치거나 덧붙일 때"
+ },
+ {
+  "id": "dl1526",
+  "w": "um",
+  "pos": "int.",
+  "ko": "음… (망설임)",
+  "ex": "Um, can I ask you something?",
+  "exKo": "음, 뭐 하나 물어봐도 돼?",
+  "order": [
+   "[음]",
+   "내가 물어봐도 될까",
+   "뭔가를"
+  ],
+  "set": "daily",
+  "rank": 1526,
+  "tag": "talk",
+  "note": "생각할 시간을 벌 때"
+ },
+ {
+  "id": "dl1527",
+  "w": "expensive",
+  "pos": "adj.",
+  "ko": "비싼",
+  "ex": "Coffee is expensive in this area.",
+  "exKo": "이 동네는 커피가 비싸.",
+  "order": [
+   "커피는",
+   "[비싸다]",
+   "이 지역에서"
+  ],
+  "set": "daily",
+  "rank": 1527,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1528",
+  "w": "crowded",
+  "pos": "adj.",
+  "ko": "붐비는; 사람이 많은",
+  "ex": "The subway is so crowded this morning.",
+  "exKo": "오늘 아침 지하철 엄청 붐벼.",
+  "order": [
+   "지하철이",
+   "너무 [붐빈다]",
+   "오늘 아침"
+  ],
+  "set": "daily",
+  "rank": 1528,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1529",
+  "w": "lucky",
+  "pos": "adj.",
+  "ko": "운이 좋은",
+  "ex": "You're so lucky to have such nice neighbors.",
+  "exKo": "그렇게 좋은 이웃이 있다니 넌 정말 운이 좋다.",
+  "order": [
+   "너는",
+   "정말",
+   "[운이 좋다]",
+   "그렇게 좋은 이웃이 있다니"
+  ],
+  "set": "daily",
+  "rank": 1529,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1530",
+  "w": "pretty much",
+  "pos": "adv.",
+  "ko": "거의; 대체로",
+  "ex": "I'm pretty much done.",
+  "exKo": "나 거의 다 했어.",
+  "order": [
+   "나는",
+   "[거의]",
+   "끝났다"
+  ],
+  "set": "daily",
+  "rank": 1530,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1531",
+  "w": "at least",
+  "pos": "adv.",
+  "ko": "적어도; 최소한",
+  "ex": "At least nobody got hurt.",
+  "exKo": "적어도 다친 사람은 없잖아.",
+  "order": [
+   "[적어도]",
+   "아무도",
+   "다치지 않았다"
+  ],
+  "set": "daily",
+  "rank": 1531,
+  "tag": "talk",
+  "note": "위로할 때 자주 씀"
+ },
+ {
+  "id": "dl1532",
+  "w": "for real",
+  "pos": "adv.",
+  "ko": "진짜로; 정말",
+  "ex": "Are you quitting for real?",
+  "exKo": "너 진짜로 그만두는 거야?",
+  "order": [
+   "너는",
+   "그만두니",
+   "[진짜로]"
+  ],
+  "set": "daily",
+  "rank": 1532,
+  "tag": "talk",
+  "note": "\"For real?\"은 '진짜야?'"
+ },
+ {
+  "id": "dl1533",
+  "w": "anything",
+  "pos": "pron.",
+  "ko": "무엇이든; 아무것도",
+  "ex": "Do you need anything?",
+  "exKo": "뭐 필요한 거 있어?",
+  "order": [
+   "너는 필요하니",
+   "[뭐든]"
+  ],
+  "set": "daily",
+  "rank": 1533,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1534",
+  "w": "someone",
+  "pos": "pron.",
+  "ko": "누군가",
+  "ex": "Someone is at the door.",
+  "exKo": "누가 문 앞에 왔어.",
+  "order": [
+   "[누군가]",
+   "있다",
+   "문 앞에"
+  ],
+  "set": "daily",
+  "rank": 1534,
+  "tag": "talk",
+  "note": "somebody와 같은 뜻"
+ },
+ {
+  "id": "dl1535",
+  "w": "everybody",
+  "pos": "pron.",
+  "ko": "모두; 다들",
+  "ex": "Everybody loved your cake.",
+  "exKo": "다들 네 케이크 정말 좋아했어.",
+  "order": [
+   "[다들]",
+   "아주 좋아했다",
+   "너의 케이크를"
+  ],
+  "set": "daily",
+  "rank": 1535,
+  "tag": "talk",
+  "note": "단수 취급: Everybody is"
+ },
+ {
+  "id": "dl1536",
+  "w": "nobody",
+  "pos": "pron.",
+  "ko": "아무도 (~않다)",
+  "ex": "Nobody answered the phone.",
+  "exKo": "아무도 전화를 안 받았어.",
+  "order": [
+   "[아무도]",
+   "받지 않았다",
+   "전화를"
+  ],
+  "set": "daily",
+  "rank": 1536,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1537",
+  "w": "whatever",
+  "pos": "pron.",
+  "ko": "무엇이든; 뭐든 간에",
+  "ex": "Order whatever you want.",
+  "exKo": "먹고 싶은 거 아무거나 시켜.",
+  "order": [
+   "주문해",
+   "[무엇이든]",
+   "네가 원하는 것"
+  ],
+  "set": "daily",
+  "rank": 1537,
+  "tag": "talk",
+  "note": "\"Whatever.\"만 쓰면 무례하게 들릴 수 있음"
+ },
+ {
+  "id": "dl1538",
+  "w": "fortunately",
+  "pos": "adv.",
+  "ko": "다행히",
+  "ex": "Fortunately, nobody was hurt.",
+  "exKo": "다행히 아무도 다치지 않았다.",
+  "order": [
+   "[다행히]",
+   "아무도",
+   "다치지 않았다"
+  ],
+  "set": "daily",
+  "rank": 1538,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1539",
+  "w": "unfortunately",
+  "pos": "adv.",
+  "ko": "안타깝게도; 아쉽게도",
+  "ex": "Unfortunately, the shop was closed.",
+  "exKo": "아쉽게도 가게가 문을 닫았더라.",
+  "order": [
+   "[아쉽게도]",
+   "가게가",
+   "닫혀 있었다"
+  ],
+  "set": "daily",
+  "rank": 1539,
+  "tag": "talk",
+  "note": "나쁜 소식을 부드럽게 전할 때"
+ },
+ {
+  "id": "dl1540",
+  "w": "hopefully",
+  "pos": "adv.",
+  "ko": "바라건대; 잘하면",
+  "ex": "Hopefully, it won't rain tomorrow.",
+  "exKo": "내일 비가 안 왔으면 좋겠다.",
+  "order": [
+   "[바라건대]",
+   "비가 오지 않을 것이다",
+   "내일"
+  ],
+  "set": "daily",
+  "rank": 1540,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1541",
+  "w": "apparently",
+  "pos": "adv.",
+  "ko": "듣자 하니; 보아하니",
+  "ex": "Apparently, the new boss is very strict.",
+  "exKo": "듣자 하니 새 상사가 엄청 엄하대.",
+  "order": [
+   "[듣자 하니]",
+   "새 상사는",
+   "매우 엄하다"
+  ],
+  "set": "daily",
+  "rank": 1541,
+  "tag": "talk",
+  "note": "들은 이야기를 전할 때"
+ },
+ {
+  "id": "dl1542",
+  "w": "in fact",
+  "pos": "adv.",
+  "ko": "사실은; 실제로",
+  "ex": "I'm not tired. In fact, I feel great.",
+  "exKo": "안 피곤해. 사실 컨디션 최고야.",
+  "order": [
+   "나는 안 피곤하다",
+   "[사실은]",
+   "나는",
+   "아주 좋다"
+  ],
+  "set": "daily",
+  "rank": 1542,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1543",
+  "w": "plus",
+  "pos": "conj.",
+  "ko": "게다가; 그리고",
+  "ex": "It's cheap, plus it's close to work.",
+  "exKo": "싸고, 게다가 회사에서 가까워.",
+  "order": [
+   "그것은 싸다",
+   "[게다가]",
+   "그것은 가깝다",
+   "회사에"
+  ],
+  "set": "daily",
+  "rank": 1543,
+  "tag": "talk",
+  "note": "구어에서 and보다 강조"
+ },
+ {
+  "id": "dl1544",
+  "w": "weekend plans",
+  "pos": "n.",
+  "ko": "주말 계획",
+  "ex": "Do you have any weekend plans?",
+  "exKo": "주말 계획 있어?",
+  "order": [
+   "너는 가지고 있니",
+   "어떤 [주말 계획]을"
+  ],
+  "set": "daily",
+  "rank": 1544,
+  "tag": "talk",
+  "note": "금요일 스몰토크 단골 질문"
+ },
+ {
+  "id": "dl1545",
+  "w": "next time",
+  "pos": "adv.",
+  "ko": "다음번에",
+  "ex": "Next time, I'll pay.",
+  "exKo": "다음번엔 내가 낼게.",
+  "order": [
+   "[다음번에는]",
+   "내가",
+   "낼 것이다"
+  ],
+  "set": "daily",
+  "rank": 1545,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1546",
+  "w": "anytime",
+  "pos": "adv.",
+  "ko": "언제든지",
+  "ex": "You can visit us anytime.",
+  "exKo": "언제든지 놀러 와.",
+  "order": [
+   "너는",
+   "방문해도 된다",
+   "우리를",
+   "[언제든지]"
+  ],
+  "set": "daily",
+  "rank": 1546,
+  "tag": "talk",
+  "note": "\"Anytime!\"은 '언제든지(천만에)'"
+ },
+ {
+  "id": "dl1547",
+  "w": "sometime",
+  "pos": "adv.",
+  "ko": "언젠가 (미정)",
+  "ex": "Let's have lunch sometime.",
+  "exKo": "언제 점심 한번 먹자.",
+  "order": [
+   "먹자",
+   "점심을",
+   "[언제 한번]"
+  ],
+  "set": "daily",
+  "rank": 1547,
+  "tag": "talk",
+  "note": "sometimes(가끔)와 구별"
+ },
+ {
+  "id": "dl1548",
+  "w": "for a while",
+  "pos": "adv.",
+  "ko": "한동안; 잠시",
+  "ex": "Let's stay here for a while.",
+  "exKo": "여기 잠깐 있자.",
+  "order": [
+   "있자",
+   "여기",
+   "[잠시]"
+  ],
+  "set": "daily",
+  "rank": 1548,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1549",
+  "w": "in a minute",
+  "pos": "adv.",
+  "ko": "곧; 금방",
+  "ex": "I'll be ready in a minute.",
+  "exKo": "금방 준비될 거야.",
+  "order": [
+   "나는",
+   "준비될 것이다",
+   "[금방]"
+  ],
+  "set": "daily",
+  "rank": 1549,
+  "tag": "talk",
+  "note": "정확히 1분이 아니라 '곧'"
+ },
+ {
+  "id": "dl1550",
+  "w": "at the moment",
+  "pos": "adv.",
+  "ko": "지금; 현재",
+  "ex": "He's not here at the moment.",
+  "exKo": "그는 지금 자리에 없어요.",
+  "order": [
+   "그는",
+   "여기 없다",
+   "[지금]"
+  ],
+  "set": "daily",
+  "rank": 1550,
+  "tag": "talk",
+  "note": "전화 응대에서 자주 씀"
+ },
+ {
+  "id": "dl1551",
+  "w": "tonight",
+  "pos": "adv.",
+  "ko": "오늘 밤",
+  "ex": "What are you doing tonight?",
+  "exKo": "오늘 밤에 뭐 해?",
+  "order": [
+   "무엇을",
+   "너는 하니",
+   "[오늘 밤]"
+  ],
+  "set": "daily",
+  "rank": 1551,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1552",
+  "w": "last night",
+  "pos": "adv.",
+  "ko": "어젯밤",
+  "ex": "I didn't sleep much last night.",
+  "exKo": "어젯밤에 잠을 별로 못 잤어.",
+  "order": [
+   "나는",
+   "많이 자지 못했다",
+   "[어젯밤]"
+  ],
+  "set": "daily",
+  "rank": 1552,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1553",
+  "w": "this morning",
+  "pos": "adv.",
+  "ko": "오늘 아침",
+  "ex": "I missed the bus this morning.",
+  "exKo": "오늘 아침에 버스를 놓쳤어.",
+  "order": [
+   "나는",
+   "놓쳤다",
+   "버스를",
+   "[오늘 아침]"
+  ],
+  "set": "daily",
+  "rank": 1553,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1554",
+  "w": "next week",
+  "pos": "adv.",
+  "ko": "다음 주",
+  "ex": "Let's meet again next week.",
+  "exKo": "다음 주에 다시 만나요.",
+  "order": [
+   "만나자",
+   "다시",
+   "[다음 주에]"
+  ],
+  "set": "daily",
+  "rank": 1554,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1555",
+  "w": "this weekend",
+  "pos": "adv.",
+  "ko": "이번 주말",
+  "ex": "Do you have plans this weekend?",
+  "exKo": "이번 주말에 계획 있어?",
+  "order": [
+   "너는 가지고 있니",
+   "계획을",
+   "[이번 주말에]"
+  ],
+  "set": "daily",
+  "rank": 1555,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1556",
+  "w": "anymore",
+  "pos": "adv.",
+  "ko": "더 이상 (~않다)",
+  "ex": "I don't drink coffee anymore.",
+  "exKo": "나 이제 커피 안 마셔.",
+  "order": [
+   "나는",
+   "마시지 않는다",
+   "커피를",
+   "[더 이상]"
+  ],
+  "set": "daily",
+  "rank": 1556,
+  "tag": "talk",
+  "note": "부정문·의문문에 씀"
+ },
+ {
+  "id": "dl1557",
+  "w": "everything",
+  "pos": "pron.",
+  "ko": "모든 것",
+  "ex": "Is everything okay with your new apartment?",
+  "exKo": "새 아파트는 다 괜찮아?",
+  "order": [
+   "[모든 게]",
+   "괜찮니",
+   "너의 새 아파트에서"
+  ],
+  "set": "daily",
+  "rank": 1557,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1558",
+  "w": "anybody",
+  "pos": "pron.",
+  "ko": "누구든; 아무도",
+  "ex": "Has anybody seen my phone?",
+  "exKo": "내 폰 본 사람 있어?",
+  "order": [
+   "[누구라도]",
+   "본 적 있니",
+   "내 폰을"
+  ],
+  "set": "daily",
+  "rank": 1558,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1559",
+  "w": "somewhere",
+  "pos": "adv.",
+  "ko": "어딘가에",
+  "ex": "Let's go somewhere quiet.",
+  "exKo": "어디 조용한 데 가자.",
+  "order": [
+   "가자",
+   "[어딘가]",
+   "조용한"
+  ],
+  "set": "daily",
+  "rank": 1559,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1560",
+  "w": "anywhere",
+  "pos": "adv.",
+  "ko": "어디든; 아무 데도",
+  "ex": "You can sit anywhere.",
+  "exKo": "아무 데나 앉으셔도 돼요.",
+  "order": [
+   "당신은",
+   "앉을 수 있다",
+   "[아무 데나]"
+  ],
+  "set": "daily",
+  "rank": 1560,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1561",
+  "w": "everywhere",
+  "pos": "adv.",
+  "ko": "어디에나; 곳곳에",
+  "ex": "I looked everywhere for my keys.",
+  "exKo": "열쇠를 찾으려고 여기저기 다 봤어.",
+  "order": [
+   "나는",
+   "찾아봤다",
+   "[모든 곳을]",
+   "내 열쇠를 위해"
+  ],
+  "set": "daily",
+  "rank": 1561,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1562",
+  "w": "somehow",
+  "pos": "adv.",
+  "ko": "어떻게든; 왠지",
+  "ex": "We'll finish it somehow.",
+  "exKo": "어떻게든 끝낼 거야.",
+  "order": [
+   "우리는",
+   "끝낼 것이다",
+   "그것을",
+   "[어떻게든]"
+  ],
+  "set": "daily",
+  "rank": 1562,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1563",
+  "w": "whenever",
+  "pos": "conj.",
+  "ko": "~할 때마다; 언제든",
+  "ex": "Call me whenever you want.",
+  "exKo": "원할 때 언제든 전화해.",
+  "order": [
+   "전화해",
+   "나에게",
+   "[언제든]",
+   "네가 원할 때"
+  ],
+  "set": "daily",
+  "rank": 1563,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1564",
+  "w": "wherever",
+  "pos": "conj.",
+  "ko": "어디든; 어디에서 ~하든",
+  "ex": "Sit wherever you like.",
+  "exKo": "편한 데 아무 데나 앉아.",
+  "order": [
+   "앉아",
+   "[어디든]",
+   "네가 좋은 곳"
+  ],
+  "set": "daily",
+  "rank": 1564,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1565",
+  "w": "realize",
+  "pos": "v.",
+  "ko": "깨닫다; 알아차리다",
+  "ex": "I didn't realize it was so late.",
+  "exKo": "이렇게 늦은 줄 몰랐어.",
+  "order": [
+   "나는",
+   "[알아차리지] 못했다",
+   "그렇게 늦었다는 것을"
+  ],
+  "set": "daily",
+  "rank": 1565,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1566",
+  "w": "nearly",
+  "pos": "adv.",
+  "ko": "거의",
+  "ex": "I nearly missed my flight.",
+  "exKo": "비행기를 거의 놓칠 뻔했어.",
+  "order": [
+   "나는",
+   "[거의]",
+   "놓쳤다",
+   "내 비행기를"
+  ],
+  "set": "daily",
+  "rank": 1566,
+  "tag": "talk",
+  "note": "'~할 뻔했다'로 자주 씀"
+ },
+ {
+  "id": "dl1567",
+  "w": "barely",
+  "pos": "adv.",
+  "ko": "간신히; 거의 ~않다",
+  "ex": "I could barely hear you.",
+  "exKo": "네 말이 거의 안 들렸어.",
+  "order": [
+   "나는",
+   "[거의] 들을 수 없었다",
+   "너를"
+  ],
+  "set": "daily",
+  "rank": 1567,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1568",
+  "w": "hardly",
+  "pos": "adv.",
+  "ko": "거의 ~않다",
+  "ex": "I hardly know him.",
+  "exKo": "나 그 사람 거의 몰라.",
+  "order": [
+   "나는",
+   "[거의] 모른다",
+   "그를"
+  ],
+  "set": "daily",
+  "rank": 1568,
+  "tag": "talk",
+  "note": "hard(열심히)와 뜻이 다름"
+ },
+ {
+  "id": "dl1569",
+  "w": "hardly ever",
+  "pos": "adv.",
+  "ko": "좀처럼 ~않다",
+  "ex": "I hardly ever eat breakfast.",
+  "exKo": "나는 아침을 거의 안 먹어.",
+  "order": [
+   "나는",
+   "[거의 안]",
+   "먹는다",
+   "아침을"
+  ],
+  "set": "daily",
+  "rank": 1569,
+  "tag": "talk",
+  "note": "rarely와 비슷"
+ },
+ {
+  "id": "dl1570",
+  "w": "rarely",
+  "pos": "adv.",
+  "ko": "드물게; 거의 ~않다",
+  "ex": "We rarely see each other now.",
+  "exKo": "요즘 우리는 거의 못 만나.",
+  "order": [
+   "우리는",
+   "[거의 못]",
+   "본다",
+   "서로를",
+   "요즘"
+  ],
+  "set": "daily",
+  "rank": 1570,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1571",
+  "w": "someday",
+  "pos": "adv.",
+  "ko": "언젠가 (미래)",
+  "ex": "I want to visit Iceland someday.",
+  "exKo": "언젠가 아이슬란드에 가 보고 싶어.",
+  "order": [
+   "나는",
+   "가 보고 싶다",
+   "아이슬란드에",
+   "[언젠가]"
+  ],
+  "set": "daily",
+  "rank": 1571,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1572",
+  "w": "one day",
+  "pos": "adv.",
+  "ko": "언젠가; 어느 날",
+  "ex": "One day, I'll open my own café.",
+  "exKo": "언젠가 내 카페를 열 거야.",
+  "order": [
+   "[언젠가]",
+   "나는",
+   "열 것이다",
+   "나만의 카페를"
+  ],
+  "set": "daily",
+  "rank": 1572,
+  "tag": "talk",
+  "note": "과거의 '어느 날'에도 씀"
+ },
+ {
+  "id": "dl1573",
+  "w": "ages",
+  "pos": "n.",
+  "ko": "아주 오랜 시간",
+  "ex": "I haven't seen you in ages!",
+  "exKo": "너 진짜 오랜만이다!",
+  "order": [
+   "나는",
+   "보지 못했다",
+   "너를",
+   "[아주 오랫동안]"
+  ],
+  "set": "daily",
+  "rank": 1573,
+  "tag": "talk",
+  "note": "구어에서 '엄청 오래'"
+ },
+ {
+  "id": "dl1574",
+  "w": "eventually",
+  "pos": "adv.",
+  "ko": "결국; 마침내",
+  "ex": "He eventually said yes.",
+  "exKo": "그는 결국 좋다고 했어.",
+  "order": [
+   "그는",
+   "[결국]",
+   "말했다",
+   "좋다고"
+  ],
+  "set": "daily",
+  "rank": 1574,
+  "tag": "talk",
+  "note": "'최종적으로'라는 뜻이지 '사건'과 무관"
+ },
+ {
+  "id": "dl1575",
+  "w": "finally",
+  "pos": "adv.",
+  "ko": "마침내; 드디어",
+  "ex": "The weekend is finally here!",
+  "exKo": "드디어 주말이다!",
+  "order": [
+   "주말이",
+   "[드디어]",
+   "왔다"
+  ],
+  "set": "daily",
+  "rank": 1575,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1576",
+  "w": "at first",
+  "pos": "adv.",
+  "ko": "처음에는",
+  "ex": "At first, I didn't like kimchi.",
+  "exKo": "처음엔 김치를 안 좋아했어.",
+  "order": [
+   "[처음에는]",
+   "나는",
+   "좋아하지 않았다",
+   "김치를"
+  ],
+  "set": "daily",
+  "rank": 1576,
+  "tag": "talk",
+  "note": "나중에 바뀐 상황과 대비할 때"
+ },
+ {
+  "id": "dl1577",
+  "w": "in the end",
+  "pos": "adv.",
+  "ko": "결국; 마지막에는",
+  "ex": "In the end, we took a taxi.",
+  "exKo": "결국 우리는 택시를 탔어.",
+  "order": [
+   "[결국]",
+   "우리는",
+   "탔다",
+   "택시를"
+  ],
+  "set": "daily",
+  "rank": 1577,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1578",
+  "w": "so far",
+  "pos": "adv.",
+  "ko": "지금까지",
+  "ex": "How do you like Seoul so far?",
+  "exKo": "지금까지 서울 어때?",
+  "order": [
+   "어떻게",
+   "너는 좋니",
+   "서울이",
+   "[지금까지]"
+  ],
+  "set": "daily",
+  "rank": 1578,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1579",
+  "w": "from now on",
+  "pos": "adv.",
+  "ko": "이제부터; 앞으로",
+  "ex": "From now on, I'll walk to work.",
+  "exKo": "이제부터 걸어서 출근할 거야.",
+  "order": [
+   "[이제부터]",
+   "나는",
+   "걸어갈 것이다",
+   "직장에"
+  ],
+  "set": "daily",
+  "rank": 1579,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1580",
+  "w": "just now",
+  "pos": "adv.",
+  "ko": "방금",
+  "ex": "She called just now.",
+  "exKo": "그녀가 방금 전화했어.",
+  "order": [
+   "그녀가",
+   "전화했다",
+   "[방금]"
+  ],
+  "set": "daily",
+  "rank": 1580,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1581",
+  "w": "for now",
+  "pos": "adv.",
+  "ko": "일단은; 당분간",
+  "ex": "That's all for now.",
+  "exKo": "일단은 여기까지예요.",
+  "order": [
+   "그게",
+   "전부다",
+   "[일단은]"
+  ],
+  "set": "daily",
+  "rank": 1581,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1582",
+  "w": "by now",
+  "pos": "adv.",
+  "ko": "지금쯤은; 이제는",
+  "ex": "She should be home by now.",
+  "exKo": "그녀는 지금쯤 집에 도착했을 거야.",
+  "order": [
+   "그녀는",
+   "집에 있을 것이다",
+   "[지금쯤은]"
+  ],
+  "set": "daily",
+  "rank": 1582,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1583",
+  "w": "any minute now",
+  "pos": "adv.",
+  "ko": "이제 곧; 당장이라도",
+  "ex": "The bus will come any minute now.",
+  "exKo": "버스가 이제 곧 올 거야.",
+  "order": [
+   "버스가",
+   "올 것이다",
+   "[이제 곧]"
+  ],
+  "set": "daily",
+  "rank": 1583,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1584",
+  "w": "before long",
+  "pos": "adv.",
+  "ko": "머지않아; 곧",
+  "ex": "You'll get used to it before long.",
+  "exKo": "머지않아 익숙해질 거야.",
+  "order": [
+   "너는",
+   "익숙해질 것이다",
+   "그것에",
+   "[머지않아]"
+  ],
+  "set": "daily",
+  "rank": 1584,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1585",
+  "w": "sooner or later",
+  "pos": "adv.",
+  "ko": "조만간; 언젠가는",
+  "ex": "Sooner or later, he'll find out.",
+  "exKo": "조만간 그도 알게 될 거야.",
+  "order": [
+   "[조만간]",
+   "그는",
+   "알게 될 것이다"
+  ],
+  "set": "daily",
+  "rank": 1585,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1586",
+  "w": "at last",
+  "pos": "adv.",
+  "ko": "마침내; 드디어",
+  "ex": "At last, the rain stopped.",
+  "exKo": "드디어 비가 그쳤다.",
+  "order": [
+   "[드디어]",
+   "비가",
+   "그쳤다"
+  ],
+  "set": "daily",
+  "rank": 1586,
+  "tag": "talk",
+  "note": "오래 기다린 느낌이 강함"
+ },
+ {
+  "id": "dl1587",
+  "w": "a while ago",
+  "pos": "adv.",
+  "ko": "조금 전에; 얼마 전에",
+  "ex": "He left a while ago.",
+  "exKo": "그는 아까 나갔어.",
+  "order": [
+   "그는",
+   "나갔다",
+   "[조금 전에]"
+  ],
+  "set": "daily",
+  "rank": 1587,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1588",
+  "w": "not long ago",
+  "pos": "adv.",
+  "ko": "얼마 전에",
+  "ex": "We moved here not long ago.",
+  "exKo": "우리 얼마 전에 여기로 이사 왔어.",
+  "order": [
+   "우리는",
+   "이사 왔다",
+   "여기로",
+   "[얼마 전에]"
+  ],
+  "set": "daily",
+  "rank": 1588,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1589",
+  "w": "back then",
+  "pos": "adv.",
+  "ko": "그 당시에; 그때는",
+  "ex": "Back then, we didn't have smartphones.",
+  "exKo": "그때는 스마트폰이 없었어.",
+  "order": [
+   "[그때는]",
+   "우리는",
+   "가지고 있지 않았다",
+   "스마트폰을"
+  ],
+  "set": "daily",
+  "rank": 1589,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1590",
+  "w": "in the past",
+  "pos": "adv.",
+  "ko": "과거에; 예전에",
+  "ex": "In the past, this area was a farm.",
+  "exKo": "예전에 이 지역은 농장이었어.",
+  "order": [
+   "[예전에]",
+   "이 지역은",
+   "농장이었다"
+  ],
+  "set": "daily",
+  "rank": 1590,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1591",
+  "w": "in the future",
+  "pos": "adv.",
+  "ko": "앞으로; 미래에",
+  "ex": "Please be careful in the future.",
+  "exKo": "앞으로는 조심해 주세요.",
+  "order": [
+   "부디",
+   "조심하세요",
+   "[앞으로는]"
+  ],
+  "set": "daily",
+  "rank": 1591,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1592",
+  "w": "the next day",
+  "pos": "adv.",
+  "ko": "그다음 날",
+  "ex": "I felt better the next day.",
+  "exKo": "그다음 날엔 몸이 나아졌어.",
+  "order": [
+   "나는",
+   "나아졌다",
+   "[그다음 날]"
+  ],
+  "set": "daily",
+  "rank": 1592,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1593",
+  "w": "tomorrow night",
+  "pos": "adv.",
+  "ko": "내일 밤",
+  "ex": "Are you free tomorrow night?",
+  "exKo": "내일 밤에 시간 돼?",
+  "order": [
+   "너는 시간 있니",
+   "[내일 밤에]"
+  ],
+  "set": "daily",
+  "rank": 1593,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1594",
+  "w": "this afternoon",
+  "pos": "adv.",
+  "ko": "오늘 오후",
+  "ex": "I have a meeting this afternoon.",
+  "exKo": "오늘 오후에 회의가 있어.",
+  "order": [
+   "나는",
+   "가지고 있다",
+   "회의를",
+   "[오늘 오후에]"
+  ],
+  "set": "daily",
+  "rank": 1594,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1595",
+  "w": "this evening",
+  "pos": "adv.",
+  "ko": "오늘 저녁",
+  "ex": "Let's eat out this evening.",
+  "exKo": "오늘 저녁엔 외식하자.",
+  "order": [
+   "외식하자",
+   "[오늘 저녁에]"
+  ],
+  "set": "daily",
+  "rank": 1595,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1596",
+  "w": "earlier today",
+  "pos": "adv.",
+  "ko": "오늘 아까",
+  "ex": "I saw him earlier today.",
+  "exKo": "오늘 아까 그를 봤어.",
+  "order": [
+   "나는",
+   "봤다",
+   "그를",
+   "[오늘 아까]"
+  ],
+  "set": "daily",
+  "rank": 1596,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1597",
+  "w": "later today",
+  "pos": "adv.",
+  "ko": "오늘 이따가",
+  "ex": "I'll send it later today.",
+  "exKo": "오늘 이따가 보내 줄게.",
+  "order": [
+   "나는",
+   "보낼 것이다",
+   "그것을",
+   "[오늘 이따가]"
+  ],
+  "set": "daily",
+  "rank": 1597,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1598",
+  "w": "last time",
+  "pos": "adv.",
+  "ko": "지난번에",
+  "ex": "Last time, we went to a Thai place.",
+  "exKo": "지난번엔 태국 음식점에 갔었지.",
+  "order": [
+   "[지난번에]",
+   "우리는",
+   "갔다",
+   "태국 음식점에"
+  ],
+  "set": "daily",
+  "rank": 1598,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1599",
+  "w": "for the first time",
+  "pos": "adv.",
+  "ko": "처음으로",
+  "ex": "I tried surfing for the first time.",
+  "exKo": "처음으로 서핑을 해 봤어.",
+  "order": [
+   "나는",
+   "해 봤다",
+   "서핑을",
+   "[처음으로]"
+  ],
+  "set": "daily",
+  "rank": 1599,
+  "tag": "talk",
+  "note": "at first(처음에는)와 구별"
+ },
+ {
+  "id": "dl1600",
+  "w": "every time",
+  "pos": "conj.",
+  "ko": "~할 때마다",
+  "ex": "Every time I call, he's busy.",
+  "exKo": "내가 전화할 때마다 그는 바빠.",
+  "order": [
+   "[~할 때마다]",
+   "내가 전화한다",
+   "그는",
+   "바쁘다"
+  ],
+  "set": "daily",
+  "rank": 1600,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1601",
+  "w": "once again",
+  "pos": "adv.",
+  "ko": "다시 한번",
+  "ex": "Thank you once again.",
+  "exKo": "다시 한번 감사드려요.",
+  "order": [
+   "감사합니다",
+   "[다시 한번]"
+  ],
+  "set": "daily",
+  "rank": 1601,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1602",
+  "w": "one more time",
+  "pos": "adv.",
+  "ko": "한 번 더",
+  "ex": "Can you say that one more time?",
+  "exKo": "그거 한 번 더 말해 줄래?",
+  "order": [
+   "말해 줄래",
+   "그것을",
+   "[한 번 더]"
+  ],
+  "set": "daily",
+  "rank": 1602,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1603",
+  "w": "over and over",
+  "pos": "adv.",
+  "ko": "몇 번이고; 반복해서",
+  "ex": "He played the song over and over.",
+  "exKo": "그는 그 노래를 계속 반복해서 틀었어.",
+  "order": [
+   "그는",
+   "틀었다",
+   "그 노래를",
+   "[반복해서]"
+  ],
+  "set": "daily",
+  "rank": 1603,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1604",
+  "w": "all day",
+  "pos": "adv.",
+  "ko": "하루 종일",
+  "ex": "I was in meetings all day.",
+  "exKo": "하루 종일 회의만 했어.",
+  "order": [
+   "나는",
+   "회의에 있었다",
+   "[하루 종일]"
+  ],
+  "set": "daily",
+  "rank": 1604,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1605",
+  "w": "all night",
+  "pos": "adv.",
+  "ko": "밤새",
+  "ex": "The baby cried all night.",
+  "exKo": "아기가 밤새 울었어.",
+  "order": [
+   "아기가",
+   "울었다",
+   "[밤새]"
+  ],
+  "set": "daily",
+  "rank": 1605,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1606",
+  "w": "every other day",
+  "pos": "adv.",
+  "ko": "이틀에 한 번",
+  "ex": "I go to the gym every other day.",
+  "exKo": "나는 이틀에 한 번 헬스장에 가.",
+  "order": [
+   "나는",
+   "간다",
+   "헬스장에",
+   "[이틀에 한 번]"
+  ],
+  "set": "daily",
+  "rank": 1606,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1607",
+  "w": "on and off",
+  "pos": "adv.",
+  "ko": "띄엄띄엄; 오락가락",
+  "ex": "It rained on and off all day.",
+  "exKo": "하루 종일 비가 오락가락했어.",
+  "order": [
+   "비가 왔다",
+   "[오락가락]",
+   "하루 종일"
+  ],
+  "set": "daily",
+  "rank": 1607,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1608",
+  "w": "on time",
+  "pos": "adv.",
+  "ko": "제시간에; 정각에",
+  "ex": "The train left on time.",
+  "exKo": "기차는 제시간에 출발했다.",
+  "order": [
+   "기차는",
+   "출발했다",
+   "[제시간에]"
+  ],
+  "set": "daily",
+  "rank": 1608,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1609",
+  "w": "in time",
+  "pos": "adv.",
+  "ko": "늦지 않게; 시간 맞춰",
+  "ex": "We got there just in time.",
+  "exKo": "우리는 딱 시간 맞춰 도착했어.",
+  "order": [
+   "우리는",
+   "도착했다",
+   "거기에",
+   "딱 [시간 맞춰]"
+  ],
+  "set": "daily",
+  "rank": 1609,
+  "tag": "talk",
+  "note": "on time은 '정각에', in time은 '늦지 않게'"
+ },
+ {
+  "id": "dl1610",
+  "w": "last minute",
+  "pos": "n.",
+  "ko": "마지막 순간; 막판",
+  "ex": "He always packs at the last minute.",
+  "exKo": "그는 항상 막판에 짐을 싸.",
+  "order": [
+   "그는",
+   "항상",
+   "짐을 싼다",
+   "[막판에]"
+  ],
+  "set": "daily",
+  "rank": 1610,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1611",
+  "w": "for good",
+  "pos": "adv.",
+  "ko": "영원히; 아예",
+  "ex": "He left Korea for good.",
+  "exKo": "그는 한국을 아예 떠났어.",
+  "order": [
+   "그는",
+   "떠났다",
+   "한국을",
+   "[아예]"
+  ],
+  "set": "daily",
+  "rank": 1611,
+  "tag": "talk",
+  "note": "좋은(good) 뜻과 무관"
+ },
+ {
+  "id": "dl1612",
+  "w": "midweek",
+  "pos": "adv.",
+  "ko": "주중에",
+  "ex": "Flights are cheaper midweek.",
+  "exKo": "비행기표는 주중이 더 싸.",
+  "order": [
+   "비행기표는",
+   "더 싸다",
+   "[주중에]"
+  ],
+  "set": "daily",
+  "rank": 1612,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1613",
+  "w": "daily",
+  "pos": "adj.",
+  "ko": "매일의; 일상의",
+  "ex": "Coffee is part of my daily routine.",
+  "exKo": "커피는 내 하루 일과의 일부야.",
+  "order": [
+   "커피는",
+   "일부다",
+   "나의 [매일의] 일과의"
+  ],
+  "set": "daily",
+  "rank": 1613,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1614",
+  "w": "weekly",
+  "pos": "adj.",
+  "ko": "매주의; 주 1회의",
+  "ex": "We have a weekly team dinner.",
+  "exKo": "우리는 매주 팀 회식이 있어.",
+  "order": [
+   "우리는",
+   "가지고 있다",
+   "[매주] 팀 저녁을"
+  ],
+  "set": "daily",
+  "rank": 1614,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1615",
+  "w": "monthly",
+  "pos": "adj.",
+  "ko": "매달의; 월 1회의",
+  "ex": "My monthly phone bill is too high.",
+  "exKo": "매달 나오는 휴대폰 요금이 너무 비싸.",
+  "order": [
+   "나의 [매달의] 폰 요금은",
+   "너무 높다"
+  ],
+  "set": "daily",
+  "rank": 1615,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1616",
+  "w": "yearly",
+  "pos": "adj.",
+  "ko": "매년의; 연 1회의",
+  "ex": "We have a yearly family trip.",
+  "exKo": "우리 가족은 매년 여행을 가.",
+  "order": [
+   "우리는",
+   "가지고 있다",
+   "[매년의] 가족 여행을"
+  ],
+  "set": "daily",
+  "rank": 1616,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1617",
+  "w": "afterwards",
+  "pos": "adv.",
+  "ko": "나중에; 그 후에",
+  "ex": "Let's eat first and talk afterwards.",
+  "exKo": "먼저 먹고 얘기는 나중에 하자.",
+  "order": [
+   "먹자",
+   "먼저",
+   "그리고 얘기하자",
+   "[그 후에]"
+  ],
+  "set": "daily",
+  "rank": 1617,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1618",
+  "w": "beforehand",
+  "pos": "adv.",
+  "ko": "미리; 사전에",
+  "ex": "Please call me beforehand if you're coming.",
+  "exKo": "올 거면 미리 전화 줘.",
+  "order": [
+   "전화해 줘",
+   "나에게",
+   "[미리]",
+   "네가 올 거면"
+  ],
+  "set": "daily",
+  "rank": 1618,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1619",
+  "w": "straight away",
+  "pos": "adv.",
+  "ko": "곧바로; 즉시",
+  "ex": "I'll do it straight away.",
+  "exKo": "곧바로 할게요.",
+  "order": [
+   "나는",
+   "할 것이다",
+   "그것을",
+   "[곧바로]"
+  ],
+  "set": "daily",
+  "rank": 1619,
+  "tag": "talk",
+  "note": "영국식. 미국은 right away"
+ },
+ {
+  "id": "dl1620",
+  "w": "in a sec",
+  "pos": "adv.",
+  "ko": "금방; 잠깐만",
+  "ex": "I'll be back in a sec.",
+  "exKo": "금방 돌아올게.",
+  "order": [
+   "나는",
+   "돌아올 것이다",
+   "[금방]"
+  ],
+  "set": "daily",
+  "rank": 1620,
+  "tag": "talk",
+  "note": "sec는 second의 줄임 (구어)"
+ },
+ {
+  "id": "dl1621",
+  "w": "until now",
+  "pos": "adv.",
+  "ko": "지금까지",
+  "ex": "Until now, I didn't know that.",
+  "exKo": "지금까지 그걸 몰랐어.",
+  "order": [
+   "[지금까지]",
+   "나는",
+   "몰랐다",
+   "그것을"
+  ],
+  "set": "daily",
+  "rank": 1621,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1622",
+  "w": "luckily",
+  "pos": "adv.",
+  "ko": "운 좋게도; 다행히",
+  "ex": "Luckily, I had an umbrella.",
+  "exKo": "다행히 우산이 있었어.",
+  "order": [
+   "[다행히]",
+   "나는",
+   "가지고 있었다",
+   "우산을"
+  ],
+  "set": "daily",
+  "rank": 1622,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1623",
+  "w": "obviously",
+  "pos": "adv.",
+  "ko": "분명히; 당연히",
+  "ex": "Obviously, he was joking.",
+  "exKo": "당연히 그는 농담한 거였지.",
+  "order": [
+   "[당연히]",
+   "그는",
+   "농담하고 있었다"
+  ],
+  "set": "daily",
+  "rank": 1623,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1624",
+  "w": "surprisingly",
+  "pos": "adv.",
+  "ko": "놀랍게도; 의외로",
+  "ex": "The test was surprisingly easy.",
+  "exKo": "시험이 의외로 쉬웠어.",
+  "order": [
+   "시험은",
+   "[의외로]",
+   "쉬웠다"
+  ],
+  "set": "daily",
+  "rank": 1624,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1625",
+  "w": "literally",
+  "pos": "adv.",
+  "ko": "말 그대로; 진짜로",
+  "ex": "I literally ran all the way here.",
+  "exKo": "나 진짜 여기까지 계속 뛰어왔어.",
+  "order": [
+   "나는",
+   "[말 그대로]",
+   "뛰었다",
+   "여기까지 내내"
+  ],
+  "set": "daily",
+  "rank": 1625,
+  "tag": "talk",
+  "note": "구어에서 강조로 많이 씀"
+ },
+ {
+  "id": "dl1626",
+  "w": "frankly",
+  "pos": "adv.",
+  "ko": "솔직히",
+  "ex": "Frankly, I don't care.",
+  "exKo": "솔직히 난 상관없어.",
+  "order": [
+   "[솔직히]",
+   "나는",
+   "신경 쓰지 않는다"
+  ],
+  "set": "daily",
+  "rank": 1626,
+  "tag": "talk",
+  "note": "honestly보다 단호한 느낌"
+ },
+ {
+  "id": "dl1627",
+  "w": "personally",
+  "pos": "adv.",
+  "ko": "개인적으로",
+  "ex": "Personally, I prefer tea.",
+  "exKo": "개인적으로 나는 차가 더 좋아.",
+  "order": [
+   "[개인적으로]",
+   "나는",
+   "더 좋아한다",
+   "차를"
+  ],
+  "set": "daily",
+  "rank": 1627,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1628",
+  "w": "generally",
+  "pos": "adv.",
+  "ko": "보통; 일반적으로",
+  "ex": "I generally go to bed early.",
+  "exKo": "나는 보통 일찍 자.",
+  "order": [
+   "나는",
+   "[보통]",
+   "잔다",
+   "일찍"
+  ],
+  "set": "daily",
+  "rank": 1628,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1629",
+  "w": "mostly",
+  "pos": "adv.",
+  "ko": "주로; 대부분",
+  "ex": "I mostly cook at home.",
+  "exKo": "나는 주로 집에서 요리해.",
+  "order": [
+   "나는",
+   "[주로]",
+   "요리한다",
+   "집에서"
+  ],
+  "set": "daily",
+  "rank": 1629,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1630",
+  "w": "mainly",
+  "pos": "adv.",
+  "ko": "주로",
+  "ex": "We mainly talked about work.",
+  "exKo": "우리는 주로 일 얘기를 했어.",
+  "order": [
+   "우리는",
+   "[주로]",
+   "얘기했다",
+   "일에 대해"
+  ],
+  "set": "daily",
+  "rank": 1630,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1631",
+  "w": "partly",
+  "pos": "adv.",
+  "ko": "부분적으로; 어느 정도는",
+  "ex": "It was partly my fault.",
+  "exKo": "그건 어느 정도는 내 잘못이었어.",
+  "order": [
+   "그것은",
+   "[어느 정도는]",
+   "나의 잘못이었다"
+  ],
+  "set": "daily",
+  "rank": 1631,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1632",
+  "w": "completely",
+  "pos": "adv.",
+  "ko": "완전히",
+  "ex": "I completely agree with you.",
+  "exKo": "완전히 동의해.",
+  "order": [
+   "나는",
+   "[완전히]",
+   "동의한다",
+   "너에게"
+  ],
+  "set": "daily",
+  "rank": 1632,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1633",
+  "w": "sort of",
+  "pos": "adv.",
+  "ko": "좀; 어느 정도",
+  "ex": "It's sort of hard to explain.",
+  "exKo": "그건 설명하기가 좀 어려워.",
+  "order": [
+   "그것은",
+   "[좀]",
+   "어렵다",
+   "설명하기"
+  ],
+  "set": "daily",
+  "rank": 1633,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1634",
+  "w": "more or less",
+  "pos": "adv.",
+  "ko": "대략; 거의",
+  "ex": "The work is more or less finished.",
+  "exKo": "일은 대충 끝났어.",
+  "order": [
+   "그 일은",
+   "[대략]",
+   "끝났다"
+  ],
+  "set": "daily",
+  "rank": 1634,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1635",
+  "w": "just about",
+  "pos": "adv.",
+  "ko": "거의",
+  "ex": "I'm just about ready.",
+  "exKo": "나 거의 준비됐어.",
+  "order": [
+   "나는",
+   "[거의]",
+   "준비됐다"
+  ],
+  "set": "daily",
+  "rank": 1635,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1636",
+  "w": "not quite",
+  "pos": "adv.",
+  "ko": "완전히 ~는 아닌",
+  "ex": "I'm not quite ready yet.",
+  "exKo": "아직 완전히 준비되진 않았어.",
+  "order": [
+   "나는",
+   "[완전히 ~는 아니다]",
+   "준비된",
+   "아직"
+  ],
+  "set": "daily",
+  "rank": 1636,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1637",
+  "w": "not exactly",
+  "pos": "adv.",
+  "ko": "딱히 ~는 아닌",
+  "ex": "It's not exactly cheap.",
+  "exKo": "그거 딱히 싼 건 아니야.",
+  "order": [
+   "그것은",
+   "[딱히 ~는 아니다]",
+   "싼"
+  ],
+  "set": "daily",
+  "rank": 1637,
+  "tag": "talk",
+  "note": "돌려서 부정할 때 씀"
+ },
+ {
+  "id": "dl1638",
+  "w": "way too",
+  "pos": "adv.",
+  "ko": "너무 지나치게",
+  "ex": "This bag is way too heavy.",
+  "exKo": "이 가방 너무 무거워.",
+  "order": [
+   "이 가방은",
+   "[너무 지나치게]",
+   "무겁다"
+  ],
+  "set": "daily",
+  "rank": 1638,
+  "tag": "talk",
+  "note": "too를 강조"
+ },
+ {
+  "id": "dl1639",
+  "w": "a whole lot",
+  "pos": "adv.",
+  "ko": "엄청 많이",
+  "ex": "I feel a whole lot better now.",
+  "exKo": "이제 훨씬 나아졌어.",
+  "order": [
+   "나는",
+   "느낀다",
+   "[훨씬] 더 좋게",
+   "이제"
+  ],
+  "set": "daily",
+  "rank": 1639,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1640",
+  "w": "slightly",
+  "pos": "adv.",
+  "ko": "약간; 조금",
+  "ex": "The price went up slightly.",
+  "exKo": "가격이 약간 올랐어.",
+  "order": [
+   "가격이",
+   "올랐다",
+   "[약간]"
+  ],
+  "set": "daily",
+  "rank": 1640,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1641",
+  "w": "fairly",
+  "pos": "adv.",
+  "ko": "꽤; 상당히",
+  "ex": "The test was fairly easy.",
+  "exKo": "시험이 꽤 쉬웠어.",
+  "order": [
+   "시험은",
+   "[꽤]",
+   "쉬웠다"
+  ],
+  "set": "daily",
+  "rank": 1641,
+  "tag": "talk",
+  "note": "pretty보다 조금 약한 느낌"
+ },
+ {
+  "id": "dl1642",
+  "w": "extremely",
+  "pos": "adv.",
+  "ko": "극도로; 매우",
+  "ex": "It's extremely hot today.",
+  "exKo": "오늘 엄청 더워.",
+  "order": [
+   "오늘은",
+   "[매우]",
+   "덥다"
+  ],
+  "set": "daily",
+  "rank": 1642,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1643",
+  "w": "incredibly",
+  "pos": "adv.",
+  "ko": "믿을 수 없을 정도로; 엄청",
+  "ex": "She is incredibly smart.",
+  "exKo": "그녀는 엄청 똑똑해.",
+  "order": [
+   "그녀는",
+   "[엄청]",
+   "똑똑하다"
+  ],
+  "set": "daily",
+  "rank": 1643,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1644",
+  "w": "super",
+  "pos": "adv.",
+  "ko": "엄청; 완전",
+  "ex": "This café is super cozy.",
+  "exKo": "이 카페 완전 아늑해.",
+  "order": [
+   "이 카페는",
+   "[완전]",
+   "아늑하다"
+  ],
+  "set": "daily",
+  "rank": 1644,
+  "tag": "talk",
+  "note": "구어. 형용사 앞에 씀"
+ },
+ {
+  "id": "dl1645",
+  "w": "terribly",
+  "pos": "adv.",
+  "ko": "몹시; 정말",
+  "ex": "I'm terribly sorry for the mistake.",
+  "exKo": "실수해서 정말 죄송합니다.",
+  "order": [
+   "나는",
+   "[정말]",
+   "죄송하다",
+   "그 실수에 대해"
+  ],
+  "set": "daily",
+  "rank": 1645,
+  "tag": "talk",
+  "note": "사과할 때 공손한 강조"
+ },
+ {
+  "id": "dl1646",
+  "w": "badly",
+  "pos": "adv.",
+  "ko": "몹시; 심하게; 서투르게",
+  "ex": "I need a vacation badly.",
+  "exKo": "휴가가 몹시 필요해.",
+  "order": [
+   "나는",
+   "필요하다",
+   "휴가가",
+   "[몹시]"
+  ],
+  "set": "daily",
+  "rank": 1646,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1647",
+  "w": "deeply",
+  "pos": "adv.",
+  "ko": "깊이; 매우",
+  "ex": "I'm deeply grateful for your help.",
+  "exKo": "도와주셔서 깊이 감사드려요.",
+  "order": [
+   "나는",
+   "[깊이]",
+   "감사한다",
+   "당신의 도움에"
+  ],
+  "set": "daily",
+  "rank": 1647,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1648",
+  "w": "highly",
+  "pos": "adv.",
+  "ko": "매우; 높이",
+  "ex": "I highly recommend this restaurant.",
+  "exKo": "이 식당 강력 추천해.",
+  "order": [
+   "나는",
+   "[강력히]",
+   "추천한다",
+   "이 식당을"
+  ],
+  "set": "daily",
+  "rank": 1648,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1649",
+  "w": "truly",
+  "pos": "adv.",
+  "ko": "진심으로; 정말로",
+  "ex": "I'm truly sorry about that.",
+  "exKo": "그 일은 진심으로 미안해.",
+  "order": [
+   "나는",
+   "[진심으로]",
+   "미안하다",
+   "그것에 대해"
+  ],
+  "set": "daily",
+  "rank": 1649,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1650",
+  "w": "entirely",
+  "pos": "adv.",
+  "ko": "전적으로; 완전히",
+  "ex": "It's entirely up to you.",
+  "exKo": "그건 전적으로 너한테 달렸어.",
+  "order": [
+   "그것은",
+   "[전적으로]",
+   "너에게 달렸다"
+  ],
+  "set": "daily",
+  "rank": 1650,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1651",
+  "w": "perfectly",
+  "pos": "adv.",
+  "ko": "완벽하게; 아주",
+  "ex": "The shoes fit perfectly.",
+  "exKo": "신발이 딱 맞아.",
+  "order": [
+   "신발이",
+   "맞는다",
+   "[완벽하게]"
+  ],
+  "set": "daily",
+  "rank": 1651,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1652",
+  "w": "loads of",
+  "pos": "det.",
+  "ko": "아주 많은",
+  "ex": "We have loads of food.",
+  "exKo": "음식 엄청 많아.",
+  "order": [
+   "우리는",
+   "가지고 있다",
+   "[아주 많은] 음식을"
+  ],
+  "set": "daily",
+  "rank": 1652,
+  "tag": "talk",
+  "note": "구어 (영국에서 특히)"
+ },
+ {
+  "id": "dl1653",
+  "w": "tons of",
+  "pos": "det.",
+  "ko": "엄청 많은",
+  "ex": "I have tons of work today.",
+  "exKo": "오늘 일이 엄청 많아.",
+  "order": [
+   "나는",
+   "가지고 있다",
+   "[엄청 많은] 일을",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 1653,
+  "tag": "talk",
+  "note": "구어. 실제 '톤'이 아님"
+ },
+ {
+  "id": "dl1654",
+  "w": "a bunch of",
+  "pos": "det.",
+  "ko": "여러; 많은",
+  "ex": "A bunch of us are going for drinks.",
+  "exKo": "우리 여러 명이 한잔하러 가.",
+  "order": [
+   "[여러] 명의 우리가",
+   "간다",
+   "한잔하러"
+  ],
+  "set": "daily",
+  "rank": 1654,
+  "tag": "talk",
+  "note": "구어. 사람·물건 모두에 씀"
+ },
+ {
+  "id": "dl1655",
+  "w": "a handful of",
+  "pos": "det.",
+  "ko": "몇몇의; 한 줌의",
+  "ex": "Only a handful of people came.",
+  "exKo": "겨우 몇 명만 왔어.",
+  "order": [
+   "겨우",
+   "[몇몇] 사람만",
+   "왔다"
+  ],
+  "set": "daily",
+  "rank": 1655,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1656",
+  "w": "plenty of",
+  "pos": "det.",
+  "ko": "충분히 많은",
+  "ex": "There's plenty of room in the car.",
+  "exKo": "차에 자리 충분히 많아.",
+  "order": [
+   "있다",
+   "[충분히 많은] 자리가",
+   "차 안에"
+  ],
+  "set": "daily",
+  "rank": 1656,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1657",
+  "w": "a ton",
+  "pos": "adv.",
+  "ko": "엄청; 아주 많이",
+  "ex": "Thanks a ton for your help.",
+  "exKo": "도와줘서 정말 고마워.",
+  "order": [
+   "고마워",
+   "[정말 많이]",
+   "너의 도움에 대해"
+  ],
+  "set": "daily",
+  "rank": 1657,
+  "tag": "talk",
+  "note": "구어"
+ },
+ {
+  "id": "dl1658",
+  "w": "nothing much",
+  "pos": "pron.",
+  "ko": "별일 없음; 별거 아님",
+  "ex": "Nothing much, just working.",
+  "exKo": "별일 없어, 그냥 일해.",
+  "order": [
+   "[별일 없어]",
+   "그냥 일하고 있어"
+  ],
+  "set": "daily",
+  "rank": 1658,
+  "tag": "talk",
+  "note": "\"What's up?\"에 대한 대답"
+ },
+ {
+  "id": "dl1659",
+  "w": "or something",
+  "pos": "pron.",
+  "ko": "~이나 뭐 그런 것",
+  "ex": "Let's get pizza or something.",
+  "exKo": "피자나 뭐 그런 거 먹자.",
+  "order": [
+   "먹자",
+   "피자를",
+   "[아니면 뭐 그런 것]"
+  ],
+  "set": "daily",
+  "rank": 1659,
+  "tag": "talk",
+  "note": "정확하지 않게 말할 때"
+ },
+ {
+  "id": "dl1660",
+  "w": "and stuff",
+  "pos": "pron.",
+  "ko": "~ 같은 것들; 등등",
+  "ex": "I bought snacks and stuff.",
+  "exKo": "과자 같은 거 샀어.",
+  "order": [
+   "나는",
+   "샀다",
+   "과자",
+   "[같은 것들]"
+  ],
+  "set": "daily",
+  "rank": 1660,
+  "tag": "talk",
+  "note": "구어. 공식 자리에선 피하기"
+ },
+ {
+  "id": "dl1661",
+  "w": "something like that",
+  "pos": "pron.",
+  "ko": "뭐 그런 것; 대충 그쯤",
+  "ex": "He's a designer or something like that.",
+  "exKo": "그는 디자이너인가 뭐 그런 거야.",
+  "order": [
+   "그는",
+   "디자이너다",
+   "또는",
+   "[뭐 그런 것]"
+  ],
+  "set": "daily",
+  "rank": 1661,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1662",
+  "w": "and so on",
+  "pos": "adv.",
+  "ko": "기타 등등",
+  "ex": "We need cups, plates, and so on.",
+  "exKo": "컵, 접시 등등이 필요해.",
+  "order": [
+   "우리는",
+   "필요하다",
+   "컵, 접시",
+   "[등등]"
+  ],
+  "set": "daily",
+  "rank": 1662,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1663",
+  "w": "yep",
+  "pos": "int.",
+  "ko": "응; 맞아",
+  "ex": "Yep, I'm on my way.",
+  "exKo": "응, 가는 중이야.",
+  "order": [
+   "[응]",
+   "나는",
+   "가는 중이다"
+  ],
+  "set": "daily",
+  "rank": 1663,
+  "tag": "talk",
+  "note": "친한 사이에 쓰는 yes"
+ },
+ {
+  "id": "dl1664",
+  "w": "nope",
+  "pos": "int.",
+  "ko": "아니; 아닌데",
+  "ex": "Nope, I haven't seen it.",
+  "exKo": "아니, 못 봤어.",
+  "order": [
+   "[아니]",
+   "나는",
+   "보지 못했다",
+   "그것을"
+  ],
+  "set": "daily",
+  "rank": 1664,
+  "tag": "talk",
+  "note": "친한 사이에 쓰는 no"
+ },
+ {
+  "id": "dl1665",
+  "w": "hmm",
+  "pos": "int.",
+  "ko": "흠… (생각 중)",
+  "ex": "Hmm, let me think about it.",
+  "exKo": "흠, 생각 좀 해 볼게.",
+  "order": [
+   "[흠]",
+   "생각해 볼게",
+   "그것에 대해"
+  ],
+  "set": "daily",
+  "rank": 1665,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1666",
+  "w": "alright",
+  "pos": "adj.",
+  "ko": "괜찮은; 좋아",
+  "ex": "Is everything alright at home?",
+  "exKo": "집에 별일 없어?",
+  "order": [
+   "모든 것이",
+   "[괜찮니]",
+   "집에"
+  ],
+  "set": "daily",
+  "rank": 1666,
+  "tag": "talk",
+  "note": "all right과 같은 말"
+ },
+ {
+  "id": "dl1667",
+  "w": "gosh",
+  "pos": "int.",
+  "ko": "이런; 세상에",
+  "ex": "Gosh, it's cold today!",
+  "exKo": "세상에, 오늘 춥다!",
+  "order": [
+   "[세상에]",
+   "춥다",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 1667,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1668",
+  "w": "no kidding",
+  "pos": "int.",
+  "ko": "설마; 진짜?; 당연하지",
+  "ex": "No kidding! You won the lottery?",
+  "exKo": "설마! 너 복권 당첨됐어?",
+  "order": [
+   "[설마]",
+   "너가 당첨됐니",
+   "복권에"
+  ],
+  "set": "daily",
+  "rank": 1668,
+  "tag": "talk",
+  "note": "놀람 또는 '당연하지'(비꼼)"
+ },
+ {
+  "id": "dl1669",
+  "w": "anyhow",
+  "pos": "adv.",
+  "ko": "어쨌든",
+  "ex": "Anyhow, let's get back to work.",
+  "exKo": "어쨌든 다시 일하자.",
+  "order": [
+   "[어쨌든]",
+   "돌아가자",
+   "일로"
+  ],
+  "set": "daily",
+  "rank": 1669,
+  "tag": "talk",
+  "note": "anyway와 같은 뜻"
+ },
+ {
+  "id": "dl1670",
+  "w": "besides",
+  "pos": "adv.",
+  "ko": "게다가; 그 밖에",
+  "ex": "It's too far. Besides, I'm tired.",
+  "exKo": "너무 멀어. 게다가 나 피곤해.",
+  "order": [
+   "그건 너무 멀다",
+   "[게다가]",
+   "나는 피곤하다"
+  ],
+  "set": "daily",
+  "rank": 1670,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1671",
+  "w": "even though",
+  "pos": "conj.",
+  "ko": "비록 ~이지만",
+  "ex": "I went out even though it was raining.",
+  "exKo": "비가 오는데도 나갔어.",
+  "order": [
+   "나는",
+   "나갔다",
+   "[~인데도]",
+   "비가 오고 있었다"
+  ],
+  "set": "daily",
+  "rank": 1671,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1672",
+  "w": "as soon as",
+  "pos": "conj.",
+  "ko": "~하자마자",
+  "ex": "Call me as soon as you arrive.",
+  "exKo": "도착하자마자 전화해.",
+  "order": [
+   "전화해",
+   "나에게",
+   "[~하자마자]",
+   "네가 도착하다"
+  ],
+  "set": "daily",
+  "rank": 1672,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1673",
+  "w": "as long as",
+  "pos": "conj.",
+  "ko": "~하기만 하면; ~하는 한",
+  "ex": "You can borrow it as long as you return it.",
+  "exKo": "돌려주기만 하면 빌려 가도 돼.",
+  "order": [
+   "너는",
+   "빌려도 된다",
+   "그것을",
+   "[~하기만 하면]",
+   "네가 돌려주다",
+   "그것을"
+  ],
+  "set": "daily",
+  "rank": 1673,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1674",
+  "w": "in case",
+  "pos": "conj.",
+  "ko": "~할 경우에 대비해",
+  "ex": "Take an umbrella in case it rains.",
+  "exKo": "비 올지 모르니 우산 챙겨.",
+  "order": [
+   "챙겨",
+   "우산을",
+   "[~할 경우에 대비해]",
+   "비가 오다"
+  ],
+  "set": "daily",
+  "rank": 1674,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1675",
+  "w": "so that",
+  "pos": "conj.",
+  "ko": "~하도록",
+  "ex": "Speak louder so that everyone can hear.",
+  "exKo": "다들 들을 수 있게 더 크게 말해.",
+  "order": [
+   "말해",
+   "더 크게",
+   "[~하도록]",
+   "모두가 들을 수 있다"
+  ],
+  "set": "daily",
+  "rank": 1675,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1676",
+  "w": "like I said",
+  "pos": "expr.",
+  "ko": "내가 말했듯이",
+  "ex": "Like I said, I can't come tonight.",
+  "exKo": "말했듯이 나 오늘 밤엔 못 가.",
+  "order": [
+   "[내가 말했듯이]",
+   "나는",
+   "갈 수 없다",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 1676,
+  "tag": "talk",
+  "note": "짜증 섞인 느낌이 날 수 있음"
+ },
+ {
+  "id": "dl1677",
+  "w": "speaking of",
+  "pos": "prep.",
+  "ko": "~ 얘기가 나와서 말인데",
+  "ex": "Speaking of food, are you hungry?",
+  "exKo": "음식 얘기가 나와서 말인데, 배고파?",
+  "order": [
+   "[~ 얘기가 나와서 말인데]",
+   "음식",
+   "너는 배고프니"
+  ],
+  "set": "daily",
+  "rank": 1677,
+  "tag": "talk",
+  "note": "화제를 자연스럽게 바꿀 때"
+ },
+ {
+  "id": "dl1678",
+  "w": "come to think of it",
+  "pos": "expr.",
+  "ko": "생각해 보니",
+  "ex": "Come to think of it, I never paid you back.",
+  "exKo": "생각해 보니 너한테 돈을 안 갚았네.",
+  "order": [
+   "[생각해 보니]",
+   "나는",
+   "갚지 않았다",
+   "너에게"
+  ],
+  "set": "daily",
+  "rank": 1678,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1679",
+  "w": "to be fair",
+  "pos": "expr.",
+  "ko": "공정하게 말하면; 그래도",
+  "ex": "To be fair, he did say sorry.",
+  "exKo": "그래도 걔가 사과는 했잖아.",
+  "order": [
+   "[공정하게 말하면]",
+   "그는",
+   "했다",
+   "미안하다고"
+  ],
+  "set": "daily",
+  "rank": 1679,
+  "tag": "talk",
+  "note": "상대를 편들어 줄 때"
+ },
+ {
+  "id": "dl1680",
+  "w": "as a matter of fact",
+  "pos": "adv.",
+  "ko": "사실은; 실은",
+  "ex": "As a matter of fact, I live near here.",
+  "exKo": "실은 나 이 근처에 살아.",
+  "order": [
+   "[실은]",
+   "나는",
+   "산다",
+   "이 근처에"
+  ],
+  "set": "daily",
+  "rank": 1680,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1681",
+  "w": "in other words",
+  "pos": "adv.",
+  "ko": "다시 말해",
+  "ex": "In other words, we have no money.",
+  "exKo": "다시 말해, 우리 돈이 없다는 거야.",
+  "order": [
+   "[다시 말해]",
+   "우리는",
+   "가지고 있지 않다",
+   "돈을"
+  ],
+  "set": "daily",
+  "rank": 1681,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1682",
+  "w": "after all",
+  "pos": "adv.",
+  "ko": "결국; 어쨌든 (~니까)",
+  "ex": "Let him sleep. He's a baby, after all.",
+  "exKo": "재워. 어쨌든 아기잖아.",
+  "order": [
+   "재워라 그를",
+   "그는 아기다",
+   "[어쨌든]"
+  ],
+  "set": "daily",
+  "rank": 1682,
+  "tag": "talk",
+  "note": "'결국'과 '~니까'의 두 뜻"
+ },
+ {
+  "id": "dl1683",
+  "w": "on the other hand",
+  "pos": "adv.",
+  "ko": "반면에; 다른 한편으로",
+  "ex": "It's cheap. On the other hand, it's far.",
+  "exKo": "싸긴 해. 반면에 멀어.",
+  "order": [
+   "그건 싸다",
+   "[반면에]",
+   "그것은 멀다"
+  ],
+  "set": "daily",
+  "rank": 1683,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1684",
+  "w": "for example",
+  "pos": "adv.",
+  "ko": "예를 들어",
+  "ex": "I like sports, for example, tennis.",
+  "exKo": "나는 운동 좋아해, 예를 들어 테니스.",
+  "order": [
+   "나는 좋아한다",
+   "운동을",
+   "[예를 들어]",
+   "테니스"
+  ],
+  "set": "daily",
+  "rank": 1684,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1685",
+  "w": "for instance",
+  "pos": "adv.",
+  "ko": "예를 들어",
+  "ex": "Some fruits, for instance bananas, are cheap here.",
+  "exKo": "어떤 과일들, 예를 들어 바나나는 여기서 싸.",
+  "order": [
+   "어떤 과일들",
+   "[예를 들어]",
+   "바나나는",
+   "싸다",
+   "여기서"
+  ],
+  "set": "daily",
+  "rank": 1685,
+  "tag": "talk",
+  "note": "for example과 같은 뜻"
+ },
+ {
+  "id": "dl1686",
+  "w": "such as",
+  "pos": "prep.",
+  "ko": "~ 같은",
+  "ex": "I like spicy food, such as tteokbokki.",
+  "exKo": "나는 떡볶이 같은 매운 음식이 좋아.",
+  "order": [
+   "나는 좋아한다",
+   "매운 음식을",
+   "[~ 같은]",
+   "떡볶이"
+  ],
+  "set": "daily",
+  "rank": 1686,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1687",
+  "w": "packed",
+  "pos": "adj.",
+  "ko": "꽉 찬; 미어터지는",
+  "ex": "The restaurant was packed on Friday.",
+  "exKo": "금요일에 식당이 꽉 찼어.",
+  "order": [
+   "식당은",
+   "[꽉 찼다]",
+   "금요일에"
+  ],
+  "set": "daily",
+  "rank": 1687,
+  "tag": "talk",
+  "note": "crowded보다 더 꽉 찬 느낌"
+ },
+ {
+  "id": "dl1688",
+  "w": "noisy",
+  "pos": "adj.",
+  "ko": "시끄러운",
+  "ex": "My neighbors are really noisy.",
+  "exKo": "우리 이웃들 진짜 시끄러워.",
+  "order": [
+   "나의 이웃들은",
+   "정말",
+   "[시끄럽다]"
+  ],
+  "set": "daily",
+  "rank": 1688,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1689",
+  "w": "tricky",
+  "pos": "adj.",
+  "ko": "까다로운; 곤란한",
+  "ex": "That's a tricky question.",
+  "exKo": "그거 까다로운 질문이네.",
+  "order": [
+   "그것은",
+   "[까다로운] 질문이다"
+  ],
+  "set": "daily",
+  "rank": 1689,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1690",
+  "w": "reasonable",
+  "pos": "adj.",
+  "ko": "적당한; 합리적인",
+  "ex": "The prices here are reasonable.",
+  "exKo": "여기 가격이 적당해.",
+  "order": [
+   "가격들이",
+   "여기",
+   "[적당하다]"
+  ],
+  "set": "daily",
+  "rank": 1690,
+  "tag": "talk",
+  "note": "가격에 쓰면 '비싸지 않은'"
+ },
+ {
+  "id": "dl1691",
+  "w": "handy",
+  "pos": "adj.",
+  "ko": "편리한; 유용한",
+  "ex": "This app is really handy.",
+  "exKo": "이 앱 정말 편리해.",
+  "order": [
+   "이 앱은",
+   "정말",
+   "[편리하다]"
+  ],
+  "set": "daily",
+  "rank": 1691,
+  "tag": "talk",
+  "note": "'핸디캡'과 무관"
+ },
+ {
+  "id": "dl1692",
+  "w": "useless",
+  "pos": "adj.",
+  "ko": "쓸모없는",
+  "ex": "This old charger is useless.",
+  "exKo": "이 오래된 충전기는 쓸모없어.",
+  "order": [
+   "이 오래된 충전기는",
+   "[쓸모없다]"
+  ],
+  "set": "daily",
+  "rank": 1692,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1693",
+  "w": "comfy",
+  "pos": "adj.",
+  "ko": "편안한 (구어)",
+  "ex": "These shoes are so comfy.",
+  "exKo": "이 신발 정말 편해.",
+  "order": [
+   "이 신발은",
+   "정말",
+   "[편하다]"
+  ],
+  "set": "daily",
+  "rank": 1693,
+  "tag": "talk",
+  "note": "comfortable의 구어체"
+ },
+ {
+  "id": "dl1694",
+  "w": "stuffy",
+  "pos": "adj.",
+  "ko": "답답한; 공기가 탁한",
+  "ex": "It's stuffy in here. Open the window.",
+  "exKo": "여기 답답하다. 창문 열어.",
+  "order": [
+   "그것은 [답답하다]",
+   "여기 안은",
+   "열어라 창문을"
+  ],
+  "set": "daily",
+  "rank": 1694,
+  "tag": "talk",
+  "note": "코가 막혔을 때도 씀"
+ },
+ {
+  "id": "dl1695",
+  "w": "boiling",
+  "pos": "adj.",
+  "ko": "푹푹 찌는; 끓는",
+  "ex": "It's boiling hot outside.",
+  "exKo": "밖이 푹푹 쪄.",
+  "order": [
+   "그것은",
+   "[푹푹 찌게] 덥다",
+   "밖이"
+  ],
+  "set": "daily",
+  "rank": 1695,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1696",
+  "w": "rainy",
+  "pos": "adj.",
+  "ko": "비 오는",
+  "ex": "I stay inside on rainy days.",
+  "exKo": "비 오는 날엔 집에 있어.",
+  "order": [
+   "나는",
+   "안에 있는다",
+   "[비 오는] 날에는"
+  ],
+  "set": "daily",
+  "rank": 1696,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1697",
+  "w": "old-fashioned",
+  "pos": "adj.",
+  "ko": "구식의; 옛날식의",
+  "ex": "My dad is a bit old-fashioned.",
+  "exKo": "우리 아빠는 좀 옛날 사람이야.",
+  "order": [
+   "나의 아빠는",
+   "좀",
+   "[구식이다]"
+  ],
+  "set": "daily",
+  "rank": 1697,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1698",
+  "w": "outdated",
+  "pos": "adj.",
+  "ko": "시대에 뒤떨어진; 오래된",
+  "ex": "This map is outdated.",
+  "exKo": "이 지도 오래된 거야.",
+  "order": [
+   "이 지도는",
+   "[시대에 뒤떨어졌다]"
+  ],
+  "set": "daily",
+  "rank": 1698,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1699",
+  "w": "unusual",
+  "pos": "adj.",
+  "ko": "특이한; 드문",
+  "ex": "That's an unusual name.",
+  "exKo": "특이한 이름이네.",
+  "order": [
+   "그것은",
+   "[특이한] 이름이다"
+  ],
+  "set": "daily",
+  "rank": 1699,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1700",
+  "w": "lame",
+  "pos": "adj.",
+  "ko": "시시한; 별로인 (구어)",
+  "ex": "That joke was so lame.",
+  "exKo": "그 농담 진짜 썰렁했어.",
+  "order": [
+   "그 농담은",
+   "정말",
+   "[시시했다]"
+  ],
+  "set": "daily",
+  "rank": 1700,
+  "tag": "talk",
+  "note": "친구끼리만. 원래 '다리를 저는'"
+ },
+ {
+  "id": "dl1701",
+  "w": "so-so",
+  "pos": "adj.",
+  "ko": "그저 그런",
+  "ex": "The movie was just so-so.",
+  "exKo": "영화는 그냥 그저 그랬어.",
+  "order": [
+   "영화는",
+   "그냥",
+   "[그저 그랬다]"
+  ],
+  "set": "daily",
+  "rank": 1701,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1702",
+  "w": "mediocre",
+  "pos": "adj.",
+  "ko": "평범한; 그저 그런",
+  "ex": "The food was mediocre.",
+  "exKo": "음식은 그저 그랬어.",
+  "order": [
+   "음식은",
+   "[그저 그랬다]"
+  ],
+  "set": "daily",
+  "rank": 1702,
+  "tag": "talk",
+  "note": "살짝 부정적인 느낌"
+ },
+ {
+  "id": "dl1703",
+  "w": "top-notch",
+  "pos": "adj.",
+  "ko": "최고의; 일류의",
+  "ex": "The service here is top-notch.",
+  "exKo": "여기 서비스는 최고야.",
+  "order": [
+   "서비스는",
+   "여기",
+   "[최고다]"
+  ],
+  "set": "daily",
+  "rank": 1703,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1704",
+  "w": "overrated",
+  "pos": "adj.",
+  "ko": "과대평가된",
+  "ex": "I think that café is overrated.",
+  "exKo": "그 카페는 과대평가된 것 같아.",
+  "order": [
+   "나는 생각한다",
+   "그 카페는",
+   "[과대평가됐다]"
+  ],
+  "set": "daily",
+  "rank": 1704,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1705",
+  "w": "underrated",
+  "pos": "adj.",
+  "ko": "과소평가된; 숨은 명작의",
+  "ex": "This movie is really underrated.",
+  "exKo": "이 영화 진짜 저평가됐어.",
+  "order": [
+   "이 영화는",
+   "정말",
+   "[과소평가됐다]"
+  ],
+  "set": "daily",
+  "rank": 1705,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1706",
+  "w": "legit",
+  "pos": "adj.",
+  "ko": "진짜의; 제대로 된 (구어)",
+  "ex": "Is this website legit?",
+  "exKo": "이 웹사이트 믿을 만해?",
+  "order": [
+   "이 웹사이트는",
+   "[진짜니]"
+  ],
+  "set": "daily",
+  "rank": 1706,
+  "tag": "talk",
+  "note": "legitimate의 줄임말"
+ },
+ {
+  "id": "dl1707",
+  "w": "sketchy",
+  "pos": "adj.",
+  "ko": "수상한; 미심쩍은 (구어)",
+  "ex": "That alley looks sketchy at night.",
+  "exKo": "저 골목은 밤에 좀 수상해 보여.",
+  "order": [
+   "저 골목은",
+   "보인다",
+   "[수상하게]",
+   "밤에"
+  ],
+  "set": "daily",
+  "rank": 1707,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1708",
+  "w": "stylish",
+  "pos": "adj.",
+  "ko": "세련된; 멋진",
+  "ex": "You look so stylish today.",
+  "exKo": "오늘 엄청 세련돼 보여.",
+  "order": [
+   "너는",
+   "보인다",
+   "정말 [세련되게]",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 1708,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1709",
+  "w": "classy",
+  "pos": "adj.",
+  "ko": "고급스러운; 품위 있는",
+  "ex": "It's a classy hotel.",
+  "exKo": "고급스러운 호텔이야.",
+  "order": [
+   "그것은",
+   "[고급스러운] 호텔이다"
+  ],
+  "set": "daily",
+  "rank": 1709,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1710",
+  "w": "tacky",
+  "pos": "adj.",
+  "ko": "촌스러운; 싸구려 같은",
+  "ex": "That sweater is a bit tacky.",
+  "exKo": "그 스웨터 좀 촌스러워.",
+  "order": [
+   "그 스웨터는",
+   "좀",
+   "[촌스럽다]"
+  ],
+  "set": "daily",
+  "rank": 1710,
+  "tag": "talk",
+  "note": "본인 앞에서는 쓰지 않기"
+ },
+ {
+  "id": "dl1711",
+  "w": "worn-out",
+  "pos": "adj.",
+  "ko": "닳은; 지친",
+  "ex": "My sneakers are worn-out.",
+  "exKo": "내 운동화 다 닳았어.",
+  "order": [
+   "나의 운동화는",
+   "[다 닳았다]"
+  ],
+  "set": "daily",
+  "rank": 1711,
+  "tag": "talk",
+  "note": "사람에게 쓰면 '녹초가 된'"
+ },
+ {
+  "id": "dl1712",
+  "w": "secondhand",
+  "pos": "adj.",
+  "ko": "중고의",
+  "ex": "I bought a secondhand bike.",
+  "exKo": "중고 자전거 샀어.",
+  "order": [
+   "나는",
+   "샀다",
+   "[중고] 자전거를"
+  ],
+  "set": "daily",
+  "rank": 1712,
+  "tag": "talk",
+  "note": "used와 같은 뜻"
+ },
+ {
+  "id": "dl1713",
+  "w": "roomy",
+  "pos": "adj.",
+  "ko": "넓은; 여유 있는",
+  "ex": "The new car is really roomy.",
+  "exKo": "새 차 정말 넓어.",
+  "order": [
+   "새 차는",
+   "정말",
+   "[넓다]"
+  ],
+  "set": "daily",
+  "rank": 1713,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1714",
+  "w": "smelly",
+  "pos": "adj.",
+  "ko": "냄새나는",
+  "ex": "My gym bag is smelly.",
+  "exKo": "내 운동 가방에서 냄새나.",
+  "order": [
+   "나의 운동 가방은",
+   "[냄새난다]"
+  ],
+  "set": "daily",
+  "rank": 1714,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1715",
+  "w": "slippery",
+  "pos": "adj.",
+  "ko": "미끄러운",
+  "ex": "Be careful, the floor is slippery.",
+  "exKo": "조심해, 바닥 미끄러워.",
+  "order": [
+   "조심해",
+   "바닥이",
+   "[미끄럽다]"
+  ],
+  "set": "daily",
+  "rank": 1715,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1716",
+  "w": "bumpy",
+  "pos": "adj.",
+  "ko": "울퉁불퉁한; 덜컹거리는",
+  "ex": "It was a bumpy ride.",
+  "exKo": "차가 엄청 덜컹거렸어.",
+  "order": [
+   "그것은",
+   "[덜컹거리는] 길이었다"
+  ],
+  "set": "daily",
+  "rank": 1716,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1717",
+  "w": "fluffy",
+  "pos": "adj.",
+  "ko": "폭신한; 보송보송한",
+  "ex": "The pancakes were so fluffy.",
+  "exKo": "팬케이크가 엄청 폭신했어.",
+  "order": [
+   "팬케이크는",
+   "정말",
+   "[폭신했다]"
+  ],
+  "set": "daily",
+  "rank": 1717,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1718",
+  "w": "shiny",
+  "pos": "adj.",
+  "ko": "반짝이는; 윤이 나는",
+  "ex": "She has shiny black hair.",
+  "exKo": "그녀는 윤기 나는 검은 머리야.",
+  "order": [
+   "그녀는",
+   "가지고 있다",
+   "[윤기 나는] 검은 머리를"
+  ],
+  "set": "daily",
+  "rank": 1718,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1719",
+  "w": "disagree",
+  "pos": "v.",
+  "ko": "동의하지 않다",
+  "ex": "Sorry, but I disagree.",
+  "exKo": "미안하지만 난 생각이 달라.",
+  "order": [
+   "미안하지만",
+   "나는",
+   "[동의하지 않는다]"
+  ],
+  "set": "daily",
+  "rank": 1719,
+  "tag": "talk",
+  "note": "I don't agree보다 조금 딱딱함"
+ },
+ {
+  "id": "dl1720",
+  "w": "request",
+  "pos": "n. / v.",
+  "ko": "요청; 요청하다",
+  "ex": "Can I make a request?",
+  "exKo": "부탁 하나 해도 될까요?",
+  "order": [
+   "내가 해도 될까요",
+   "[요청]을"
+  ],
+  "set": "daily",
+  "rank": 1720,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1721",
+  "w": "translate",
+  "pos": "v.",
+  "ko": "번역하다; 통역하다",
+  "ex": "Can you translate this for me?",
+  "exKo": "이것 좀 번역해 줄래?",
+  "order": [
+   "[번역해] 줄래",
+   "이것을",
+   "나를 위해"
+  ],
+  "set": "daily",
+  "rank": 1721,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1722",
+  "w": "rephrase",
+  "pos": "v.",
+  "ko": "다른 말로 바꿔 말하다",
+  "ex": "Let me rephrase that.",
+  "exKo": "다시 말해 볼게요.",
+  "order": [
+   "내가",
+   "[바꿔 말할게]",
+   "그것을"
+  ],
+  "set": "daily",
+  "rank": 1722,
+  "tag": "talk",
+  "note": "질문이 잘 안 통했을 때 유용"
+ },
+ {
+  "id": "dl1723",
+  "w": "summarize",
+  "pos": "v.",
+  "ko": "요약하다",
+  "ex": "Can you summarize the story?",
+  "exKo": "그 이야기 요약해 줄래?",
+  "order": [
+   "[요약해] 줄래",
+   "그 이야기를"
+  ],
+  "set": "daily",
+  "rank": 1723,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1724",
+  "w": "emphasize",
+  "pos": "v.",
+  "ko": "강조하다",
+  "ex": "I want to emphasize one thing.",
+  "exKo": "한 가지를 강조하고 싶어요.",
+  "order": [
+   "나는",
+   "[강조하고] 싶다",
+   "한 가지를"
+  ],
+  "set": "daily",
+  "rank": 1724,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1725",
+  "w": "communicate",
+  "pos": "v.",
+  "ko": "소통하다; 의사소통하다",
+  "ex": "We communicate mostly by text.",
+  "exKo": "우리는 주로 문자로 소통해.",
+  "order": [
+   "우리는",
+   "[소통한다]",
+   "주로",
+   "문자로"
+  ],
+  "set": "daily",
+  "rank": 1725,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1726",
+  "w": "criticize",
+  "pos": "v.",
+  "ko": "비판하다; 흠잡다",
+  "ex": "Don't criticize her in front of others.",
+  "exKo": "남들 앞에서 그녀를 비판하지 마.",
+  "order": [
+   "[비판하지] 마",
+   "그녀를",
+   "다른 사람들 앞에서"
+  ],
+  "set": "daily",
+  "rank": 1726,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1727",
+  "w": "scold",
+  "pos": "v.",
+  "ko": "꾸짖다; 혼내다",
+  "ex": "My mom scolded me for being late.",
+  "f": "scolded",
+  "exKo": "엄마가 늦었다고 날 혼냈어.",
+  "order": [
+   "엄마가",
+   "[혼냈다]",
+   "나를",
+   "늦은 것 때문에"
+  ],
+  "set": "daily",
+  "rank": 1727,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1728",
+  "w": "flatter",
+  "pos": "v.",
+  "ko": "아첨하다; 띄워 주다",
+  "ex": "Stop it, you're flattering me!",
+  "f": "flattering",
+  "exKo": "그만해, 과찬이야!",
+  "order": [
+   "그만해",
+   "너는",
+   "[띄워 주고] 있다",
+   "나를"
+  ],
+  "set": "daily",
+  "rank": 1728,
+  "tag": "talk",
+  "note": "칭찬받았을 때 겸손한 대답"
+ },
+ {
+  "id": "dl1729",
+  "w": "mumble",
+  "pos": "v.",
+  "ko": "중얼거리다",
+  "ex": "Don't mumble. Speak clearly.",
+  "exKo": "중얼거리지 말고 또박또박 말해.",
+  "order": [
+   "[중얼거리지] 마",
+   "말해",
+   "또렷하게"
+  ],
+  "set": "daily",
+  "rank": 1729,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1730",
+  "w": "ramble",
+  "pos": "v.",
+  "ko": "횡설수설하다; 두서없이 말하다",
+  "ex": "Sorry, I'm rambling. Back to the point.",
+  "f": "rambling",
+  "exKo": "미안, 말이 길어졌네. 본론으로 돌아갈게.",
+  "order": [
+   "미안",
+   "나는",
+   "[두서없이 말하고] 있다",
+   "요점으로 돌아가자"
+  ],
+  "set": "daily",
+  "rank": 1730,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1731",
+  "w": "rant",
+  "pos": "v.",
+  "ko": "불평을 늘어놓다; 열변을 토하다",
+  "ex": "He ranted about his boss all night.",
+  "f": "ranted",
+  "exKo": "그는 밤새 상사 욕을 늘어놓았어.",
+  "order": [
+   "그는",
+   "[불평을 늘어놓았다]",
+   "그의 상사에 대해",
+   "밤새"
+  ],
+  "set": "daily",
+  "rank": 1731,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1732",
+  "w": "shrug",
+  "pos": "v.",
+  "ko": "어깨를 으쓱하다",
+  "ex": "He just shrugged and walked away.",
+  "f": "shrugged",
+  "exKo": "그는 어깨만 으쓱하고 가 버렸어.",
+  "order": [
+   "그는",
+   "그냥",
+   "[어깨를 으쓱했다]",
+   "그리고 가 버렸다"
+  ],
+  "set": "daily",
+  "rank": 1732,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1733",
+  "w": "yawn",
+  "pos": "v.",
+  "ko": "하품하다",
+  "ex": "Stop yawning, it's rude.",
+  "f": "yawning",
+  "exKo": "하품 그만해, 무례하잖아.",
+  "order": [
+   "그만해",
+   "[하품하는 것을]",
+   "그것은 무례하다"
+  ],
+  "set": "daily",
+  "rank": 1733,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1734",
+  "w": "blink",
+  "pos": "v.",
+  "ko": "눈을 깜빡이다",
+  "ex": "Don't blink or you'll miss it.",
+  "exKo": "눈 깜빡하면 놓칠걸.",
+  "order": [
+   "[눈을 깜빡이지] 마",
+   "아니면",
+   "너는 놓칠 것이다",
+   "그것을"
+  ],
+  "set": "daily",
+  "rank": 1734,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1735",
+  "w": "ask around",
+  "pos": "phr.v.",
+  "ko": "여기저기 물어보다",
+  "ex": "I'll ask around for a good dentist.",
+  "exKo": "좋은 치과 있는지 여기저기 물어볼게.",
+  "order": [
+   "나는",
+   "[여기저기 물어볼] 것이다",
+   "좋은 치과를 위해"
+  ],
+  "set": "daily",
+  "rank": 1735,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1736",
+  "w": "tell off",
+  "pos": "phr.v.",
+  "ko": "야단치다; 꾸짖다",
+  "ex": "The teacher told us off for talking.",
+  "f": "told us off",
+  "exKo": "선생님이 떠든다고 우리를 혼냈어.",
+  "order": [
+   "선생님이",
+   "[혼냈다] 우리를",
+   "떠드는 것 때문에"
+  ],
+  "set": "daily",
+  "rank": 1736,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1737",
+  "w": "rumor",
+  "pos": "n.",
+  "ko": "소문",
+  "ex": "Is that rumor true?",
+  "exKo": "그 소문 사실이야?",
+  "order": [
+   "그 [소문]은",
+   "사실이니"
+  ],
+  "set": "daily",
+  "rank": 1737,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1738",
+  "w": "chit-chat",
+  "pos": "n.",
+  "ko": "잡담; 수다",
+  "ex": "We had a little chit-chat over coffee.",
+  "exKo": "커피 마시며 잠깐 수다 떨었어.",
+  "order": [
+   "우리는",
+   "했다",
+   "잠깐의 [수다]를",
+   "커피 마시며"
+  ],
+  "set": "daily",
+  "rank": 1738,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1739",
+  "w": "hassle",
+  "pos": "n.",
+  "ko": "귀찮은 일; 번거로움",
+  "ex": "Parking here is such a hassle.",
+  "exKo": "여기 주차하는 거 진짜 번거로워.",
+  "order": [
+   "주차하는 것은",
+   "여기",
+   "정말 [귀찮은 일]이다"
+  ],
+  "set": "daily",
+  "rank": 1739,
+  "tag": "talk",
+  "note": "\"No hassle\"은 '번거롭지 않아요'"
+ },
+ {
+  "id": "dl1740",
+  "w": "fuss",
+  "pos": "n.",
+  "ko": "법석; 야단",
+  "ex": "Don't make a fuss about it.",
+  "exKo": "그걸로 호들갑 떨지 마.",
+  "order": [
+   "하지 마",
+   "[법석]을",
+   "그것에 대해"
+  ],
+  "set": "daily",
+  "rank": 1740,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1741",
+  "w": "couch potato",
+  "pos": "n.",
+  "ko": "소파에서 TV만 보는 사람",
+  "ex": "I'm a couch potato on Sundays.",
+  "exKo": "일요일엔 나 소파에 붙어서 TV만 봐.",
+  "order": [
+   "나는",
+   "[소파 붙박이]다",
+   "일요일마다"
+  ],
+  "set": "daily",
+  "rank": 1741,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1742",
+  "w": "morning person",
+  "pos": "n.",
+  "ko": "아침형 인간",
+  "ex": "I'm not a morning person.",
+  "exKo": "나 아침형 인간 아니야.",
+  "order": [
+   "나는",
+   "아니다",
+   "[아침형 인간]이"
+  ],
+  "set": "daily",
+  "rank": 1742,
+  "tag": "talk",
+  "note": "반대는 night owl"
+ },
+ {
+  "id": "dl1743",
+  "w": "foodie",
+  "pos": "n.",
+  "ko": "미식가; 먹는 거 좋아하는 사람",
+  "ex": "My sister is a real foodie.",
+  "exKo": "우리 언니는 진짜 미식가야.",
+  "order": [
+   "나의 언니는",
+   "진짜 [미식가]다"
+  ],
+  "set": "daily",
+  "rank": 1743,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1744",
+  "w": "cheapskate",
+  "pos": "n.",
+  "ko": "구두쇠; 짠돌이",
+  "ex": "Don't be such a cheapskate!",
+  "exKo": "그렇게 짠돌이처럼 굴지 마!",
+  "order": [
+   "되지 마",
+   "그런 [짠돌이]가"
+  ],
+  "set": "daily",
+  "rank": 1744,
+  "tag": "talk",
+  "note": "친구끼리 농담으로"
+ },
+ {
+  "id": "dl1745",
+  "w": "huge fan",
+  "pos": "n.",
+  "ko": "열렬한 팬",
+  "ex": "I'm a huge fan of your work.",
+  "exKo": "당신 작품 정말 좋아해요.",
+  "order": [
+   "나는",
+   "[열렬한 팬]이다",
+   "당신의 작품의"
+  ],
+  "set": "daily",
+  "rank": 1745,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1746",
+  "w": "good-looking",
+  "pos": "adj.",
+  "ko": "잘생긴; 보기 좋은",
+  "ex": "Her boyfriend is really good-looking.",
+  "exKo": "그녀의 남자친구 진짜 잘생겼어.",
+  "order": [
+   "그녀의 남자친구는",
+   "정말",
+   "[잘생겼다]"
+  ],
+  "set": "daily",
+  "rank": 1746,
+  "tag": "talk",
+  "note": "남녀 모두에 씀"
+ },
+ {
+  "id": "dl1747",
+  "w": "attractive",
+  "pos": "adj.",
+  "ko": "매력적인",
+  "ex": "It's an attractive offer.",
+  "exKo": "매력적인 제안이네요.",
+  "order": [
+   "그것은",
+   "[매력적인] 제안이다"
+  ],
+  "set": "daily",
+  "rank": 1747,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1748",
+  "w": "skinny",
+  "pos": "adj.",
+  "ko": "비쩍 마른",
+  "ex": "He was skinny as a kid.",
+  "exKo": "그는 어릴 때 비쩍 말랐었어.",
+  "order": [
+   "그는",
+   "[비쩍 말랐다]",
+   "어렸을 때"
+  ],
+  "set": "daily",
+  "rank": 1748,
+  "tag": "talk",
+  "note": "skinny jeans처럼 '꼭 끼는' 뜻도"
+ },
+ {
+  "id": "dl1749",
+  "w": "curly",
+  "pos": "adj.",
+  "ko": "곱슬곱슬한",
+  "ex": "She has long curly hair.",
+  "exKo": "그녀는 긴 곱슬머리야.",
+  "order": [
+   "그녀는",
+   "가지고 있다",
+   "긴 [곱슬] 머리를"
+  ],
+  "set": "daily",
+  "rank": 1749,
+  "tag": "talk"
+ },
+ {
+  "id": "dl1750",
+  "w": "colorful",
+  "pos": "adj.",
+  "ko": "화려한; 색이 다채로운",
+  "ex": "The market is full of colorful fruit.",
+  "exKo": "시장에 알록달록한 과일이 가득해.",
+  "order": [
+   "시장은",
+   "가득하다",
+   "[알록달록한] 과일로"
+  ],
+  "set": "daily",
+  "rank": 1750,
+  "tag": "talk"
+ }
+]
