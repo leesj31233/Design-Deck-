@@ -8,7 +8,7 @@ import {
   type RecallVerdict, type VocabStep,
 } from "../../core/vocab";
 import { useApp } from "../store";
-import { SpeakButton, speak } from "../speech";
+import { ListenText, speak } from "../speech";
 import {
   Button, Card, EmptyState, Eyebrow, IconButton, NumberTicker, Pressable, Progress, ProgressRing, RevealGroup, RevealItem, Tag, cn, useReduced,
 } from "../kit";
@@ -36,34 +36,19 @@ function OrderLine({ entry, blank }: { entry: VocabEntry; blank?: boolean }) {
   );
 }
 
-/** The example with the target word emphasised. */
-function Example({ entry }: { entry: VocabEntry }) {
-  const form = entry.f ?? entry.w;
-  const i = entry.ex.toLowerCase().indexOf(form.toLowerCase());
-  return (
-    <p className="ef-en text-[17px] leading-7">
-      {i < 0 ? entry.ex : (
-        <>
-          {entry.ex.slice(0, i)}
-          <b className="text-[var(--ef-accent-ink)]">{entry.ex.slice(i, i + form.length)}</b>
-          {entry.ex.slice(i + form.length)}
-        </>
-      )}
-    </p>
-  );
+/** The example with the target word emphasised; speakers at two speeds, words lit as they are spoken. */
+function Example({ entry, size = "lg" }: { entry: VocabEntry; size?: "md" | "lg" }) {
+  return <ListenText text={entry.ex} emphasis={entry.f ?? entry.w} label="예문" size={size} />;
 }
 
 function WordHead({ entry }: { entry: VocabEntry }) {
   return (
-    <div className="flex items-start justify-between gap-3">
-      <div>
-        <div className="flex flex-wrap items-baseline gap-2">
-          <span className="ef-en text-[30px] font-semibold tracking-[-.02em]">{entry.w}</span>
-          <span className="text-[13px] text-[var(--muted)]">{entry.pos}</span>
-        </div>
-        <div className="ef-ko mt-1 text-[18px] font-medium">{entry.ko}</div>
+    <div>
+      <ListenText text={entry.w} label="단어" size="xl" />
+      <div className="flex flex-wrap items-baseline gap-2">
+        <span className="text-[13px] text-[var(--muted)]">{entry.pos}</span>
+        <span className="ef-ko text-[18px] font-medium">{entry.ko}</span>
       </div>
-      <SpeakButton text={entry.w} label="단어 읽어 주기" />
     </div>
   );
 }
@@ -71,10 +56,7 @@ function WordHead({ entry }: { entry: VocabEntry }) {
 function ExampleBlock({ entry, blank }: { entry: VocabEntry; blank?: boolean }) {
   return (
     <div className="space-y-2.5 rounded-2xl bg-[var(--background)] p-3.5">
-      <div className="flex items-start justify-between gap-2">
-        {blank ? <p className="ef-en text-[17px] leading-7">{clozeSentence(entry)}</p> : <Example entry={entry} />}
-        {blank ? null : <SpeakButton text={entry.ex} label="예문 읽어 주기" />}
-      </div>
+      {blank ? <p className="ef-en text-[17px] leading-7">{clozeSentence(entry)}</p> : <Example entry={entry} />}
       <p className="ef-ko text-[14px] text-[var(--ef-ink-2)]">{entry.exKo}</p>
       <div>
         <div className="mb-1 text-[11px] font-semibold text-[var(--muted)]">영어 어순으로 보면</div>
@@ -234,10 +216,7 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
           ) : step.kind === "meaning" ? (
             <Card className="space-y-4 p-5">
               <div className="flex items-center gap-2"><Tag tone="violet">뜻 맞히기</Tag>{step.review ? <Tag tone="warn">복습</Tag> : null}</div>
-              <div className="flex items-start justify-between gap-2">
-                <Example entry={entry} />
-                <SpeakButton text={entry.ex} label="예문 읽어 주기" />
-              </div>
+              <Example entry={entry} />
               <p className="ef-ko text-[14px] text-[var(--muted)]">굵은 단어 <b className="ef-en text-[var(--foreground)]">{entry.f ?? entry.w}</b>의 뜻은?</p>
               <div className="grid gap-2" role="radiogroup" aria-label="뜻 보기">
                 {step.options.map((o, k) => {

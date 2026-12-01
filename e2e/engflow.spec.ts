@@ -565,3 +565,38 @@ test("meeting essentials: Today starts eight meeting expressions, short ones fir
   await noHorizontalOverflow(page);
   expect(errors).toEqual([]);
 });
+
+test("word book: learn a word with listen buttons, answer the checks, and see the day on the study calendar", async ({ page }) => {
+  await open(page);
+  await nav(page, "단어장");
+  await expect(page.getByRole("heading", { name: "단어장" })).toBeVisible();
+  await page.getByRole("button", { name: /새 단어 10개/ }).click();
+  // A learn card: the word and its example each have a normal and a slow speaker.
+  await expect(page.getByRole("button", { name: "단어 듣기" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "단어 천천히 듣기" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "예문 듣기" })).toBeVisible();
+  await expect(page.getByText("영어 어순으로 보면").first()).toBeVisible();
+  // Go through the block: learn cards, meaning checks, then typed recall.
+  for (let k = 0; k < 40; k++) {
+    if (await page.getByText("세션 완료").isVisible()) break;
+    const learn = page.getByRole("button", { name: /외웠어요/ });
+    const radios = page.getByRole("radio");
+    if (await learn.isVisible()) await learn.click();
+    else if ((await radios.count()) > 0) {
+      await radios.first().click();
+      await page.getByRole("button", { name: /^다음/ }).click();
+    } else if (await page.locator("#vocab-answer").isVisible()) {
+      await page.locator("#vocab-answer").fill("word");
+      await page.getByRole("button", { name: "확인" }).click();
+      await expect(page.getByTestId("vocab-verdict")).toBeVisible();
+      await page.getByRole("button", { name: "다음" }).click();
+    }
+  }
+  await page.getByRole("button", { name: "세션 종료" }).click().catch(() => undefined);
+  await page.getByRole("button", { name: "단어장으로" }).click().catch(() => undefined);
+  await nav(page, "진도");
+  const cal = page.getByTestId("study-calendar");
+  await expect(cal).toBeVisible();
+  await expect(cal.getByTestId("calendar-day").getByText(/새 단어/).first()).toBeVisible();
+  await noHorizontalOverflow(page);
+});

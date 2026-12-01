@@ -1,0 +1,2509 @@
+[
+ {
+  "id": "xp0001",
+  "w": "ASAP",
+  "pos": "abbr.",
+  "ko": "가능한 한 빨리",
+  "ex": "Please send me the test report ASAP.",
+  "exKo": "시험 보고서를 가능한 한 빨리 보내 주세요.",
+  "order": [
+   "보내 주세요",
+   "나에게",
+   "시험 보고서를",
+   "[가능한 한 빨리]"
+  ],
+  "set": "expression",
+  "rank": 1,
+  "tag": "abbr",
+  "note": "as soon as possible; 너무 자주 쓰면 재촉하는 느낌"
+ },
+ {
+  "id": "xp0002",
+  "w": "FYI",
+  "pos": "abbr.",
+  "ko": "참고로",
+  "ex": "FYI, the meeting room has changed to Room 3.",
+  "exKo": "참고로 회의실이 3번 방으로 바뀌었습니다.",
+  "order": [
+   "[참고로]",
+   "회의실이",
+   "바뀌었다",
+   "3번 방으로"
+  ],
+  "set": "expression",
+  "rank": 2,
+  "tag": "abbr",
+  "note": "for your information; 이메일 첫머리에 자주 씀"
+ },
+ {
+  "id": "xp0003",
+  "w": "ETA",
+  "pos": "abbr.",
+  "ko": "도착 예정 시간",
+  "ex": "What is the ETA of the parts?",
+  "exKo": "부품 도착 예정 시간이 언제인가요?",
+  "order": [
+   "무엇인가요",
+   "[도착 예정 시간]은",
+   "부품의"
+  ],
+  "set": "expression",
+  "rank": 3,
+  "tag": "abbr",
+  "note": "estimated time of arrival"
+ },
+ {
+  "id": "xp0004",
+  "w": "ETD",
+  "pos": "abbr.",
+  "ko": "출발 예정 시간",
+  "ex": "The ETD of the ship is Friday morning.",
+  "exKo": "배의 출발 예정 시간은 금요일 아침이다.",
+  "order": [
+   "[출발 예정 시간]은",
+   "배의",
+   "금요일 아침이다"
+  ],
+  "set": "expression",
+  "rank": 4,
+  "tag": "abbr",
+  "note": "estimated time of departure"
+ },
+ {
+  "id": "xp0005",
+  "w": "e.g.",
+  "pos": "abbr.",
+  "ko": "예를 들어",
+  "ex": "Bring safety gear, e.g. gloves and glasses.",
+  "exKo": "안전 장비를 가져오세요, 예를 들어 장갑과 보안경이요.",
+  "order": [
+   "가져오세요",
+   "안전 장비를",
+   "[예를 들어]",
+   "장갑과 보안경"
+  ],
+  "set": "expression",
+  "rank": 5,
+  "tag": "abbr",
+  "note": "라틴어 exempli gratia; 예시를 나열할 때"
+ },
+ {
+  "id": "xp0006",
+  "w": "i.e.",
+  "pos": "abbr.",
+  "ko": "즉; 다시 말해",
+  "ex": "Send it by the end of the month, i.e. May 31.",
+  "exKo": "월말, 즉 5월 31일까지 보내 주세요.",
+  "order": [
+   "보내 주세요",
+   "그것을",
+   "월말까지",
+   "[즉]",
+   "5월 31일"
+  ],
+  "set": "expression",
+  "rank": 6,
+  "tag": "abbr",
+  "note": "라틴어 id est; 정확히 바꿔 말할 때"
+ },
+ {
+  "id": "xp0007",
+  "w": "vs.",
+  "pos": "abbr.",
+  "ko": "대(對); ~와 비교하여",
+  "ex": "This year's sales vs. last year's are up 10%.",
+  "exKo": "작년 대비 올해 매출이 10% 늘었다.",
+  "order": [
+   "올해 매출은",
+   "[대비]",
+   "작년의",
+   "10% 늘었다"
+  ],
+  "set": "expression",
+  "rank": 7,
+  "tag": "abbr",
+  "note": "versus; 표나 제목에 자주 씀"
+ },
+ {
+  "id": "xp0008",
+  "w": "etc.",
+  "pos": "abbr.",
+  "ko": "등; 기타",
+  "ex": "We need pens, paper, tape, etc.",
+  "exKo": "펜, 종이, 테이프 등이 필요하다.",
+  "order": [
+   "우리는",
+   "필요하다",
+   "펜, 종이, 테이프",
+   "[등]이"
+  ],
+  "set": "expression",
+  "rank": 8,
+  "tag": "abbr",
+  "note": "et cetera; 말할 때는 and so on"
+ },
+ {
+  "id": "xp0009",
+  "w": "a.m.",
+  "pos": "abbr.",
+  "ko": "오전",
+  "ex": "The plant tour starts at 9 a.m.",
+  "exKo": "공장 견학은 오전 9시에 시작한다.",
+  "order": [
+   "공장 견학은",
+   "시작한다",
+   "[오전] 9시에"
+  ],
+  "set": "expression",
+  "rank": 9,
+  "tag": "abbr",
+  "note": "숫자 뒤에 씀: 9 a.m."
+ },
+ {
+  "id": "xp0010",
+  "w": "p.m.",
+  "pos": "abbr.",
+  "ko": "오후",
+  "ex": "The office closes at 6 p.m.",
+  "exKo": "사무실은 오후 6시에 문을 닫는다.",
+  "order": [
+   "사무실은",
+   "닫는다",
+   "[오후] 6시에"
+  ],
+  "set": "expression",
+  "rank": 10,
+  "tag": "abbr",
+  "note": "12 p.m. = 정오"
+ },
+ {
+  "id": "xp0011",
+  "w": "N/A",
+  "pos": "abbr.",
+  "ko": "해당 없음",
+  "ex": "If a question does not apply, write N/A.",
+  "exKo": "해당되지 않는 질문에는 N/A라고 쓰세요.",
+  "order": [
+   "만약 질문이 해당되지 않으면",
+   "쓰세요",
+   "[해당 없음]이라고"
+  ],
+  "set": "expression",
+  "rank": 11,
+  "tag": "abbr",
+  "note": "not applicable; 서식·표에서 사용"
+ },
+ {
+  "id": "xp0012",
+  "w": "TBD",
+  "pos": "abbr.",
+  "ko": "추후 결정",
+  "ex": "The meeting date is TBD.",
+  "exKo": "회의 날짜는 추후 결정입니다.",
+  "order": [
+   "회의 날짜는",
+   "[추후 결정]이다"
+  ],
+  "set": "expression",
+  "rank": 12,
+  "tag": "abbr",
+  "note": "to be determined"
+ },
+ {
+  "id": "xp0013",
+  "w": "TBA",
+  "pos": "abbr.",
+  "ko": "추후 공지",
+  "ex": "The new location is TBA.",
+  "exKo": "새 장소는 추후 공지됩니다.",
+  "order": [
+   "새 장소는",
+   "[추후 공지]다"
+  ],
+  "set": "expression",
+  "rank": 13,
+  "tag": "abbr",
+  "note": "to be announced"
+ },
+ {
+  "id": "xp0014",
+  "w": "EOD",
+  "pos": "abbr.",
+  "ko": "업무 종료 시까지; 오늘 중",
+  "ex": "Can you send the file by EOD?",
+  "exKo": "오늘 퇴근 전까지 파일 보내 줄 수 있어요?",
+  "order": [
+   "보내 줄 수 있나요",
+   "파일을",
+   "[업무 종료 시]까지"
+  ],
+  "set": "expression",
+  "rank": 14,
+  "tag": "abbr",
+  "note": "end of day; COB도 비슷"
+ },
+ {
+  "id": "xp0015",
+  "w": "COB",
+  "pos": "abbr.",
+  "ko": "업무 마감 시간",
+  "ex": "Please reply by COB Friday.",
+  "exKo": "금요일 업무 마감까지 회신해 주세요.",
+  "order": [
+   "회신해 주세요",
+   "[업무 마감]까지",
+   "금요일"
+  ],
+  "set": "expression",
+  "rank": 15,
+  "tag": "abbr",
+  "note": "close of business"
+ },
+ {
+  "id": "xp0016",
+  "w": "OOO",
+  "pos": "abbr.",
+  "ko": "부재 중",
+  "ex": "I'm OOO until Monday, so please call Jin.",
+  "exKo": "월요일까지 부재 중이니 진에게 연락해 주세요.",
+  "order": [
+   "나는",
+   "[부재 중]이다",
+   "월요일까지",
+   "그러니 진에게 전화해 주세요"
+  ],
+  "set": "expression",
+  "rank": 16,
+  "tag": "abbr",
+  "note": "out of office; 부재 중 자동 회신에 씀"
+ },
+ {
+  "id": "xp0017",
+  "w": "PTO",
+  "pos": "abbr.",
+  "ko": "유급 휴가",
+  "ex": "I'm taking PTO next Friday.",
+  "exKo": "다음 주 금요일에 유급 휴가를 씁니다.",
+  "order": [
+   "나는",
+   "쓴다",
+   "[유급 휴가]를",
+   "다음 주 금요일에"
+  ],
+  "set": "expression",
+  "rank": 17,
+  "tag": "abbr",
+  "note": "paid time off"
+ },
+ {
+  "id": "xp0018",
+  "w": "WFH",
+  "pos": "abbr.",
+  "ko": "재택근무",
+  "ex": "I'm WFH today, so let's meet online.",
+  "exKo": "오늘 재택근무라 온라인으로 만나요.",
+  "order": [
+   "나는",
+   "[재택근무] 중이다",
+   "오늘",
+   "그러니 온라인으로 만나자"
+  ],
+  "set": "expression",
+  "rank": 18,
+  "tag": "abbr",
+  "note": "work from home"
+ },
+ {
+  "id": "xp0019",
+  "w": "CC",
+  "pos": "abbr.",
+  "ko": "참조",
+  "ex": "Please CC my manager on the email.",
+  "exKo": "그 이메일에 제 매니저를 참조로 넣어 주세요.",
+  "order": [
+   "넣어 주세요",
+   "내 매니저를",
+   "[참조]로",
+   "그 이메일에"
+  ],
+  "set": "expression",
+  "rank": 19,
+  "tag": "abbr",
+  "note": "carbon copy; 동사로도 씀"
+ },
+ {
+  "id": "xp0020",
+  "w": "BCC",
+  "pos": "abbr.",
+  "ko": "숨은 참조",
+  "ex": "I put the vendors in BCC.",
+  "exKo": "업체들은 숨은 참조로 넣었다.",
+  "order": [
+   "나는",
+   "넣었다",
+   "업체들을",
+   "[숨은 참조]에"
+  ],
+  "set": "expression",
+  "rank": 20,
+  "tag": "abbr",
+  "note": "blind carbon copy; 받는 사람끼리 주소가 안 보임"
+ },
+ {
+  "id": "xp0021",
+  "w": "RSVP",
+  "pos": "abbr.",
+  "ko": "참석 여부 회신",
+  "ex": "Please RSVP by June 10.",
+  "exKo": "6월 10일까지 참석 여부를 알려 주세요.",
+  "order": [
+   "[참석 여부를 알려] 주세요",
+   "6월 10일까지"
+  ],
+  "set": "expression",
+  "rank": 21,
+  "tag": "abbr",
+  "note": "초대장에 쓰는 말(프랑스어에서)"
+ },
+ {
+  "id": "xp0022",
+  "w": "Q&A",
+  "pos": "abbr.",
+  "ko": "질의응답",
+  "ex": "We will have a Q&A after the talk.",
+  "exKo": "발표 후에 질의응답이 있겠습니다.",
+  "order": [
+   "우리는",
+   "가질 것이다",
+   "[질의응답]을",
+   "발표 후에"
+  ],
+  "set": "expression",
+  "rank": 22,
+  "tag": "abbr",
+  "note": "questions and answers"
+ },
+ {
+  "id": "xp0023",
+  "w": "FAQ",
+  "pos": "abbr.",
+  "ko": "자주 묻는 질문",
+  "ex": "Check the FAQ on our website first.",
+  "exKo": "먼저 웹사이트의 자주 묻는 질문을 확인하세요.",
+  "order": [
+   "확인하세요",
+   "[자주 묻는 질문]을",
+   "웹사이트의",
+   "먼저"
+  ],
+  "set": "expression",
+  "rank": 23,
+  "tag": "abbr",
+  "note": "frequently asked questions"
+ },
+ {
+  "id": "xp0024",
+  "w": "AKA",
+  "pos": "abbr.",
+  "ko": "일명; 다른 이름으로",
+  "ex": "This is Minsu, AKA our Excel expert.",
+  "exKo": "이분은 민수, 일명 우리 엑셀 전문가입니다.",
+  "order": [
+   "이분은 민수다",
+   "[일명]",
+   "우리 엑셀 전문가"
+  ],
+  "set": "expression",
+  "rank": 24,
+  "tag": "abbr",
+  "note": "also known as; 가볍게 소개할 때"
+ },
+ {
+  "id": "xp0025",
+  "w": "DIY",
+  "pos": "abbr.",
+  "ko": "직접 만들기",
+  "ex": "I fixed the shelf myself, a little DIY project.",
+  "exKo": "선반을 직접 고쳤어, 작은 DIY 작업이야.",
+  "order": [
+   "나는",
+   "고쳤다",
+   "선반을",
+   "직접",
+   "작은 [손수 하는] 작업"
+  ],
+  "set": "expression",
+  "rank": 25,
+  "tag": "abbr",
+  "note": "do it yourself"
+ },
+ {
+  "id": "xp0026",
+  "w": "ATM",
+  "pos": "abbr.",
+  "ko": "현금 자동 인출기",
+  "ex": "Is there an ATM near here?",
+  "exKo": "이 근처에 현금 인출기가 있나요?",
+  "order": [
+   "있나요",
+   "[현금 인출기]가",
+   "이 근처에"
+  ],
+  "set": "expression",
+  "rank": 26,
+  "tag": "abbr",
+  "note": "automated teller machine"
+ },
+ {
+  "id": "xp0027",
+  "w": "CEO",
+  "pos": "abbr.",
+  "ko": "최고 경영자; 대표",
+  "ex": "Our CEO will visit the plant next week.",
+  "exKo": "다음 주에 우리 대표님이 공장을 방문한다.",
+  "order": [
+   "우리 [대표]가",
+   "방문할 것이다",
+   "공장을",
+   "다음 주에"
+  ],
+  "set": "expression",
+  "rank": 27,
+  "tag": "abbr",
+  "note": "chief executive officer"
+ },
+ {
+  "id": "xp0028",
+  "w": "HR",
+  "pos": "abbr.",
+  "ko": "인사팀; 인사",
+  "ex": "Ask HR about your vacation days.",
+  "exKo": "휴가 일수는 인사팀에 물어보세요.",
+  "order": [
+   "물어보세요",
+   "[인사팀]에",
+   "휴가 일수에 대해"
+  ],
+  "set": "expression",
+  "rank": 28,
+  "tag": "abbr",
+  "note": "human resources"
+ },
+ {
+  "id": "xp0029",
+  "w": "R&D",
+  "pos": "abbr.",
+  "ko": "연구 개발",
+  "ex": "She works in the R&D center.",
+  "exKo": "그녀는 연구 개발 센터에서 일한다.",
+  "order": [
+   "그녀는",
+   "일한다",
+   "[연구 개발] 센터에서"
+  ],
+  "set": "expression",
+  "rank": 29,
+  "tag": "abbr",
+  "note": "research and development"
+ },
+ {
+  "id": "xp0030",
+  "w": "QA",
+  "pos": "abbr.",
+  "ko": "품질 보증",
+  "ex": "The QA team will check the new batch.",
+  "exKo": "품질 보증팀이 새 배치를 검사할 것이다.",
+  "order": [
+   "[품질 보증]팀이",
+   "검사할 것이다",
+   "새 배치를"
+  ],
+  "set": "expression",
+  "rank": 30,
+  "tag": "abbr",
+  "note": "quality assurance"
+ },
+ {
+  "id": "xp0031",
+  "w": "QC",
+  "pos": "abbr.",
+  "ko": "품질 관리",
+  "ex": "Every sample goes to QC before shipping.",
+  "exKo": "모든 샘플은 출하 전에 품질 관리로 간다.",
+  "order": [
+   "모든 샘플은",
+   "간다",
+   "[품질 관리]로",
+   "출하 전에"
+  ],
+  "set": "expression",
+  "rank": 31,
+  "tag": "abbr",
+  "note": "quality control"
+ },
+ {
+  "id": "xp0032",
+  "w": "KPI",
+  "pos": "abbr.",
+  "ko": "핵심 성과 지표",
+  "ex": "Our main KPI this year is zero accidents.",
+  "exKo": "올해 우리의 핵심 성과 지표는 무사고다.",
+  "order": [
+   "우리의 주요 [핵심 성과 지표]는",
+   "올해",
+   "무사고다"
+  ],
+  "set": "expression",
+  "rank": 32,
+  "tag": "abbr",
+  "note": "key performance indicator"
+ },
+ {
+  "id": "xp0033",
+  "w": "ROI",
+  "pos": "abbr.",
+  "ko": "투자 수익률",
+  "ex": "What is the ROI of the new machine?",
+  "exKo": "새 기계의 투자 수익률은 얼마인가요?",
+  "order": [
+   "무엇인가요",
+   "[투자 수익률]은",
+   "새 기계의"
+  ],
+  "set": "expression",
+  "rank": 33,
+  "tag": "abbr",
+  "note": "return on investment"
+ },
+ {
+  "id": "xp0034",
+  "w": "PO",
+  "pos": "abbr.",
+  "ko": "구매 주문서",
+  "ex": "We sent the PO to the vendor today.",
+  "exKo": "오늘 업체에 구매 주문서를 보냈다.",
+  "order": [
+   "우리는",
+   "보냈다",
+   "[구매 주문서]를",
+   "업체에",
+   "오늘"
+  ],
+  "set": "expression",
+  "rank": 34,
+  "tag": "abbr",
+  "note": "purchase order"
+ },
+ {
+  "id": "xp0035",
+  "w": "RFQ",
+  "pos": "abbr.",
+  "ko": "견적 요청서",
+  "ex": "We sent an RFQ to three vendors.",
+  "exKo": "세 업체에 견적 요청서를 보냈다.",
+  "order": [
+   "우리는",
+   "보냈다",
+   "[견적 요청서]를",
+   "세 업체에"
+  ],
+  "set": "expression",
+  "rank": 35,
+  "tag": "abbr",
+  "note": "request for quotation"
+ },
+ {
+  "id": "xp0036",
+  "w": "MOU",
+  "pos": "abbr.",
+  "ko": "양해각서",
+  "ex": "The two companies signed an MOU.",
+  "exKo": "두 회사는 양해각서에 서명했다.",
+  "order": [
+   "두 회사는",
+   "서명했다",
+   "[양해각서]에"
+  ],
+  "set": "expression",
+  "rank": 36,
+  "tag": "abbr",
+  "note": "memorandum of understanding"
+ },
+ {
+  "id": "xp0037",
+  "w": "SOP",
+  "pos": "abbr.",
+  "ko": "표준 작업 절차",
+  "ex": "Follow the SOP when you start the pump.",
+  "exKo": "펌프를 켤 때는 표준 작업 절차를 따르세요.",
+  "order": [
+   "따르세요",
+   "[표준 작업 절차]를",
+   "펌프를 켤 때"
+  ],
+  "set": "expression",
+  "rank": 37,
+  "tag": "abbr",
+  "note": "standard operating procedure"
+ },
+ {
+  "id": "xp0038",
+  "w": "PPE",
+  "pos": "abbr.",
+  "ko": "개인 보호 장비",
+  "ex": "Wear your PPE in the plant at all times.",
+  "exKo": "공장에서는 항상 개인 보호 장비를 착용하세요.",
+  "order": [
+   "착용하세요",
+   "[개인 보호 장비]를",
+   "공장에서",
+   "항상"
+  ],
+  "set": "expression",
+  "rank": 38,
+  "tag": "abbr",
+  "note": "personal protective equipment"
+ },
+ {
+  "id": "xp0039",
+  "w": "OT",
+  "pos": "abbr.",
+  "ko": "초과 근무; 야근",
+  "ex": "I worked two hours of OT yesterday.",
+  "exKo": "어제 두 시간 초과 근무를 했다.",
+  "order": [
+   "나는",
+   "일했다",
+   "두 시간의 [초과 근무]를",
+   "어제"
+  ],
+  "set": "expression",
+  "rank": 39,
+  "tag": "abbr",
+  "note": "overtime"
+ },
+ {
+  "id": "xp0040",
+  "w": "P.S.",
+  "pos": "abbr.",
+  "ko": "추신",
+  "ex": "P.S. Don't forget to bring your ID card.",
+  "exKo": "추신: 신분증 가져오는 것 잊지 마세요.",
+  "order": [
+   "[추신]",
+   "잊지 마세요",
+   "신분증을 가져오는 것을"
+  ],
+  "set": "expression",
+  "rank": 40,
+  "tag": "abbr",
+  "note": "postscript; 편지·이메일 끝에 덧붙일 때"
+ },
+ {
+  "id": "xp0041",
+  "w": "BTW",
+  "pos": "abbr.",
+  "ko": "그런데; 참고로",
+  "ex": "BTW, lunch is on me today.",
+  "exKo": "그건 그렇고, 오늘 점심은 내가 살게.",
+  "order": [
+   "[그런데]",
+   "점심은",
+   "내가 산다",
+   "오늘"
+  ],
+  "set": "expression",
+  "rank": 41,
+  "tag": "abbr",
+  "note": "by the way; 메신저·이메일에서 씀"
+ },
+ {
+  "id": "xp0042",
+  "w": "approx.",
+  "pos": "abbr.",
+  "ko": "대략",
+  "ex": "The trip takes approx. two hours.",
+  "exKo": "이동은 대략 두 시간 걸린다.",
+  "order": [
+   "이동은",
+   "걸린다",
+   "[대략]",
+   "두 시간"
+  ],
+  "set": "expression",
+  "rank": 42,
+  "tag": "abbr",
+  "note": "approximately"
+ },
+ {
+  "id": "xp0043",
+  "w": "ext.",
+  "pos": "abbr.",
+  "ko": "내선 번호",
+  "ex": "Call me at ext. 205.",
+  "exKo": "내선 205번으로 전화 주세요.",
+  "order": [
+   "전화 주세요",
+   "나에게",
+   "[내선] 205번으로"
+  ],
+  "set": "expression",
+  "rank": 43,
+  "tag": "abbr",
+  "note": "extension"
+ },
+ {
+  "id": "xp0044",
+  "w": "dept.",
+  "pos": "abbr.",
+  "ko": "부서",
+  "ex": "Send the form to the HR dept.",
+  "exKo": "그 양식을 인사 부서로 보내세요.",
+  "order": [
+   "보내세요",
+   "그 양식을",
+   "인사 [부서]로"
+  ],
+  "set": "expression",
+  "rank": 44,
+  "tag": "abbr",
+  "note": "department"
+ },
+ {
+  "id": "xp0045",
+  "w": "No.",
+  "pos": "abbr.",
+  "ko": "번호; 제 ~호",
+  "ex": "Please check invoice No. 1520.",
+  "exKo": "송장 1520번을 확인해 주세요.",
+  "order": [
+   "확인해 주세요",
+   "송장",
+   "[번호] 1520을"
+  ],
+  "set": "expression",
+  "rank": 45,
+  "tag": "abbr",
+  "note": "number(라틴어 numero에서)"
+ },
+ {
+  "id": "xp0046",
+  "w": "Attn.",
+  "pos": "abbr.",
+  "ko": "~앞; 수신",
+  "ex": "Write \"Attn. Sales Team\" on the box.",
+  "exKo": "상자에 '영업팀 앞'이라고 쓰세요.",
+  "order": [
+   "쓰세요",
+   "영업팀 [앞]이라고",
+   "상자에"
+  ],
+  "set": "expression",
+  "rank": 46,
+  "tag": "abbr",
+  "note": "attention; 우편물·서류의 수신자 표시"
+ },
+ {
+  "id": "xp0047",
+  "w": "TGIF",
+  "pos": "abbr.",
+  "ko": "드디어 금요일이다",
+  "ex": "TGIF! Any plans for the weekend?",
+  "exKo": "드디어 금요일이네! 주말에 계획 있어?",
+  "order": [
+   "[드디어 금요일이다]",
+   "계획 있니",
+   "주말에"
+  ],
+  "set": "expression",
+  "rank": 47,
+  "tag": "abbr",
+  "note": "Thank God it's Friday; 가벼운 인사"
+ },
+ {
+  "id": "xp0048",
+  "w": "ID",
+  "pos": "abbr.",
+  "ko": "신분증",
+  "ex": "Please show your ID at the gate.",
+  "exKo": "정문에서 신분증을 보여 주세요.",
+  "order": [
+   "보여 주세요",
+   "당신의 [신분증]을",
+   "정문에서"
+  ],
+  "set": "expression",
+  "rank": 48,
+  "tag": "abbr",
+  "note": "identification"
+ },
+ {
+  "id": "xp0049",
+  "w": "Wi-Fi",
+  "pos": "abbr.",
+  "ko": "와이파이",
+  "ex": "What's the Wi-Fi password?",
+  "exKo": "와이파이 비밀번호가 뭐예요?",
+  "order": [
+   "무엇인가요",
+   "[와이파이] 비밀번호는"
+  ],
+  "set": "expression",
+  "rank": 49,
+  "tag": "abbr",
+  "note": "발음 [와이파이]"
+ },
+ {
+  "id": "xp0050",
+  "w": "No worries",
+  "pos": "expr.",
+  "ko": "괜찮아요; 걱정 마세요",
+  "ex": "No worries, I can wait a few minutes.",
+  "exKo": "괜찮아요, 몇 분 기다릴 수 있어요.",
+  "order": [
+   "[괜찮아요]",
+   "나는 기다릴 수 있다",
+   "몇 분"
+  ],
+  "set": "expression",
+  "rank": 50,
+  "tag": "reply",
+  "note": "Sorry·Thank you에 대한 편한 대답"
+ },
+ {
+  "id": "xp0051",
+  "w": "Sounds good",
+  "pos": "expr.",
+  "ko": "좋아요; 좋은 생각이에요",
+  "ex": "Lunch at noon? Sounds good to me.",
+  "exKo": "정오에 점심? 저는 좋아요.",
+  "order": [
+   "정오에 점심이요",
+   "[좋아요]",
+   "저는"
+  ],
+  "set": "expression",
+  "rank": 51,
+  "tag": "reply",
+  "note": "제안에 동의할 때 아주 자주 씀"
+ },
+ {
+  "id": "xp0052",
+  "w": "You bet",
+  "pos": "expr.",
+  "ko": "물론이지; 당연하지",
+  "ex": "Can you help me move this box? You bet.",
+  "exKo": "이 상자 옮기는 것 좀 도와줄래? 물론이지.",
+  "order": [
+   "도와줄래",
+   "이 상자 옮기는 것을",
+   "[물론이지]"
+  ],
+  "set": "expression",
+  "rank": 52,
+  "tag": "reply",
+  "note": "친근한 표현"
+ },
+ {
+  "id": "xp0053",
+  "w": "Fair enough",
+  "pos": "expr.",
+  "ko": "그럴 만하네요; 일리 있어요",
+  "ex": "You need more time? Fair enough.",
+  "exKo": "시간이 더 필요하다고요? 그럴 만하네요.",
+  "order": [
+   "시간이 더 필요하다고요",
+   "[그럴 만하네요]"
+  ],
+  "set": "expression",
+  "rank": 53,
+  "tag": "reply",
+  "note": "상대 의견을 받아들일 때"
+ },
+ {
+  "id": "xp0054",
+  "w": "Same here",
+  "pos": "expr.",
+  "ko": "저도 그래요",
+  "ex": "I'm so tired today. Same here.",
+  "exKo": "오늘 너무 피곤해. 나도 그래.",
+  "order": [
+   "나는 너무 피곤하다",
+   "오늘",
+   "[나도 그래]"
+  ],
+  "set": "expression",
+  "rank": 54,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0055",
+  "w": "Good to know",
+  "pos": "expr.",
+  "ko": "알아 두면 좋겠네요; 좋은 정보네요",
+  "ex": "The canteen opens at 11:30? Good to know.",
+  "exKo": "구내식당이 11시 30분에 연다고요? 좋은 정보네요.",
+  "order": [
+   "구내식당이 11시 30분에 연다고요",
+   "[알아 두면 좋네요]"
+  ],
+  "set": "expression",
+  "rank": 55,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0056",
+  "w": "Me too",
+  "pos": "expr.",
+  "ko": "나도 그래",
+  "ex": "I love Korean barbecue. Me too!",
+  "exKo": "나 한국식 바비큐 정말 좋아해. 나도!",
+  "order": [
+   "나는 좋아한다",
+   "한국식 바비큐를",
+   "[나도]"
+  ],
+  "set": "expression",
+  "rank": 56,
+  "tag": "reply",
+  "note": "긍정문에 대한 대답"
+ },
+ {
+  "id": "xp0057",
+  "w": "Me neither",
+  "pos": "expr.",
+  "ko": "나도 안 그래",
+  "ex": "I don't like long meetings. Me neither.",
+  "exKo": "긴 회의는 싫어. 나도.",
+  "order": [
+   "나는 좋아하지 않는다",
+   "긴 회의를",
+   "[나도 안 좋아해]"
+  ],
+  "set": "expression",
+  "rank": 57,
+  "tag": "reply",
+  "note": "부정문에 대한 대답"
+ },
+ {
+  "id": "xp0058",
+  "w": "Sure thing",
+  "pos": "expr.",
+  "ko": "물론이죠; 그럼요",
+  "ex": "Can you send me the file? Sure thing.",
+  "exKo": "파일 보내 줄 수 있어요? 그럼요.",
+  "order": [
+   "보내 줄 수 있나요",
+   "파일을",
+   "[그럼요]"
+  ],
+  "set": "expression",
+  "rank": 58,
+  "tag": "reply",
+  "note": "부탁에 기꺼이 응할 때"
+ },
+ {
+  "id": "xp0059",
+  "w": "Of course",
+  "pos": "expr.",
+  "ko": "물론이죠",
+  "ex": "Can I sit here? Of course.",
+  "exKo": "여기 앉아도 될까요? 물론이죠.",
+  "order": [
+   "앉아도 될까요",
+   "여기",
+   "[물론이죠]"
+  ],
+  "set": "expression",
+  "rank": 59,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0060",
+  "w": "No problem",
+  "pos": "expr.",
+  "ko": "문제없어요; 천만에요",
+  "ex": "Thanks for the ride. No problem.",
+  "exKo": "태워 줘서 고마워. 별말을.",
+  "order": [
+   "고마워",
+   "태워 준 것",
+   "[문제없어]"
+  ],
+  "set": "expression",
+  "rank": 60,
+  "tag": "reply",
+  "note": "부탁 수락·감사 응답 둘 다 가능"
+ },
+ {
+  "id": "xp0061",
+  "w": "Not at all",
+  "pos": "expr.",
+  "ko": "전혀요; 천만에요",
+  "ex": "Do you mind if I open the window? Not at all.",
+  "exKo": "창문 좀 열어도 될까요? 전혀 상관없어요.",
+  "order": [
+   "괜찮으세요",
+   "제가 창문을 열어도",
+   "[전혀요]"
+  ],
+  "set": "expression",
+  "rank": 61,
+  "tag": "reply",
+  "note": "Do you mind…?에는 Not at all이 '괜찮다'는 뜻"
+ },
+ {
+  "id": "xp0062",
+  "w": "You're welcome",
+  "pos": "expr.",
+  "ko": "천만에요",
+  "ex": "Thank you for your help. You're welcome.",
+  "exKo": "도와주셔서 감사합니다. 천만에요.",
+  "order": [
+   "감사합니다",
+   "도와주셔서",
+   "[천만에요]"
+  ],
+  "set": "expression",
+  "rank": 62,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0063",
+  "w": "My pleasure",
+  "pos": "expr.",
+  "ko": "제가 좋아서 한 거예요; 천만에요",
+  "ex": "Thanks for showing me around. My pleasure.",
+  "exKo": "구경시켜 줘서 고마워요. 저도 즐거웠어요.",
+  "order": [
+   "고마워요",
+   "구경시켜 줘서",
+   "[제가 즐거웠어요]"
+  ],
+  "set": "expression",
+  "rank": 63,
+  "tag": "reply",
+  "note": "You're welcome보다 더 정중하고 따뜻함"
+ },
+ {
+  "id": "xp0064",
+  "w": "Don't mention it",
+  "pos": "expr.",
+  "ko": "별말씀을요",
+  "ex": "Thanks a lot for the coffee. Don't mention it.",
+  "exKo": "커피 정말 고마워요. 별말씀을요.",
+  "order": [
+   "정말 고마워요",
+   "커피",
+   "[별말씀을요]"
+  ],
+  "set": "expression",
+  "rank": 64,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0065",
+  "w": "I see",
+  "pos": "expr.",
+  "ko": "아, 그렇군요; 알겠어요",
+  "ex": "The valve was closed? I see.",
+  "exKo": "밸브가 잠겨 있었다고요? 아, 그렇군요.",
+  "order": [
+   "밸브가 잠겨 있었다고요",
+   "[그렇군요]"
+  ],
+  "set": "expression",
+  "rank": 65,
+  "tag": "reply",
+  "note": "이해했다는 맞장구"
+ },
+ {
+  "id": "xp0066",
+  "w": "Got it",
+  "pos": "expr.",
+  "ko": "알겠어요; 이해했어요",
+  "ex": "Send it by Friday? Got it.",
+  "exKo": "금요일까지 보내라고요? 알겠어요.",
+  "order": [
+   "보내라고요",
+   "그것을",
+   "금요일까지",
+   "[알겠어요]"
+  ],
+  "set": "expression",
+  "rank": 66,
+  "tag": "reply",
+  "note": "지시를 이해했을 때 짧게"
+ },
+ {
+  "id": "xp0067",
+  "w": "That makes sense",
+  "pos": "expr.",
+  "ko": "이해가 되네요; 말이 되네요",
+  "ex": "Oh, the pump was off. That makes sense.",
+  "exKo": "아, 펌프가 꺼져 있었군요. 이제 이해가 되네요.",
+  "order": [
+   "아",
+   "펌프가 꺼져 있었다",
+   "[이해가 되네요]"
+  ],
+  "set": "expression",
+  "rank": 67,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0068",
+  "w": "I think so",
+  "pos": "expr.",
+  "ko": "그런 것 같아요",
+  "ex": "Is the report ready? I think so.",
+  "exKo": "보고서 준비됐나요? 그런 것 같아요.",
+  "order": [
+   "보고서가 준비됐나요",
+   "[그런 것 같아요]"
+  ],
+  "set": "expression",
+  "rank": 68,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0069",
+  "w": "I don't think so",
+  "pos": "expr.",
+  "ko": "아닌 것 같아요",
+  "ex": "Will it rain today? I don't think so.",
+  "exKo": "오늘 비 올까? 아닐 것 같아.",
+  "order": [
+   "비가 올까",
+   "오늘",
+   "[아닌 것 같아]"
+  ],
+  "set": "expression",
+  "rank": 69,
+  "tag": "reply",
+  "note": "No보다 부드러운 부정"
+ },
+ {
+  "id": "xp0070",
+  "w": "I hope so",
+  "pos": "expr.",
+  "ko": "그러길 바라요",
+  "ex": "Will the parts come tomorrow? I hope so.",
+  "exKo": "부품이 내일 올까요? 그러길 바라요.",
+  "order": [
+   "부품이 올까요",
+   "내일",
+   "[그러길 바라요]"
+  ],
+  "set": "expression",
+  "rank": 70,
+  "tag": "reply",
+  "note": "I hope not: 아니길 바라요"
+ },
+ {
+  "id": "xp0071",
+  "w": "I guess so",
+  "pos": "expr.",
+  "ko": "아마 그럴 거예요",
+  "ex": "Is the shop still open? I guess so.",
+  "exKo": "가게 아직 열려 있을까? 아마 그럴걸.",
+  "order": [
+   "가게가 아직 열려 있을까",
+   "[아마 그럴걸]"
+  ],
+  "set": "expression",
+  "rank": 71,
+  "tag": "reply",
+  "note": "확신이 없을 때"
+ },
+ {
+  "id": "xp0072",
+  "w": "Not really",
+  "pos": "expr.",
+  "ko": "별로요; 그렇지도 않아요",
+  "ex": "Are you hungry? Not really.",
+  "exKo": "배고파? 별로.",
+  "order": [
+   "배고프니",
+   "[별로]"
+  ],
+  "set": "expression",
+  "rank": 72,
+  "tag": "reply",
+  "note": "No보다 부드러움"
+ },
+ {
+  "id": "xp0073",
+  "w": "Not yet",
+  "pos": "expr.",
+  "ko": "아직요",
+  "ex": "Did you get the email? Not yet.",
+  "exKo": "이메일 받았어요? 아직요.",
+  "order": [
+   "받았나요",
+   "이메일을",
+   "[아직요]"
+  ],
+  "set": "expression",
+  "rank": 73,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0074",
+  "w": "Why not?",
+  "pos": "expr.",
+  "ko": "왜 안 되겠어요?; 좋아요",
+  "ex": "Do you want to join us for dinner? Why not?",
+  "exKo": "저녁 같이 할래요? 좋죠.",
+  "order": [
+   "원하나요",
+   "저녁을 같이 하기를",
+   "[안 될 거 없죠]"
+  ],
+  "set": "expression",
+  "rank": 74,
+  "tag": "reply",
+  "note": "제안에 '좋다'는 뜻으로도 씀"
+ },
+ {
+  "id": "xp0075",
+  "w": "That's right",
+  "pos": "expr.",
+  "ko": "맞아요",
+  "ex": "So the meeting is at three? That's right.",
+  "exKo": "그러니까 회의가 3시죠? 맞아요.",
+  "order": [
+   "그러니까 회의가 3시죠",
+   "[맞아요]"
+  ],
+  "set": "expression",
+  "rank": 75,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0076",
+  "w": "Good point",
+  "pos": "expr.",
+  "ko": "좋은 지적이에요",
+  "ex": "We should check the cost too. Good point.",
+  "exKo": "비용도 확인해야 해요. 좋은 지적이에요.",
+  "order": [
+   "우리는 확인해야 한다",
+   "비용도",
+   "[좋은 지적이에요]"
+  ],
+  "set": "expression",
+  "rank": 76,
+  "tag": "reply",
+  "note": "회의에서 자주 쓰는 맞장구"
+ },
+ {
+  "id": "xp0077",
+  "w": "I agree",
+  "pos": "expr.",
+  "ko": "동의해요",
+  "ex": "I agree, we need more time for testing.",
+  "exKo": "동의해요, 시험에 시간이 더 필요해요.",
+  "order": [
+   "[동의해요]",
+   "우리는 필요하다",
+   "더 많은 시간이",
+   "시험에"
+  ],
+  "set": "expression",
+  "rank": 77,
+  "tag": "reply",
+  "note": "I agree with you: 당신 말에 동의해요"
+ },
+ {
+  "id": "xp0078",
+  "w": "I'm not sure",
+  "pos": "expr.",
+  "ko": "잘 모르겠어요",
+  "ex": "I'm not sure, but I'll check for you.",
+  "exKo": "잘 모르겠지만 확인해 볼게요.",
+  "order": [
+   "[잘 모르겠어요]",
+   "하지만 확인해 볼게요",
+   "당신을 위해"
+  ],
+  "set": "expression",
+  "rank": 78,
+  "tag": "reply",
+  "note": "I don't know보다 부드러움"
+ },
+ {
+  "id": "xp0079",
+  "w": "No way",
+  "pos": "expr.",
+  "ko": "말도 안 돼; 절대 안 돼",
+  "ex": "You finished all of it already? No way!",
+  "exKo": "벌써 다 끝냈어? 말도 안 돼!",
+  "order": [
+   "너는 벌써 다 끝냈니",
+   "[말도 안 돼]"
+  ],
+  "set": "expression",
+  "rank": 79,
+  "tag": "reply",
+  "note": "놀람 또는 강한 거절; 친한 사이에서만"
+ },
+ {
+  "id": "xp0080",
+  "w": "That's too bad",
+  "pos": "expr.",
+  "ko": "그거 참 안됐네요",
+  "ex": "You missed your flight? That's too bad.",
+  "exKo": "비행기를 놓쳤다고요? 참 안됐네요.",
+  "order": [
+   "비행기를 놓쳤다고요",
+   "[참 안됐네요]"
+  ],
+  "set": "expression",
+  "rank": 80,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0081",
+  "w": "Good for you",
+  "pos": "expr.",
+  "ko": "잘됐네요",
+  "ex": "You passed the test? Good for you!",
+  "exKo": "시험에 붙었어? 잘됐다!",
+  "order": [
+   "시험에 붙었니",
+   "[잘됐다]"
+  ],
+  "set": "expression",
+  "rank": 81,
+  "tag": "reply",
+  "note": "상대의 좋은 소식에"
+ },
+ {
+  "id": "xp0082",
+  "w": "Sorry to hear that",
+  "pos": "expr.",
+  "ko": "그 말을 들으니 안타깝네요",
+  "ex": "Your father is sick? I'm sorry to hear that.",
+  "exKo": "아버님이 편찮으세요? 안타깝네요.",
+  "order": [
+   "아버님이 편찮으세요",
+   "[그 말을 들으니 안타깝네요]"
+  ],
+  "set": "expression",
+  "rank": 82,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0083",
+  "w": "Glad to hear that",
+  "pos": "expr.",
+  "ko": "그 말을 들으니 기쁘네요",
+  "ex": "The machine is working again? Glad to hear that.",
+  "exKo": "기계가 다시 돌아간다고요? 다행이네요.",
+  "order": [
+   "기계가 다시 돌아간다고요",
+   "[그 말을 들으니 기쁘네요]"
+  ],
+  "set": "expression",
+  "rank": 83,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0084",
+  "w": "That's a relief",
+  "pos": "expr.",
+  "ko": "다행이다; 안심이네요",
+  "ex": "Nobody was hurt? That's a relief.",
+  "exKo": "아무도 안 다쳤다고요? 다행이네요.",
+  "order": [
+   "아무도 안 다쳤다고요",
+   "[다행이네요]"
+  ],
+  "set": "expression",
+  "rank": 84,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0085",
+  "w": "It doesn't matter",
+  "pos": "expr.",
+  "ko": "상관없어요",
+  "ex": "Tea or coffee? It doesn't matter.",
+  "exKo": "차 아니면 커피? 상관없어요.",
+  "order": [
+   "차 아니면 커피",
+   "[상관없어요]"
+  ],
+  "set": "expression",
+  "rank": 85,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0086",
+  "w": "Either is fine",
+  "pos": "expr.",
+  "ko": "둘 다 괜찮아요",
+  "ex": "Monday or Tuesday? Either is fine with me.",
+  "exKo": "월요일 아니면 화요일? 저는 둘 다 괜찮아요.",
+  "order": [
+   "월요일 아니면 화요일",
+   "[둘 다 괜찮아요]",
+   "저는"
+  ],
+  "set": "expression",
+  "rank": 86,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0087",
+  "w": "It depends",
+  "pos": "expr.",
+  "ko": "상황에 따라 달라요",
+  "ex": "How long will it take? It depends on the traffic.",
+  "exKo": "얼마나 걸려요? 교통 상황에 따라 달라요.",
+  "order": [
+   "얼마나 걸려요",
+   "[따라 달라요]",
+   "교통 상황에"
+  ],
+  "set": "expression",
+  "rank": 87,
+  "tag": "reply",
+  "note": "It depends on ~: ~에 달려 있다"
+ },
+ {
+  "id": "xp0088",
+  "w": "It's up to you",
+  "pos": "expr.",
+  "ko": "당신이 정하기 나름이에요; 마음대로 하세요",
+  "ex": "Pizza or Korean food? It's up to you.",
+  "exKo": "피자 아니면 한식? 네가 정해.",
+  "order": [
+   "피자 아니면 한식",
+   "[네가 정하기 나름이야]"
+  ],
+  "set": "expression",
+  "rank": 88,
+  "tag": "reply",
+  "note": "결정을 상대에게 맡길 때"
+ },
+ {
+  "id": "xp0089",
+  "w": "It's not a big deal",
+  "pos": "expr.",
+  "ko": "별일 아니에요",
+  "ex": "Don't worry, it's not a big deal.",
+  "exKo": "걱정 마세요, 별일 아니에요.",
+  "order": [
+   "걱정 마세요",
+   "[별일 아니에요]"
+  ],
+  "set": "expression",
+  "rank": 89,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0090",
+  "w": "Never mind",
+  "pos": "expr.",
+  "ko": "신경 쓰지 마세요; 됐어요",
+  "ex": "Never mind, I found my keys.",
+  "exKo": "신경 쓰지 마, 열쇠 찾았어.",
+  "order": [
+   "[신경 쓰지 마]",
+   "나는 찾았다",
+   "내 열쇠를"
+  ],
+  "set": "expression",
+  "rank": 90,
+  "tag": "reply",
+  "note": "Never mind me(×) 상대의 사과에는 No worries"
+ },
+ {
+  "id": "xp0091",
+  "w": "Take care",
+  "pos": "expr.",
+  "ko": "잘 지내; 몸조심해",
+  "ex": "See you next week. Take care!",
+  "exKo": "다음 주에 봐요. 잘 지내요!",
+  "order": [
+   "다음 주에 봐요",
+   "[잘 지내요]"
+  ],
+  "set": "expression",
+  "rank": 91,
+  "tag": "reply",
+  "note": "헤어질 때 인사"
+ },
+ {
+  "id": "xp0092",
+  "w": "You too",
+  "pos": "expr.",
+  "ko": "당신도요",
+  "ex": "Have a nice weekend! You too!",
+  "exKo": "주말 잘 보내세요! 당신도요!",
+  "order": [
+   "주말 잘 보내세요",
+   "[당신도요]"
+  ],
+  "set": "expression",
+  "rank": 92,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0093",
+  "w": "Same to you",
+  "pos": "expr.",
+  "ko": "당신도요",
+  "ex": "Happy New Year! Same to you!",
+  "exKo": "새해 복 많이 받으세요! 당신도요!",
+  "order": [
+   "새해 복 많이 받으세요",
+   "[당신도요]"
+  ],
+  "set": "expression",
+  "rank": 93,
+  "tag": "reply",
+  "note": "덕담을 그대로 돌려줄 때"
+ },
+ {
+  "id": "xp0094",
+  "w": "Will do",
+  "pos": "expr.",
+  "ko": "그렇게 할게요",
+  "ex": "Please lock the door when you leave. Will do.",
+  "exKo": "나갈 때 문 잠가 주세요. 그렇게 할게요.",
+  "order": [
+   "잠가 주세요",
+   "문을",
+   "나갈 때",
+   "[그렇게 할게요]"
+  ],
+  "set": "expression",
+  "rank": 94,
+  "tag": "reply",
+  "note": "I will do that의 짧은 말"
+ },
+ {
+  "id": "xp0095",
+  "w": "I'm on it",
+  "pos": "expr.",
+  "ko": "지금 처리 중이에요; 바로 할게요",
+  "ex": "The client needs the data today. I'm on it.",
+  "exKo": "고객이 오늘 데이터가 필요하대요. 바로 할게요.",
+  "order": [
+   "고객이 필요하다",
+   "데이터가",
+   "오늘",
+   "[바로 할게요]"
+  ],
+  "set": "expression",
+  "rank": 95,
+  "tag": "reply",
+  "note": "일을 맡아 바로 시작할 때"
+ },
+ {
+  "id": "xp0096",
+  "w": "Count me in",
+  "pos": "expr.",
+  "ko": "나도 끼워 줘",
+  "ex": "Team dinner on Friday? Count me in!",
+  "exKo": "금요일에 팀 회식이요? 저도 갈게요!",
+  "order": [
+   "팀 회식이요",
+   "금요일에",
+   "[저도 끼워 주세요]"
+  ],
+  "set": "expression",
+  "rank": 96,
+  "tag": "reply",
+  "note": "Count me out: 나는 빼 줘"
+ },
+ {
+  "id": "xp0097",
+  "w": "Count me out",
+  "pos": "expr.",
+  "ko": "나는 빼 줘",
+  "ex": "Hiking at 5 a.m.? Count me out.",
+  "exKo": "새벽 5시에 등산? 나는 빼 줘.",
+  "order": [
+   "등산이요",
+   "새벽 5시에",
+   "[나는 빼 줘]"
+  ],
+  "set": "expression",
+  "rank": 97,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0098",
+  "w": "Let me check",
+  "pos": "expr.",
+  "ko": "확인해 볼게요",
+  "ex": "Is the room free at two? Let me check.",
+  "exKo": "2시에 방이 비어 있나요? 확인해 볼게요.",
+  "order": [
+   "방이 비어 있나요",
+   "2시에",
+   "[확인해 볼게요]"
+  ],
+  "set": "expression",
+  "rank": 98,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0099",
+  "w": "Let me think about it",
+  "pos": "expr.",
+  "ko": "생각해 볼게요",
+  "ex": "It's a good offer, but let me think about it.",
+  "exKo": "좋은 제안이지만 생각해 볼게요.",
+  "order": [
+   "좋은 제안이다",
+   "하지만",
+   "[생각해 볼게요]"
+  ],
+  "set": "expression",
+  "rank": 99,
+  "tag": "reply",
+  "note": "바로 결정하지 않을 때 정중하게"
+ },
+ {
+  "id": "xp0100",
+  "w": "I'll get back to you",
+  "pos": "expr.",
+  "ko": "다시 연락드릴게요",
+  "ex": "I don't know the price yet, but I'll get back to you.",
+  "exKo": "아직 가격을 모르지만 다시 연락드릴게요.",
+  "order": [
+   "나는 아직 모른다",
+   "가격을",
+   "하지만",
+   "[다시 연락드릴게요]"
+  ],
+  "set": "expression",
+  "rank": 100,
+  "tag": "reply",
+  "note": "확인 후 답을 줄 때"
+ },
+ {
+  "id": "xp0101",
+  "w": "I'm afraid not",
+  "pos": "expr.",
+  "ko": "유감이지만 아니에요",
+  "ex": "Is the manager here? I'm afraid not.",
+  "exKo": "매니저님 계세요? 죄송하지만 안 계세요.",
+  "order": [
+   "매니저님 계세요",
+   "[유감이지만 아니에요]"
+  ],
+  "set": "expression",
+  "rank": 101,
+  "tag": "reply",
+  "note": "No를 정중하게"
+ },
+ {
+  "id": "xp0102",
+  "w": "Not bad",
+  "pos": "expr.",
+  "ko": "나쁘지 않아요; 괜찮아요",
+  "ex": "How was the food? Not bad.",
+  "exKo": "음식 어땠어? 괜찮았어.",
+  "order": [
+   "음식은 어땠니",
+   "[나쁘지 않았어]"
+  ],
+  "set": "expression",
+  "rank": 102,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0103",
+  "w": "So far so good",
+  "pos": "expr.",
+  "ko": "지금까지는 괜찮아요",
+  "ex": "How is the new job? So far so good.",
+  "exKo": "새 직장 어때? 지금까지는 좋아.",
+  "order": [
+   "새 직장은 어때",
+   "[지금까지는 좋아]"
+  ],
+  "set": "expression",
+  "rank": 103,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0104",
+  "w": "Can't complain",
+  "pos": "expr.",
+  "ko": "그럭저럭 잘 지내요",
+  "ex": "How are things? Can't complain.",
+  "exKo": "요즘 어때요? 그럭저럭 괜찮아요.",
+  "order": [
+   "요즘 어때요",
+   "[불평할 게 없어요]"
+  ],
+  "set": "expression",
+  "rank": 104,
+  "tag": "reply",
+  "note": "How are you?에 대한 편한 대답"
+ },
+ {
+  "id": "xp0105",
+  "w": "No thanks",
+  "pos": "expr.",
+  "ko": "괜찮습니다; 사양할게요",
+  "ex": "More coffee? No thanks, I'm fine.",
+  "exKo": "커피 더 드실래요? 괜찮아요.",
+  "order": [
+   "커피 더요",
+   "[괜찮습니다]",
+   "저는 됐어요"
+  ],
+  "set": "expression",
+  "rank": 105,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0106",
+  "w": "Yes, please",
+  "pos": "expr.",
+  "ko": "네, 부탁해요",
+  "ex": "Would you like some water? Yes, please.",
+  "exKo": "물 좀 드릴까요? 네, 주세요.",
+  "order": [
+   "원하세요",
+   "물 좀",
+   "[네, 부탁해요]"
+  ],
+  "set": "expression",
+  "rank": 106,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0107",
+  "w": "Here you go",
+  "pos": "expr.",
+  "ko": "여기 있어요",
+  "ex": "Can I see your ticket? Here you go.",
+  "exKo": "표 좀 보여 주시겠어요? 여기 있어요.",
+  "order": [
+   "볼 수 있을까요",
+   "표를",
+   "[여기 있어요]"
+  ],
+  "set": "expression",
+  "rank": 107,
+  "tag": "reply",
+  "note": "물건을 건넬 때"
+ },
+ {
+  "id": "xp0108",
+  "w": "Me either",
+  "pos": "expr.",
+  "ko": "나도 안 그래",
+  "ex": "I can't eat spicy food. Me either.",
+  "exKo": "나 매운 음식 못 먹어. 나도.",
+  "order": [
+   "나는 먹을 수 없다",
+   "매운 음식을",
+   "[나도 못 먹어]"
+  ],
+  "set": "expression",
+  "rank": 108,
+  "tag": "reply",
+  "note": "구어에서 Me neither와 같은 뜻"
+ },
+ {
+  "id": "xp0109",
+  "w": "Exactly",
+  "pos": "expr.",
+  "ko": "바로 그거예요; 맞아요",
+  "ex": "So we need a bigger tank? Exactly.",
+  "exKo": "그럼 더 큰 탱크가 필요하다는 거죠? 바로 그거예요.",
+  "order": [
+   "그럼 우리는 필요하다",
+   "더 큰 탱크가",
+   "[바로 그거예요]"
+  ],
+  "set": "expression",
+  "rank": 109,
+  "tag": "reply",
+  "note": "강한 동의"
+ },
+ {
+  "id": "xp0110",
+  "w": "Absolutely",
+  "pos": "expr.",
+  "ko": "물론이죠; 전적으로요",
+  "ex": "Can I count on you? Absolutely.",
+  "exKo": "믿어도 될까요? 물론이죠.",
+  "order": [
+   "믿어도 될까요",
+   "당신을",
+   "[물론이죠]"
+  ],
+  "set": "expression",
+  "rank": 110,
+  "tag": "reply",
+  "note": "Yes보다 강한 긍정"
+ },
+ {
+  "id": "xp0111",
+  "w": "Excuse me",
+  "pos": "expr.",
+  "ko": "실례합니다; 잠시만요",
+  "ex": "Excuse me, is this the way to Gate 5?",
+  "exKo": "실례합니다, 5번 게이트로 가는 길이 여기인가요?",
+  "order": [
+   "[실례합니다]",
+   "이것이 길인가요",
+   "5번 게이트로 가는"
+  ],
+  "set": "expression",
+  "rank": 111,
+  "tag": "polite",
+  "note": "말을 걸거나 지나갈 때"
+ },
+ {
+  "id": "xp0112",
+  "w": "Pardon me",
+  "pos": "expr.",
+  "ko": "죄송한데 뭐라고 하셨죠?; 실례합니다",
+  "ex": "Pardon me, could you say that again?",
+  "exKo": "죄송한데 다시 말씀해 주시겠어요?",
+  "order": [
+   "[죄송합니다]",
+   "다시 말씀해 주시겠어요"
+  ],
+  "set": "expression",
+  "rank": 112,
+  "tag": "polite",
+  "note": "못 알아들었을 때 정중하게"
+ },
+ {
+  "id": "xp0113",
+  "w": "I'm afraid",
+  "pos": "expr.",
+  "ko": "유감이지만; 죄송하지만",
+  "ex": "I'm afraid the manager is out today.",
+  "exKo": "죄송하지만 매니저님이 오늘 외근 중이세요.",
+  "order": [
+   "[죄송하지만]",
+   "매니저님이",
+   "외근 중이다",
+   "오늘"
+  ],
+  "set": "expression",
+  "rank": 113,
+  "tag": "polite",
+  "note": "나쁜 소식을 부드럽게 전할 때"
+ },
+ {
+  "id": "xp0114",
+  "w": "Would you mind",
+  "pos": "expr.",
+  "ko": "~해 주시겠어요?",
+  "ex": "Would you mind closing the door?",
+  "exKo": "문 좀 닫아 주시겠어요?",
+  "order": [
+   "[괜찮으시겠어요]",
+   "문을 닫는 것이"
+  ],
+  "set": "expression",
+  "rank": 114,
+  "tag": "polite",
+  "note": "Would you mind + ~ing; 대답 '괜찮아요'는 No / Not at all"
+ },
+ {
+  "id": "xp0115",
+  "w": "If you don't mind",
+  "pos": "expr.",
+  "ko": "괜찮으시다면",
+  "ex": "If you don't mind, I'll leave a bit early today.",
+  "exKo": "괜찮으시다면 오늘 조금 일찍 나가겠습니다.",
+  "order": [
+   "[괜찮으시다면]",
+   "저는 나가겠습니다",
+   "조금 일찍",
+   "오늘"
+  ],
+  "set": "expression",
+  "rank": 115,
+  "tag": "polite"
+ },
+ {
+  "id": "xp0116",
+  "w": "Do you mind if I",
+  "pos": "expr.",
+  "ko": "제가 ~해도 될까요?",
+  "ex": "Do you mind if I sit here?",
+  "exKo": "여기 앉아도 될까요?",
+  "order": [
+   "[제가 ~해도 괜찮을까요]",
+   "여기 앉는 것"
+  ],
+  "set": "expression",
+  "rank": 116,
+  "tag": "polite",
+  "note": "허락을 구할 때"
+ },
+ {
+  "id": "xp0117",
+  "w": "May I",
+  "pos": "expr.",
+  "ko": "~해도 될까요?",
+  "ex": "May I ask a question?",
+  "exKo": "질문 하나 해도 될까요?",
+  "order": [
+   "[해도 될까요]",
+   "질문 하나를"
+  ],
+  "set": "expression",
+  "rank": 117,
+  "tag": "polite",
+  "note": "Can I보다 정중함"
+ },
+ {
+  "id": "xp0118",
+  "w": "Could you do me a favor?",
+  "pos": "expr.",
+  "ko": "부탁 하나 해도 될까요?",
+  "ex": "Could you do me a favor? I need a pen.",
+  "exKo": "부탁 하나 해도 될까요? 펜이 필요해서요.",
+  "order": [
+   "[부탁 하나 해도 될까요]",
+   "나는 필요하다",
+   "펜이"
+  ],
+  "set": "expression",
+  "rank": 118,
+  "tag": "polite"
+ },
+ {
+  "id": "xp0119",
+  "w": "I'd appreciate it",
+  "pos": "expr.",
+  "ko": "그렇게 해 주시면 감사하겠습니다",
+  "ex": "I'd appreciate it if you could call me back.",
+  "exKo": "다시 전화해 주시면 감사하겠습니다.",
+  "order": [
+   "[감사하겠습니다]",
+   "당신이 다시 전화해 준다면"
+  ],
+  "set": "expression",
+  "rank": 119,
+  "tag": "polite",
+  "note": "I'd appreciate it if you could ~: 매우 정중한 부탁"
+ },
+ {
+  "id": "xp0120",
+  "w": "Thank you for having me",
+  "pos": "expr.",
+  "ko": "초대해 주셔서 감사합니다",
+  "ex": "Thank you for having me at your home tonight.",
+  "exKo": "오늘 밤 댁에 초대해 주셔서 감사합니다.",
+  "order": [
+   "[초대해 주셔서 감사합니다]",
+   "당신의 집에",
+   "오늘 밤"
+  ],
+  "set": "expression",
+  "rank": 120,
+  "tag": "polite",
+  "note": "손님으로 초대받았을 때"
+ },
+ {
+  "id": "xp0121",
+  "w": "Nice to meet you",
+  "pos": "expr.",
+  "ko": "만나서 반갑습니다",
+  "ex": "Hi, I'm Jin from the plant. Nice to meet you.",
+  "exKo": "안녕하세요, 공장의 진입니다. 만나서 반갑습니다.",
+  "order": [
+   "안녕하세요",
+   "저는 공장의 진입니다",
+   "[만나서 반갑습니다]"
+  ],
+  "set": "expression",
+  "rank": 121,
+  "tag": "polite",
+  "note": "처음 만났을 때"
+ },
+ {
+  "id": "xp0122",
+  "w": "It was nice meeting you",
+  "pos": "expr.",
+  "ko": "만나서 반가웠어요",
+  "ex": "It was nice meeting you. See you next time.",
+  "exKo": "만나서 반가웠어요. 다음에 봬요.",
+  "order": [
+   "[만나서 반가웠어요]",
+   "다음에 봬요"
+  ],
+  "set": "expression",
+  "rank": 122,
+  "tag": "polite",
+  "note": "처음 만난 사람과 헤어질 때"
+ },
+ {
+  "id": "xp0123",
+  "w": "Pleased to meet you",
+  "pos": "expr.",
+  "ko": "만나 뵙게 되어 기쁩니다",
+  "ex": "Pleased to meet you, Mr. Brown.",
+  "exKo": "만나 뵙게 되어 기쁩니다, 브라운 씨.",
+  "order": [
+   "[만나 뵙게 되어 기쁩니다]",
+   "브라운 씨"
+  ],
+  "set": "expression",
+  "rank": 123,
+  "tag": "polite",
+  "note": "Nice to meet you보다 격식 있음"
+ },
+ {
+  "id": "xp0124",
+  "w": "After you",
+  "pos": "expr.",
+  "ko": "먼저 하세요",
+  "ex": "After you, please go in first.",
+  "exKo": "먼저 들어가세요.",
+  "order": [
+   "[먼저 하세요]",
+   "먼저 들어가세요"
+  ],
+  "set": "expression",
+  "rank": 124,
+  "tag": "polite",
+  "note": "문·엘리베이터에서 양보할 때"
+ },
+ {
+  "id": "xp0125",
+  "w": "Go ahead",
+  "pos": "expr.",
+  "ko": "어서 하세요; 그렇게 하세요",
+  "ex": "Can I use your phone? Sure, go ahead.",
+  "exKo": "전화 좀 써도 될까요? 그럼요, 쓰세요.",
+  "order": [
+   "써도 될까요",
+   "당신 전화를",
+   "그럼요",
+   "[어서 하세요]"
+  ],
+  "set": "expression",
+  "rank": 125,
+  "tag": "polite",
+  "note": "허락할 때"
+ },
+ {
+  "id": "xp0126",
+  "w": "Help yourself",
+  "pos": "expr.",
+  "ko": "마음껏 드세요",
+  "ex": "There's coffee in the kitchen. Help yourself.",
+  "exKo": "부엌에 커피가 있어요. 마음껏 드세요.",
+  "order": [
+   "있어요",
+   "커피가",
+   "부엌에",
+   "[마음껏 드세요]"
+  ],
+  "set": "expression",
+  "rank": 126,
+  "tag": "polite",
+  "note": "음식·음료를 권할 때"
+ },
+ {
+  "id": "xp0127",
+  "w": "Bless you",
+  "pos": "expr.",
+  "ko": "(재채기한 사람에게) 몸조심하세요",
+  "ex": "Achoo! Bless you!",
+  "exKo": "에취! 괜찮아요?",
+  "order": [
+   "에취",
+   "[몸조심하세요]"
+  ],
+  "set": "expression",
+  "rank": 127,
+  "tag": "polite",
+  "note": "재채기 후의 관습적 인사; 대답은 Thank you"
+ },
+ {
+  "id": "xp0128",
+  "w": "Sorry to bother you",
+  "pos": "expr.",
+  "ko": "귀찮게 해서 죄송합니다",
+  "ex": "Sorry to bother you, but the printer is jammed.",
+  "exKo": "귀찮게 해서 죄송한데 프린터에 종이가 걸렸어요.",
+  "order": [
+   "[귀찮게 해서 죄송합니다]",
+   "하지만 프린터가 걸렸어요"
+  ],
+  "set": "expression",
+  "rank": 128,
+  "tag": "polite"
+ },
+ {
+  "id": "xp0129",
+  "w": "I owe you one",
+  "pos": "expr.",
+  "ko": "신세 졌어요; 하나 빚졌네요",
+  "ex": "Thanks for covering my shift. I owe you one.",
+  "exKo": "내 근무 대신 서 줘서 고마워. 신세 졌어.",
+  "order": [
+   "고마워",
+   "내 근무를 대신해 줘서",
+   "[신세 졌어]"
+  ],
+  "set": "expression",
+  "rank": 129,
+  "tag": "polite",
+  "note": "친한 동료에게 고마움을 표현할 때"
+ },
+ {
+  "id": "xp0130",
+  "w": "Thanks a lot",
+  "pos": "expr.",
+  "ko": "정말 고마워요",
+  "ex": "Thanks a lot for your help today.",
+  "exKo": "오늘 도와줘서 정말 고마워요.",
+  "order": [
+   "[정말 고마워요]",
+   "당신의 도움에",
+   "오늘"
+  ],
+  "set": "expression",
+  "rank": 130,
+  "tag": "polite"
+ },
+ {
+  "id": "xp0131",
+  "w": "Thanks anyway",
+  "pos": "expr.",
+  "ko": "어쨌든 고마워요",
+  "ex": "You don't have it? OK, thanks anyway.",
+  "exKo": "없다고요? 알겠어요, 어쨌든 고마워요.",
+  "order": [
+   "없다고요",
+   "알겠어요",
+   "[어쨌든 고마워요]"
+  ],
+  "set": "expression",
+  "rank": 131,
+  "tag": "polite",
+  "note": "도움을 못 받았어도 예의상"
+ },
+ {
+  "id": "xp0132",
+  "w": "I really appreciate it",
+  "pos": "expr.",
+  "ko": "정말 감사드려요",
+  "ex": "You stayed late to help me. I really appreciate it.",
+  "exKo": "저를 도우려고 늦게까지 남으셨네요. 정말 감사해요.",
+  "order": [
+   "당신은 늦게까지 남았다",
+   "나를 도우려고",
+   "[정말 감사해요]"
+  ],
+  "set": "expression",
+  "rank": 132,
+  "tag": "polite",
+  "note": "Thank you보다 진심이 강함"
+ },
+ {
+  "id": "xp0133",
+  "w": "Please have a seat",
+  "pos": "expr.",
+  "ko": "앉으세요",
+  "ex": "Please have a seat. The manager will be here soon.",
+  "exKo": "앉으세요. 매니저님이 곧 오실 거예요.",
+  "order": [
+   "[앉으세요]",
+   "매니저님이 곧 오실 거예요"
+  ],
+  "set": "expression",
+  "rank": 133,
+  "tag": "polite",
+  "note": "Sit down보다 정중함"
+ },
+ {
+  "id": "xp0134",
+  "w": "Make yourself at home",
+  "pos": "expr.",
+  "ko": "편하게 계세요",
+  "ex": "Come in and make yourself at home.",
+  "exKo": "들어와서 편하게 계세요.",
+  "order": [
+   "들어오세요",
+   "그리고",
+   "[편하게 계세요]"
+  ],
+  "set": "expression",
+  "rank": 134,
+  "tag": "polite",
+  "note": "손님을 맞을 때"
+ },
+ {
+  "id": "xp0135",
+  "w": "Take your time",
+  "pos": "expr.",
+  "ko": "천천히 하세요",
+  "ex": "There's no hurry. Take your time.",
+  "exKo": "급하지 않아요. 천천히 하세요.",
+  "order": [
+   "급하지 않아요",
+   "[천천히 하세요]"
+  ],
+  "set": "expression",
+  "rank": 135,
+  "tag": "polite"
+ },
+ {
+  "id": "xp0136",
+  "w": "No rush",
+  "pos": "expr.",
+  "ko": "급하지 않아요",
+  "ex": "No rush, just send it next week.",
+  "exKo": "급하지 않아요, 다음 주에 보내 주세요.",
+  "order": [
+   "[급하지 않아요]",
+   "그냥 보내 주세요",
+   "다음 주에"
+  ],
+  "set": "expression",
+  "rank": 136,
+  "tag": "polite"
+ },
+ {
+  "id": "xp0137",
+  "w": "My bad",
+  "pos": "expr.",
+  "ko": "내 실수야; 미안",
+  "ex": "My bad, I sent you the wrong file.",
+  "exKo": "미안, 파일을 잘못 보냈어.",
+  "order": [
+   "[내 실수야]",
+   "나는 보냈다",
+   "너에게",
+   "잘못된 파일을"
+  ],
+  "set": "expression",
+  "rank": 137,
+  "tag": "polite",
+  "note": "친한 사이의 가벼운 사과; 윗사람에게는 I'm sorry"
+ },
+ {
+  "id": "xp0138",
+  "w": "It's my fault",
+  "pos": "expr.",
+  "ko": "제 잘못이에요",
+  "ex": "It's my fault, I forgot to order the parts.",
+  "exKo": "제 잘못이에요, 부품 주문을 잊었어요.",
+  "order": [
+   "[제 잘못이에요]",
+   "나는 잊었다",
+   "부품을 주문하는 것을"
+  ],
+  "set": "expression",
+  "rank": 138,
+  "tag": "polite"
+ },
+ {
+  "id": "xp0139",
+  "w": "I apologize for the delay",
+  "pos": "expr.",
+  "ko": "지연되어 죄송합니다",
+  "ex": "I apologize for the delay in shipping.",
+  "exKo": "배송이 지연되어 죄송합니다.",
+  "order": [
+   "[지연되어 죄송합니다]",
+   "배송의"
+  ],
+  "set": "expression",
+  "rank": 139,
+  "tag": "polite",
+  "note": "고객에게 쓰는 정중한 사과"
+ },
+ {
+  "id": "xp0140",
+  "w": "Could you say that again?",
+  "pos": "expr.",
+  "ko": "다시 한번 말씀해 주시겠어요?",
+  "ex": "Sorry, could you say that again more slowly?",
+  "f": "could you say that again",
+  "exKo": "죄송한데 좀 더 천천히 다시 말씀해 주시겠어요?",
+  "order": [
+   "죄송해요",
+   "[다시 한번 말씀해 주시겠어요]",
+   "더 천천히"
+  ],
+  "set": "expression",
+  "rank": 140,
+  "tag": "polite",
+  "note": "못 알아들었을 때 꼭 필요한 표현"
+ },
+ {
+  "id": "xp0141",
+  "w": "What do you mean?",
+  "pos": "expr.",
+  "ko": "무슨 뜻이에요?",
+  "ex": "What do you mean by \"soon\"?",
+  "f": "What do you mean",
+  "exKo": "'곧'이 무슨 뜻이에요?",
+  "order": [
+   "[무슨 뜻이에요]",
+   "'곧'이라는 게"
+  ],
+  "set": "expression",
+  "rank": 141,
+  "tag": "polite",
+  "note": "What do you mean by ~?: ~가 무슨 뜻이죠?"
+ },
+ {
+  "id": "xp0142",
+  "w": "Are you sure?",
+  "pos": "expr.",
+  "ko": "확실해요?",
+  "ex": "The tank is empty? Are you sure?",
+  "exKo": "탱크가 비었다고요? 확실해요?",
+  "order": [
+   "탱크가 비었다고요",
+   "[확실해요]"
+  ],
+  "set": "expression",
+  "rank": 142,
+  "tag": "reply"
+ },
+ {
+  "id": "xp0143",
+  "w": "Is it okay if",
+  "pos": "expr.",
+  "ko": "~해도 괜찮을까요?",
+  "ex": "Is it okay if I bring my son?",
+  "exKo": "아들을 데려가도 괜찮을까요?",
+  "order": [
+   "[괜찮을까요]",
+   "내가 아들을 데려가도"
+  ],
+  "set": "expression",
+  "rank": 143,
+  "tag": "polite"
+ },
+ {
+  "id": "xp0144",
+  "w": "I'd like to",
+  "pos": "expr.",
+  "ko": "~하고 싶습니다",
+  "ex": "I'd like to change my order, please.",
+  "exKo": "주문을 바꾸고 싶어요.",
+  "order": [
+   "저는",
+   "[바꾸고 싶어요]",
+   "제 주문을"
+  ],
+  "set": "expression",
+  "rank": 144,
+  "tag": "polite",
+  "note": "I want to보다 정중함"
+ },
+ {
+  "id": "xp0145",
+  "w": "Would you like",
+  "pos": "expr.",
+  "ko": "~하시겠어요?; ~드릴까요?",
+  "ex": "Would you like some tea?",
+  "exKo": "차 좀 드시겠어요?",
+  "order": [
+   "[드시겠어요]",
+   "차 좀"
+  ],
+  "set": "expression",
+  "rank": 145,
+  "tag": "polite",
+  "note": "Do you want보다 정중함"
+ },
+ {
+  "id": "xp0146",
+  "w": "Thank you for your time",
+  "pos": "expr.",
+  "ko": "시간 내 주셔서 감사합니다",
+  "ex": "Thank you for your time today.",
+  "exKo": "오늘 시간 내 주셔서 감사합니다.",
+  "order": [
+   "[시간 내 주셔서 감사합니다]",
+   "오늘"
+  ],
+  "set": "expression",
+  "rank": 146,
+  "tag": "polite",
+  "note": "회의·면접 끝에"
+ },
+ {
+  "id": "xp0147",
+  "w": "Sorry for the trouble",
+  "pos": "expr.",
+  "ko": "번거롭게 해서 죄송해요",
+  "ex": "Sorry for the trouble, and thanks for fixing it.",
+  "exKo": "번거롭게 해서 죄송하고 고쳐 줘서 고마워요.",
+  "order": [
+   "[번거롭게 해서 죄송해요]",
+   "그리고 고마워요",
+   "고쳐 줘서"
+  ],
+  "set": "expression",
+  "rank": 147,
+  "tag": "polite"
+ },
+ {
+  "id": "xp0148",
+  "w": "Excuse me for a moment",
+  "pos": "expr.",
+  "ko": "잠시 실례할게요",
+  "ex": "Excuse me for a moment, I need to take this call.",
+  "exKo": "잠시 실례할게요, 이 전화를 받아야 해서요.",
+  "order": [
+   "[잠시 실례할게요]",
+   "나는 받아야 한다",
+   "이 전화를"
+  ],
+  "set": "expression",
+  "rank": 148,
+  "tag": "polite"
+ },
+ {
+  "id": "xp0149",
+  "w": "No offense",
+  "pos": "expr.",
+  "ko": "기분 나쁘게 듣지 마세요",
+  "ex": "No offense, but I think the plan is too risky.",
+  "exKo": "기분 나쁘게 듣지 마세요, 그 계획은 너무 위험한 것 같아요.",
+  "order": [
+   "[기분 나쁘게 듣지 마세요]",
+   "하지만 나는 생각한다",
+   "계획이 너무 위험하다고"
+  ],
+  "set": "expression",
+  "rank": 149,
+  "tag": "polite",
+  "note": "None taken: 괜찮아요(대답)"
+ },
+ {
+  "id": "xp0150",
+  "w": "Congratulations",
+  "pos": "expr.",
+  "ko": "축하해요",
+  "ex": "Congratulations on your new baby!",
+  "exKo": "아기 태어난 거 축하해요!",
+  "order": [
+   "[축하해요]",
+   "당신의 새 아기를"
+  ],
+  "set": "expression",
+  "rank": 150,
+  "tag": "polite",
+  "note": "Congratulations on ~: ~을 축하해요; 항상 s를 붙임"
+ }
+]

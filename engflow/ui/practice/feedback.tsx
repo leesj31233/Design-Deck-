@@ -8,7 +8,7 @@ import { AnswerHighlight, BUCKET_COLOR, CATEGORY_KO, DiffLine, MeaningCheckList,
 import type { GuideTab } from "../guide";
 import type { Celebration } from "../../core/celebration";
 import { CelebrationBanner } from "../celebrate";
-import { SpeakButton } from "../speech";
+import { ListenText } from "../speech";
 
 /** Weights shown next to each rubric meter (same as SCORE_WEIGHTS in the evaluator). */
 const WEIGHT_LABEL = { grammar: "55%", meaning: "35%", organization: "10%" } as const;
@@ -173,12 +173,9 @@ export function FeedbackPanel({
           <div className="p-4 md:p-5">
             <div className="flex items-center justify-between gap-2">
               <Eyebrow>원어민이 회의에서 자주 쓰는 표현</Eyebrow>
-              <span className="flex items-center gap-0.5">
-                <SpeakButton text={e.recommended} slow={slowSpeech} label="추천 문장 읽어 주기" />
-                <CopyButton text={e.recommended} />
-              </span>
+              <CopyButton text={e.recommended} />
             </div>
-            <p className="ef-en mt-2 text-[17px] font-medium leading-7">{e.recommended}</p>
+            <ListenText text={e.recommended} label="추천 문장" size="lg" className="mt-1 font-medium" />
             {question.expression ? (
               <p className="mt-2 flex flex-wrap items-baseline gap-x-2 text-[13px]">
                 <Tag tone="accent" className="rounded-md px-1.5 text-[10px]">핵심 표현</Tag>
@@ -197,13 +194,13 @@ export function FeedbackPanel({
                   <motion.div initial={reduced ? false : { height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={reduced ? undefined : { height: 0, opacity: 0 }} className="overflow-hidden">
                     <div className="space-y-2 pt-2">
                       {e.advanced ? (
-                        <p className="ef-en text-[15px]">
-                          <Tag tone="accent" className="mr-2 rounded-md px-1.5 align-[1px] text-[10px]">고급 · 선택</Tag>
-                          {e.advanced}
-                        </p>
+                        <div>
+                          <Tag tone="accent" className="rounded-md px-1.5 text-[10px]">고급 · 선택</Tag>
+                          <ListenText text={e.advanced} label="고급 표현" />
+                        </div>
                       ) : null}
                       {e.alternatives.map((a) => (
-                        <p key={a} className="ef-en text-[15px] text-[var(--ef-ink-2)]">· {a}</p>
+                        <ListenText key={a} text={a} label="다른 표현" className="text-[var(--ef-ink-2)]" />
                       ))}
                     </div>
                   </motion.div>

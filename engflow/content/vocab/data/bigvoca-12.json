@@ -1,0 +1,4157 @@
+[
+ {
+  "id": "bv2751",
+  "w": "knight",
+  "pos": "n.",
+  "ko": "기사(騎士)",
+  "ex": "My son loves stories about knights.",
+  "f": "knights",
+  "exKo": "내 아들은 기사 이야기를 아주 좋아한다.",
+  "order": [
+   "내 아들은",
+   "아주 좋아한다",
+   "이야기를",
+   "[기사]들에 관한"
+  ],
+  "set": "bigvoca",
+  "rank": 2751,
+  "tag": "family"
+ },
+ {
+  "id": "bv2752",
+  "w": "indispensable",
+  "pos": "adj.",
+  "ko": "없어서는 안 될",
+  "ex": "She is indispensable to our team.",
+  "exKo": "그녀는 우리 팀에 없어서는 안 될 사람이다.",
+  "order": [
+   "그녀는",
+   "~이다",
+   "[없어서는 안 될]",
+   "우리 팀에"
+  ],
+  "set": "bigvoca",
+  "rank": 2752,
+  "tag": "work"
+ },
+ {
+  "id": "bv2753",
+  "w": "overlap",
+  "pos": "v. / n.",
+  "ko": "겹치다; 중복",
+  "ex": "The two meetings overlap, so I can't go to both.",
+  "exKo": "두 회의가 겹쳐서 둘 다 갈 수 없다.",
+  "order": [
+   "두 회의가",
+   "[겹친다]",
+   "그래서 나는 둘 다 갈 수 없다"
+  ],
+  "set": "bigvoca",
+  "rank": 2753,
+  "tag": "meeting"
+ },
+ {
+  "id": "bv2754",
+  "w": "exempt",
+  "pos": "adj.",
+  "ko": "면제된",
+  "ex": "Small companies are exempt from this tax.",
+  "exKo": "작은 회사는 이 세금이 면제된다.",
+  "order": [
+   "작은 회사들은",
+   "~이다",
+   "[면제된]",
+   "이 세금에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2754,
+  "tag": "money"
+ },
+ {
+  "id": "bv2755",
+  "w": "ambiguous",
+  "pos": "adj.",
+  "ko": "애매한; 모호한",
+  "ex": "The instructions are ambiguous, so please clarify.",
+  "exKo": "지시가 애매하니 명확히 해 주세요.",
+  "order": [
+   "지시가",
+   "~이다",
+   "[애매한]",
+   "그러니 명확히 해 주세요"
+  ],
+  "set": "bigvoca",
+  "rank": 2755,
+  "tag": "work"
+ },
+ {
+  "id": "bv2756",
+  "w": "part-time",
+  "pos": "adj. / adv.",
+  "ko": "시간제의; 파트타임으로",
+  "ex": "My wife works part-time at a bakery.",
+  "exKo": "아내는 빵집에서 파트타임으로 일한다.",
+  "order": [
+   "아내는",
+   "일한다",
+   "[시간제로]",
+   "빵집에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2756,
+  "tag": "work"
+ },
+ {
+  "id": "bv2757",
+  "w": "corridor",
+  "pos": "n.",
+  "ko": "복도",
+  "ex": "The meeting room is at the end of the corridor.",
+  "exKo": "회의실은 복도 끝에 있다.",
+  "order": [
+   "회의실은",
+   "있다",
+   "끝에",
+   "[복도]의"
+  ],
+  "set": "bigvoca",
+  "rank": 2757,
+  "tag": "work"
+ },
+ {
+  "id": "bv2758",
+  "w": "carpet",
+  "pos": "n.",
+  "ko": "카펫",
+  "ex": "I spilled coffee on the carpet.",
+  "exKo": "나는 카펫에 커피를 쏟았다.",
+  "order": [
+   "나는",
+   "쏟았다",
+   "커피를",
+   "[카펫]에"
+  ],
+  "set": "bigvoca",
+  "rank": 2758,
+  "tag": "home"
+ },
+ {
+  "id": "bv2759",
+  "w": "bin",
+  "pos": "n.",
+  "ko": "쓰레기통; 통",
+  "ex": "Throw the paper in the recycling bin.",
+  "exKo": "종이는 재활용 통에 버려라.",
+  "order": [
+   "버려라",
+   "종이를",
+   "재활용 [통]에"
+  ],
+  "set": "bigvoca",
+  "rank": 2759,
+  "tag": "home"
+ },
+ {
+  "id": "bv2760",
+  "w": "irony",
+  "pos": "n.",
+  "ko": "아이러니; 반어",
+  "ex": "The irony is that the safety officer got hurt.",
+  "exKo": "아이러니하게도 안전 담당자가 다쳤다.",
+  "order": [
+   "[아이러니]는",
+   "~이다",
+   "안전 담당자가 다쳤다는 것"
+  ],
+  "set": "bigvoca",
+  "rank": 2760,
+  "tag": "work"
+ },
+ {
+  "id": "bv2761",
+  "w": "alternate",
+  "pos": "v. / adj.",
+  "ko": "번갈아 하다; 교대의",
+  "ex": "We alternate night shifts every week.",
+  "exKo": "우리는 매주 야간 근무를 번갈아 한다.",
+  "order": [
+   "우리는",
+   "[번갈아 한다]",
+   "야간 근무를",
+   "매주"
+  ],
+  "set": "bigvoca",
+  "rank": 2761,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2762",
+  "w": "metabolic",
+  "pos": "adj.",
+  "ko": "신진대사의",
+  "ex": "Exercise raises your metabolic rate.",
+  "exKo": "운동은 신진대사율을 높인다.",
+  "order": [
+   "운동은",
+   "높인다",
+   "당신의 [신진대사]율을"
+  ],
+  "set": "bigvoca",
+  "rank": 2762,
+  "tag": "health"
+ },
+ {
+  "id": "bv2763",
+  "w": "breed",
+  "pos": "v. / n.",
+  "ko": "번식하다; 품종",
+  "ex": "What breed is your dog?",
+  "exKo": "당신 개는 무슨 품종이에요?",
+  "order": [
+   "무슨 [품종]인가요",
+   "당신의 개는"
+  ],
+  "set": "bigvoca",
+  "rank": 2763,
+  "tag": "home"
+ },
+ {
+  "id": "bv2764",
+  "w": "leap",
+  "pos": "v. / n.",
+  "ko": "뛰다; 도약",
+  "ex": "The cat leaped onto the table.",
+  "f": "leaped",
+  "exKo": "고양이가 탁자 위로 뛰어올랐다.",
+  "order": [
+   "고양이가",
+   "[뛰어올랐다]",
+   "탁자 위로"
+  ],
+  "set": "bigvoca",
+  "rank": 2764,
+  "tag": "home"
+ },
+ {
+  "id": "bv2765",
+  "w": "civilize",
+  "pos": "v.",
+  "ko": "문명화하다; 교화하다",
+  "ex": "Rome tried to civilize the people it ruled.",
+  "exKo": "로마는 지배한 사람들을 문명화하려 했다.",
+  "order": [
+   "로마는",
+   "노력했다",
+   "[문명화하려고]",
+   "그것이 지배한 사람들을"
+  ],
+  "set": "bigvoca",
+  "rank": 2765
+ },
+ {
+  "id": "bv2766",
+  "w": "comprehend",
+  "pos": "v.",
+  "ko": "이해하다",
+  "ex": "I could not comprehend his long email.",
+  "exKo": "나는 그의 긴 이메일을 이해할 수 없었다.",
+  "order": [
+   "나는",
+   "[이해할] 수 없었다",
+   "그의 긴 이메일을"
+  ],
+  "set": "bigvoca",
+  "rank": 2766,
+  "tag": "email"
+ },
+ {
+  "id": "bv2767",
+  "w": "sauce",
+  "pos": "n.",
+  "ko": "소스",
+  "ex": "Do you want more sauce on your chicken?",
+  "exKo": "치킨에 소스 더 드릴까요?",
+  "order": [
+   "원하세요",
+   "더 많은 [소스]를",
+   "당신의 치킨에"
+  ],
+  "set": "bigvoca",
+  "rank": 2767,
+  "tag": "food"
+ },
+ {
+  "id": "bv2768",
+  "w": "exaggerate",
+  "pos": "v.",
+  "ko": "과장하다",
+  "ex": "Don't exaggerate the problem in your report.",
+  "exKo": "보고서에서 문제를 과장하지 마라.",
+  "order": [
+   "[과장하지] 마라",
+   "문제를",
+   "너의 보고서에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2768,
+  "tag": "work"
+ },
+ {
+  "id": "bv2769",
+  "w": "stimulate",
+  "pos": "v.",
+  "ko": "자극하다; 활성화하다",
+  "ex": "Lower prices will stimulate sales.",
+  "exKo": "더 낮은 가격이 판매를 활성화할 것이다.",
+  "order": [
+   "더 낮은 가격이",
+   "[활성화할] 것이다",
+   "판매를"
+  ],
+  "set": "bigvoca",
+  "rank": 2769,
+  "tag": "business"
+ },
+ {
+  "id": "bv2770",
+  "w": "intuition",
+  "pos": "n.",
+  "ko": "직관; 직감",
+  "ex": "Sometimes you must trust your intuition.",
+  "exKo": "때로는 직감을 믿어야 한다.",
+  "order": [
+   "때로는",
+   "당신은",
+   "믿어야 한다",
+   "당신의 [직감]을"
+  ],
+  "set": "bigvoca",
+  "rank": 2770
+ },
+ {
+  "id": "bv2771",
+  "w": "muscular",
+  "pos": "adj.",
+  "ko": "근육의; 근육질의",
+  "ex": "I have muscular pain in my back.",
+  "exKo": "나는 등에 근육통이 있다.",
+  "order": [
+   "나는",
+   "가지고 있다",
+   "[근육]통을",
+   "내 등에"
+  ],
+  "set": "bigvoca",
+  "rank": 2771,
+  "tag": "health"
+ },
+ {
+  "id": "bv2772",
+  "w": "landlord",
+  "pos": "n.",
+  "ko": "집주인",
+  "ex": "Our landlord will fix the heater tomorrow.",
+  "exKo": "집주인이 내일 히터를 고쳐 줄 것이다.",
+  "order": [
+   "우리 [집주인]이",
+   "고칠 것이다",
+   "히터를",
+   "내일"
+  ],
+  "set": "bigvoca",
+  "rank": 2772,
+  "tag": "home"
+ },
+ {
+  "id": "bv2773",
+  "w": "nonsense",
+  "pos": "n.",
+  "ko": "말도 안 되는 소리",
+  "ex": "That idea is total nonsense.",
+  "exKo": "그 생각은 완전히 말도 안 된다.",
+  "order": [
+   "그 생각은",
+   "~이다",
+   "완전한 [말도 안 되는 소리]"
+  ],
+  "set": "bigvoca",
+  "rank": 2773
+ },
+ {
+  "id": "bv2774",
+  "w": "halt",
+  "pos": "v. / n.",
+  "ko": "멈추다; 중단",
+  "ex": "We halted the line to fix the leak.",
+  "f": "halted",
+  "exKo": "우리는 누출을 고치려고 라인을 멈췄다.",
+  "order": [
+   "우리는",
+   "[멈췄다]",
+   "라인을",
+   "누출을 고치려고"
+  ],
+  "set": "bigvoca",
+  "rank": 2774,
+  "tag": "plant",
+  "note": "come to a halt = 멈추다"
+ },
+ {
+  "id": "bv2775",
+  "w": "diamond",
+  "pos": "n.",
+  "ko": "다이아몬드; 마름모",
+  "ex": "She got a diamond ring from her husband.",
+  "exKo": "그녀는 남편에게 다이아몬드 반지를 받았다.",
+  "order": [
+   "그녀는",
+   "받았다",
+   "[다이아몬드] 반지를",
+   "그녀의 남편에게서"
+  ],
+  "set": "bigvoca",
+  "rank": 2775,
+  "tag": "family"
+ },
+ {
+  "id": "bv2776",
+  "w": "noun",
+  "pos": "n.",
+  "ko": "명사",
+  "ex": "A noun is a word for a person or a thing.",
+  "exKo": "명사는 사람이나 사물을 나타내는 단어이다.",
+  "order": [
+   "[명사]는",
+   "~이다",
+   "단어",
+   "사람이나 사물을 위한"
+  ],
+  "set": "bigvoca",
+  "rank": 2776
+ },
+ {
+  "id": "bv2777",
+  "w": "kidney",
+  "pos": "n.",
+  "ko": "신장; 콩팥",
+  "ex": "Drink water to keep your kidneys healthy.",
+  "f": "kidneys",
+  "exKo": "신장을 건강하게 유지하려면 물을 마셔라.",
+  "order": [
+   "마셔라",
+   "물을",
+   "유지하려면",
+   "너의 [신장]을 건강하게"
+  ],
+  "set": "bigvoca",
+  "rank": 2777,
+  "tag": "health"
+ },
+ {
+  "id": "bv2778",
+  "w": "resemble",
+  "pos": "v.",
+  "ko": "닮다",
+  "ex": "My son resembles his grandfather.",
+  "f": "resembles",
+  "exKo": "내 아들은 할아버지를 닮았다.",
+  "order": [
+   "내 아들은",
+   "[닮았다]",
+   "그의 할아버지를"
+  ],
+  "set": "bigvoca",
+  "rank": 2778,
+  "tag": "family"
+ },
+ {
+  "id": "bv2779",
+  "w": "redemption",
+  "pos": "n.",
+  "ko": "구원; (상품권) 교환",
+  "ex": "The movie is a story of redemption.",
+  "exKo": "그 영화는 구원에 관한 이야기다.",
+  "order": [
+   "그 영화는",
+   "~이다",
+   "이야기",
+   "[구원]의"
+  ],
+  "set": "bigvoca",
+  "rank": 2779
+ },
+ {
+  "id": "bv2780",
+  "w": "chase",
+  "pos": "v.",
+  "ko": "쫓다; 독촉하다",
+  "ex": "I had to chase the vendor for the invoice.",
+  "exKo": "나는 송장 때문에 업체를 계속 독촉해야 했다.",
+  "order": [
+   "나는",
+   "[독촉해야] 했다",
+   "업체를",
+   "송장을 위해"
+  ],
+  "set": "bigvoca",
+  "rank": 2780,
+  "tag": "business"
+ },
+ {
+  "id": "bv2781",
+  "w": "sociology",
+  "pos": "n.",
+  "ko": "사회학",
+  "ex": "My cousin teaches sociology at a university.",
+  "exKo": "내 사촌은 대학에서 사회학을 가르친다.",
+  "order": [
+   "내 사촌은",
+   "가르친다",
+   "[사회학]을",
+   "대학에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2781
+ },
+ {
+  "id": "bv2782",
+  "w": "pet",
+  "pos": "n.",
+  "ko": "애완동물",
+  "ex": "Do you have any pets at home?",
+  "f": "pets",
+  "exKo": "집에 애완동물 있어요?",
+  "order": [
+   "당신은",
+   "가지고 있나요",
+   "[애완동물]을",
+   "집에"
+  ],
+  "set": "bigvoca",
+  "rank": 2782,
+  "tag": "home"
+ },
+ {
+  "id": "bv2783",
+  "w": "tap",
+  "pos": "n. / v.",
+  "ko": "수도꼭지; 가볍게 두드리다",
+  "ex": "Turn off the tap while you brush your teeth.",
+  "exKo": "이를 닦는 동안 수도꼭지를 잠가라.",
+  "order": [
+   "잠가라",
+   "[수도꼭지]를",
+   "이를 닦는 동안"
+  ],
+  "set": "bigvoca",
+  "rank": 2783,
+  "tag": "home",
+  "note": "tap water = 수돗물"
+ },
+ {
+  "id": "bv2784",
+  "w": "lawn",
+  "pos": "n.",
+  "ko": "잔디밭",
+  "ex": "My father mows the lawn every Sunday.",
+  "exKo": "아버지는 매주 일요일에 잔디를 깎으신다.",
+  "order": [
+   "아버지는",
+   "깎으신다",
+   "[잔디밭]을",
+   "매주 일요일"
+  ],
+  "set": "bigvoca",
+  "rank": 2784,
+  "tag": "home"
+ },
+ {
+  "id": "bv2785",
+  "w": "simultaneous",
+  "pos": "adj.",
+  "ko": "동시의",
+  "ex": "We need simultaneous translation for the meeting.",
+  "exKo": "회의에 동시통역이 필요하다.",
+  "order": [
+   "우리는",
+   "필요하다",
+   "[동시] 통역이",
+   "회의를 위해"
+  ],
+  "set": "bigvoca",
+  "rank": 2785,
+  "tag": "meeting"
+ },
+ {
+  "id": "bv2786",
+  "w": "qualify",
+  "pos": "v.",
+  "ko": "자격을 얻다",
+  "ex": "You qualify for a discount as a member.",
+  "exKo": "회원이시면 할인 자격이 됩니다.",
+  "order": [
+   "당신은",
+   "[자격이 된다]",
+   "할인에",
+   "회원으로서"
+  ],
+  "set": "bigvoca",
+  "rank": 2786,
+  "tag": "shopping",
+  "note": "qualify for + 명사"
+ },
+ {
+  "id": "bv2787",
+  "w": "persecute",
+  "pos": "v.",
+  "ko": "박해하다",
+  "ex": "The group was persecuted for its religion.",
+  "f": "persecuted",
+  "exKo": "그 집단은 종교 때문에 박해를 받았다.",
+  "order": [
+   "그 집단은",
+   "[박해받았다]",
+   "종교 때문에"
+  ],
+  "set": "bigvoca",
+  "rank": 2787
+ },
+ {
+  "id": "bv2788",
+  "w": "prophecy",
+  "pos": "n.",
+  "ko": "예언",
+  "ex": "The old prophecy came true.",
+  "exKo": "그 오래된 예언이 실현되었다.",
+  "order": [
+   "그 오래된 [예언]이",
+   "실현되었다"
+  ],
+  "set": "bigvoca",
+  "rank": 2788
+ },
+ {
+  "id": "bv2789",
+  "w": "harbor",
+  "pos": "n.",
+  "ko": "항구",
+  "ex": "The ship is in the harbor now.",
+  "exKo": "그 배는 지금 항구에 있다.",
+  "order": [
+   "그 배는",
+   "있다",
+   "[항구]에",
+   "지금"
+  ],
+  "set": "bigvoca",
+  "rank": 2789,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2790",
+  "w": "reverence",
+  "pos": "n.",
+  "ko": "경외; 존경",
+  "ex": "The people spoke of the old king with reverence.",
+  "exKo": "사람들은 옛 왕을 존경심을 담아 이야기했다.",
+  "order": [
+   "사람들은",
+   "이야기했다",
+   "옛 왕에 대해",
+   "[존경]을 담아"
+  ],
+  "set": "bigvoca",
+  "rank": 2790
+ },
+ {
+  "id": "bv2791",
+  "w": "delicious",
+  "pos": "adj.",
+  "ko": "맛있는",
+  "ex": "This kimchi stew is delicious.",
+  "exKo": "이 김치찌개는 맛있다.",
+  "order": [
+   "이 김치찌개는",
+   "~이다",
+   "[맛있는]"
+  ],
+  "set": "bigvoca",
+  "rank": 2791,
+  "tag": "food"
+ },
+ {
+  "id": "bv2792",
+  "w": "biography",
+  "pos": "n.",
+  "ko": "전기(傳記)",
+  "ex": "I am reading a biography of Steve Jobs.",
+  "exKo": "나는 스티브 잡스의 전기를 읽고 있다.",
+  "order": [
+   "나는",
+   "읽고 있다",
+   "[전기]를",
+   "스티브 잡스의"
+  ],
+  "set": "bigvoca",
+  "rank": 2792
+ },
+ {
+  "id": "bv2793",
+  "w": "liquor",
+  "pos": "n.",
+  "ko": "술; 독주",
+  "ex": "This store does not sell liquor.",
+  "exKo": "이 가게는 술을 팔지 않는다.",
+  "order": [
+   "이 가게는",
+   "팔지 않는다",
+   "[술]을"
+  ],
+  "set": "bigvoca",
+  "rank": 2793,
+  "tag": "shopping"
+ },
+ {
+  "id": "bv2794",
+  "w": "lofty",
+  "pos": "adj.",
+  "ko": "높은; 고상한",
+  "ex": "The company has lofty goals for next year.",
+  "exKo": "회사는 내년에 대한 높은 목표를 가지고 있다.",
+  "order": [
+   "회사는",
+   "가지고 있다",
+   "[높은] 목표를",
+   "내년을 위한"
+  ],
+  "set": "bigvoca",
+  "rank": 2794,
+  "tag": "business"
+ },
+ {
+  "id": "bv2795",
+  "w": "mob",
+  "pos": "n.",
+  "ko": "군중; 폭도",
+  "ex": "An angry mob gathered outside the office.",
+  "exKo": "화난 군중이 사무실 밖에 모였다.",
+  "order": [
+   "화난 [군중]이",
+   "모였다",
+   "사무실 밖에"
+  ],
+  "set": "bigvoca",
+  "rank": 2795
+ },
+ {
+  "id": "bv2796",
+  "w": "colleague",
+  "pos": "n.",
+  "ko": "동료",
+  "ex": "I had lunch with a colleague today.",
+  "exKo": "나는 오늘 동료와 점심을 먹었다.",
+  "order": [
+   "나는",
+   "먹었다",
+   "점심을",
+   "[동료]와",
+   "오늘"
+  ],
+  "set": "bigvoca",
+  "rank": 2796,
+  "tag": "work"
+ },
+ {
+  "id": "bv2797",
+  "w": "obstacle",
+  "pos": "n.",
+  "ko": "장애물",
+  "ex": "Cost is the biggest obstacle to this plan.",
+  "exKo": "비용이 이 계획의 가장 큰 장애물이다.",
+  "order": [
+   "비용이",
+   "~이다",
+   "가장 큰 [장애물]",
+   "이 계획에"
+  ],
+  "set": "bigvoca",
+  "rank": 2797,
+  "tag": "work"
+ },
+ {
+  "id": "bv2798",
+  "w": "fog",
+  "pos": "n.",
+  "ko": "안개",
+  "ex": "The flight was late because of fog.",
+  "exKo": "안개 때문에 비행기가 늦었다.",
+  "order": [
+   "비행기가",
+   "늦었다",
+   "[안개] 때문에"
+  ],
+  "set": "bigvoca",
+  "rank": 2798,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2799",
+  "w": "agony",
+  "pos": "n.",
+  "ko": "극심한 고통",
+  "ex": "He was in agony after he broke his leg.",
+  "exKo": "그는 다리가 부러진 후 극심한 고통 속에 있었다.",
+  "order": [
+   "그는",
+   "~에 있었다",
+   "[극심한 고통]",
+   "다리가 부러진 후"
+  ],
+  "set": "bigvoca",
+  "rank": 2799,
+  "tag": "health"
+ },
+ {
+  "id": "bv2800",
+  "w": "folly",
+  "pos": "n.",
+  "ko": "어리석음",
+  "ex": "It would be folly to skip the safety check.",
+  "exKo": "안전 점검을 건너뛰는 것은 어리석은 일일 것이다.",
+  "order": [
+   "~일 것이다",
+   "[어리석음]",
+   "안전 점검을 건너뛰는 것은"
+  ],
+  "set": "bigvoca",
+  "rank": 2800,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2801",
+  "w": "mist",
+  "pos": "n.",
+  "ko": "엷은 안개; 분무",
+  "ex": "The lake was covered in morning mist.",
+  "exKo": "호수는 아침 안개로 덮여 있었다.",
+  "order": [
+   "호수는",
+   "덮여 있었다",
+   "아침 [안개]로"
+  ],
+  "set": "bigvoca",
+  "rank": 2801,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2802",
+  "w": "conspicuous",
+  "pos": "adj.",
+  "ko": "눈에 잘 띄는",
+  "ex": "Put the sign in a conspicuous place.",
+  "exKo": "표지판을 눈에 잘 띄는 곳에 두어라.",
+  "order": [
+   "두어라",
+   "표지판을",
+   "[눈에 잘 띄는] 곳에"
+  ],
+  "set": "bigvoca",
+  "rank": 2802,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2803",
+  "w": "conceal",
+  "pos": "v.",
+  "ko": "숨기다; 감추다",
+  "ex": "Never conceal an accident from your manager.",
+  "exKo": "사고를 절대 관리자에게 숨기지 마라.",
+  "order": [
+   "절대 [숨기지] 마라",
+   "사고를",
+   "너의 관리자에게서"
+  ],
+  "set": "bigvoca",
+  "rank": 2803,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2804",
+  "w": "gown",
+  "pos": "n.",
+  "ko": "가운; 드레스",
+  "ex": "The patient wore a hospital gown.",
+  "exKo": "그 환자는 병원 가운을 입었다.",
+  "order": [
+   "그 환자는",
+   "입었다",
+   "병원 [가운]을"
+  ],
+  "set": "bigvoca",
+  "rank": 2804,
+  "tag": "health"
+ },
+ {
+  "id": "bv2805",
+  "w": "shy",
+  "pos": "adj.",
+  "ko": "수줍은",
+  "ex": "My daughter is shy with new people.",
+  "exKo": "내 딸은 낯선 사람 앞에서 수줍어한다.",
+  "order": [
+   "내 딸은",
+   "~이다",
+   "[수줍은]",
+   "새로운 사람들에게"
+  ],
+  "set": "bigvoca",
+  "rank": 2805,
+  "tag": "family"
+ },
+ {
+  "id": "bv2806",
+  "w": "furious",
+  "pos": "adj.",
+  "ko": "몹시 화난",
+  "ex": "The client was furious about the delay.",
+  "exKo": "고객은 지연에 몹시 화가 났다.",
+  "order": [
+   "고객은",
+   "~였다",
+   "[몹시 화난]",
+   "지연에 대해"
+  ],
+  "set": "bigvoca",
+  "rank": 2806,
+  "tag": "business"
+ },
+ {
+  "id": "bv2807",
+  "w": "awe",
+  "pos": "n.",
+  "ko": "경외감",
+  "ex": "We looked at the mountains in awe.",
+  "exKo": "우리는 경외감에 차서 산을 바라보았다.",
+  "order": [
+   "우리는",
+   "바라보았다",
+   "산을",
+   "[경외감] 속에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2807,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2808",
+  "w": "bundle",
+  "pos": "n.",
+  "ko": "묶음; 꾸러미",
+  "ex": "Tie the cables in a bundle.",
+  "exKo": "케이블을 한 묶음으로 묶어라.",
+  "order": [
+   "묶어라",
+   "케이블을",
+   "한 [묶음]으로"
+  ],
+  "set": "bigvoca",
+  "rank": 2808,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2809",
+  "w": "erosion",
+  "pos": "n.",
+  "ko": "침식; 부식",
+  "ex": "We see erosion inside the old pipe.",
+  "exKo": "오래된 배관 안쪽에서 침식이 보인다.",
+  "order": [
+   "우리는",
+   "본다",
+   "[침식]을",
+   "오래된 배관 안에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2809,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2810",
+  "w": "admire",
+  "pos": "v.",
+  "ko": "존경하다; 감탄하다",
+  "ex": "I really admire my team leader.",
+  "exKo": "나는 우리 팀장님을 정말 존경한다.",
+  "order": [
+   "나는",
+   "정말 [존경한다]",
+   "우리 팀장님을"
+  ],
+  "set": "bigvoca",
+  "rank": 2810,
+  "tag": "work"
+ },
+ {
+  "id": "bv2811",
+  "w": "tooth",
+  "pos": "n.",
+  "ko": "이; 치아",
+  "ex": "I have a bad tooth, so I can't eat ice.",
+  "exKo": "이가 안 좋아서 얼음을 못 먹는다.",
+  "order": [
+   "나는",
+   "가지고 있다",
+   "나쁜 [이]를",
+   "그래서 얼음을 먹을 수 없다"
+  ],
+  "set": "bigvoca",
+  "rank": 2811,
+  "tag": "health",
+  "note": "복수형 teeth"
+ },
+ {
+  "id": "bv2812",
+  "w": "hedge",
+  "pos": "n. / v.",
+  "ko": "산울타리; (위험을) 피하다",
+  "ex": "We cut the hedge in front of the house.",
+  "exKo": "우리는 집 앞 산울타리를 다듬었다.",
+  "order": [
+   "우리는",
+   "다듬었다",
+   "[산울타리]를",
+   "집 앞의"
+  ],
+  "set": "bigvoca",
+  "rank": 2812,
+  "tag": "home"
+ },
+ {
+  "id": "bv2813",
+  "w": "approve",
+  "pos": "v.",
+  "ko": "승인하다; 찬성하다",
+  "ex": "My manager approved my vacation.",
+  "f": "approved",
+  "exKo": "매니저가 내 휴가를 승인했다.",
+  "order": [
+   "매니저가",
+   "[승인했다]",
+   "내 휴가를"
+  ],
+  "set": "bigvoca",
+  "rank": 2813,
+  "tag": "work"
+ },
+ {
+  "id": "bv2814",
+  "w": "nephew",
+  "pos": "n.",
+  "ko": "조카(남)",
+  "ex": "My nephew starts school this year.",
+  "exKo": "내 조카는 올해 학교에 입학한다.",
+  "order": [
+   "내 [조카]는",
+   "시작한다",
+   "학교를",
+   "올해"
+  ],
+  "set": "bigvoca",
+  "rank": 2814,
+  "tag": "family",
+  "note": "niece = 여자 조카"
+ },
+ {
+  "id": "bv2815",
+  "w": "partition",
+  "pos": "n.",
+  "ko": "칸막이; 분할",
+  "ex": "There is a glass partition between the desks.",
+  "exKo": "책상 사이에 유리 칸막이가 있다.",
+  "order": [
+   "~이 있다",
+   "유리 [칸막이]",
+   "책상 사이에"
+  ],
+  "set": "bigvoca",
+  "rank": 2815,
+  "tag": "work"
+ },
+ {
+  "id": "bv2816",
+  "w": "pistol",
+  "pos": "n.",
+  "ko": "권총",
+  "ex": "The police officer had a pistol.",
+  "exKo": "그 경찰관은 권총을 가지고 있었다.",
+  "order": [
+   "그 경찰관은",
+   "가지고 있었다",
+   "[권총]을"
+  ],
+  "set": "bigvoca",
+  "rank": 2816
+ },
+ {
+  "id": "bv2817",
+  "w": "trait",
+  "pos": "n.",
+  "ko": "특성; 특징",
+  "ex": "Patience is a good trait for an engineer.",
+  "exKo": "인내심은 엔지니어에게 좋은 특성이다.",
+  "order": [
+   "인내심은",
+   "~이다",
+   "좋은 [특성]",
+   "엔지니어에게"
+  ],
+  "set": "bigvoca",
+  "rank": 2817,
+  "tag": "work"
+ },
+ {
+  "id": "bv2818",
+  "w": "relax",
+  "pos": "v.",
+  "ko": "쉬다; 긴장을 풀다",
+  "ex": "I relax at home on weekends.",
+  "exKo": "나는 주말에 집에서 쉰다.",
+  "order": [
+   "나는",
+   "[쉰다]",
+   "집에서",
+   "주말에"
+  ],
+  "set": "bigvoca",
+  "rank": 2818,
+  "tag": "daily"
+ },
+ {
+  "id": "bv2819",
+  "w": "pious",
+  "pos": "adj.",
+  "ko": "경건한; 신앙심 깊은",
+  "ex": "My grandmother was a pious woman.",
+  "exKo": "우리 할머니는 신앙심 깊은 분이셨다.",
+  "order": [
+   "우리 할머니는",
+   "~였다",
+   "[신앙심 깊은] 여성"
+  ],
+  "set": "bigvoca",
+  "rank": 2819,
+  "tag": "family"
+ },
+ {
+  "id": "bv2820",
+  "w": "dominate",
+  "pos": "v.",
+  "ko": "지배하다; 우세하다",
+  "ex": "Two companies dominate this market.",
+  "exKo": "두 회사가 이 시장을 장악하고 있다.",
+  "order": [
+   "두 회사가",
+   "[지배한다]",
+   "이 시장을"
+  ],
+  "set": "bigvoca",
+  "rank": 2820,
+  "tag": "business"
+ },
+ {
+  "id": "bv2821",
+  "w": "fertile",
+  "pos": "adj.",
+  "ko": "비옥한; 생식력 있는",
+  "ex": "The soil here is very fertile.",
+  "exKo": "이곳 흙은 아주 비옥하다.",
+  "order": [
+   "흙은",
+   "이곳의",
+   "~이다",
+   "아주 [비옥한]"
+  ],
+  "set": "bigvoca",
+  "rank": 2821
+ },
+ {
+  "id": "bv2822",
+  "w": "demographic",
+  "pos": "adj. / n.",
+  "ko": "인구 통계의; 인구층",
+  "ex": "Our main demographic is people in their 30s.",
+  "exKo": "우리의 주요 고객층은 30대이다.",
+  "order": [
+   "우리의 주요 [인구층]은",
+   "~이다",
+   "30대의 사람들"
+  ],
+  "set": "bigvoca",
+  "rank": 2822,
+  "tag": "business"
+ },
+ {
+  "id": "bv2823",
+  "w": "coordinate",
+  "pos": "v.",
+  "ko": "조정하다; 조율하다",
+  "ex": "I will coordinate the schedule with the vendor.",
+  "exKo": "제가 업체와 일정을 조율하겠습니다.",
+  "order": [
+   "나는",
+   "[조율할] 것이다",
+   "일정을",
+   "업체와"
+  ],
+  "set": "bigvoca",
+  "rank": 2823,
+  "tag": "work"
+ },
+ {
+  "id": "bv2824",
+  "w": "grin",
+  "pos": "v. / n.",
+  "ko": "활짝 웃다",
+  "ex": "He grinned when he heard the good news.",
+  "f": "grinned",
+  "exKo": "그는 좋은 소식을 듣고 활짝 웃었다.",
+  "order": [
+   "그는",
+   "[활짝 웃었다]",
+   "그가 좋은 소식을 들었을 때"
+  ],
+  "set": "bigvoca",
+  "rank": 2824
+ },
+ {
+  "id": "bv2825",
+  "w": "tenant",
+  "pos": "n.",
+  "ko": "세입자",
+  "ex": "The new tenant moves in next week.",
+  "exKo": "새 세입자가 다음 주에 이사 온다.",
+  "order": [
+   "새 [세입자]가",
+   "이사 온다",
+   "다음 주에"
+  ],
+  "set": "bigvoca",
+  "rank": 2825,
+  "tag": "home",
+  "note": "↔ landlord(집주인)"
+ },
+ {
+  "id": "bv2826",
+  "w": "confront",
+  "pos": "v.",
+  "ko": "맞서다; 직면하다",
+  "ex": "We must confront the problem now.",
+  "exKo": "우리는 지금 그 문제에 맞서야 한다.",
+  "order": [
+   "우리는",
+   "[맞서야] 한다",
+   "그 문제에",
+   "지금"
+  ],
+  "set": "bigvoca",
+  "rank": 2826,
+  "tag": "work"
+ },
+ {
+  "id": "bv2827",
+  "w": "preach",
+  "pos": "v.",
+  "ko": "설교하다; 전도하다",
+  "ex": "The pastor preaches every Sunday.",
+  "f": "preaches",
+  "exKo": "그 목사님은 매주 일요일에 설교하신다.",
+  "order": [
+   "그 목사님은",
+   "[설교하신다]",
+   "매주 일요일"
+  ],
+  "set": "bigvoca",
+  "rank": 2827
+ },
+ {
+  "id": "bv2828",
+  "w": "blast",
+  "pos": "n. / v.",
+  "ko": "폭발; 강한 바람",
+  "ex": "The blast broke the windows.",
+  "exKo": "폭발로 창문이 깨졌다.",
+  "order": [
+   "그 [폭발]이",
+   "깼다",
+   "창문들을"
+  ],
+  "set": "bigvoca",
+  "rank": 2828,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2829",
+  "w": "haste",
+  "pos": "n.",
+  "ko": "서두름; 급함",
+  "ex": "Don't make decisions in haste.",
+  "exKo": "서둘러서 결정하지 마라.",
+  "order": [
+   "하지 마라",
+   "결정을",
+   "[서두름] 속에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2829,
+  "tag": "work"
+ },
+ {
+  "id": "bv2830",
+  "w": "spray",
+  "pos": "v. / n.",
+  "ko": "뿌리다; 분무",
+  "ex": "Spray water on the plants every morning.",
+  "exKo": "매일 아침 화초에 물을 뿌려라.",
+  "order": [
+   "[뿌려라]",
+   "물을",
+   "화초에",
+   "매일 아침"
+  ],
+  "set": "bigvoca",
+  "rank": 2830,
+  "tag": "home"
+ },
+ {
+  "id": "bv2831",
+  "w": "bronze",
+  "pos": "n.",
+  "ko": "청동; 동메달",
+  "ex": "He won a bronze medal in swimming.",
+  "exKo": "그는 수영에서 동메달을 땄다.",
+  "order": [
+   "그는",
+   "땄다",
+   "[동]메달을",
+   "수영에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2831
+ },
+ {
+  "id": "bv2832",
+  "w": "verify",
+  "pos": "v.",
+  "ko": "확인하다; 검증하다",
+  "ex": "Please verify the data before you send it.",
+  "exKo": "보내기 전에 데이터를 확인해 주세요.",
+  "order": [
+   "[확인해] 주세요",
+   "데이터를",
+   "보내기 전에"
+  ],
+  "set": "bigvoca",
+  "rank": 2832,
+  "tag": "work"
+ },
+ {
+  "id": "bv2833",
+  "w": "posture",
+  "pos": "n.",
+  "ko": "자세",
+  "ex": "Good posture helps your back.",
+  "exKo": "좋은 자세는 허리에 도움이 된다.",
+  "order": [
+   "좋은 [자세]는",
+   "도움이 된다",
+   "너의 허리에"
+  ],
+  "set": "bigvoca",
+  "rank": 2833,
+  "tag": "health"
+ },
+ {
+  "id": "bv2834",
+  "w": "exploit",
+  "pos": "v.",
+  "ko": "이용하다; 착취하다",
+  "ex": "We should exploit this chance to grow.",
+  "exKo": "우리는 성장하기 위해 이 기회를 이용해야 한다.",
+  "order": [
+   "우리는",
+   "[이용해야] 한다",
+   "이 기회를",
+   "성장하기 위해"
+  ],
+  "set": "bigvoca",
+  "rank": 2834,
+  "tag": "business"
+ },
+ {
+  "id": "bv2835",
+  "w": "deputy",
+  "pos": "n.",
+  "ko": "대리; 부-",
+  "ex": "She is the deputy manager of the plant.",
+  "exKo": "그녀는 공장 부관리자이다.",
+  "order": [
+   "그녀는",
+   "~이다",
+   "[부]관리자",
+   "공장의"
+  ],
+  "set": "bigvoca",
+  "rank": 2835,
+  "tag": "work"
+ },
+ {
+  "id": "bv2836",
+  "w": "wolf",
+  "pos": "n.",
+  "ko": "늑대",
+  "ex": "We heard a wolf in the forest.",
+  "exKo": "우리는 숲에서 늑대 소리를 들었다.",
+  "order": [
+   "우리는",
+   "들었다",
+   "[늑대]를",
+   "숲에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2836
+ },
+ {
+  "id": "bv2837",
+  "w": "breadth",
+  "pos": "n.",
+  "ko": "폭; 너비",
+  "ex": "Measure the length and breadth of the room.",
+  "exKo": "방의 길이와 폭을 재라.",
+  "order": [
+   "재라",
+   "길이와 [폭]을",
+   "방의"
+  ],
+  "set": "bigvoca",
+  "rank": 2837,
+  "tag": "home"
+ },
+ {
+  "id": "bv2838",
+  "w": "rebel",
+  "pos": "n. / v.",
+  "ko": "반역자; 반항하다",
+  "ex": "Teenagers often rebel against their parents.",
+  "exKo": "십대들은 종종 부모에게 반항한다.",
+  "order": [
+   "십대들은",
+   "종종 [반항한다]",
+   "그들의 부모에게"
+  ],
+  "set": "bigvoca",
+  "rank": 2838,
+  "tag": "family"
+ },
+ {
+  "id": "bv2839",
+  "w": "monument",
+  "pos": "n.",
+  "ko": "기념비; 기념물",
+  "ex": "We took pictures in front of the monument.",
+  "exKo": "우리는 기념비 앞에서 사진을 찍었다.",
+  "order": [
+   "우리는",
+   "찍었다",
+   "사진을",
+   "[기념비] 앞에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2839,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2840",
+  "w": "feeble",
+  "pos": "adj.",
+  "ko": "약한; 허약한",
+  "ex": "My grandfather is old and feeble now.",
+  "exKo": "할아버지는 이제 늙고 쇠약하시다.",
+  "order": [
+   "할아버지는",
+   "~이다",
+   "늙고 [허약한]",
+   "이제"
+  ],
+  "set": "bigvoca",
+  "rank": 2840,
+  "tag": "family"
+ },
+ {
+  "id": "bv2841",
+  "w": "conform",
+  "pos": "v.",
+  "ko": "따르다; 순응하다",
+  "ex": "All parts must conform to the standard.",
+  "exKo": "모든 부품은 표준을 따라야 한다.",
+  "order": [
+   "모든 부품은",
+   "[따라야] 한다",
+   "표준을"
+  ],
+  "set": "bigvoca",
+  "rank": 2841,
+  "tag": "plant",
+  "note": "conform to + 명사"
+ },
+ {
+  "id": "bv2842",
+  "w": "punish",
+  "pos": "v.",
+  "ko": "처벌하다; 벌주다",
+  "ex": "The school punished the boys for fighting.",
+  "f": "punished",
+  "exKo": "학교는 싸운 소년들을 처벌했다.",
+  "order": [
+   "학교는",
+   "[처벌했다]",
+   "소년들을",
+   "싸운 것에 대해"
+  ],
+  "set": "bigvoca",
+  "rank": 2842,
+  "tag": "family"
+ },
+ {
+  "id": "bv2843",
+  "w": "envy",
+  "pos": "n. / v.",
+  "ko": "부러움; 부러워하다",
+  "ex": "I envy people who speak English well.",
+  "exKo": "나는 영어를 잘하는 사람들이 부럽다.",
+  "order": [
+   "나는",
+   "[부러워한다]",
+   "사람들을",
+   "영어를 잘하는"
+  ],
+  "set": "bigvoca",
+  "rank": 2843,
+  "tag": "daily"
+ },
+ {
+  "id": "bv2844",
+  "w": "seize",
+  "pos": "v.",
+  "ko": "붙잡다; 압수하다",
+  "ex": "Seize the chance when it comes.",
+  "exKo": "기회가 오면 잡아라.",
+  "order": [
+   "[붙잡아라]",
+   "기회를",
+   "그것이 올 때"
+  ],
+  "set": "bigvoca",
+  "rank": 2844,
+  "tag": "work"
+ },
+ {
+  "id": "bv2845",
+  "w": "soap",
+  "pos": "n.",
+  "ko": "비누",
+  "ex": "Wash your hands with soap and water.",
+  "exKo": "비누와 물로 손을 씻어라.",
+  "order": [
+   "씻어라",
+   "너의 손을",
+   "[비누]와 물로"
+  ],
+  "set": "bigvoca",
+  "rank": 2845,
+  "tag": "health"
+ },
+ {
+  "id": "bv2846",
+  "w": "agitation",
+  "pos": "n.",
+  "ko": "교반; 동요",
+  "ex": "Agitation helps the powder mix with water.",
+  "exKo": "교반은 가루가 물과 섞이도록 돕는다.",
+  "order": [
+   "[교반]은",
+   "돕는다",
+   "가루가 물과 섞이도록"
+  ],
+  "set": "bigvoca",
+  "rank": 2846,
+  "tag": "plant",
+  "note": "agitator = 교반기"
+ },
+ {
+  "id": "bv2847",
+  "w": "affinity",
+  "pos": "n.",
+  "ko": "친밀감; 친화력",
+  "ex": "I feel an affinity with my new team.",
+  "exKo": "나는 새 팀에 친밀감을 느낀다.",
+  "order": [
+   "나는",
+   "느낀다",
+   "[친밀감]을",
+   "나의 새 팀과"
+  ],
+  "set": "bigvoca",
+  "rank": 2847,
+  "tag": "work"
+ },
+ {
+  "id": "bv2848",
+  "w": "reinforce",
+  "pos": "v.",
+  "ko": "강화하다; 보강하다",
+  "ex": "We reinforced the wall with steel bars.",
+  "f": "reinforced",
+  "exKo": "우리는 철근으로 벽을 보강했다.",
+  "order": [
+   "우리는",
+   "[보강했다]",
+   "벽을",
+   "철근으로"
+  ],
+  "set": "bigvoca",
+  "rank": 2848,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2849",
+  "w": "bargain",
+  "pos": "n. / v.",
+  "ko": "싼 물건; 흥정하다",
+  "ex": "This jacket was a real bargain.",
+  "exKo": "이 재킷은 정말 싸게 샀다.",
+  "order": [
+   "이 재킷은",
+   "~였다",
+   "진짜 [싼 물건]"
+  ],
+  "set": "bigvoca",
+  "rank": 2849,
+  "tag": "shopping"
+ },
+ {
+  "id": "bv2850",
+  "w": "borrow",
+  "pos": "v.",
+  "ko": "빌리다",
+  "ex": "Can I borrow your pen for a minute?",
+  "exKo": "펜 잠깐 빌릴 수 있을까요?",
+  "order": [
+   "내가",
+   "[빌릴] 수 있나요",
+   "당신의 펜을",
+   "잠깐"
+  ],
+  "set": "bigvoca",
+  "rank": 2850,
+  "tag": "daily",
+  "note": "borrow(빌리다) ↔ lend(빌려주다)"
+ },
+ {
+  "id": "bv2851",
+  "w": "tangible",
+  "pos": "adj.",
+  "ko": "실체가 있는; 명백한",
+  "ex": "We need tangible results this quarter.",
+  "exKo": "이번 분기에는 눈에 보이는 성과가 필요하다.",
+  "order": [
+   "우리는",
+   "필요하다",
+   "[실체가 있는] 결과가",
+   "이번 분기에"
+  ],
+  "set": "bigvoca",
+  "rank": 2851,
+  "tag": "business"
+ },
+ {
+  "id": "bv2852",
+  "w": "practitioner",
+  "pos": "n.",
+  "ko": "(의사·변호사 등) 개업자; 전문가",
+  "ex": "See a general practitioner for a check-up.",
+  "exKo": "건강 검진은 일반의에게 받아라.",
+  "order": [
+   "만나라",
+   "일반 [개업의]를",
+   "검진을 위해"
+  ],
+  "set": "bigvoca",
+  "rank": 2852,
+  "tag": "health"
+ },
+ {
+  "id": "bv2853",
+  "w": "warn",
+  "pos": "v.",
+  "ko": "경고하다; 주의를 주다",
+  "ex": "The sign warns people about the hot pipe.",
+  "f": "warns",
+  "exKo": "표지판은 뜨거운 배관에 대해 경고한다.",
+  "order": [
+   "표지판은",
+   "[경고한다]",
+   "사람들에게",
+   "뜨거운 배관에 대해"
+  ],
+  "set": "bigvoca",
+  "rank": 2853,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2854",
+  "w": "token",
+  "pos": "n.",
+  "ko": "표시; 토큰",
+  "ex": "Please accept this gift as a token of thanks.",
+  "exKo": "감사의 표시로 이 선물을 받아 주세요.",
+  "order": [
+   "받아 주세요",
+   "이 선물을",
+   "[표시]로",
+   "감사의"
+  ],
+  "set": "bigvoca",
+  "rank": 2854,
+  "tag": "daily"
+ },
+ {
+  "id": "bv2855",
+  "w": "quarrel",
+  "pos": "n. / v.",
+  "ko": "말다툼(하다)",
+  "ex": "My kids quarrel over the TV every night.",
+  "exKo": "우리 아이들은 매일 밤 TV 때문에 다툰다.",
+  "order": [
+   "우리 아이들은",
+   "[다툰다]",
+   "TV 때문에",
+   "매일 밤"
+  ],
+  "set": "bigvoca",
+  "rank": 2855,
+  "tag": "family"
+ },
+ {
+  "id": "bv2856",
+  "w": "potent",
+  "pos": "adj.",
+  "ko": "강력한; 효능 있는",
+  "ex": "This medicine is very potent.",
+  "exKo": "이 약은 효과가 매우 강하다.",
+  "order": [
+   "이 약은",
+   "~이다",
+   "매우 [강력한]"
+  ],
+  "set": "bigvoca",
+  "rank": 2856,
+  "tag": "health"
+ },
+ {
+  "id": "bv2857",
+  "w": "guardian",
+  "pos": "n.",
+  "ko": "보호자; 후견인",
+  "ex": "A child must come with a parent or guardian.",
+  "exKo": "아이는 부모나 보호자와 함께 와야 한다.",
+  "order": [
+   "아이는",
+   "와야 한다",
+   "부모나 [보호자]와 함께"
+  ],
+  "set": "bigvoca",
+  "rank": 2857,
+  "tag": "family"
+ },
+ {
+  "id": "bv2858",
+  "w": "outset",
+  "pos": "n.",
+  "ko": "시작; 처음",
+  "ex": "We planned the budget at the outset of the project.",
+  "exKo": "우리는 프로젝트 시작 단계에서 예산을 세웠다.",
+  "order": [
+   "우리는",
+   "세웠다",
+   "예산을",
+   "[시작] 단계에",
+   "프로젝트의"
+  ],
+  "set": "bigvoca",
+  "rank": 2858,
+  "tag": "work",
+  "note": "at the outset = 처음에"
+ },
+ {
+  "id": "bv2859",
+  "w": "hospitality",
+  "pos": "n.",
+  "ko": "환대; 접대",
+  "ex": "Thank you for your kind hospitality.",
+  "exKo": "따뜻한 환대에 감사드립니다.",
+  "order": [
+   "감사합니다",
+   "당신의 친절한 [환대]에"
+  ],
+  "set": "bigvoca",
+  "rank": 2859,
+  "tag": "email"
+ },
+ {
+  "id": "bv2860",
+  "w": "prevail",
+  "pos": "v.",
+  "ko": "우세하다; 이기다",
+  "ex": "In the end, common sense prevailed.",
+  "f": "prevailed",
+  "exKo": "결국 상식이 이겼다.",
+  "order": [
+   "결국",
+   "상식이",
+   "[이겼다]"
+  ],
+  "set": "bigvoca",
+  "rank": 2860
+ },
+ {
+  "id": "bv2861",
+  "w": "sore",
+  "pos": "adj.",
+  "ko": "아픈; 쓰린",
+  "ex": "My legs are sore after the hike.",
+  "exKo": "등산 후에 다리가 아프다.",
+  "order": [
+   "내 다리가",
+   "~이다",
+   "[아픈]",
+   "등산 후에"
+  ],
+  "set": "bigvoca",
+  "rank": 2861,
+  "tag": "health"
+ },
+ {
+  "id": "bv2862",
+  "w": "census",
+  "pos": "n.",
+  "ko": "인구 조사",
+  "ex": "The government does a census every five years.",
+  "exKo": "정부는 5년마다 인구 조사를 한다.",
+  "order": [
+   "정부는",
+   "한다",
+   "[인구 조사]를",
+   "5년마다"
+  ],
+  "set": "bigvoca",
+  "rank": 2862
+ },
+ {
+  "id": "bv2863",
+  "w": "duly",
+  "pos": "adv.",
+  "ko": "적절히; 정식으로",
+  "ex": "Your request has been duly noted.",
+  "exKo": "요청 사항은 잘 접수되었습니다.",
+  "order": [
+   "당신의 요청은",
+   "[정식으로]",
+   "기록되었다"
+  ],
+  "set": "bigvoca",
+  "rank": 2863,
+  "tag": "email",
+  "note": "격식체 이메일 표현"
+ },
+ {
+  "id": "bv2864",
+  "w": "heap",
+  "pos": "n.",
+  "ko": "더미",
+  "ex": "There is a heap of laundry on the bed.",
+  "exKo": "침대 위에 빨래 더미가 있다.",
+  "order": [
+   "~이 있다",
+   "[더미]",
+   "빨래의",
+   "침대 위에"
+  ],
+  "set": "bigvoca",
+  "rank": 2864,
+  "tag": "home"
+ },
+ {
+  "id": "bv2865",
+  "w": "drum",
+  "pos": "n.",
+  "ko": "드럼; 통",
+  "ex": "Store the oil in a steel drum.",
+  "exKo": "기름은 철제 드럼통에 보관하라.",
+  "order": [
+   "보관하라",
+   "기름을",
+   "철제 [드럼통]에"
+  ],
+  "set": "bigvoca",
+  "rank": 2865,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2866",
+  "w": "heal",
+  "pos": "v.",
+  "ko": "낫다; 치유하다",
+  "ex": "The cut on my hand healed quickly.",
+  "f": "healed",
+  "exKo": "손의 베인 상처가 빨리 나았다.",
+  "order": [
+   "베인 상처가",
+   "내 손의",
+   "[나았다]",
+   "빨리"
+  ],
+  "set": "bigvoca",
+  "rank": 2866,
+  "tag": "health"
+ },
+ {
+  "id": "bv2867",
+  "w": "basement",
+  "pos": "n.",
+  "ko": "지하실",
+  "ex": "We keep old boxes in the basement.",
+  "exKo": "우리는 지하실에 오래된 상자를 보관한다.",
+  "order": [
+   "우리는",
+   "보관한다",
+   "오래된 상자를",
+   "[지하실]에"
+  ],
+  "set": "bigvoca",
+  "rank": 2867,
+  "tag": "home"
+ },
+ {
+  "id": "bv2868",
+  "w": "deaf",
+  "pos": "adj.",
+  "ko": "귀가 먹은; 청각 장애가 있는",
+  "ex": "Wear ear plugs, or you may go deaf.",
+  "exKo": "귀마개를 껴라, 안 그러면 귀가 먹을 수 있다.",
+  "order": [
+   "껴라",
+   "귀마개를",
+   "안 그러면",
+   "당신은 될 수 있다",
+   "[귀가 먹은]"
+  ],
+  "set": "bigvoca",
+  "rank": 2868,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2869",
+  "w": "chip",
+  "pos": "n.",
+  "ko": "칩; 조각",
+  "ex": "The new car needs more computer chips.",
+  "f": "chips",
+  "exKo": "새 차에는 더 많은 컴퓨터 칩이 필요하다.",
+  "order": [
+   "새 차는",
+   "필요하다",
+   "더 많은 컴퓨터 [칩]이"
+  ],
+  "set": "bigvoca",
+  "rank": 2869,
+  "tag": "work",
+  "note": "chips = 감자칩"
+ },
+ {
+  "id": "bv2870",
+  "w": "fantastic",
+  "pos": "adj.",
+  "ko": "환상적인; 굉장한",
+  "ex": "The food at the hotel was fantastic.",
+  "exKo": "호텔 음식은 환상적이었다.",
+  "order": [
+   "음식은",
+   "호텔의",
+   "~였다",
+   "[환상적인]"
+  ],
+  "set": "bigvoca",
+  "rank": 2870,
+  "tag": "food"
+ },
+ {
+  "id": "bv2871",
+  "w": "perpendicular",
+  "pos": "adj.",
+  "ko": "수직의; 직각의",
+  "ex": "The pipe must be perpendicular to the floor.",
+  "exKo": "배관은 바닥과 수직이어야 한다.",
+  "order": [
+   "배관은",
+   "~이어야 한다",
+   "[수직인]",
+   "바닥에"
+  ],
+  "set": "bigvoca",
+  "rank": 2871,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2872",
+  "w": "symmetry",
+  "pos": "n.",
+  "ko": "대칭",
+  "ex": "The building has perfect symmetry.",
+  "exKo": "그 건물은 완벽한 대칭을 이룬다.",
+  "order": [
+   "그 건물은",
+   "가지고 있다",
+   "완벽한 [대칭]을"
+  ],
+  "set": "bigvoca",
+  "rank": 2872
+ },
+ {
+  "id": "bv2873",
+  "w": "shine",
+  "pos": "v.",
+  "ko": "빛나다; 비추다",
+  "ex": "The sun is shining today.",
+  "f": "shining",
+  "exKo": "오늘 해가 빛나고 있다.",
+  "order": [
+   "해가",
+   "[빛나고] 있다",
+   "오늘"
+  ],
+  "set": "bigvoca",
+  "rank": 2873,
+  "tag": "daily"
+ },
+ {
+  "id": "bv2874",
+  "w": "supplement",
+  "pos": "n. / v.",
+  "ko": "보충제; 보충하다",
+  "ex": "I take a vitamin supplement every day.",
+  "exKo": "나는 매일 비타민 보충제를 먹는다.",
+  "order": [
+   "나는",
+   "먹는다",
+   "비타민 [보충제]를",
+   "매일"
+  ],
+  "set": "bigvoca",
+  "rank": 2874,
+  "tag": "health"
+ },
+ {
+  "id": "bv2875",
+  "w": "closet",
+  "pos": "n.",
+  "ko": "벽장; 옷장",
+  "ex": "Hang your coat in the closet.",
+  "exKo": "코트를 옷장에 걸어라.",
+  "order": [
+   "걸어라",
+   "너의 코트를",
+   "[옷장]에"
+  ],
+  "set": "bigvoca",
+  "rank": 2875,
+  "tag": "home"
+ },
+ {
+  "id": "bv2876",
+  "w": "theft",
+  "pos": "n.",
+  "ko": "절도; 도난",
+  "ex": "Report any theft to security.",
+  "exKo": "도난 사건은 보안팀에 신고하라.",
+  "order": [
+   "신고하라",
+   "어떤 [도난]이든",
+   "보안팀에"
+  ],
+  "set": "bigvoca",
+  "rank": 2876,
+  "tag": "work"
+ },
+ {
+  "id": "bv2877",
+  "w": "install",
+  "pos": "v.",
+  "ko": "설치하다",
+  "ex": "The vendor will install the new pump on Monday.",
+  "exKo": "업체가 월요일에 새 펌프를 설치할 것이다.",
+  "order": [
+   "업체가",
+   "[설치할] 것이다",
+   "새 펌프를",
+   "월요일에"
+  ],
+  "set": "bigvoca",
+  "rank": 2877,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2878",
+  "w": "forum",
+  "pos": "n.",
+  "ko": "토론회; 포럼",
+  "ex": "I asked my question on an online forum.",
+  "exKo": "나는 온라인 포럼에 질문을 올렸다.",
+  "order": [
+   "나는",
+   "물었다",
+   "내 질문을",
+   "온라인 [포럼]에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2878,
+  "tag": "work"
+ },
+ {
+  "id": "bv2879",
+  "w": "intersection",
+  "pos": "n.",
+  "ko": "교차로",
+  "ex": "Turn right at the next intersection.",
+  "exKo": "다음 교차로에서 우회전하라.",
+  "order": [
+   "우회전하라",
+   "다음 [교차로]에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2879,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2880",
+  "w": "exterior",
+  "pos": "n. / adj.",
+  "ko": "외부(의); 외관",
+  "ex": "We painted the exterior of the house.",
+  "exKo": "우리는 집 외부를 칠했다.",
+  "order": [
+   "우리는",
+   "칠했다",
+   "[외부]를",
+   "집의"
+  ],
+  "set": "bigvoca",
+  "rank": 2880,
+  "tag": "home",
+  "note": "↔ interior"
+ },
+ {
+  "id": "bv2881",
+  "w": "exquisite",
+  "pos": "adj.",
+  "ko": "정교한; 매우 아름다운",
+  "ex": "The hotel has an exquisite garden.",
+  "exKo": "그 호텔에는 매우 아름다운 정원이 있다.",
+  "order": [
+   "그 호텔은",
+   "가지고 있다",
+   "[매우 아름다운] 정원을"
+  ],
+  "set": "bigvoca",
+  "rank": 2881,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2882",
+  "w": "juvenile",
+  "pos": "adj. / n.",
+  "ko": "청소년(의)",
+  "ex": "He works with juvenile offenders.",
+  "exKo": "그는 청소년 범죄자들과 함께 일한다.",
+  "order": [
+   "그는",
+   "일한다",
+   "[청소년] 범죄자들과"
+  ],
+  "set": "bigvoca",
+  "rank": 2882
+ },
+ {
+  "id": "bv2883",
+  "w": "boot",
+  "pos": "n. / v.",
+  "ko": "부츠; (컴퓨터를) 부팅하다",
+  "ex": "Wear safety boots in the plant.",
+  "f": "boots",
+  "exKo": "공장에서는 안전화를 신어라.",
+  "order": [
+   "신어라",
+   "안전 [부츠]를",
+   "공장에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2883,
+  "tag": "plant",
+  "note": "reboot = 재부팅하다"
+ },
+ {
+  "id": "bv2884",
+  "w": "plague",
+  "pos": "n. / v.",
+  "ko": "전염병; 괴롭히다",
+  "ex": "Problems have plagued this project from the start.",
+  "f": "plagued",
+  "exKo": "문제들이 처음부터 이 프로젝트를 괴롭혀 왔다.",
+  "order": [
+   "문제들이",
+   "[괴롭혀] 왔다",
+   "이 프로젝트를",
+   "처음부터"
+  ],
+  "set": "bigvoca",
+  "rank": 2884,
+  "tag": "work"
+ },
+ {
+  "id": "bv2885",
+  "w": "plea",
+  "pos": "n.",
+  "ko": "간청; 탄원",
+  "ex": "The workers made a plea for better safety.",
+  "exKo": "노동자들이 더 나은 안전을 간청했다.",
+  "order": [
+   "노동자들이",
+   "했다",
+   "[간청]을",
+   "더 나은 안전을 위해"
+  ],
+  "set": "bigvoca",
+  "rank": 2885
+ },
+ {
+  "id": "bv2886",
+  "w": "immunity",
+  "pos": "n.",
+  "ko": "면역(력); 면제",
+  "ex": "Good sleep helps your immunity.",
+  "exKo": "충분한 잠은 면역력에 도움이 된다.",
+  "order": [
+   "좋은 잠은",
+   "도움이 된다",
+   "당신의 [면역력]에"
+  ],
+  "set": "bigvoca",
+  "rank": 2886,
+  "tag": "health"
+ },
+ {
+  "id": "bv2887",
+  "w": "archaeological",
+  "pos": "adj.",
+  "ko": "고고학의",
+  "ex": "We visited an archaeological site in Gyeongju.",
+  "exKo": "우리는 경주의 고고학 유적지를 방문했다.",
+  "order": [
+   "우리는",
+   "방문했다",
+   "[고고학] 유적지를",
+   "경주에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2887,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2888",
+  "w": "drill",
+  "pos": "n. / v.",
+  "ko": "드릴; 훈련; 구멍을 뚫다",
+  "ex": "We have a fire drill every month.",
+  "exKo": "우리는 매달 소방 훈련을 한다.",
+  "order": [
+   "우리는",
+   "한다",
+   "소방 [훈련]을",
+   "매달"
+  ],
+  "set": "bigvoca",
+  "rank": 2888,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2889",
+  "w": "resume",
+  "pos": "v. / n.",
+  "ko": "재개하다; 이력서",
+  "ex": "We will resume the meeting after lunch.",
+  "exKo": "점심 후에 회의를 재개하겠습니다.",
+  "order": [
+   "우리는",
+   "[재개할] 것이다",
+   "회의를",
+   "점심 후에"
+  ],
+  "set": "bigvoca",
+  "rank": 2889,
+  "tag": "meeting",
+  "note": "이력서 résumé는 발음이 다름"
+ },
+ {
+  "id": "bv2890",
+  "w": "prestige",
+  "pos": "n.",
+  "ko": "위신; 명성",
+  "ex": "The company has great prestige in the industry.",
+  "exKo": "그 회사는 업계에서 명성이 높다.",
+  "order": [
+   "그 회사는",
+   "가지고 있다",
+   "큰 [명성]을",
+   "업계에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2890,
+  "tag": "business"
+ },
+ {
+  "id": "bv2891",
+  "w": "retire",
+  "pos": "v.",
+  "ko": "은퇴하다",
+  "ex": "My father will retire next year.",
+  "exKo": "아버지는 내년에 은퇴하신다.",
+  "order": [
+   "아버지는",
+   "[은퇴할] 것이다",
+   "내년에"
+  ],
+  "set": "bigvoca",
+  "rank": 2891,
+  "tag": "family"
+ },
+ {
+  "id": "bv2892",
+  "w": "album",
+  "pos": "n.",
+  "ko": "앨범",
+  "ex": "We looked at old photo albums.",
+  "f": "albums",
+  "exKo": "우리는 오래된 사진 앨범을 보았다.",
+  "order": [
+   "우리는",
+   "보았다",
+   "오래된 사진 [앨범]들을"
+  ],
+  "set": "bigvoca",
+  "rank": 2892,
+  "tag": "family"
+ },
+ {
+  "id": "bv2893",
+  "w": "chorus",
+  "pos": "n.",
+  "ko": "합창; 후렴",
+  "ex": "Everyone sang the chorus together.",
+  "exKo": "모두가 후렴을 함께 불렀다.",
+  "order": [
+   "모두가",
+   "불렀다",
+   "[후렴]을",
+   "함께"
+  ],
+  "set": "bigvoca",
+  "rank": 2893
+ },
+ {
+  "id": "bv2894",
+  "w": "insult",
+  "pos": "v. / n.",
+  "ko": "모욕하다; 모욕",
+  "ex": "He insulted the waiter, and we left.",
+  "f": "insulted",
+  "exKo": "그가 웨이터를 모욕해서 우리는 나왔다.",
+  "order": [
+   "그가",
+   "[모욕했다]",
+   "웨이터를",
+   "그리고 우리는 나왔다"
+  ],
+  "set": "bigvoca",
+  "rank": 2894,
+  "tag": "food"
+ },
+ {
+  "id": "bv2895",
+  "w": "lane",
+  "pos": "n.",
+  "ko": "차선; 좁은 길",
+  "ex": "Stay in the right lane on the highway.",
+  "exKo": "고속도로에서는 오른쪽 차선을 유지하라.",
+  "order": [
+   "유지하라",
+   "오른쪽 [차선]을",
+   "고속도로에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2895,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2896",
+  "w": "verdict",
+  "pos": "n.",
+  "ko": "평결; 판단",
+  "ex": "The jury will give its verdict tomorrow.",
+  "exKo": "배심원단은 내일 평결을 내릴 것이다.",
+  "order": [
+   "배심원단은",
+   "내릴 것이다",
+   "그것의 [평결]을",
+   "내일"
+  ],
+  "set": "bigvoca",
+  "rank": 2896
+ },
+ {
+  "id": "bv2897",
+  "w": "cloak",
+  "pos": "n.",
+  "ko": "망토",
+  "ex": "The actor wore a long black cloak.",
+  "exKo": "그 배우는 긴 검은 망토를 입었다.",
+  "order": [
+   "그 배우는",
+   "입었다",
+   "긴 검은 [망토]를"
+  ],
+  "set": "bigvoca",
+  "rank": 2897
+ },
+ {
+  "id": "bv2898",
+  "w": "mandate",
+  "pos": "n. / v.",
+  "ko": "권한; 의무화하다",
+  "ex": "The law mandates safety training every year.",
+  "f": "mandates",
+  "exKo": "법은 매년 안전 교육을 의무화한다.",
+  "order": [
+   "법은",
+   "[의무화한다]",
+   "안전 교육을",
+   "매년"
+  ],
+  "set": "bigvoca",
+  "rank": 2898,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2899",
+  "w": "depreciation",
+  "pos": "n.",
+  "ko": "감가상각; 가치 하락",
+  "ex": "We count depreciation on the machines each year.",
+  "exKo": "우리는 매년 기계의 감가상각을 계산한다.",
+  "order": [
+   "우리는",
+   "계산한다",
+   "[감가상각]을",
+   "기계의",
+   "매년"
+  ],
+  "set": "bigvoca",
+  "rank": 2899,
+  "tag": "business"
+ },
+ {
+  "id": "bv2900",
+  "w": "clarify",
+  "pos": "v.",
+  "ko": "명확히 하다",
+  "ex": "Can you clarify what you mean?",
+  "exKo": "무슨 뜻인지 명확히 해 주실 수 있나요?",
+  "order": [
+   "당신은",
+   "[명확히 해] 줄 수 있나요",
+   "당신이 뜻하는 것을"
+  ],
+  "set": "bigvoca",
+  "rank": 2900,
+  "tag": "meeting"
+ },
+ {
+  "id": "bv2901",
+  "w": "pond",
+  "pos": "n.",
+  "ko": "연못",
+  "ex": "There are fish in the pond.",
+  "exKo": "연못에 물고기가 있다.",
+  "order": [
+   "~이 있다",
+   "물고기",
+   "[연못]에"
+  ],
+  "set": "bigvoca",
+  "rank": 2901
+ },
+ {
+  "id": "bv2902",
+  "w": "terrain",
+  "pos": "n.",
+  "ko": "지형",
+  "ex": "The terrain here is rough, so drive slowly.",
+  "exKo": "이곳 지형은 험하니 천천히 운전하라.",
+  "order": [
+   "[지형]은",
+   "이곳의",
+   "~이다",
+   "험한",
+   "그러니 천천히 운전하라"
+  ],
+  "set": "bigvoca",
+  "rank": 2902,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2903",
+  "w": "insect",
+  "pos": "n.",
+  "ko": "곤충; 벌레",
+  "ex": "An insect bit me during the hike.",
+  "exKo": "등산 중에 벌레가 나를 물었다.",
+  "order": [
+   "[벌레]가",
+   "물었다",
+   "나를",
+   "등산 중에"
+  ],
+  "set": "bigvoca",
+  "rank": 2903,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2904",
+  "w": "grim",
+  "pos": "adj.",
+  "ko": "암울한; 엄숙한",
+  "ex": "The sales numbers look grim this month.",
+  "exKo": "이번 달 판매 수치가 암울해 보인다.",
+  "order": [
+   "판매 수치가",
+   "보인다",
+   "[암울하게]",
+   "이번 달"
+  ],
+  "set": "bigvoca",
+  "rank": 2904,
+  "tag": "business"
+ },
+ {
+  "id": "bv2905",
+  "w": "dissertation",
+  "pos": "n.",
+  "ko": "학위 논문",
+  "ex": "She wrote her dissertation on water pollution.",
+  "exKo": "그녀는 수질 오염에 관한 학위 논문을 썼다.",
+  "order": [
+   "그녀는",
+   "썼다",
+   "그녀의 [학위 논문]을",
+   "수질 오염에 관한"
+  ],
+  "set": "bigvoca",
+  "rank": 2905
+ },
+ {
+  "id": "bv2906",
+  "w": "stamp",
+  "pos": "n. / v.",
+  "ko": "우표; 도장(을 찍다)",
+  "ex": "I need a stamp for this letter.",
+  "exKo": "이 편지에 붙일 우표가 필요하다.",
+  "order": [
+   "나는",
+   "필요하다",
+   "[우표]가",
+   "이 편지를 위한"
+  ],
+  "set": "bigvoca",
+  "rank": 2906,
+  "tag": "daily"
+ },
+ {
+  "id": "bv2907",
+  "w": "scandal",
+  "pos": "n.",
+  "ko": "추문; 스캔들",
+  "ex": "The scandal hurt the company's image.",
+  "exKo": "그 추문은 회사 이미지에 타격을 주었다.",
+  "order": [
+   "그 [추문]은",
+   "해쳤다",
+   "회사의 이미지를"
+  ],
+  "set": "bigvoca",
+  "rank": 2907,
+  "tag": "business"
+ },
+ {
+  "id": "bv2908",
+  "w": "majesty",
+  "pos": "n.",
+  "ko": "장엄함; 폐하",
+  "ex": "We were amazed by the majesty of the mountains.",
+  "exKo": "우리는 산의 장엄함에 감탄했다.",
+  "order": [
+   "우리는",
+   "감탄했다",
+   "[장엄함]에",
+   "산의"
+  ],
+  "set": "bigvoca",
+  "rank": 2908,
+  "tag": "travel",
+  "note": "Your Majesty = 폐하"
+ },
+ {
+  "id": "bv2909",
+  "w": "cheat",
+  "pos": "v.",
+  "ko": "속이다; 부정행위를 하다",
+  "ex": "He cheated on the test.",
+  "f": "cheated",
+  "exKo": "그는 시험에서 부정행위를 했다.",
+  "order": [
+   "그는",
+   "[부정행위를 했다]",
+   "시험에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2909
+ },
+ {
+  "id": "bv2910",
+  "w": "roar",
+  "pos": "v. / n.",
+  "ko": "으르렁거리다; 굉음",
+  "ex": "The engine roared when he started the car.",
+  "f": "roared",
+  "exKo": "그가 시동을 걸자 엔진이 굉음을 냈다.",
+  "order": [
+   "엔진이",
+   "[굉음을 냈다]",
+   "그가 차에 시동을 걸 때"
+  ],
+  "set": "bigvoca",
+  "rank": 2910
+ },
+ {
+  "id": "bv2911",
+  "w": "stove",
+  "pos": "n.",
+  "ko": "가스레인지; 난로",
+  "ex": "Don't leave the pot on the stove.",
+  "exKo": "냄비를 가스레인지 위에 그냥 두지 마라.",
+  "order": [
+   "두지 마라",
+   "냄비를",
+   "[가스레인지] 위에"
+  ],
+  "set": "bigvoca",
+  "rank": 2911,
+  "tag": "home"
+ },
+ {
+  "id": "bv2912",
+  "w": "screw",
+  "pos": "n. / v.",
+  "ko": "나사; 나사로 고정하다",
+  "ex": "One screw is missing from this panel.",
+  "exKo": "이 패널에 나사 하나가 빠져 있다.",
+  "order": [
+   "[나사] 하나가",
+   "빠져 있다",
+   "이 패널에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2912,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2913",
+  "w": "boom",
+  "pos": "n.",
+  "ko": "호황; 쾅 하는 소리",
+  "ex": "There was a boom in car sales last year.",
+  "exKo": "작년에 자동차 판매가 호황이었다.",
+  "order": [
+   "~이 있었다",
+   "[호황]",
+   "자동차 판매에",
+   "작년에"
+  ],
+  "set": "bigvoca",
+  "rank": 2913,
+  "tag": "business"
+ },
+ {
+  "id": "bv2914",
+  "w": "depart",
+  "pos": "v.",
+  "ko": "출발하다; 떠나다",
+  "ex": "The flight departs at 9:30.",
+  "f": "departs",
+  "exKo": "비행기는 9시 30분에 출발한다.",
+  "order": [
+   "비행기는",
+   "[출발한다]",
+   "9시 30분에"
+  ],
+  "set": "bigvoca",
+  "rank": 2914,
+  "tag": "travel",
+  "note": "departure = 출발"
+ },
+ {
+  "id": "bv2915",
+  "w": "foul",
+  "pos": "adj. / n.",
+  "ko": "더러운; 악취 나는; 반칙",
+  "ex": "There is a foul smell from the drain.",
+  "exKo": "배수구에서 악취가 난다.",
+  "order": [
+   "~이 있다",
+   "[역겨운] 냄새",
+   "배수구에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2915,
+  "tag": "home"
+ },
+ {
+  "id": "bv2916",
+  "w": "marital",
+  "pos": "adj.",
+  "ko": "결혼의",
+  "ex": "Please write your marital status on the form.",
+  "exKo": "양식에 결혼 여부를 적어 주세요.",
+  "order": [
+   "적어 주세요",
+   "당신의 [결혼] 여부를",
+   "양식에"
+  ],
+  "set": "bigvoca",
+  "rank": 2916,
+  "tag": "work",
+  "note": "marital status = 혼인 여부"
+ },
+ {
+  "id": "bv2917",
+  "w": "float",
+  "pos": "v.",
+  "ko": "뜨다; 떠다니다",
+  "ex": "Oil floats on water.",
+  "f": "floats",
+  "exKo": "기름은 물에 뜬다.",
+  "order": [
+   "기름은",
+   "[뜬다]",
+   "물 위에"
+  ],
+  "set": "bigvoca",
+  "rank": 2917,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2918",
+  "w": "cliff",
+  "pos": "n.",
+  "ko": "절벽",
+  "ex": "Don't stand too close to the cliff.",
+  "exKo": "절벽에 너무 가까이 서지 마라.",
+  "order": [
+   "서지 마라",
+   "너무 가까이",
+   "[절벽]에"
+  ],
+  "set": "bigvoca",
+  "rank": 2918,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2919",
+  "w": "tenure",
+  "pos": "n.",
+  "ko": "재임 기간; 종신 재직권",
+  "ex": "During his tenure, sales doubled.",
+  "exKo": "그의 재임 기간 동안 매출이 두 배가 되었다.",
+  "order": [
+   "그의 [재임 기간] 동안",
+   "매출이",
+   "두 배가 되었다"
+  ],
+  "set": "bigvoca",
+  "rank": 2919,
+  "tag": "business"
+ },
+ {
+  "id": "bv2920",
+  "w": "dig",
+  "pos": "v.",
+  "ko": "파다",
+  "ex": "The workers dug a hole for the new pipe.",
+  "f": "dug",
+  "exKo": "작업자들이 새 배관을 위해 구덩이를 팠다.",
+  "order": [
+   "작업자들이",
+   "[팠다]",
+   "구덩이를",
+   "새 배관을 위해"
+  ],
+  "set": "bigvoca",
+  "rank": 2920,
+  "tag": "plant",
+  "note": "dig-dug-dug"
+ },
+ {
+  "id": "bv2921",
+  "w": "pillow",
+  "pos": "n.",
+  "ko": "베개",
+  "ex": "Can I have another pillow, please?",
+  "exKo": "베개 하나 더 주실 수 있나요?",
+  "order": [
+   "받을 수 있나요",
+   "또 하나의 [베개]를"
+  ],
+  "set": "bigvoca",
+  "rank": 2921,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2922",
+  "w": "cage",
+  "pos": "n.",
+  "ko": "우리; 새장",
+  "ex": "The bird is in a cage.",
+  "exKo": "새가 새장 안에 있다.",
+  "order": [
+   "새가",
+   "있다",
+   "[새장] 안에"
+  ],
+  "set": "bigvoca",
+  "rank": 2922,
+  "tag": "home"
+ },
+ {
+  "id": "bv2923",
+  "w": "denote",
+  "pos": "v.",
+  "ko": "나타내다; 의미하다",
+  "ex": "A red light denotes an error.",
+  "f": "denotes",
+  "exKo": "빨간불은 오류를 나타낸다.",
+  "order": [
+   "빨간불은",
+   "[나타낸다]",
+   "오류를"
+  ],
+  "set": "bigvoca",
+  "rank": 2923,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2924",
+  "w": "transient",
+  "pos": "adj.",
+  "ko": "일시적인; 순간적인",
+  "ex": "The pressure spike was only transient.",
+  "exKo": "압력 급상승은 일시적이었을 뿐이다.",
+  "order": [
+   "압력 급상승은",
+   "~였다",
+   "단지 [일시적인]"
+  ],
+  "set": "bigvoca",
+  "rank": 2924,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2925",
+  "w": "fist",
+  "pos": "n.",
+  "ko": "주먹",
+  "ex": "He hit the table with his fist.",
+  "exKo": "그는 주먹으로 탁자를 쳤다.",
+  "order": [
+   "그는",
+   "쳤다",
+   "탁자를",
+   "그의 [주먹]으로"
+  ],
+  "set": "bigvoca",
+  "rank": 2925
+ },
+ {
+  "id": "bv2926",
+  "w": "propagation",
+  "pos": "n.",
+  "ko": "전파; 증식",
+  "ex": "The crack propagation was very fast.",
+  "exKo": "균열 전파가 매우 빨랐다.",
+  "order": [
+   "균열 [전파]가",
+   "~였다",
+   "매우 빠른"
+  ],
+  "set": "bigvoca",
+  "rank": 2926,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2927",
+  "w": "herd",
+  "pos": "n.",
+  "ko": "(동물의) 떼",
+  "ex": "We saw a herd of cows on the hill.",
+  "exKo": "우리는 언덕에서 소 떼를 보았다.",
+  "order": [
+   "우리는",
+   "보았다",
+   "소 [떼]를",
+   "언덕에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2927,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2928",
+  "w": "sculpture",
+  "pos": "n.",
+  "ko": "조각품; 조각",
+  "ex": "There is a big sculpture in the hotel lobby.",
+  "exKo": "호텔 로비에 큰 조각품이 있다.",
+  "order": [
+   "~이 있다",
+   "큰 [조각품]",
+   "호텔 로비에"
+  ],
+  "set": "bigvoca",
+  "rank": 2928,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2929",
+  "w": "homogeneous",
+  "pos": "adj.",
+  "ko": "균질한; 동질의",
+  "ex": "Mix until the liquid is homogeneous.",
+  "exKo": "액체가 균질해질 때까지 섞어라.",
+  "order": [
+   "섞어라",
+   "액체가 ~될 때까지",
+   "[균질한]"
+  ],
+  "set": "bigvoca",
+  "rank": 2929,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2930",
+  "w": "erect",
+  "pos": "v. / adj.",
+  "ko": "세우다; 똑바로 선",
+  "ex": "They will erect a new tower next month.",
+  "exKo": "그들은 다음 달에 새 탑을 세울 것이다.",
+  "order": [
+   "그들은",
+   "[세울] 것이다",
+   "새 탑을",
+   "다음 달에"
+  ],
+  "set": "bigvoca",
+  "rank": 2930,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2931",
+  "w": "hazard",
+  "pos": "n.",
+  "ko": "위험(요소)",
+  "ex": "A wet floor is a safety hazard.",
+  "exKo": "젖은 바닥은 안전 위험 요소다.",
+  "order": [
+   "젖은 바닥은",
+   "~이다",
+   "안전 [위험 요소]"
+  ],
+  "set": "bigvoca",
+  "rank": 2931,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2932",
+  "w": "indignation",
+  "pos": "n.",
+  "ko": "분개; 분노",
+  "ex": "She spoke with indignation about the unfair rule.",
+  "exKo": "그녀는 불공정한 규칙에 대해 분개하며 말했다.",
+  "order": [
+   "그녀는",
+   "말했다",
+   "[분개]하며",
+   "불공정한 규칙에 대해"
+  ],
+  "set": "bigvoca",
+  "rank": 2932
+ },
+ {
+  "id": "bv2933",
+  "w": "clue",
+  "pos": "n.",
+  "ko": "단서; 실마리",
+  "ex": "We have no clue why the pump failed.",
+  "exKo": "펌프가 왜 고장 났는지 전혀 모르겠다.",
+  "order": [
+   "우리는",
+   "가지고 있지 않다",
+   "[단서]를",
+   "펌프가 왜 고장 났는지"
+  ],
+  "set": "bigvoca",
+  "rank": 2933,
+  "tag": "plant",
+  "note": "I have no clue = 전혀 모르겠어"
+ },
+ {
+  "id": "bv2934",
+  "w": "hay",
+  "pos": "n.",
+  "ko": "건초",
+  "ex": "The farmer gave hay to the horses.",
+  "exKo": "농부는 말들에게 건초를 주었다.",
+  "order": [
+   "농부는",
+   "주었다",
+   "[건초]를",
+   "말들에게"
+  ],
+  "set": "bigvoca",
+  "rank": 2934
+ },
+ {
+  "id": "bv2935",
+  "w": "angular",
+  "pos": "adj.",
+  "ko": "각진; 각도의",
+  "ex": "Measure the angular speed of the shaft.",
+  "exKo": "축의 각속도를 측정하라.",
+  "order": [
+   "측정하라",
+   "[각]속도를",
+   "축의"
+  ],
+  "set": "bigvoca",
+  "rank": 2935,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2936",
+  "w": "disgust",
+  "pos": "n. / v.",
+  "ko": "혐오감; 역겹게 하다",
+  "ex": "She looked at the dirty kitchen in disgust.",
+  "exKo": "그녀는 더러운 부엌을 혐오스럽게 바라보았다.",
+  "order": [
+   "그녀는",
+   "바라보았다",
+   "더러운 부엌을",
+   "[혐오감] 속에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2936,
+  "tag": "home"
+ },
+ {
+  "id": "bv2937",
+  "w": "soluble",
+  "pos": "adj.",
+  "ko": "녹는; 용해되는",
+  "ex": "Sugar is soluble in water.",
+  "exKo": "설탕은 물에 녹는다.",
+  "order": [
+   "설탕은",
+   "~이다",
+   "[녹는]",
+   "물에"
+  ],
+  "set": "bigvoca",
+  "rank": 2937,
+  "tag": "plant",
+  "note": "water-soluble = 수용성의"
+ },
+ {
+  "id": "bv2938",
+  "w": "cumulative",
+  "pos": "adj.",
+  "ko": "누적의",
+  "ex": "The cumulative cost is now over budget.",
+  "exKo": "누적 비용이 이제 예산을 넘었다.",
+  "order": [
+   "[누적] 비용이",
+   "~이다",
+   "이제 예산 초과"
+  ],
+  "set": "bigvoca",
+  "rank": 2938,
+  "tag": "business"
+ },
+ {
+  "id": "bv2939",
+  "w": "paradox",
+  "pos": "n.",
+  "ko": "역설",
+  "ex": "It's a paradox: more meetings, less work done.",
+  "exKo": "회의가 많을수록 일은 덜 된다는 역설이다.",
+  "order": [
+   "~은 [역설]이다",
+   "더 많은 회의",
+   "더 적게 된 일"
+  ],
+  "set": "bigvoca",
+  "rank": 2939,
+  "tag": "meeting"
+ },
+ {
+  "id": "bv2940",
+  "w": "fountain",
+  "pos": "n.",
+  "ko": "분수",
+  "ex": "The kids played near the fountain.",
+  "exKo": "아이들은 분수 근처에서 놀았다.",
+  "order": [
+   "아이들은",
+   "놀았다",
+   "[분수] 근처에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2940,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2941",
+  "w": "vengeance",
+  "pos": "n.",
+  "ko": "복수",
+  "ex": "He wanted vengeance for his brother.",
+  "exKo": "그는 형의 복수를 원했다.",
+  "order": [
+   "그는",
+   "원했다",
+   "[복수]를",
+   "그의 형을 위한"
+  ],
+  "set": "bigvoca",
+  "rank": 2941
+ },
+ {
+  "id": "bv2942",
+  "w": "wax",
+  "pos": "n.",
+  "ko": "밀랍; 왁스",
+  "ex": "I put wax on my car every month.",
+  "exKo": "나는 매달 차에 왁스를 칠한다.",
+  "order": [
+   "나는",
+   "칠한다",
+   "[왁스]를",
+   "내 차에",
+   "매달"
+  ],
+  "set": "bigvoca",
+  "rank": 2942,
+  "tag": "daily"
+ },
+ {
+  "id": "bv2943",
+  "w": "exotic",
+  "pos": "adj.",
+  "ko": "이국적인",
+  "ex": "We tried some exotic fruit in Thailand.",
+  "exKo": "우리는 태국에서 이국적인 과일을 먹어 보았다.",
+  "order": [
+   "우리는",
+   "먹어 보았다",
+   "약간의 [이국적인] 과일을",
+   "태국에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2943,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2944",
+  "w": "merry",
+  "pos": "adj.",
+  "ko": "즐거운; 명랑한",
+  "ex": "Merry Christmas to you and your family!",
+  "exKo": "당신과 가족에게 즐거운 성탄절이 되길!",
+  "order": [
+   "[즐거운] 크리스마스",
+   "당신과 당신의 가족에게"
+  ],
+  "set": "bigvoca",
+  "rank": 2944,
+  "tag": "daily"
+ },
+ {
+  "id": "bv2945",
+  "w": "fare",
+  "pos": "n.",
+  "ko": "요금; 운임",
+  "ex": "The bus fare went up this year.",
+  "exKo": "올해 버스 요금이 올랐다.",
+  "order": [
+   "버스 [요금]이",
+   "올랐다",
+   "올해"
+  ],
+  "set": "bigvoca",
+  "rank": 2945,
+  "tag": "travel",
+  "note": "fair(공정한)와 발음 같음"
+ },
+ {
+  "id": "bv2946",
+  "w": "scream",
+  "pos": "v. / n.",
+  "ko": "비명을 지르다",
+  "ex": "The kids screamed on the roller coaster.",
+  "f": "screamed",
+  "exKo": "아이들은 롤러코스터에서 비명을 질렀다.",
+  "order": [
+   "아이들은",
+   "[비명을 질렀다]",
+   "롤러코스터에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2946,
+  "tag": "family"
+ },
+ {
+  "id": "bv2947",
+  "w": "grab",
+  "pos": "v.",
+  "ko": "붙잡다; 급히 먹다",
+  "ex": "Let's grab a coffee after the meeting.",
+  "exKo": "회의 끝나고 커피 한잔하자.",
+  "order": [
+   "[간단히 하자]",
+   "커피를",
+   "회의 후에"
+  ],
+  "set": "bigvoca",
+  "rank": 2947,
+  "tag": "daily",
+  "note": "grab lunch = 간단히 점심을 먹다"
+ },
+ {
+  "id": "bv2948",
+  "w": "petty",
+  "pos": "adj.",
+  "ko": "사소한; 하찮은",
+  "ex": "Don't argue over petty things.",
+  "exKo": "사소한 일로 다투지 마라.",
+  "order": [
+   "다투지 마라",
+   "[사소한] 일들로"
+  ],
+  "set": "bigvoca",
+  "rank": 2948,
+  "tag": "work",
+  "note": "petty cash = 소액 현금"
+ },
+ {
+  "id": "bv2949",
+  "w": "toilet",
+  "pos": "n.",
+  "ko": "화장실; 변기",
+  "ex": "The toilet on the second floor is broken.",
+  "exKo": "2층 화장실이 고장 났다.",
+  "order": [
+   "[변기]가",
+   "2층의",
+   "고장 났다"
+  ],
+  "set": "bigvoca",
+  "rank": 2949,
+  "tag": "home"
+ },
+ {
+  "id": "bv2950",
+  "w": "segregation",
+  "pos": "n.",
+  "ko": "분리; 차별",
+  "ex": "Waste segregation is required in the plant.",
+  "exKo": "공장에서는 폐기물 분리가 필수다.",
+  "order": [
+   "폐기물 [분리]가",
+   "필수다",
+   "공장에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2950,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2951",
+  "w": "restrict",
+  "pos": "v.",
+  "ko": "제한하다",
+  "ex": "We restrict access to the control room.",
+  "exKo": "우리는 제어실 출입을 제한한다.",
+  "order": [
+   "우리는",
+   "[제한한다]",
+   "출입을",
+   "제어실로의"
+  ],
+  "set": "bigvoca",
+  "rank": 2951,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2952",
+  "w": "trivial",
+  "pos": "adj.",
+  "ko": "사소한; 하찮은",
+  "ex": "It's a trivial problem, so don't worry.",
+  "exKo": "사소한 문제니까 걱정하지 마.",
+  "order": [
+   "그것은",
+   "~이다",
+   "[사소한] 문제",
+   "그러니 걱정하지 마"
+  ],
+  "set": "bigvoca",
+  "rank": 2952,
+  "tag": "work"
+ },
+ {
+  "id": "bv2953",
+  "w": "monarch",
+  "pos": "n.",
+  "ko": "군주",
+  "ex": "The monarch ruled for fifty years.",
+  "exKo": "그 군주는 50년 동안 통치했다.",
+  "order": [
+   "그 [군주]는",
+   "통치했다",
+   "50년 동안"
+  ],
+  "set": "bigvoca",
+  "rank": 2953
+ },
+ {
+  "id": "bv2954",
+  "w": "dumb",
+  "pos": "adj.",
+  "ko": "멍청한; 말을 못하는",
+  "ex": "Sorry, that was a dumb mistake.",
+  "exKo": "미안, 멍청한 실수였어.",
+  "order": [
+   "미안",
+   "그것은",
+   "~였다",
+   "[멍청한] 실수"
+  ],
+  "set": "bigvoca",
+  "rank": 2954,
+  "tag": "daily"
+ },
+ {
+  "id": "bv2955",
+  "w": "ore",
+  "pos": "n.",
+  "ko": "광석",
+  "ex": "The ship carries iron ore from Australia.",
+  "exKo": "그 배는 호주에서 철광석을 운반한다.",
+  "order": [
+   "그 배는",
+   "운반한다",
+   "철[광석]을",
+   "호주에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2955,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2956",
+  "w": "flock",
+  "pos": "n.",
+  "ko": "(새·양) 떼",
+  "ex": "A flock of birds flew over the lake.",
+  "exKo": "새 떼가 호수 위를 날아갔다.",
+  "order": [
+   "새 [떼]가",
+   "날아갔다",
+   "호수 위로"
+  ],
+  "set": "bigvoca",
+  "rank": 2956,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2957",
+  "w": "endeavor",
+  "pos": "n. / v.",
+  "ko": "노력(하다)",
+  "ex": "We will endeavor to deliver on time.",
+  "exKo": "제때 납품하도록 노력하겠습니다.",
+  "order": [
+   "우리는",
+   "[노력할] 것이다",
+   "제때 납품하도록"
+  ],
+  "set": "bigvoca",
+  "rank": 2957,
+  "tag": "email",
+  "note": "격식체; 보통 try"
+ },
+ {
+  "id": "bv2958",
+  "w": "skirt",
+  "pos": "n.",
+  "ko": "치마",
+  "ex": "She wore a long blue skirt.",
+  "exKo": "그녀는 긴 파란 치마를 입었다.",
+  "order": [
+   "그녀는",
+   "입었다",
+   "긴 파란 [치마]를"
+  ],
+  "set": "bigvoca",
+  "rank": 2958,
+  "tag": "shopping"
+ },
+ {
+  "id": "bv2959",
+  "w": "sober",
+  "pos": "adj.",
+  "ko": "술에 취하지 않은; 냉정한",
+  "ex": "He stayed sober so he could drive.",
+  "exKo": "그는 운전하려고 술을 마시지 않았다.",
+  "order": [
+   "그는",
+   "유지했다",
+   "[술 취하지 않은] 상태를",
+   "운전할 수 있도록"
+  ],
+  "set": "bigvoca",
+  "rank": 2959,
+  "tag": "daily"
+ },
+ {
+  "id": "bv2960",
+  "w": "meanwhile",
+  "pos": "adv.",
+  "ko": "그동안에; 한편",
+  "ex": "The pump is broken. Meanwhile, use the spare.",
+  "exKo": "펌프가 고장 났다. 그동안 예비품을 써라.",
+  "order": [
+   "펌프가 고장 났다",
+   "[그동안]",
+   "써라",
+   "예비품을"
+  ],
+  "set": "bigvoca",
+  "rank": 2960,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2961",
+  "w": "gloom",
+  "pos": "n.",
+  "ko": "우울; 어둠",
+  "ex": "There was a feeling of gloom after the bad news.",
+  "exKo": "나쁜 소식 후에 우울한 분위기가 감돌았다.",
+  "order": [
+   "~이 있었다",
+   "느낌",
+   "[우울]의",
+   "나쁜 소식 후에"
+  ],
+  "set": "bigvoca",
+  "rank": 2961
+ },
+ {
+  "id": "bv2962",
+  "w": "pursuant",
+  "pos": "adj.",
+  "ko": "~에 따른",
+  "ex": "Pursuant to the contract, we will pay in 30 days.",
+  "exKo": "계약에 따라 30일 이내에 지불하겠습니다.",
+  "order": [
+   "[~에 따라]",
+   "계약",
+   "우리는 지불할 것이다",
+   "30일 이내에"
+  ],
+  "set": "bigvoca",
+  "rank": 2962,
+  "tag": "business",
+  "note": "pursuant to = ~에 따라(법률·계약 용어)"
+ },
+ {
+  "id": "bv2963",
+  "w": "unite",
+  "pos": "v.",
+  "ko": "연합하다; 통합하다",
+  "ex": "The two teams united to solve the problem.",
+  "f": "united",
+  "exKo": "두 팀은 문제를 해결하려고 힘을 합쳤다.",
+  "order": [
+   "두 팀은",
+   "[힘을 합쳤다]",
+   "문제를 해결하려고"
+  ],
+  "set": "bigvoca",
+  "rank": 2963,
+  "tag": "work"
+ },
+ {
+  "id": "bv2964",
+  "w": "ban",
+  "pos": "v. / n.",
+  "ko": "금지(하다)",
+  "ex": "The company banned smoking in the parking lot.",
+  "f": "banned",
+  "exKo": "회사는 주차장에서 흡연을 금지했다.",
+  "order": [
+   "회사는",
+   "[금지했다]",
+   "흡연을",
+   "주차장에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2964,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2965",
+  "w": "immortal",
+  "pos": "adj.",
+  "ko": "불멸의",
+  "ex": "The hero in the story is immortal.",
+  "exKo": "그 이야기 속 영웅은 죽지 않는다.",
+  "order": [
+   "그 영웅은",
+   "이야기 속",
+   "~이다",
+   "[불멸의]"
+  ],
+  "set": "bigvoca",
+  "rank": 2965
+ },
+ {
+  "id": "bv2966",
+  "w": "sublime",
+  "pos": "adj.",
+  "ko": "숭고한; 최고의",
+  "ex": "The view at sunset was sublime.",
+  "exKo": "해 질 녘의 경치는 장엄했다.",
+  "order": [
+   "경치는",
+   "해 질 녘의",
+   "~였다",
+   "[숭고한]"
+  ],
+  "set": "bigvoca",
+  "rank": 2966,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2967",
+  "w": "garage",
+  "pos": "n.",
+  "ko": "차고; 정비소",
+  "ex": "I parked the car in the garage.",
+  "exKo": "나는 차고에 차를 주차했다.",
+  "order": [
+   "나는",
+   "주차했다",
+   "차를",
+   "[차고]에"
+  ],
+  "set": "bigvoca",
+  "rank": 2967,
+  "tag": "home"
+ },
+ {
+  "id": "bv2968",
+  "w": "humility",
+  "pos": "n.",
+  "ko": "겸손",
+  "ex": "He accepted the award with humility.",
+  "exKo": "그는 겸손하게 상을 받았다.",
+  "order": [
+   "그는",
+   "받았다",
+   "상을",
+   "[겸손]하게"
+  ],
+  "set": "bigvoca",
+  "rank": 2968
+ },
+ {
+  "id": "bv2969",
+  "w": "ambassador",
+  "pos": "n.",
+  "ko": "대사; 홍보대사",
+  "ex": "The ambassador visited our factory.",
+  "exKo": "대사가 우리 공장을 방문했다.",
+  "order": [
+   "[대사]가",
+   "방문했다",
+   "우리 공장을"
+  ],
+  "set": "bigvoca",
+  "rank": 2969
+ },
+ {
+  "id": "bv2970",
+  "w": "gravel",
+  "pos": "n.",
+  "ko": "자갈",
+  "ex": "The path to the warehouse is gravel.",
+  "exKo": "창고로 가는 길은 자갈길이다.",
+  "order": [
+   "길은",
+   "창고로 가는",
+   "~이다",
+   "[자갈]"
+  ],
+  "set": "bigvoca",
+  "rank": 2970,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2971",
+  "w": "articulate",
+  "pos": "v. / adj.",
+  "ko": "분명히 표현하다; 말을 잘하는",
+  "ex": "She can articulate her ideas very clearly.",
+  "exKo": "그녀는 자기 생각을 아주 분명하게 표현할 수 있다.",
+  "order": [
+   "그녀는",
+   "[표현할] 수 있다",
+   "그녀의 생각을",
+   "아주 분명하게"
+  ],
+  "set": "bigvoca",
+  "rank": 2971,
+  "tag": "meeting"
+ },
+ {
+  "id": "bv2972",
+  "w": "monk",
+  "pos": "n.",
+  "ko": "수도승; 스님",
+  "ex": "We met a monk at the temple.",
+  "exKo": "우리는 절에서 스님을 만났다.",
+  "order": [
+   "우리는",
+   "만났다",
+   "[스님]을",
+   "절에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2972,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2973",
+  "w": "latitude",
+  "pos": "n.",
+  "ko": "위도; (행동의) 자유",
+  "ex": "Seoul is at about 37 degrees north latitude.",
+  "exKo": "서울은 북위 약 37도에 있다.",
+  "order": [
+   "서울은",
+   "있다",
+   "약 37도 북[위]에"
+  ],
+  "set": "bigvoca",
+  "rank": 2973,
+  "tag": "travel",
+  "note": "↔ longitude(경도)"
+ },
+ {
+  "id": "bv2974",
+  "w": "consume",
+  "pos": "v.",
+  "ko": "소비하다; 먹다",
+  "ex": "This machine consumes a lot of power.",
+  "f": "consumes",
+  "exKo": "이 기계는 전기를 많이 소비한다.",
+  "order": [
+   "이 기계는",
+   "[소비한다]",
+   "많은 전력을"
+  ],
+  "set": "bigvoca",
+  "rank": 2974,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2975",
+  "w": "jungle",
+  "pos": "n.",
+  "ko": "정글; 밀림",
+  "ex": "We took a jungle tour in Vietnam.",
+  "exKo": "우리는 베트남에서 정글 투어를 했다.",
+  "order": [
+   "우리는",
+   "했다",
+   "[정글] 투어를",
+   "베트남에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2975,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2976",
+  "w": "mediation",
+  "pos": "n.",
+  "ko": "중재; 조정",
+  "ex": "The dispute went to mediation.",
+  "exKo": "그 분쟁은 중재로 넘어갔다.",
+  "order": [
+   "그 분쟁은",
+   "넘어갔다",
+   "[중재]로"
+  ],
+  "set": "bigvoca",
+  "rank": 2976,
+  "tag": "business"
+ },
+ {
+  "id": "bv2977",
+  "w": "farewell",
+  "pos": "n.",
+  "ko": "작별; 송별",
+  "ex": "We had a farewell party for our manager.",
+  "exKo": "우리는 매니저의 송별회를 했다.",
+  "order": [
+   "우리는",
+   "했다",
+   "[송별] 파티를",
+   "우리 매니저를 위해"
+  ],
+  "set": "bigvoca",
+  "rank": 2977,
+  "tag": "work"
+ },
+ {
+  "id": "bv2978",
+  "w": "exert",
+  "pos": "v.",
+  "ko": "(힘을) 가하다; 발휘하다",
+  "ex": "Don't exert too much force on the bolt.",
+  "exKo": "볼트에 너무 많은 힘을 가하지 마라.",
+  "order": [
+   "[가하지] 마라",
+   "너무 많은 힘을",
+   "볼트에"
+  ],
+  "set": "bigvoca",
+  "rank": 2978,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2979",
+  "w": "polar",
+  "pos": "adj.",
+  "ko": "극지의; 북극·남극의",
+  "ex": "We saw a polar bear at the zoo.",
+  "exKo": "우리는 동물원에서 북극곰을 보았다.",
+  "order": [
+   "우리는",
+   "보았다",
+   "[북극]곰을",
+   "동물원에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2979,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2980",
+  "w": "fore",
+  "pos": "n. / adj.",
+  "ko": "앞부분; 앞의",
+  "ex": "Safety came to the fore after the accident.",
+  "exKo": "사고 후에 안전이 전면에 대두되었다.",
+  "order": [
+   "안전이",
+   "왔다",
+   "[앞]으로",
+   "사고 후에"
+  ],
+  "set": "bigvoca",
+  "rank": 2980,
+  "tag": "plant",
+  "note": "come to the fore = 두드러지다"
+ },
+ {
+  "id": "bv2981",
+  "w": "suite",
+  "pos": "n.",
+  "ko": "스위트룸; (소프트웨어) 묶음",
+  "ex": "We stayed in a suite on the top floor.",
+  "exKo": "우리는 꼭대기 층 스위트룸에 묵었다.",
+  "order": [
+   "우리는",
+   "묵었다",
+   "[스위트룸]에",
+   "꼭대기 층의"
+  ],
+  "set": "bigvoca",
+  "rank": 2981,
+  "tag": "travel",
+  "note": "sweet와 발음 같음"
+ },
+ {
+  "id": "bv2982",
+  "w": "symptom",
+  "pos": "n.",
+  "ko": "증상",
+  "ex": "What are your symptoms?",
+  "f": "symptoms",
+  "exKo": "증상이 어떻게 되세요?",
+  "order": [
+   "무엇인가요",
+   "당신의 [증상]은"
+  ],
+  "set": "bigvoca",
+  "rank": 2982,
+  "tag": "health"
+ },
+ {
+  "id": "bv2983",
+  "w": "obstruction",
+  "pos": "n.",
+  "ko": "막힘; 방해",
+  "ex": "There is an obstruction in the drain pipe.",
+  "exKo": "배수관에 막힌 곳이 있다.",
+  "order": [
+   "~이 있다",
+   "[막힘]",
+   "배수관에"
+  ],
+  "set": "bigvoca",
+  "rank": 2983,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2984",
+  "w": "hesitate",
+  "pos": "v.",
+  "ko": "주저하다; 망설이다",
+  "ex": "Please don't hesitate to contact me.",
+  "exKo": "주저하지 말고 연락 주세요.",
+  "order": [
+   "[주저하지] 마세요",
+   "나에게 연락하는 것을"
+  ],
+  "set": "bigvoca",
+  "rank": 2984,
+  "tag": "email",
+  "note": "이메일 끝맺음 단골 표현"
+ },
+ {
+  "id": "bv2985",
+  "w": "cannon",
+  "pos": "n.",
+  "ko": "대포",
+  "ex": "There is an old cannon at the castle.",
+  "exKo": "그 성에는 오래된 대포가 있다.",
+  "order": [
+   "~이 있다",
+   "오래된 [대포]",
+   "성에"
+  ],
+  "set": "bigvoca",
+  "rank": 2985,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2986",
+  "w": "patron",
+  "pos": "n.",
+  "ko": "후원자; 단골손님",
+  "ex": "The restaurant thanked its loyal patrons.",
+  "f": "patrons",
+  "exKo": "그 식당은 단골손님들에게 감사를 표했다.",
+  "order": [
+   "그 식당은",
+   "감사했다",
+   "충성스러운 [단골손님]들에게"
+  ],
+  "set": "bigvoca",
+  "rank": 2986,
+  "tag": "food"
+ },
+ {
+  "id": "bv2987",
+  "w": "cane",
+  "pos": "n.",
+  "ko": "지팡이",
+  "ex": "My grandfather walks with a cane.",
+  "exKo": "할아버지는 지팡이를 짚고 걸으신다.",
+  "order": [
+   "할아버지는",
+   "걸으신다",
+   "[지팡이]를 짚고"
+  ],
+  "set": "bigvoca",
+  "rank": 2987,
+  "tag": "family"
+ },
+ {
+  "id": "bv2988",
+  "w": "dynasty",
+  "pos": "n.",
+  "ko": "왕조",
+  "ex": "The Joseon Dynasty lasted about 500 years.",
+  "exKo": "조선 왕조는 약 500년 동안 이어졌다.",
+  "order": [
+   "조선 [왕조]는",
+   "이어졌다",
+   "약 500년 동안"
+  ],
+  "set": "bigvoca",
+  "rank": 2988,
+  "tag": "travel"
+ },
+ {
+  "id": "bv2989",
+  "w": "weird",
+  "pos": "adj.",
+  "ko": "이상한; 기묘한",
+  "ex": "The machine is making a weird sound.",
+  "exKo": "기계에서 이상한 소리가 난다.",
+  "order": [
+   "기계가",
+   "내고 있다",
+   "[이상한] 소리를"
+  ],
+  "set": "bigvoca",
+  "rank": 2989,
+  "tag": "plant"
+ },
+ {
+  "id": "bv2990",
+  "w": "blend",
+  "pos": "v. / n.",
+  "ko": "섞다; 혼합",
+  "ex": "Blend the fruit with milk and ice.",
+  "exKo": "과일을 우유와 얼음에 넣고 갈아라.",
+  "order": [
+   "[섞어라]",
+   "과일을",
+   "우유와 얼음과"
+  ],
+  "set": "bigvoca",
+  "rank": 2990,
+  "tag": "food",
+  "note": "blender = 믹서기"
+ },
+ {
+  "id": "bv2991",
+  "w": "solitude",
+  "pos": "n.",
+  "ko": "고독; 홀로 있음",
+  "ex": "I enjoy a little solitude on Sunday mornings.",
+  "exKo": "나는 일요일 아침에 혼자만의 시간을 즐긴다.",
+  "order": [
+   "나는",
+   "즐긴다",
+   "약간의 [고독]을",
+   "일요일 아침에"
+  ],
+  "set": "bigvoca",
+  "rank": 2991,
+  "tag": "daily"
+ },
+ {
+  "id": "bv2992",
+  "w": "outdoor",
+  "pos": "adj.",
+  "ko": "야외의",
+  "ex": "We had an outdoor lunch in the park.",
+  "exKo": "우리는 공원에서 야외 점심을 먹었다.",
+  "order": [
+   "우리는",
+   "먹었다",
+   "[야외] 점심을",
+   "공원에서"
+  ],
+  "set": "bigvoca",
+  "rank": 2992,
+  "tag": "daily",
+  "note": "outdoors(부사) = 야외에서"
+ },
+ {
+  "id": "bv2993",
+  "w": "inquire",
+  "pos": "v.",
+  "ko": "묻다; 문의하다",
+  "ex": "I am writing to inquire about your prices.",
+  "exKo": "가격에 대해 문의드리고자 메일 드립니다.",
+  "order": [
+   "나는",
+   "쓰고 있다",
+   "[문의하기] 위해",
+   "당신의 가격에 대해"
+  ],
+  "set": "bigvoca",
+  "rank": 2993,
+  "tag": "email"
+ },
+ {
+  "id": "bv2994",
+  "w": "ally",
+  "pos": "n.",
+  "ko": "동맹국; 협력자",
+  "ex": "The US is a close ally of Korea.",
+  "exKo": "미국은 한국의 가까운 동맹국이다.",
+  "order": [
+   "미국은",
+   "~이다",
+   "가까운 [동맹국]",
+   "한국의"
+  ],
+  "set": "bigvoca",
+  "rank": 2994
+ },
+ {
+  "id": "bv2995",
+  "w": "costume",
+  "pos": "n.",
+  "ko": "의상; 복장",
+  "ex": "My kids wore costumes for Halloween.",
+  "f": "costumes",
+  "exKo": "우리 아이들은 핼러윈에 의상을 입었다.",
+  "order": [
+   "우리 아이들은",
+   "입었다",
+   "[의상]을",
+   "핼러윈에"
+  ],
+  "set": "bigvoca",
+  "rank": 2995,
+  "tag": "family"
+ },
+ {
+  "id": "bv2996",
+  "w": "shareholder",
+  "pos": "n.",
+  "ko": "주주",
+  "ex": "The shareholders meeting is in March.",
+  "f": "shareholders",
+  "exKo": "주주 총회는 3월에 있다.",
+  "order": [
+   "[주주] 총회는",
+   "있다",
+   "3월에"
+  ],
+  "set": "bigvoca",
+  "rank": 2996,
+  "tag": "business"
+ },
+ {
+  "id": "bv2997",
+  "w": "anatomy",
+  "pos": "n.",
+  "ko": "해부학; (인체) 구조",
+  "ex": "Nurses must study human anatomy.",
+  "exKo": "간호사는 인체 해부학을 공부해야 한다.",
+  "order": [
+   "간호사들은",
+   "공부해야 한다",
+   "인체 [해부학]을"
+  ],
+  "set": "bigvoca",
+  "rank": 2997,
+  "tag": "health"
+ },
+ {
+  "id": "bv2998",
+  "w": "premise",
+  "pos": "n.",
+  "ko": "전제; (복수) 구내",
+  "ex": "No smoking on the premises.",
+  "f": "premises",
+  "exKo": "구내에서는 금연입니다.",
+  "order": [
+   "금연",
+   "[구내]에서는"
+  ],
+  "set": "bigvoca",
+  "rank": 2998,
+  "tag": "plant",
+  "note": "on the premises = 구내에서"
+ },
+ {
+  "id": "bv2999",
+  "w": "confidential",
+  "pos": "adj.",
+  "ko": "기밀의; 비밀의",
+  "ex": "This report is confidential, so don't share it.",
+  "exKo": "이 보고서는 기밀이니 공유하지 마라.",
+  "order": [
+   "이 보고서는",
+   "~이다",
+   "[기밀의]",
+   "그러니 공유하지 마라"
+  ],
+  "set": "bigvoca",
+  "rank": 2999,
+  "tag": "work"
+ },
+ {
+  "id": "bv3000",
+  "w": "contention",
+  "pos": "n.",
+  "ko": "논쟁; 주장",
+  "ex": "The main point of contention is the price.",
+  "exKo": "주요 논쟁점은 가격이다.",
+  "order": [
+   "주요 [논쟁]점은",
+   "~이다",
+   "가격"
+  ],
+  "set": "bigvoca",
+  "rank": 3000,
+  "tag": "business"
+ }
+]

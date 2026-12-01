@@ -1,0 +1,4202 @@
+[
+ {
+  "id": "dl0501",
+  "w": "reservation",
+  "pos": "n.",
+  "ko": "예약",
+  "ex": "I have a reservation under the name Kim.",
+  "exKo": "김이라는 이름으로 예약했어요.",
+  "order": [
+   "나는",
+   "가지고 있다",
+   "[예약]을",
+   "김이라는 이름으로"
+  ],
+  "set": "daily",
+  "rank": 501,
+  "tag": "travel",
+  "note": "make a reservation = 예약하다"
+ },
+ {
+  "id": "dl0502",
+  "w": "check-in",
+  "pos": "n.",
+  "ko": "체크인; 탑승 수속",
+  "ex": "Check-in starts at three in the afternoon.",
+  "exKo": "체크인은 오후 3시에 시작합니다.",
+  "order": [
+   "[체크인]은",
+   "시작한다",
+   "오후 3시에"
+  ],
+  "set": "daily",
+  "rank": 502,
+  "tag": "travel",
+  "note": "동사로는 check in (띄어 씀)"
+ },
+ {
+  "id": "dl0503",
+  "w": "check-out",
+  "pos": "n.",
+  "ko": "체크아웃; 퇴실",
+  "ex": "What time is check-out tomorrow?",
+  "exKo": "내일 체크아웃은 몇 시예요?",
+  "order": [
+   "몇 시인가요",
+   "[체크아웃]은",
+   "내일"
+  ],
+  "set": "daily",
+  "rank": 503,
+  "tag": "travel",
+  "note": "동사로는 check out (띄어 씀)"
+ },
+ {
+  "id": "dl0504",
+  "w": "window seat",
+  "pos": "n.",
+  "ko": "창가 좌석",
+  "ex": "Can I get a window seat, please?",
+  "exKo": "창가 좌석으로 주실 수 있나요?",
+  "order": [
+   "받을 수 있나요",
+   "[창가 좌석]을"
+  ],
+  "set": "daily",
+  "rank": 504,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0505",
+  "w": "aisle seat",
+  "pos": "n.",
+  "ko": "통로 쪽 좌석",
+  "ex": "I prefer an aisle seat on long flights.",
+  "exKo": "나는 장거리 비행에서는 통로 쪽 좌석이 좋다.",
+  "order": [
+   "나는",
+   "선호한다",
+   "[통로 쪽 좌석]을",
+   "장거리 비행에서"
+  ],
+  "set": "daily",
+  "rank": 505,
+  "tag": "travel",
+  "note": "aisle의 s는 발음하지 않음 [아일]"
+ },
+ {
+  "id": "dl0506",
+  "w": "carry-on",
+  "pos": "n. / adj.",
+  "ko": "기내 휴대 수하물",
+  "ex": "This bag is small enough for a carry-on.",
+  "exKo": "이 가방은 기내용으로 들고 탈 만큼 작다.",
+  "order": [
+   "이 가방은",
+   "충분히 작다",
+   "[기내 휴대 수하물]로"
+  ],
+  "set": "daily",
+  "rank": 506,
+  "tag": "travel",
+  "note": "carry-on bag = 기내용 가방"
+ },
+ {
+  "id": "dl0507",
+  "w": "baggage claim",
+  "pos": "n.",
+  "ko": "수하물 찾는 곳",
+  "ex": "Let's meet at baggage claim after we land.",
+  "exKo": "착륙하고 수하물 찾는 곳에서 만나자.",
+  "order": [
+   "만나자",
+   "[수하물 찾는 곳]에서",
+   "우리가 착륙한 후에"
+  ],
+  "set": "daily",
+  "rank": 507,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0508",
+  "w": "departure",
+  "pos": "n.",
+  "ko": "출발",
+  "ex": "Our departure is at 7 a.m., so let's sleep early.",
+  "exKo": "출발이 아침 7시니까 일찍 자자.",
+  "order": [
+   "우리의 [출발]은",
+   "아침 7시다",
+   "그러니 일찍 자자"
+  ],
+  "set": "daily",
+  "rank": 508,
+  "tag": "travel",
+  "note": "공항 '출국장' = departures"
+ },
+ {
+  "id": "dl0509",
+  "w": "arrival",
+  "pos": "n.",
+  "ko": "도착",
+  "ex": "Please call me after your arrival in Seoul.",
+  "exKo": "서울에 도착하면 전화해 주세요.",
+  "order": [
+   "전화해 주세요",
+   "나에게",
+   "당신의 [도착] 후에",
+   "서울에"
+  ],
+  "set": "daily",
+  "rank": 509,
+  "tag": "travel",
+  "note": "공항 '입국장' = arrivals"
+ },
+ {
+  "id": "dl0510",
+  "w": "delayed",
+  "pos": "adj.",
+  "ko": "지연된; 연착된",
+  "ex": "Our flight is delayed by two hours.",
+  "exKo": "우리 비행기가 두 시간 지연됐다.",
+  "order": [
+   "우리 비행기가",
+   "[지연됐다]",
+   "두 시간만큼"
+  ],
+  "set": "daily",
+  "rank": 510,
+  "tag": "travel",
+  "note": "be delayed by + 시간"
+ },
+ {
+  "id": "dl0511",
+  "w": "canceled",
+  "pos": "adj.",
+  "ko": "취소된",
+  "ex": "The train was canceled because of the snow.",
+  "exKo": "눈 때문에 기차가 취소됐다.",
+  "order": [
+   "기차가",
+   "[취소됐다]",
+   "눈 때문에"
+  ],
+  "set": "daily",
+  "rank": 511,
+  "tag": "travel",
+  "note": "영국식 철자 cancelled"
+ },
+ {
+  "id": "dl0512",
+  "w": "layover",
+  "pos": "n.",
+  "ko": "경유 대기; 환승 대기",
+  "ex": "We have a three-hour layover in Tokyo.",
+  "exKo": "도쿄에서 세 시간 환승 대기가 있다.",
+  "order": [
+   "우리는",
+   "있다",
+   "세 시간 [환승 대기]가",
+   "도쿄에서"
+  ],
+  "set": "daily",
+  "rank": 512,
+  "tag": "travel",
+  "note": "하룻밤 이상 머물면 stopover"
+ },
+ {
+  "id": "dl0513",
+  "w": "connecting flight",
+  "pos": "n.",
+  "ko": "연결 항공편; 환승 편",
+  "ex": "I almost missed my connecting flight.",
+  "exKo": "하마터면 환승 편을 놓칠 뻔했다.",
+  "order": [
+   "나는",
+   "거의 놓쳤다",
+   "나의 [환승 편]을"
+  ],
+  "set": "daily",
+  "rank": 513,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0514",
+  "w": "one-way",
+  "pos": "adj.",
+  "ko": "편도의; 일방통행의",
+  "ex": "A one-way ticket to Busan, please.",
+  "exKo": "부산행 편도표 한 장 주세요.",
+  "order": [
+   "[편도]표",
+   "부산으로",
+   "주세요"
+  ],
+  "set": "daily",
+  "rank": 514,
+  "tag": "travel",
+  "note": "왕복 = round trip"
+ },
+ {
+  "id": "dl0515",
+  "w": "subway",
+  "pos": "n.",
+  "ko": "지하철",
+  "ex": "I take the subway to work every day.",
+  "exKo": "나는 매일 지하철을 타고 출근한다.",
+  "order": [
+   "나는",
+   "탄다",
+   "[지하철]을",
+   "직장으로",
+   "매일"
+  ],
+  "set": "daily",
+  "rank": 515,
+  "tag": "travel",
+  "note": "영국은 the Underground, the Tube"
+ },
+ {
+  "id": "dl0516",
+  "w": "bus stop",
+  "pos": "n.",
+  "ko": "버스 정류장",
+  "ex": "The bus stop is right in front of the bank.",
+  "exKo": "버스 정류장은 은행 바로 앞에 있다.",
+  "order": [
+   "[버스 정류장]은",
+   "있다",
+   "바로 앞에",
+   "은행의"
+  ],
+  "set": "daily",
+  "rank": 516,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0517",
+  "w": "traffic jam",
+  "pos": "n.",
+  "ko": "교통 체증",
+  "ex": "Sorry, I'm stuck in a traffic jam.",
+  "exKo": "미안해, 차가 막혀서 꼼짝 못 하고 있어.",
+  "order": [
+   "미안해",
+   "나는 갇혀 있다",
+   "[교통 체증]에"
+  ],
+  "set": "daily",
+  "rank": 517,
+  "tag": "travel",
+  "note": "heavy traffic도 자주 씀"
+ },
+ {
+  "id": "dl0518",
+  "w": "rush hour",
+  "pos": "n.",
+  "ko": "출퇴근 혼잡 시간",
+  "ex": "The subway is very crowded during rush hour.",
+  "exKo": "출퇴근 시간에는 지하철이 아주 붐빈다.",
+  "order": [
+   "지하철은",
+   "아주 붐빈다",
+   "[출퇴근 시간] 동안"
+  ],
+  "set": "daily",
+  "rank": 518,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0519",
+  "w": "commute",
+  "pos": "n. / v.",
+  "ko": "통근(하다)",
+  "ex": "My commute takes about an hour each way.",
+  "exKo": "출퇴근하는 데 편도로 한 시간쯤 걸린다.",
+  "order": [
+   "나의 [통근]은",
+   "걸린다",
+   "약 한 시간",
+   "편도로"
+  ],
+  "set": "daily",
+  "rank": 519,
+  "tag": "travel",
+  "note": "commuter = 통근자"
+ },
+ {
+  "id": "dl0520",
+  "w": "transportation card",
+  "pos": "n.",
+  "ko": "교통카드",
+  "ex": "I need to top up my transportation card.",
+  "exKo": "교통카드를 충전해야 해.",
+  "order": [
+   "나는",
+   "충전해야 한다",
+   "나의 [교통카드]를"
+  ],
+  "set": "daily",
+  "rank": 520,
+  "tag": "travel",
+  "note": "충전하다 = top up, charge"
+ },
+ {
+  "id": "dl0521",
+  "w": "timetable",
+  "pos": "n.",
+  "ko": "시간표; 운행 시간표",
+  "ex": "Check the bus timetable before you leave.",
+  "exKo": "나가기 전에 버스 시간표를 확인해.",
+  "order": [
+   "확인해",
+   "버스 [시간표]를",
+   "네가 나가기 전에"
+  ],
+  "set": "daily",
+  "rank": 521,
+  "tag": "travel",
+  "note": "미국에서는 schedule을 더 씀"
+ },
+ {
+  "id": "dl0522",
+  "w": "next stop",
+  "pos": "n.",
+  "ko": "다음 정류장; 다음 역",
+  "ex": "We get off at the next stop.",
+  "exKo": "우리는 다음 정류장에서 내린다.",
+  "order": [
+   "우리는",
+   "내린다",
+   "[다음 정류장]에서"
+  ],
+  "set": "daily",
+  "rank": 522,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0523",
+  "w": "last train",
+  "pos": "n.",
+  "ko": "막차 (기차·지하철)",
+  "ex": "We have to hurry to catch the last train.",
+  "exKo": "막차를 타려면 서둘러야 해.",
+  "order": [
+   "우리는",
+   "서둘러야 한다",
+   "잡으려면",
+   "[막차]를"
+  ],
+  "set": "daily",
+  "rank": 523,
+  "tag": "travel",
+  "note": "버스 막차 = the last bus"
+ },
+ {
+  "id": "dl0524",
+  "w": "taxi stand",
+  "pos": "n.",
+  "ko": "택시 승강장",
+  "ex": "There is a taxi stand outside the station.",
+  "exKo": "역 밖에 택시 승강장이 있다.",
+  "order": [
+   "있다",
+   "[택시 승강장]이",
+   "역 밖에"
+  ],
+  "set": "daily",
+  "rank": 524,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0525",
+  "w": "taxi driver",
+  "pos": "n.",
+  "ko": "택시 기사",
+  "ex": "The taxi driver helped me with my bags.",
+  "exKo": "택시 기사님이 짐을 들어 주셨다.",
+  "order": [
+   "[택시 기사]가",
+   "도와줬다",
+   "나를",
+   "내 가방들을"
+  ],
+  "set": "daily",
+  "rank": 525,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0526",
+  "w": "meter",
+  "pos": "n.",
+  "ko": "(택시) 미터기; 계량기",
+  "ex": "Could you turn on the meter, please?",
+  "exKo": "미터기 좀 켜 주시겠어요?",
+  "order": [
+   "켜 주시겠어요",
+   "[미터기]를"
+  ],
+  "set": "daily",
+  "rank": 526,
+  "tag": "travel",
+  "note": "길이 단위 meter(미터)와 같은 철자"
+ },
+ {
+  "id": "dl0527",
+  "w": "ride-hailing",
+  "pos": "n. / adj.",
+  "ko": "차량 호출 (서비스)",
+  "ex": "I usually use a ride-hailing app at night.",
+  "exKo": "나는 밤에는 보통 차량 호출 앱을 쓴다.",
+  "order": [
+   "나는",
+   "보통 쓴다",
+   "[차량 호출] 앱을",
+   "밤에"
+  ],
+  "set": "daily",
+  "rank": 527,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0528",
+  "w": "driver's license",
+  "pos": "n.",
+  "ko": "운전면허증",
+  "ex": "Don't forget your driver's license when you rent a car.",
+  "exKo": "차를 빌릴 때 운전면허증 잊지 마.",
+  "order": [
+   "잊지 마",
+   "너의 [운전면허증]을",
+   "네가 차를 빌릴 때"
+  ],
+  "set": "daily",
+  "rank": 528,
+  "tag": "travel",
+  "note": "영국식 driving licence"
+ },
+ {
+  "id": "dl0529",
+  "w": "rental car",
+  "pos": "n.",
+  "ko": "렌터카",
+  "ex": "We picked up a rental car at the airport.",
+  "exKo": "우리는 공항에서 렌터카를 받았다.",
+  "order": [
+   "우리는",
+   "받았다",
+   "[렌터카]를",
+   "공항에서"
+  ],
+  "set": "daily",
+  "rank": 529,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0530",
+  "w": "gas station",
+  "pos": "n.",
+  "ko": "주유소",
+  "ex": "Let's stop at the next gas station.",
+  "exKo": "다음 주유소에서 세우자.",
+  "order": [
+   "세우자",
+   "다음 [주유소]에서"
+  ],
+  "set": "daily",
+  "rank": 530,
+  "tag": "travel",
+  "note": "영국식 petrol station"
+ },
+ {
+  "id": "dl0531",
+  "w": "parking lot",
+  "pos": "n.",
+  "ko": "주차장",
+  "ex": "The parking lot is full, so we parked on the street.",
+  "exKo": "주차장이 꽉 차서 길에 주차했다.",
+  "order": [
+   "[주차장]이",
+   "꽉 찼다",
+   "그래서 우리는 주차했다",
+   "길에"
+  ],
+  "set": "daily",
+  "rank": 531,
+  "tag": "travel",
+  "note": "영국식 car park"
+ },
+ {
+  "id": "dl0532",
+  "w": "parking space",
+  "pos": "n.",
+  "ko": "주차 공간",
+  "ex": "It took twenty minutes to find a parking space.",
+  "exKo": "주차 자리를 찾는 데 20분이 걸렸다.",
+  "order": [
+   "걸렸다",
+   "20분이",
+   "찾는 데",
+   "[주차 공간]을"
+  ],
+  "set": "daily",
+  "rank": 532,
+  "tag": "travel",
+  "note": "parking spot도 같은 뜻"
+ },
+ {
+  "id": "dl0533",
+  "w": "seat belt",
+  "pos": "n.",
+  "ko": "안전벨트",
+  "ex": "Please fasten your seat belt.",
+  "exKo": "안전벨트를 매 주세요.",
+  "order": [
+   "매 주세요",
+   "당신의 [안전벨트]를"
+  ],
+  "set": "daily",
+  "rank": 533,
+  "tag": "travel",
+  "note": "매다 = fasten, put on"
+ },
+ {
+  "id": "dl0534",
+  "w": "fasten",
+  "pos": "v.",
+  "ko": "(벨트 등을) 매다; 고정하다",
+  "ex": "Fasten your seat belt before we start.",
+  "exKo": "출발하기 전에 안전벨트를 매.",
+  "order": [
+   "[매라]",
+   "너의 안전벨트를",
+   "우리가 출발하기 전에"
+  ],
+  "set": "daily",
+  "rank": 534,
+  "tag": "travel",
+  "note": "t는 묵음 [패슨]"
+ },
+ {
+  "id": "dl0535",
+  "w": "traffic light",
+  "pos": "n.",
+  "ko": "신호등",
+  "ex": "Turn right at the second traffic light.",
+  "exKo": "두 번째 신호등에서 오른쪽으로 도세요.",
+  "order": [
+   "도세요",
+   "오른쪽으로",
+   "두 번째 [신호등]에서"
+  ],
+  "set": "daily",
+  "rank": 535,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0536",
+  "w": "crosswalk",
+  "pos": "n.",
+  "ko": "횡단보도",
+  "ex": "Always use the crosswalk when you cross the road.",
+  "exKo": "길을 건널 때는 항상 횡단보도를 이용해.",
+  "order": [
+   "항상 이용해",
+   "[횡단보도]를",
+   "네가 길을 건널 때"
+  ],
+  "set": "daily",
+  "rank": 536,
+  "tag": "travel",
+  "note": "영국식 zebra crossing"
+ },
+ {
+  "id": "dl0537",
+  "w": "pedestrian",
+  "pos": "n.",
+  "ko": "보행자",
+  "ex": "The driver stopped for a pedestrian.",
+  "exKo": "운전자가 보행자 때문에 멈췄다.",
+  "order": [
+   "운전자가",
+   "멈췄다",
+   "[보행자]를 위해"
+  ],
+  "set": "daily",
+  "rank": 537,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0538",
+  "w": "sidewalk",
+  "pos": "n.",
+  "ko": "인도; 보도",
+  "ex": "Kids are playing on the sidewalk.",
+  "exKo": "아이들이 인도에서 놀고 있다.",
+  "order": [
+   "아이들이",
+   "놀고 있다",
+   "[인도]에서"
+  ],
+  "set": "daily",
+  "rank": 538,
+  "tag": "travel",
+  "note": "영국식 pavement"
+ },
+ {
+  "id": "dl0539",
+  "w": "straight ahead",
+  "pos": "adv.",
+  "ko": "곧장 앞으로; 직진",
+  "ex": "Go straight ahead for about 100 meters.",
+  "exKo": "100미터쯤 직진하세요.",
+  "order": [
+   "가세요",
+   "[곧장 앞으로]",
+   "약 100미터"
+  ],
+  "set": "daily",
+  "rank": 539,
+  "tag": "travel",
+  "note": "go straight = 직진하다"
+ },
+ {
+  "id": "dl0540",
+  "w": "turn left",
+  "pos": "expr.",
+  "ko": "왼쪽으로 돌다; 좌회전하다",
+  "ex": "Turn left at the bakery.",
+  "exKo": "빵집에서 왼쪽으로 도세요.",
+  "order": [
+   "[왼쪽으로 도세요]",
+   "빵집에서"
+  ],
+  "set": "daily",
+  "rank": 540,
+  "tag": "travel",
+  "note": "오른쪽으로 = turn right"
+ },
+ {
+  "id": "dl0541",
+  "w": "across from",
+  "pos": "prep.",
+  "ko": "~의 맞은편에",
+  "ex": "The bank is across from the post office.",
+  "exKo": "은행은 우체국 맞은편에 있다.",
+  "order": [
+   "은행은",
+   "있다",
+   "[맞은편에]",
+   "우체국의"
+  ],
+  "set": "daily",
+  "rank": 541,
+  "tag": "travel",
+  "note": "opposite와 같은 뜻"
+ },
+ {
+  "id": "dl0542",
+  "w": "next to",
+  "pos": "prep.",
+  "ko": "~ 옆에",
+  "ex": "The café is next to the subway exit.",
+  "exKo": "카페는 지하철 출구 옆에 있다.",
+  "order": [
+   "카페는",
+   "있다",
+   "[옆에]",
+   "지하철 출구의"
+  ],
+  "set": "daily",
+  "rank": 542,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0543",
+  "w": "directions",
+  "pos": "n.",
+  "ko": "길 안내; 사용법",
+  "ex": "Can you give me directions to the station?",
+  "exKo": "역까지 가는 길을 알려 주실 수 있나요?",
+  "order": [
+   "줄 수 있나요",
+   "나에게",
+   "[길 안내]를",
+   "역까지"
+  ],
+  "set": "daily",
+  "rank": 543,
+  "tag": "travel",
+  "note": "ask for directions = 길을 묻다"
+ },
+ {
+  "id": "dl0544",
+  "w": "get lost",
+  "pos": "expr.",
+  "ko": "길을 잃다",
+  "ex": "We got lost in the old part of the city.",
+  "f": "got lost",
+  "exKo": "우리는 도시의 옛 구역에서 길을 잃었다.",
+  "order": [
+   "우리는",
+   "[길을 잃었다]",
+   "옛 구역에서",
+   "도시의"
+  ],
+  "set": "daily",
+  "rank": 544,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0545",
+  "w": "nearby",
+  "pos": "adj. / adv.",
+  "ko": "근처의; 근처에",
+  "ex": "Is there a pharmacy nearby?",
+  "exKo": "근처에 약국이 있나요?",
+  "order": [
+   "있나요",
+   "약국이",
+   "[근처에]"
+  ],
+  "set": "daily",
+  "rank": 545,
+  "tag": "travel",
+  "note": "near는 전치사, nearby는 문장 끝에 단독으로 씀"
+ },
+ {
+  "id": "dl0546",
+  "w": "walking distance",
+  "pos": "n.",
+  "ko": "걸어갈 수 있는 거리",
+  "ex": "The hotel is within walking distance of the beach.",
+  "exKo": "호텔은 해변까지 걸어갈 수 있는 거리에 있다.",
+  "order": [
+   "호텔은",
+   "있다",
+   "[걸어갈 수 있는 거리] 안에",
+   "해변의"
+  ],
+  "set": "daily",
+  "rank": 546,
+  "tag": "travel",
+  "note": "within walking distance로 자주 씀"
+ },
+ {
+  "id": "dl0547",
+  "w": "on foot",
+  "pos": "adv.",
+  "ko": "걸어서; 도보로",
+  "ex": "It takes ten minutes on foot.",
+  "exKo": "걸어서 10분 걸린다.",
+  "order": [
+   "걸린다",
+   "10분",
+   "[걸어서]"
+  ],
+  "set": "daily",
+  "rank": 547,
+  "tag": "travel",
+  "note": "by foot은 틀린 표현"
+ },
+ {
+  "id": "dl0548",
+  "w": "shortcut",
+  "pos": "n.",
+  "ko": "지름길; 단축키",
+  "ex": "I know a shortcut through the park.",
+  "exKo": "공원을 지나는 지름길을 알아.",
+  "order": [
+   "나는",
+   "안다",
+   "[지름길]을",
+   "공원을 지나는"
+  ],
+  "set": "daily",
+  "rank": 548,
+  "tag": "travel",
+  "note": "take a shortcut = 지름길로 가다"
+ },
+ {
+  "id": "dl0549",
+  "w": "destination",
+  "pos": "n.",
+  "ko": "목적지; 여행지",
+  "ex": "Jeju is a popular destination for families.",
+  "exKo": "제주는 가족들에게 인기 있는 여행지다.",
+  "order": [
+   "제주는",
+   "인기 있는 [여행지]다",
+   "가족들에게"
+  ],
+  "set": "daily",
+  "rank": 549,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0550",
+  "w": "sightseeing",
+  "pos": "n.",
+  "ko": "관광",
+  "ex": "We went sightseeing all day in Rome.",
+  "exKo": "우리는 로마에서 하루 종일 관광했다.",
+  "order": [
+   "우리는",
+   "[관광하러] 갔다",
+   "하루 종일",
+   "로마에서"
+  ],
+  "set": "daily",
+  "rank": 550,
+  "tag": "travel",
+  "note": "go sightseeing = 관광하다"
+ },
+ {
+  "id": "dl0551",
+  "w": "tourist",
+  "pos": "n.",
+  "ko": "관광객",
+  "ex": "The old town is full of tourists in summer.",
+  "f": "tourists",
+  "exKo": "여름에는 구시가지가 관광객으로 가득하다.",
+  "order": [
+   "구시가지는",
+   "가득하다",
+   "[관광객]들로",
+   "여름에"
+  ],
+  "set": "daily",
+  "rank": 551,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0552",
+  "w": "souvenir",
+  "pos": "n.",
+  "ko": "기념품",
+  "ex": "I bought a small souvenir for my daughter.",
+  "exKo": "딸에게 줄 작은 기념품을 샀다.",
+  "order": [
+   "나는",
+   "샀다",
+   "작은 [기념품]을",
+   "내 딸을 위해"
+  ],
+  "set": "daily",
+  "rank": 552,
+  "tag": "travel",
+  "note": "[수버니어]"
+ },
+ {
+  "id": "dl0553",
+  "w": "landmark",
+  "pos": "n.",
+  "ko": "랜드마크; 주요 건물",
+  "ex": "The tower is the city's most famous landmark.",
+  "exKo": "그 탑은 도시에서 가장 유명한 랜드마크다.",
+  "order": [
+   "그 탑은",
+   "도시의 가장 유명한 [랜드마크]다"
+  ],
+  "set": "daily",
+  "rank": 553,
+  "tag": "travel",
+  "note": "길 안내할 때 기준 건물"
+ },
+ {
+  "id": "dl0554",
+  "w": "tour guide",
+  "pos": "n.",
+  "ko": "여행 가이드",
+  "ex": "Our tour guide spoke very good Korean.",
+  "exKo": "우리 가이드는 한국어를 아주 잘했다.",
+  "order": [
+   "우리 [여행 가이드]는",
+   "말했다",
+   "아주 좋은 한국어를"
+  ],
+  "set": "daily",
+  "rank": 554,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0555",
+  "w": "guided tour",
+  "pos": "n.",
+  "ko": "가이드 투어",
+  "ex": "We joined a guided tour of the palace.",
+  "exKo": "우리는 궁궐 가이드 투어에 참여했다.",
+  "order": [
+   "우리는",
+   "참여했다",
+   "[가이드 투어]에",
+   "궁궐의"
+  ],
+  "set": "daily",
+  "rank": 555,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0556",
+  "w": "itinerary",
+  "pos": "n.",
+  "ko": "여행 일정(표)",
+  "ex": "I emailed our travel itinerary to the team.",
+  "exKo": "팀에 우리 여행 일정표를 이메일로 보냈다.",
+  "order": [
+   "나는",
+   "이메일로 보냈다",
+   "우리 [여행 일정표]를",
+   "팀에게"
+  ],
+  "set": "daily",
+  "rank": 556,
+  "tag": "travel",
+  "note": "출장 일정에도 씀"
+ },
+ {
+  "id": "dl0557",
+  "w": "admission fee",
+  "pos": "n.",
+  "ko": "입장료",
+  "ex": "The admission fee is free for children.",
+  "exKo": "어린이는 입장료가 무료다.",
+  "order": [
+   "[입장료]는",
+   "무료다",
+   "어린이에게"
+  ],
+  "set": "daily",
+  "rank": 557,
+  "tag": "travel",
+  "note": "entrance fee도 같은 뜻"
+ },
+ {
+  "id": "dl0558",
+  "w": "opening hours",
+  "pos": "n.",
+  "ko": "영업시간; 개관 시간",
+  "ex": "Check the museum's opening hours before you go.",
+  "exKo": "가기 전에 박물관 개관 시간을 확인해.",
+  "order": [
+   "확인해",
+   "박물관의 [개관 시간]을",
+   "가기 전에"
+  ],
+  "set": "daily",
+  "rank": 558,
+  "tag": "travel",
+  "note": "business hours도 씀"
+ },
+ {
+  "id": "dl0559",
+  "w": "entrance",
+  "pos": "n.",
+  "ko": "입구",
+  "ex": "I'll wait for you at the main entrance.",
+  "exKo": "정문 입구에서 기다릴게.",
+  "order": [
+   "나는",
+   "기다릴게",
+   "너를",
+   "정문 [입구]에서"
+  ],
+  "set": "daily",
+  "rank": 559,
+  "tag": "travel",
+  "note": "출구 = exit"
+ },
+ {
+  "id": "dl0560",
+  "w": "information desk",
+  "pos": "n.",
+  "ko": "안내 데스크",
+  "ex": "Ask at the information desk for a free map.",
+  "exKo": "안내 데스크에서 무료 지도를 달라고 해.",
+  "order": [
+   "물어봐",
+   "[안내 데스크]에서",
+   "무료 지도를"
+  ],
+  "set": "daily",
+  "rank": 560,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0561",
+  "w": "suitcase",
+  "pos": "n.",
+  "ko": "여행 가방; 캐리어",
+  "ex": "My suitcase is too heavy to lift.",
+  "exKo": "내 캐리어가 너무 무거워서 들 수가 없다.",
+  "order": [
+   "내 [여행 가방]은",
+   "너무 무겁다",
+   "들기에"
+  ],
+  "set": "daily",
+  "rank": 561,
+  "tag": "travel",
+  "note": "'캐리어'는 콩글리시"
+ },
+ {
+  "id": "dl0562",
+  "w": "unpack",
+  "pos": "v.",
+  "ko": "(짐을) 풀다",
+  "ex": "I was too tired to unpack last night.",
+  "exKo": "어젯밤엔 너무 피곤해서 짐을 못 풀었다.",
+  "order": [
+   "나는",
+   "너무 피곤했다",
+   "[짐을 풀기]에는",
+   "어젯밤"
+  ],
+  "set": "daily",
+  "rank": 562,
+  "tag": "travel",
+  "note": "짐을 싸다 = pack"
+ },
+ {
+  "id": "dl0563",
+  "w": "toiletries",
+  "pos": "n.",
+  "ko": "세면도구",
+  "ex": "I packed my toiletries in a small bag.",
+  "exKo": "세면도구를 작은 가방에 챙겼다.",
+  "order": [
+   "나는",
+   "챙겼다",
+   "내 [세면도구]를",
+   "작은 가방에"
+  ],
+  "set": "daily",
+  "rank": 563,
+  "tag": "travel",
+  "note": "칫솔·샴푸 등 씻는 물건"
+ },
+ {
+  "id": "dl0564",
+  "w": "luggage tag",
+  "pos": "n.",
+  "ko": "수하물 꼬리표; 네임택",
+  "ex": "Write your phone number on the luggage tag.",
+  "exKo": "수하물 꼬리표에 전화번호를 적어.",
+  "order": [
+   "적어",
+   "너의 전화번호를",
+   "[수하물 꼬리표]에"
+  ],
+  "set": "daily",
+  "rank": 564,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0565",
+  "w": "locker",
+  "pos": "n.",
+  "ko": "보관함; 사물함",
+  "ex": "We left our bags in a locker at the station.",
+  "exKo": "우리는 역 보관함에 가방을 맡겼다.",
+  "order": [
+   "우리는",
+   "두었다",
+   "우리 가방을",
+   "[보관함]에",
+   "역의"
+  ],
+  "set": "daily",
+  "rank": 565,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0566",
+  "w": "customs",
+  "pos": "n.",
+  "ko": "세관",
+  "ex": "It took an hour to get through customs.",
+  "exKo": "세관을 통과하는 데 한 시간이 걸렸다.",
+  "order": [
+   "걸렸다",
+   "한 시간이",
+   "통과하는 데",
+   "[세관]을"
+  ],
+  "set": "daily",
+  "rank": 566,
+  "tag": "travel",
+  "note": "늘 복수형 customs"
+ },
+ {
+  "id": "dl0567",
+  "w": "visa",
+  "pos": "n.",
+  "ko": "비자; 사증",
+  "ex": "Do I need a visa to visit Vietnam?",
+  "exKo": "베트남에 가려면 비자가 필요한가요?",
+  "order": [
+   "내가 필요한가요",
+   "[비자]가",
+   "방문하려면",
+   "베트남을"
+  ],
+  "set": "daily",
+  "rank": 567,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0568",
+  "w": "jet lag",
+  "pos": "n.",
+  "ko": "시차증; 시차 피로",
+  "ex": "I still have jet lag after my trip to New York.",
+  "exKo": "뉴욕 여행 후에 아직 시차 적응이 안 됐다.",
+  "order": [
+   "나는",
+   "아직 있다",
+   "[시차증]이",
+   "내 여행 후에",
+   "뉴욕으로의"
+  ],
+  "set": "daily",
+  "rank": 568,
+  "tag": "travel",
+  "note": "jet-lagged = 시차로 피곤한"
+ },
+ {
+  "id": "dl0569",
+  "w": "time difference",
+  "pos": "n.",
+  "ko": "시차",
+  "ex": "The time difference between Seoul and London is nine hours.",
+  "exKo": "서울과 런던의 시차는 9시간이다.",
+  "order": [
+   "[시차]는",
+   "서울과 런던 사이의",
+   "9시간이다"
+  ],
+  "set": "daily",
+  "rank": 569,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0570",
+  "w": "time zone",
+  "pos": "n.",
+  "ko": "시간대",
+  "ex": "Our clients are in a different time zone.",
+  "exKo": "우리 고객들은 다른 시간대에 있다.",
+  "order": [
+   "우리 고객들은",
+   "있다",
+   "다른 [시간대]에"
+  ],
+  "set": "daily",
+  "rank": 570,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0571",
+  "w": "travel insurance",
+  "pos": "n.",
+  "ko": "여행자 보험",
+  "ex": "Did you buy travel insurance for the trip?",
+  "exKo": "여행 때문에 여행자 보험 들었어?",
+  "order": [
+   "너는 샀니",
+   "[여행자 보험]을",
+   "그 여행을 위해"
+  ],
+  "set": "daily",
+  "rank": 571,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0572",
+  "w": "exchange rate",
+  "pos": "n.",
+  "ko": "환율",
+  "ex": "The exchange rate is good this week.",
+  "exKo": "이번 주 환율이 좋다.",
+  "order": [
+   "[환율]이",
+   "좋다",
+   "이번 주"
+  ],
+  "set": "daily",
+  "rank": 572,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0573",
+  "w": "currency exchange",
+  "pos": "n.",
+  "ko": "환전(소)",
+  "ex": "Is there a currency exchange in the airport?",
+  "exKo": "공항 안에 환전소가 있나요?",
+  "order": [
+   "있나요",
+   "[환전소]가",
+   "공항 안에"
+  ],
+  "set": "daily",
+  "rank": 573,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0574",
+  "w": "duty-free shop",
+  "pos": "n.",
+  "ko": "면세점",
+  "ex": "I bought perfume at the duty-free shop.",
+  "exKo": "면세점에서 향수를 샀다.",
+  "order": [
+   "나는",
+   "샀다",
+   "향수를",
+   "[면세점]에서"
+  ],
+  "set": "daily",
+  "rank": 574,
+  "tag": "travel",
+  "note": "duty-free = 면세의"
+ },
+ {
+  "id": "dl0575",
+  "w": "tax refund",
+  "pos": "n.",
+  "ko": "세금 환급",
+  "ex": "Tourists can get a tax refund at the airport.",
+  "exKo": "관광객은 공항에서 세금 환급을 받을 수 있다.",
+  "order": [
+   "관광객들은",
+   "받을 수 있다",
+   "[세금 환급]을",
+   "공항에서"
+  ],
+  "set": "daily",
+  "rank": 575,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0576",
+  "w": "front desk",
+  "pos": "n.",
+  "ko": "프런트; 안내 데스크",
+  "ex": "Call the front desk if you need more towels.",
+  "exKo": "수건이 더 필요하면 프런트에 전화하세요.",
+  "order": [
+   "전화하세요",
+   "[프런트]에",
+   "당신이 필요하면",
+   "수건이 더"
+  ],
+  "set": "daily",
+  "rank": 576,
+  "tag": "travel",
+  "note": "reception도 같은 뜻"
+ },
+ {
+  "id": "dl0577",
+  "w": "single room",
+  "pos": "n.",
+  "ko": "1인실",
+  "ex": "I'd like to book a single room for two nights.",
+  "exKo": "1인실을 이틀 밤 예약하고 싶어요.",
+  "order": [
+   "나는 원한다",
+   "예약하기를",
+   "[1인실]을",
+   "이틀 밤 동안"
+  ],
+  "set": "daily",
+  "rank": 577,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0578",
+  "w": "double room",
+  "pos": "n.",
+  "ko": "더블룸 (큰 침대 하나)",
+  "ex": "A double room has one big bed for two people.",
+  "exKo": "더블룸에는 2인용 큰 침대가 하나 있다.",
+  "order": [
+   "[더블룸]에는",
+   "있다",
+   "큰 침대 하나가",
+   "두 사람을 위한"
+  ],
+  "set": "daily",
+  "rank": 578,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0579",
+  "w": "twin room",
+  "pos": "n.",
+  "ko": "트윈룸 (침대 두 개)",
+  "ex": "We asked for a twin room with two beds.",
+  "exKo": "우리는 침대 두 개짜리 트윈룸을 요청했다.",
+  "order": [
+   "우리는",
+   "요청했다",
+   "[트윈룸]을",
+   "침대 두 개가 있는"
+  ],
+  "set": "daily",
+  "rank": 579,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0580",
+  "w": "room key",
+  "pos": "n.",
+  "ko": "방 열쇠",
+  "ex": "I left my room key inside the room.",
+  "exKo": "방 열쇠를 방 안에 두고 나왔다.",
+  "order": [
+   "나는",
+   "두고 왔다",
+   "내 [방 열쇠]를",
+   "방 안에"
+  ],
+  "set": "daily",
+  "rank": 580,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0581",
+  "w": "key card",
+  "pos": "n.",
+  "ko": "카드 키",
+  "ex": "My key card doesn't open the door.",
+  "exKo": "카드 키로 문이 안 열린다.",
+  "order": [
+   "나의 [카드 키]가",
+   "열지 못한다",
+   "문을"
+  ],
+  "set": "daily",
+  "rank": 581,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0582",
+  "w": "amenities",
+  "pos": "n.",
+  "ko": "편의 시설; 부대시설",
+  "ex": "The hotel has great amenities like a pool and a gym.",
+  "exKo": "그 호텔은 수영장과 헬스장 같은 좋은 편의 시설이 있다.",
+  "order": [
+   "그 호텔은",
+   "가지고 있다",
+   "훌륭한 [편의 시설]을",
+   "수영장과 헬스장 같은"
+  ],
+  "set": "daily",
+  "rank": 582,
+  "tag": "travel",
+  "note": "보통 복수형 amenities"
+ },
+ {
+  "id": "dl0583",
+  "w": "room service",
+  "pos": "n.",
+  "ko": "룸서비스",
+  "ex": "We ordered room service because we were tired.",
+  "exKo": "피곤해서 룸서비스를 시켰다.",
+  "order": [
+   "우리는",
+   "주문했다",
+   "[룸서비스]를",
+   "우리가 피곤했기 때문에"
+  ],
+  "set": "daily",
+  "rank": 583,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0584",
+  "w": "wake-up call",
+  "pos": "n.",
+  "ko": "모닝콜",
+  "ex": "Can I have a wake-up call at six?",
+  "exKo": "6시에 모닝콜 해 주실 수 있나요?",
+  "order": [
+   "받을 수 있나요",
+   "[모닝콜]을",
+   "6시에"
+  ],
+  "set": "daily",
+  "rank": 584,
+  "tag": "travel",
+  "note": "'모닝콜'은 콩글리시"
+ },
+ {
+  "id": "dl0585",
+  "w": "housekeeping",
+  "pos": "n.",
+  "ko": "(호텔) 객실 청소; 하우스키핑",
+  "ex": "Housekeeping cleans the room every morning.",
+  "exKo": "객실 청소 직원이 매일 아침 방을 청소한다.",
+  "order": [
+   "[객실 청소 담당]이",
+   "청소한다",
+   "방을",
+   "매일 아침"
+  ],
+  "set": "daily",
+  "rank": 585,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0586",
+  "w": "late check-out",
+  "pos": "n.",
+  "ko": "늦은 체크아웃",
+  "ex": "Is a late check-out possible tomorrow?",
+  "exKo": "내일 늦게 체크아웃할 수 있나요?",
+  "order": [
+   "가능한가요",
+   "[늦은 체크아웃]이",
+   "내일"
+  ],
+  "set": "daily",
+  "rank": 586,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0587",
+  "w": "early check-in",
+  "pos": "n.",
+  "ko": "이른 체크인",
+  "ex": "Our flight lands at 8 a.m., so we need an early check-in.",
+  "exKo": "비행기가 아침 8시에 도착해서 이른 체크인이 필요하다.",
+  "order": [
+   "우리 비행기가",
+   "착륙한다",
+   "아침 8시에",
+   "그래서 우리는 필요하다",
+   "[이른 체크인]이"
+  ],
+  "set": "daily",
+  "rank": 587,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0588",
+  "w": "fully booked",
+  "pos": "adj.",
+  "ko": "예약이 꽉 찬; 만실인",
+  "ex": "All the hotels near the beach are fully booked.",
+  "exKo": "해변 근처 호텔은 전부 예약이 꽉 찼다.",
+  "order": [
+   "모든 호텔이",
+   "해변 근처의",
+   "[예약이 꽉 찼다]"
+  ],
+  "set": "daily",
+  "rank": 588,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0589",
+  "w": "vacancy",
+  "pos": "n.",
+  "ko": "빈방; (일자리) 공석",
+  "ex": "Sorry, we have no vacancy tonight.",
+  "exKo": "죄송하지만 오늘 밤은 빈방이 없습니다.",
+  "order": [
+   "죄송합니다",
+   "우리는 없다",
+   "[빈방]이",
+   "오늘 밤"
+  ],
+  "set": "daily",
+  "rank": 589,
+  "tag": "travel",
+  "note": "모텔 간판 No Vacancy = 만실"
+ },
+ {
+  "id": "dl0590",
+  "w": "booking",
+  "pos": "n.",
+  "ko": "예약",
+  "ex": "I made a booking online for Friday night.",
+  "exKo": "금요일 밤으로 온라인 예약을 했다.",
+  "order": [
+   "나는",
+   "했다",
+   "[예약]을",
+   "온라인으로",
+   "금요일 밤에"
+  ],
+  "set": "daily",
+  "rank": 590,
+  "tag": "travel",
+  "note": "reservation과 거의 같은 뜻"
+ },
+ {
+  "id": "dl0591",
+  "w": "confirmation number",
+  "pos": "n.",
+  "ko": "예약 확인 번호",
+  "ex": "Please keep your confirmation number.",
+  "exKo": "예약 확인 번호를 보관해 주세요.",
+  "order": [
+   "보관해 주세요",
+   "당신의 [예약 확인 번호]를"
+  ],
+  "set": "daily",
+  "rank": 591,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0592",
+  "w": "e-ticket",
+  "pos": "n.",
+  "ko": "전자 항공권; 모바일 티켓",
+  "ex": "I'll send the e-ticket to your phone.",
+  "exKo": "전자 티켓을 네 휴대폰으로 보낼게.",
+  "order": [
+   "나는",
+   "보낼게",
+   "[전자 티켓]을",
+   "너의 휴대폰으로"
+  ],
+  "set": "daily",
+  "rank": 592,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0593",
+  "w": "no-show",
+  "pos": "n.",
+  "ko": "예약 부도; 노쇼",
+  "ex": "The hotel charges a fee for a no-show.",
+  "exKo": "호텔은 노쇼에 대해 요금을 부과한다.",
+  "order": [
+   "호텔은",
+   "부과한다",
+   "요금을",
+   "[노쇼]에 대해"
+  ],
+  "set": "daily",
+  "rank": 593,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0594",
+  "w": "extra bed",
+  "pos": "n.",
+  "ko": "보조 침대",
+  "ex": "Can we get an extra bed for our son?",
+  "exKo": "아들을 위해 보조 침대를 받을 수 있나요?",
+  "order": [
+   "우리가 받을 수 있나요",
+   "[보조 침대]를",
+   "우리 아들을 위해"
+  ],
+  "set": "daily",
+  "rank": 594,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0595",
+  "w": "minibar",
+  "pos": "n.",
+  "ko": "미니바 (객실 냉장고)",
+  "ex": "Drinks from the minibar are very expensive.",
+  "exKo": "미니바 음료는 아주 비싸다.",
+  "order": [
+   "음료들은",
+   "[미니바]의",
+   "아주 비싸다"
+  ],
+  "set": "daily",
+  "rank": 595,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0596",
+  "w": "bathrobe",
+  "pos": "n.",
+  "ko": "목욕 가운",
+  "ex": "There are two bathrobes in the closet.",
+  "f": "bathrobes",
+  "exKo": "옷장에 목욕 가운이 두 벌 있다.",
+  "order": [
+   "있다",
+   "두 벌의 [목욕 가운]이",
+   "옷장에"
+  ],
+  "set": "daily",
+  "rank": 596,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0597",
+  "w": "ice machine",
+  "pos": "n.",
+  "ko": "제빙기",
+  "ex": "The ice machine is next to the elevator.",
+  "exKo": "제빙기는 엘리베이터 옆에 있다.",
+  "order": [
+   "[제빙기]는",
+   "있다",
+   "엘리베이터 옆에"
+  ],
+  "set": "daily",
+  "rank": 597,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0598",
+  "w": "vending machine",
+  "pos": "n.",
+  "ko": "자판기",
+  "ex": "I got a coffee from the vending machine.",
+  "exKo": "자판기에서 커피를 뽑았다.",
+  "order": [
+   "나는",
+   "뽑았다",
+   "커피를",
+   "[자판기]에서"
+  ],
+  "set": "daily",
+  "rank": 598,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0599",
+  "w": "hostel",
+  "pos": "n.",
+  "ko": "호스텔 (저렴한 숙소)",
+  "ex": "We stayed in a cheap hostel near the station.",
+  "exKo": "우리는 역 근처의 싼 호스텔에 묵었다.",
+  "order": [
+   "우리는",
+   "묵었다",
+   "싼 [호스텔]에",
+   "역 근처의"
+  ],
+  "set": "daily",
+  "rank": 599,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0600",
+  "w": "guesthouse",
+  "pos": "n.",
+  "ko": "게스트하우스; 민박",
+  "ex": "The guesthouse owner gave us a map.",
+  "exKo": "게스트하우스 주인이 지도를 줬다.",
+  "order": [
+   "[게스트하우스] 주인이",
+   "줬다",
+   "우리에게",
+   "지도를"
+  ],
+  "set": "daily",
+  "rank": 600,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0601",
+  "w": "motel",
+  "pos": "n.",
+  "ko": "모텔 (자동차 여행객용 숙소)",
+  "ex": "We stopped at a motel on the highway.",
+  "exKo": "우리는 고속도로변 모텔에 묵었다.",
+  "order": [
+   "우리는",
+   "멈췄다",
+   "[모텔]에",
+   "고속도로변의"
+  ],
+  "set": "daily",
+  "rank": 601,
+  "tag": "travel",
+  "note": "미국 모텔은 가족 여행객용"
+ },
+ {
+  "id": "dl0602",
+  "w": "inn",
+  "pos": "n.",
+  "ko": "여관; 작은 호텔",
+  "ex": "We spent the night at a small inn.",
+  "exKo": "우리는 작은 여관에서 하룻밤을 보냈다.",
+  "order": [
+   "우리는",
+   "보냈다",
+   "밤을",
+   "작은 [여관]에서"
+  ],
+  "set": "daily",
+  "rank": 602,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0603",
+  "w": "bed and breakfast",
+  "pos": "n.",
+  "ko": "아침 식사 제공 민박 (B&B)",
+  "ex": "We stayed at a lovely bed and breakfast in the country.",
+  "exKo": "시골의 멋진 B&B에 묵었다.",
+  "order": [
+   "우리는",
+   "묵었다",
+   "멋진 [B&B]에",
+   "시골의"
+  ],
+  "set": "daily",
+  "rank": 603,
+  "tag": "travel",
+  "note": "줄여서 B&B"
+ },
+ {
+  "id": "dl0604",
+  "w": "dormitory",
+  "pos": "n.",
+  "ko": "기숙사; 다인실",
+  "ex": "The hostel has a six-bed dormitory.",
+  "exKo": "그 호스텔에는 6인실 다인실이 있다.",
+  "order": [
+   "그 호스텔은",
+   "가지고 있다",
+   "6인 [다인실]을"
+  ],
+  "set": "daily",
+  "rank": 604,
+  "tag": "travel",
+  "note": "줄여서 dorm"
+ },
+ {
+  "id": "dl0605",
+  "w": "bunk bed",
+  "pos": "n.",
+  "ko": "2층 침대",
+  "ex": "I slept on the top bunk bed.",
+  "exKo": "나는 2층 침대 위 칸에서 잤다.",
+  "order": [
+   "나는",
+   "잤다",
+   "위쪽 [2층 침대]에서"
+  ],
+  "set": "daily",
+  "rank": 605,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0606",
+  "w": "concierge",
+  "pos": "n.",
+  "ko": "컨시어지 (호텔 안내 직원)",
+  "ex": "The concierge booked a table for us.",
+  "exKo": "컨시어지가 우리를 위해 식당 자리를 예약해 줬다.",
+  "order": [
+   "[컨시어지]가",
+   "예약했다",
+   "테이블을",
+   "우리를 위해"
+  ],
+  "set": "daily",
+  "rank": 606,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0607",
+  "w": "complimentary",
+  "pos": "adj.",
+  "ko": "무료의; 서비스로 주는",
+  "ex": "The hotel offers complimentary breakfast.",
+  "exKo": "그 호텔은 무료 조식을 제공한다.",
+  "order": [
+   "그 호텔은",
+   "제공한다",
+   "[무료] 조식을"
+  ],
+  "set": "daily",
+  "rank": 607,
+  "tag": "travel",
+  "note": "free보다 공손한 말"
+ },
+ {
+  "id": "dl0608",
+  "w": "ocean view",
+  "pos": "n.",
+  "ko": "바다 전망",
+  "ex": "We got a room with an ocean view.",
+  "exKo": "바다가 보이는 방을 받았다.",
+  "order": [
+   "우리는",
+   "받았다",
+   "방을",
+   "[바다 전망]이 있는"
+  ],
+  "set": "daily",
+  "rank": 608,
+  "tag": "travel",
+  "note": "sea view도 같은 뜻"
+ },
+ {
+  "id": "dl0609",
+  "w": "balcony",
+  "pos": "n.",
+  "ko": "발코니",
+  "ex": "We had breakfast on the balcony.",
+  "exKo": "우리는 발코니에서 아침을 먹었다.",
+  "order": [
+   "우리는",
+   "먹었다",
+   "아침을",
+   "[발코니]에서"
+  ],
+  "set": "daily",
+  "rank": 609,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0610",
+  "w": "spa",
+  "pos": "n.",
+  "ko": "스파; 온천 시설",
+  "ex": "My wife spent the afternoon at the hotel spa.",
+  "exKo": "아내는 오후를 호텔 스파에서 보냈다.",
+  "order": [
+   "내 아내는",
+   "보냈다",
+   "오후를",
+   "호텔 [스파]에서"
+  ],
+  "set": "daily",
+  "rank": 610,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0611",
+  "w": "hot spring",
+  "pos": "n.",
+  "ko": "온천",
+  "ex": "We relaxed in a hot spring in Japan.",
+  "exKo": "우리는 일본에서 온천을 즐기며 쉬었다.",
+  "order": [
+   "우리는",
+   "쉬었다",
+   "[온천]에서",
+   "일본에서"
+  ],
+  "set": "daily",
+  "rank": 611,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0612",
+  "w": "all-inclusive",
+  "pos": "adj.",
+  "ko": "모든 비용 포함의",
+  "ex": "The price is all-inclusive, so meals are free.",
+  "exKo": "가격에 모든 게 포함돼 있어서 식사가 무료다.",
+  "order": [
+   "가격은",
+   "[모든 비용 포함]이다",
+   "그래서 식사는 무료다"
+  ],
+  "set": "daily",
+  "rank": 612,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0613",
+  "w": "package tour",
+  "pos": "n.",
+  "ko": "패키지여행",
+  "ex": "My parents prefer a package tour.",
+  "exKo": "부모님은 패키지여행을 더 좋아하신다.",
+  "order": [
+   "우리 부모님은",
+   "더 좋아하신다",
+   "[패키지여행]을"
+  ],
+  "set": "daily",
+  "rank": 613,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0614",
+  "w": "travel agency",
+  "pos": "n.",
+  "ko": "여행사",
+  "ex": "I booked the trip through a travel agency.",
+  "exKo": "여행사를 통해 여행을 예약했다.",
+  "order": [
+   "나는",
+   "예약했다",
+   "여행을",
+   "[여행사]를 통해"
+  ],
+  "set": "daily",
+  "rank": 614,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0615",
+  "w": "day trip",
+  "pos": "n.",
+  "ko": "당일치기 여행",
+  "ex": "Let's take a day trip to the beach.",
+  "exKo": "바다로 당일치기 여행 가자.",
+  "order": [
+   "하자",
+   "[당일치기 여행]을",
+   "해변으로"
+  ],
+  "set": "daily",
+  "rank": 615,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0616",
+  "w": "road trip",
+  "pos": "n.",
+  "ko": "자동차 여행",
+  "ex": "We went on a road trip along the coast.",
+  "exKo": "우리는 해안을 따라 자동차 여행을 했다.",
+  "order": [
+   "우리는",
+   "갔다",
+   "[자동차 여행]을",
+   "해안을 따라"
+  ],
+  "set": "daily",
+  "rank": 616,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0617",
+  "w": "solo trip",
+  "pos": "n.",
+  "ko": "혼자 하는 여행; 혼행",
+  "ex": "Last year I took my first solo trip.",
+  "exKo": "작년에 처음으로 혼자 여행을 했다.",
+  "order": [
+   "작년에",
+   "나는",
+   "했다",
+   "나의 첫 [혼자 하는 여행]을"
+  ],
+  "set": "daily",
+  "rank": 617,
+  "tag": "travel",
+  "note": "solo travel도 씀"
+ },
+ {
+  "id": "dl0618",
+  "w": "honeymoon",
+  "pos": "n.",
+  "ko": "신혼여행",
+  "ex": "They went to Hawaii for their honeymoon.",
+  "exKo": "그들은 하와이로 신혼여행을 갔다.",
+  "order": [
+   "그들은",
+   "갔다",
+   "하와이로",
+   "그들의 [신혼여행]으로"
+  ],
+  "set": "daily",
+  "rank": 618,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0619",
+  "w": "getaway",
+  "pos": "n.",
+  "ko": "(짧은) 휴가; 여행",
+  "ex": "We need a weekend getaway.",
+  "exKo": "우리 주말에 어디 좀 다녀와야겠어.",
+  "order": [
+   "우리는",
+   "필요하다",
+   "주말 [짧은 여행]이"
+  ],
+  "set": "daily",
+  "rank": 619,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0620",
+  "w": "overseas",
+  "pos": "adv. / adj.",
+  "ko": "해외로; 해외의",
+  "ex": "My brother has worked overseas for five years.",
+  "exKo": "형은 5년째 해외에서 일하고 있다.",
+  "order": [
+   "내 형은",
+   "일해 왔다",
+   "[해외에서]",
+   "5년 동안"
+  ],
+  "set": "daily",
+  "rank": 620,
+  "tag": "travel",
+  "note": "abroad와 비슷함"
+ },
+ {
+  "id": "dl0621",
+  "w": "peak season",
+  "pos": "n.",
+  "ko": "성수기",
+  "ex": "Flights are expensive during peak season.",
+  "exKo": "성수기에는 비행기 표가 비싸다.",
+  "order": [
+   "항공편이",
+   "비싸다",
+   "[성수기] 동안"
+  ],
+  "set": "daily",
+  "rank": 621,
+  "tag": "travel",
+  "note": "high season도 같은 뜻"
+ },
+ {
+  "id": "dl0622",
+  "w": "off-season",
+  "pos": "n. / adj.",
+  "ko": "비수기(의)",
+  "ex": "Hotels are much cheaper in the off-season.",
+  "exKo": "비수기에는 호텔이 훨씬 싸다.",
+  "order": [
+   "호텔들은",
+   "훨씬 싸다",
+   "[비수기]에"
+  ],
+  "set": "daily",
+  "rank": 622,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0623",
+  "w": "tourist trap",
+  "pos": "n.",
+  "ko": "바가지 관광지",
+  "ex": "That restaurant is a tourist trap.",
+  "exKo": "저 식당은 관광객 바가지 집이다.",
+  "order": [
+   "저 식당은",
+   "[바가지 관광지]다"
+  ],
+  "set": "daily",
+  "rank": 623,
+  "tag": "travel",
+  "note": "비싸고 별로인 관광객용 장소"
+ },
+ {
+  "id": "dl0624",
+  "w": "scenery",
+  "pos": "n.",
+  "ko": "경치; 풍경",
+  "ex": "The scenery in the mountains was beautiful.",
+  "exKo": "산의 경치가 아름다웠다.",
+  "order": [
+   "[경치]는",
+   "산의",
+   "아름다웠다"
+  ],
+  "set": "daily",
+  "rank": 624,
+  "tag": "travel",
+  "note": "셀 수 없는 명사 (a scenery X)"
+ },
+ {
+  "id": "dl0625",
+  "w": "scenic",
+  "pos": "adj.",
+  "ko": "경치가 좋은",
+  "ex": "Let's take the scenic route home.",
+  "exKo": "경치 좋은 길로 집에 가자.",
+  "order": [
+   "가자",
+   "[경치 좋은] 길로",
+   "집에"
+  ],
+  "set": "daily",
+  "rank": 625,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0626",
+  "w": "viewpoint",
+  "pos": "n.",
+  "ko": "전망 좋은 곳; 관점",
+  "ex": "There is a viewpoint at the top of the hill.",
+  "exKo": "언덕 꼭대기에 전망대가 있다.",
+  "order": [
+   "있다",
+   "[전망 좋은 곳]이",
+   "꼭대기에",
+   "언덕의"
+  ],
+  "set": "daily",
+  "rank": 626,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0627",
+  "w": "observation deck",
+  "pos": "n.",
+  "ko": "전망대",
+  "ex": "The observation deck is on the 100th floor.",
+  "exKo": "전망대는 100층에 있다.",
+  "order": [
+   "[전망대]는",
+   "있다",
+   "100층에"
+  ],
+  "set": "daily",
+  "rank": 627,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0628",
+  "w": "old town",
+  "pos": "n.",
+  "ko": "구시가지",
+  "ex": "We walked around the old town all morning.",
+  "exKo": "우리는 아침 내내 구시가지를 걸어 다녔다.",
+  "order": [
+   "우리는",
+   "걸어 다녔다",
+   "[구시가지]를",
+   "아침 내내"
+  ],
+  "set": "daily",
+  "rank": 628,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0629",
+  "w": "night market",
+  "pos": "n.",
+  "ko": "야시장",
+  "ex": "The night market opens at six.",
+  "exKo": "야시장은 6시에 연다.",
+  "order": [
+   "[야시장]은",
+   "연다",
+   "6시에"
+  ],
+  "set": "daily",
+  "rank": 629,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0630",
+  "w": "aquarium",
+  "pos": "n.",
+  "ko": "수족관; 아쿠아리움",
+  "ex": "The kids loved the sharks at the aquarium.",
+  "exKo": "아이들은 수족관의 상어를 정말 좋아했다.",
+  "order": [
+   "아이들은",
+   "정말 좋아했다",
+   "상어를",
+   "[수족관]의"
+  ],
+  "set": "daily",
+  "rank": 630,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0631",
+  "w": "theme park",
+  "pos": "n.",
+  "ko": "테마파크; 놀이공원",
+  "ex": "We spent the whole day at the theme park.",
+  "exKo": "우리는 하루 종일 테마파크에서 보냈다.",
+  "order": [
+   "우리는",
+   "보냈다",
+   "하루 종일",
+   "[테마파크]에서"
+  ],
+  "set": "daily",
+  "rank": 631,
+  "tag": "travel",
+  "note": "amusement park도 씀"
+ },
+ {
+  "id": "dl0632",
+  "w": "zoo",
+  "pos": "n.",
+  "ko": "동물원",
+  "ex": "Let's take the kids to the zoo on Sunday.",
+  "exKo": "일요일에 애들 데리고 동물원 가자.",
+  "order": [
+   "데려가자",
+   "아이들을",
+   "[동물원]에",
+   "일요일에"
+  ],
+  "set": "daily",
+  "rank": 632,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0633",
+  "w": "cable car",
+  "pos": "n.",
+  "ko": "케이블카",
+  "ex": "We took the cable car to the top.",
+  "exKo": "우리는 케이블카를 타고 정상에 갔다.",
+  "order": [
+   "우리는",
+   "탔다",
+   "[케이블카]를",
+   "정상까지"
+  ],
+  "set": "daily",
+  "rank": 633,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0634",
+  "w": "ruins",
+  "pos": "n.",
+  "ko": "유적; 폐허",
+  "ex": "We visited the ruins of an old castle.",
+  "exKo": "우리는 옛 성의 유적을 방문했다.",
+  "order": [
+   "우리는",
+   "방문했다",
+   "[유적]을",
+   "옛 성의"
+  ],
+  "set": "daily",
+  "rank": 634,
+  "tag": "travel",
+  "note": "이 뜻일 때는 복수형"
+ },
+ {
+  "id": "dl0635",
+  "w": "waterfall",
+  "pos": "n.",
+  "ko": "폭포",
+  "ex": "We hiked for an hour to see the waterfall.",
+  "exKo": "폭포를 보려고 한 시간 동안 걸었다.",
+  "order": [
+   "우리는",
+   "걸었다",
+   "한 시간 동안",
+   "보려고",
+   "[폭포]를"
+  ],
+  "set": "daily",
+  "rank": 635,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0636",
+  "w": "audio guide",
+  "pos": "n.",
+  "ko": "오디오 가이드",
+  "ex": "The audio guide is available in Korean.",
+  "exKo": "오디오 가이드는 한국어로도 된다.",
+  "order": [
+   "[오디오 가이드]는",
+   "이용 가능하다",
+   "한국어로"
+  ],
+  "set": "daily",
+  "rank": 636,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0637",
+  "w": "walking tour",
+  "pos": "n.",
+  "ko": "도보 투어",
+  "ex": "We joined a free walking tour of the city.",
+  "exKo": "우리는 무료 도시 도보 투어에 참여했다.",
+  "order": [
+   "우리는",
+   "참여했다",
+   "무료 [도보 투어]에",
+   "도시의"
+  ],
+  "set": "daily",
+  "rank": 637,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0638",
+  "w": "ticket office",
+  "pos": "n.",
+  "ko": "매표소",
+  "ex": "The ticket office closes at five.",
+  "exKo": "매표소는 5시에 문을 닫는다.",
+  "order": [
+   "[매표소]는",
+   "닫는다",
+   "5시에"
+  ],
+  "set": "daily",
+  "rank": 638,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0639",
+  "w": "last admission",
+  "pos": "n.",
+  "ko": "마지막 입장",
+  "ex": "Last admission is one hour before closing.",
+  "exKo": "마지막 입장은 폐장 한 시간 전이다.",
+  "order": [
+   "[마지막 입장]은",
+   "한 시간 전이다",
+   "폐장"
+  ],
+  "set": "daily",
+  "rank": 639,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0640",
+  "w": "souvenir shop",
+  "pos": "n.",
+  "ko": "기념품 가게",
+  "ex": "There's a souvenir shop at the exit.",
+  "exKo": "출구에 기념품 가게가 있다.",
+  "order": [
+   "있다",
+   "[기념품 가게]가",
+   "출구에"
+  ],
+  "set": "daily",
+  "rank": 640,
+  "tag": "travel",
+  "note": "gift shop도 같은 뜻"
+ },
+ {
+  "id": "dl0641",
+  "w": "tripod",
+  "pos": "n.",
+  "ko": "삼각대",
+  "ex": "I brought a tripod for night photos.",
+  "exKo": "야경 사진을 찍으려고 삼각대를 가져왔다.",
+  "order": [
+   "나는",
+   "가져왔다",
+   "[삼각대]를",
+   "밤 사진을 위해"
+  ],
+  "set": "daily",
+  "rank": 641,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0642",
+  "w": "camping",
+  "pos": "n.",
+  "ko": "캠핑; 야영",
+  "ex": "We go camping by the river every summer.",
+  "exKo": "우리는 여름마다 강가로 캠핑을 간다.",
+  "order": [
+   "우리는",
+   "간다",
+   "[캠핑]을",
+   "강가로",
+   "매년 여름"
+  ],
+  "set": "daily",
+  "rank": 642,
+  "tag": "travel",
+  "note": "go camping = 캠핑 가다"
+ },
+ {
+  "id": "dl0643",
+  "w": "campsite",
+  "pos": "n.",
+  "ko": "캠핑장; 야영지",
+  "ex": "The campsite has clean showers.",
+  "exKo": "그 캠핑장에는 깨끗한 샤워장이 있다.",
+  "order": [
+   "그 [캠핑장]은",
+   "가지고 있다",
+   "깨끗한 샤워장을"
+  ],
+  "set": "daily",
+  "rank": 643,
+  "tag": "travel",
+  "note": "campground도 씀"
+ },
+ {
+  "id": "dl0644",
+  "w": "sleeping bag",
+  "pos": "n.",
+  "ko": "침낭",
+  "ex": "Bring a warm sleeping bag; it's cold at night.",
+  "exKo": "밤에는 추우니 따뜻한 침낭을 가져와.",
+  "order": [
+   "가져와",
+   "따뜻한 [침낭]을",
+   "밤에는 춥다"
+  ],
+  "set": "daily",
+  "rank": 644,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0645",
+  "w": "ski resort",
+  "pos": "n.",
+  "ko": "스키장",
+  "ex": "The ski resort opens in December.",
+  "exKo": "스키장은 12월에 개장한다.",
+  "order": [
+   "[스키장]은",
+   "연다",
+   "12월에"
+  ],
+  "set": "daily",
+  "rank": 645,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0646",
+  "w": "travel companion",
+  "pos": "n.",
+  "ko": "여행 동반자; 길동무",
+  "ex": "My wife is my best travel companion.",
+  "exKo": "아내가 나의 최고의 여행 동반자다.",
+  "order": [
+   "내 아내는",
+   "나의 최고의 [여행 동반자]다"
+  ],
+  "set": "daily",
+  "rank": 646,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0647",
+  "w": "terminal",
+  "pos": "n.",
+  "ko": "(공항) 터미널; 종점",
+  "ex": "Our flight leaves from Terminal 2.",
+  "exKo": "우리 비행기는 제2터미널에서 출발한다.",
+  "order": [
+   "우리 비행기는",
+   "떠난다",
+   "제2[터미널]에서"
+  ],
+  "set": "daily",
+  "rank": 647,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0648",
+  "w": "check-in counter",
+  "pos": "n.",
+  "ko": "탑승 수속 카운터",
+  "ex": "The check-in counter opens three hours before the flight.",
+  "exKo": "탑승 수속 카운터는 비행 3시간 전에 연다.",
+  "order": [
+   "[탑승 수속 카운터]는",
+   "연다",
+   "3시간 전에",
+   "비행"
+  ],
+  "set": "daily",
+  "rank": 648,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0649",
+  "w": "kiosk",
+  "pos": "n.",
+  "ko": "무인 단말기; 키오스크",
+  "ex": "You can print your boarding pass at the kiosk.",
+  "exKo": "키오스크에서 탑승권을 출력할 수 있다.",
+  "order": [
+   "당신은",
+   "출력할 수 있다",
+   "당신의 탑승권을",
+   "[키오스크]에서"
+  ],
+  "set": "daily",
+  "rank": 649,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0650",
+  "w": "bag drop",
+  "pos": "n.",
+  "ko": "수하물 위탁 (카운터)",
+  "ex": "After online check-in, go to the bag drop.",
+  "exKo": "온라인 체크인 후에 수하물 위탁 카운터로 가세요.",
+  "order": [
+   "온라인 체크인 후에",
+   "가세요",
+   "[수하물 위탁 카운터]로"
+  ],
+  "set": "daily",
+  "rank": 650,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0651",
+  "w": "baggage allowance",
+  "pos": "n.",
+  "ko": "수하물 허용량",
+  "ex": "The baggage allowance is 23 kilograms.",
+  "exKo": "수하물 허용량은 23킬로그램이다.",
+  "order": [
+   "[수하물 허용량]은",
+   "23킬로그램이다"
+  ],
+  "set": "daily",
+  "rank": 651,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0652",
+  "w": "weight limit",
+  "pos": "n.",
+  "ko": "무게 제한",
+  "ex": "My bag is over the weight limit.",
+  "exKo": "내 가방이 무게 제한을 넘었다.",
+  "order": [
+   "내 가방은",
+   "넘었다",
+   "[무게 제한]을"
+  ],
+  "set": "daily",
+  "rank": 652,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0653",
+  "w": "overweight",
+  "pos": "adj.",
+  "ko": "무게 초과의; 과체중의",
+  "ex": "My suitcase was two kilos overweight.",
+  "exKo": "캐리어가 2킬로 초과였다.",
+  "order": [
+   "내 캐리어는",
+   "2킬로",
+   "[무게 초과]였다"
+  ],
+  "set": "daily",
+  "rank": 653,
+  "tag": "travel",
+  "note": "사람에게 쓰면 '과체중의'"
+ },
+ {
+  "id": "dl0654",
+  "w": "excess baggage",
+  "pos": "n.",
+  "ko": "초과 수하물",
+  "ex": "I paid fifty dollars for excess baggage.",
+  "exKo": "초과 수하물 요금으로 50달러를 냈다.",
+  "order": [
+   "나는",
+   "냈다",
+   "50달러를",
+   "[초과 수하물]에 대해"
+  ],
+  "set": "daily",
+  "rank": 654,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0655",
+  "w": "security check",
+  "pos": "n.",
+  "ko": "보안 검색",
+  "ex": "Take your laptop out at the security check.",
+  "exKo": "보안 검색대에서 노트북을 꺼내세요.",
+  "order": [
+   "꺼내세요",
+   "당신의 노트북을",
+   "[보안 검색]에서"
+  ],
+  "set": "daily",
+  "rank": 655,
+  "tag": "travel",
+  "note": "security라고만 해도 됨"
+ },
+ {
+  "id": "dl0656",
+  "w": "metal detector",
+  "pos": "n.",
+  "ko": "금속 탐지기",
+  "ex": "Please walk through the metal detector.",
+  "exKo": "금속 탐지기를 통과해 걸어가세요.",
+  "order": [
+   "걸어가세요",
+   "통과해",
+   "[금속 탐지기]를"
+  ],
+  "set": "daily",
+  "rank": 656,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0657",
+  "w": "liquids",
+  "pos": "n.",
+  "ko": "액체류",
+  "ex": "Liquids must be under 100 ml in your carry-on.",
+  "exKo": "기내 수하물의 액체류는 100ml 이하여야 한다.",
+  "order": [
+   "[액체류]는",
+   "100ml 이하여야 한다",
+   "당신의 기내 수하물에서"
+  ],
+  "set": "daily",
+  "rank": 657,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0658",
+  "w": "declaration",
+  "pos": "n.",
+  "ko": "(세관) 신고; 선언",
+  "ex": "Fill out the customs declaration on the plane.",
+  "exKo": "기내에서 세관 신고서를 작성하세요.",
+  "order": [
+   "작성하세요",
+   "세관 [신고서]를",
+   "비행기에서"
+  ],
+  "set": "daily",
+  "rank": 658,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0659",
+  "w": "arrival card",
+  "pos": "n.",
+  "ko": "입국 신고서",
+  "ex": "Do I need to fill out an arrival card?",
+  "exKo": "입국 신고서를 써야 하나요?",
+  "order": [
+   "내가 써야 하나요",
+   "[입국 신고서]를"
+  ],
+  "set": "daily",
+  "rank": 659,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0660",
+  "w": "quarantine",
+  "pos": "n.",
+  "ko": "검역; 격리",
+  "ex": "Fruit and meat must go through quarantine.",
+  "exKo": "과일과 고기는 검역을 거쳐야 한다.",
+  "order": [
+   "과일과 고기는",
+   "거쳐야 한다",
+   "[검역]을"
+  ],
+  "set": "daily",
+  "rank": 660,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0661",
+  "w": "boarding gate",
+  "pos": "n.",
+  "ko": "탑승구",
+  "ex": "Please go to boarding gate 23.",
+  "exKo": "23번 탑승구로 가 주세요.",
+  "order": [
+   "가 주세요",
+   "[탑승구] 23번으로"
+  ],
+  "set": "daily",
+  "rank": 661,
+  "tag": "travel",
+  "note": "gate라고만 해도 됨"
+ },
+ {
+  "id": "dl0662",
+  "w": "gate change",
+  "pos": "n.",
+  "ko": "탑승구 변경",
+  "ex": "There's a gate change, so we have to hurry.",
+  "exKo": "탑승구가 바뀌어서 서둘러야 해.",
+  "order": [
+   "있다",
+   "[탑승구 변경]이",
+   "그래서 우리는 서둘러야 한다"
+  ],
+  "set": "daily",
+  "rank": 662,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0663",
+  "w": "boarding time",
+  "pos": "n.",
+  "ko": "탑승 시간",
+  "ex": "Boarding time is 30 minutes before departure.",
+  "exKo": "탑승 시간은 출발 30분 전이다.",
+  "order": [
+   "[탑승 시간]은",
+   "30분 전이다",
+   "출발"
+  ],
+  "set": "daily",
+  "rank": 663,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0664",
+  "w": "final call",
+  "pos": "n.",
+  "ko": "최종 탑승 안내",
+  "ex": "This is the final call for flight KE 017.",
+  "exKo": "KE 017편 최종 탑승 안내입니다.",
+  "order": [
+   "이것은",
+   "[최종 탑승 안내]다",
+   "KE 017편을 위한"
+  ],
+  "set": "daily",
+  "rank": 664,
+  "tag": "travel",
+  "note": "last call도 씀"
+ },
+ {
+  "id": "dl0665",
+  "w": "priority boarding",
+  "pos": "n.",
+  "ko": "우선 탑승",
+  "ex": "Families with babies get priority boarding.",
+  "exKo": "아기가 있는 가족은 우선 탑승을 한다.",
+  "order": [
+   "가족들은",
+   "아기가 있는",
+   "받는다",
+   "[우선 탑승]을"
+  ],
+  "set": "daily",
+  "rank": 665,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0666",
+  "w": "economy class",
+  "pos": "n.",
+  "ko": "일반석; 이코노미석",
+  "ex": "I always fly economy class to save money.",
+  "exKo": "나는 돈을 아끼려고 늘 일반석을 탄다.",
+  "order": [
+   "나는",
+   "늘 탄다",
+   "[일반석]을",
+   "돈을 아끼려고"
+  ],
+  "set": "daily",
+  "rank": 666,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0667",
+  "w": "business class",
+  "pos": "n.",
+  "ko": "비즈니스석",
+  "ex": "The company paid for business class.",
+  "exKo": "회사가 비즈니스석 비용을 냈다.",
+  "order": [
+   "회사가",
+   "냈다",
+   "[비즈니스석]을 위해"
+  ],
+  "set": "daily",
+  "rank": 667,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0668",
+  "w": "first class",
+  "pos": "n.",
+  "ko": "일등석",
+  "ex": "First class seats turn into beds.",
+  "exKo": "일등석 좌석은 침대로 바뀐다.",
+  "order": [
+   "[일등석] 좌석은",
+   "바뀐다",
+   "침대로"
+  ],
+  "set": "daily",
+  "rank": 668,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0669",
+  "w": "upgrade",
+  "pos": "n. / v.",
+  "ko": "업그레이드(하다); 좌석 승급",
+  "ex": "They gave us a free upgrade to business class.",
+  "exKo": "그들이 비즈니스석으로 무료 업그레이드를 해 줬다.",
+  "order": [
+   "그들은",
+   "줬다",
+   "우리에게",
+   "무료 [업그레이드]를",
+   "비즈니스석으로"
+  ],
+  "set": "daily",
+  "rank": 669,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0670",
+  "w": "legroom",
+  "pos": "n.",
+  "ko": "다리 뻗는 공간",
+  "ex": "There isn't much legroom in this seat.",
+  "exKo": "이 좌석은 다리 공간이 좁다.",
+  "order": [
+   "없다",
+   "많은 [다리 공간]이",
+   "이 좌석에는"
+  ],
+  "set": "daily",
+  "rank": 670,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0671",
+  "w": "overhead bin",
+  "pos": "n.",
+  "ko": "머리 위 짐칸",
+  "ex": "Put your bag in the overhead bin.",
+  "exKo": "가방을 머리 위 짐칸에 넣으세요.",
+  "order": [
+   "넣으세요",
+   "당신의 가방을",
+   "[머리 위 짐칸]에"
+  ],
+  "set": "daily",
+  "rank": 671,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0672",
+  "w": "tray table",
+  "pos": "n.",
+  "ko": "(좌석) 접이식 테이블",
+  "ex": "Please put your tray table up for landing.",
+  "exKo": "착륙을 위해 테이블을 접어 주세요.",
+  "order": [
+   "올려 주세요",
+   "당신의 [테이블]을",
+   "착륙을 위해"
+  ],
+  "set": "daily",
+  "rank": 672,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0673",
+  "w": "armrest",
+  "pos": "n.",
+  "ko": "팔걸이",
+  "ex": "Can I put the armrest down?",
+  "exKo": "팔걸이를 내려도 될까요?",
+  "order": [
+   "내가 내려도 될까요",
+   "[팔걸이]를"
+  ],
+  "set": "daily",
+  "rank": 673,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0674",
+  "w": "seatmate",
+  "pos": "n.",
+  "ko": "옆자리 사람",
+  "ex": "My seatmate slept for the whole flight.",
+  "exKo": "옆자리 사람은 비행 내내 잤다.",
+  "order": [
+   "나의 [옆자리 사람]은",
+   "잤다",
+   "비행 내내"
+  ],
+  "set": "daily",
+  "rank": 674,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0675",
+  "w": "flight attendant",
+  "pos": "n.",
+  "ko": "승무원",
+  "ex": "Ask the flight attendant for a blanket.",
+  "exKo": "승무원에게 담요를 달라고 해.",
+  "order": [
+   "요청해",
+   "[승무원]에게",
+   "담요를"
+  ],
+  "set": "daily",
+  "rank": 675,
+  "tag": "travel",
+  "note": "stewardess는 옛말"
+ },
+ {
+  "id": "dl0676",
+  "w": "in-flight meal",
+  "pos": "n.",
+  "ko": "기내식",
+  "ex": "The in-flight meal was better than I expected.",
+  "exKo": "기내식이 생각보다 괜찮았다.",
+  "order": [
+   "[기내식]은",
+   "더 좋았다",
+   "내가 예상한 것보다"
+  ],
+  "set": "daily",
+  "rank": 676,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0677",
+  "w": "turbulence",
+  "pos": "n.",
+  "ko": "난기류",
+  "ex": "Please stay seated during turbulence.",
+  "exKo": "난기류 중에는 자리에 앉아 계세요.",
+  "order": [
+   "앉아 계세요",
+   "[난기류] 동안"
+  ],
+  "set": "daily",
+  "rank": 677,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0678",
+  "w": "occupied",
+  "pos": "adj.",
+  "ko": "사용 중인; (자리가) 찬",
+  "ex": "The restroom is occupied right now.",
+  "exKo": "화장실이 지금 사용 중이다.",
+  "order": [
+   "화장실은",
+   "[사용 중]이다",
+   "지금"
+  ],
+  "set": "daily",
+  "rank": 678,
+  "tag": "travel",
+  "note": "비어 있음 = vacant"
+ },
+ {
+  "id": "dl0679",
+  "w": "earplugs",
+  "pos": "n.",
+  "ko": "귀마개",
+  "ex": "I can't sleep on planes without earplugs.",
+  "exKo": "나는 귀마개 없이는 비행기에서 못 잔다.",
+  "order": [
+   "나는",
+   "못 잔다",
+   "비행기에서",
+   "[귀마개] 없이"
+  ],
+  "set": "daily",
+  "rank": 679,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0680",
+  "w": "neck pillow",
+  "pos": "n.",
+  "ko": "목베개",
+  "ex": "Don't forget your neck pillow for the long flight.",
+  "exKo": "장거리 비행이니까 목베개 잊지 마.",
+  "order": [
+   "잊지 마",
+   "너의 [목베개]를",
+   "장거리 비행을 위해"
+  ],
+  "set": "daily",
+  "rank": 680,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0681",
+  "w": "airsick",
+  "pos": "adj.",
+  "ko": "비행기 멀미가 난",
+  "ex": "I felt airsick during the landing.",
+  "exKo": "착륙할 때 비행기 멀미가 났다.",
+  "order": [
+   "나는",
+   "[비행기 멀미]를 느꼈다",
+   "착륙 동안"
+  ],
+  "set": "daily",
+  "rank": 681,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0682",
+  "w": "carsick",
+  "pos": "adj.",
+  "ko": "차멀미가 난",
+  "ex": "My son gets carsick on long drives.",
+  "exKo": "아들은 장거리 운전 때 차멀미를 한다.",
+  "order": [
+   "내 아들은",
+   "[차멀미]를 한다",
+   "긴 운전에서"
+  ],
+  "set": "daily",
+  "rank": 682,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0683",
+  "w": "seasick",
+  "pos": "adj.",
+  "ko": "뱃멀미가 난",
+  "ex": "I got seasick on the ferry.",
+  "exKo": "페리에서 뱃멀미를 했다.",
+  "order": [
+   "나는",
+   "[뱃멀미]를 했다",
+   "페리에서"
+  ],
+  "set": "daily",
+  "rank": 683,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0684",
+  "w": "airfare",
+  "pos": "n.",
+  "ko": "항공료",
+  "ex": "Airfare goes up during the holidays.",
+  "exKo": "연휴에는 항공료가 오른다.",
+  "order": [
+   "[항공료]는",
+   "오른다",
+   "연휴 동안"
+  ],
+  "set": "daily",
+  "rank": 684,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0685",
+  "w": "frequent flyer",
+  "pos": "n.",
+  "ko": "단골 항공 이용객; 마일리지 회원",
+  "ex": "I'm a frequent flyer with this airline.",
+  "exKo": "나는 이 항공사 마일리지 회원이다.",
+  "order": [
+   "나는",
+   "[마일리지 회원]이다",
+   "이 항공사의"
+  ],
+  "set": "daily",
+  "rank": 685,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0686",
+  "w": "red-eye",
+  "pos": "n.",
+  "ko": "야간 항공편",
+  "ex": "I took the red-eye and slept on the plane.",
+  "exKo": "야간 비행기를 타고 기내에서 잤다.",
+  "order": [
+   "나는",
+   "탔다",
+   "[야간 항공편]을",
+   "그리고 잤다",
+   "비행기에서"
+  ],
+  "set": "daily",
+  "rank": 686,
+  "tag": "travel",
+  "note": "밤에 떠나 새벽에 도착하는 비행"
+ },
+ {
+  "id": "dl0687",
+  "w": "nonstop",
+  "pos": "adj. / adv.",
+  "ko": "직항의; 쉬지 않고",
+  "ex": "Is there a nonstop flight to Paris?",
+  "exKo": "파리행 직항편이 있나요?",
+  "order": [
+   "있나요",
+   "[직항] 항공편이",
+   "파리로"
+  ],
+  "set": "daily",
+  "rank": 687,
+  "tag": "travel",
+  "note": "direct flight와 비슷함"
+ },
+ {
+  "id": "dl0688",
+  "w": "direct flight",
+  "pos": "n.",
+  "ko": "직항편",
+  "ex": "A direct flight is faster but more expensive.",
+  "exKo": "직항편은 더 빠르지만 더 비싸다.",
+  "order": [
+   "[직항편]은",
+   "더 빠르다",
+   "하지만 더 비싸다"
+  ],
+  "set": "daily",
+  "rank": 688,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0689",
+  "w": "stopover",
+  "pos": "n.",
+  "ko": "(하루 이상) 경유 체류",
+  "ex": "We had a two-day stopover in Dubai.",
+  "exKo": "우리는 두바이에서 이틀 경유 체류를 했다.",
+  "order": [
+   "우리는",
+   "가졌다",
+   "이틀간의 [경유 체류]를",
+   "두바이에서"
+  ],
+  "set": "daily",
+  "rank": 689,
+  "tag": "travel",
+  "note": "짧은 환승 대기는 layover"
+ },
+ {
+  "id": "dl0690",
+  "w": "standby",
+  "pos": "n. / adj.",
+  "ko": "대기; 대기자",
+  "ex": "We're on standby for the next flight.",
+  "exKo": "우리는 다음 비행기를 대기 중이다.",
+  "order": [
+   "우리는",
+   "[대기] 중이다",
+   "다음 비행기를 위해"
+  ],
+  "set": "daily",
+  "rank": 690,
+  "tag": "travel",
+  "note": "on standby = 대기 중인"
+ },
+ {
+  "id": "dl0691",
+  "w": "overbooked",
+  "pos": "adj.",
+  "ko": "초과 예약된",
+  "ex": "The flight was overbooked, so I got a voucher.",
+  "exKo": "비행기가 초과 예약돼서 쿠폰을 받았다.",
+  "order": [
+   "비행기가",
+   "[초과 예약됐다]",
+   "그래서 나는 받았다",
+   "쿠폰을"
+  ],
+  "set": "daily",
+  "rank": 691,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0692",
+  "w": "runway",
+  "pos": "n.",
+  "ko": "활주로",
+  "ex": "The plane is moving to the runway.",
+  "exKo": "비행기가 활주로로 이동하고 있다.",
+  "order": [
+   "비행기가",
+   "이동하고 있다",
+   "[활주로]로"
+  ],
+  "set": "daily",
+  "rank": 692,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0693",
+  "w": "luggage cart",
+  "pos": "n.",
+  "ko": "수하물 카트",
+  "ex": "Grab a luggage cart; we have four bags.",
+  "exKo": "가방이 네 개니까 카트 하나 가져와.",
+  "order": [
+   "가져와",
+   "[수하물 카트]를",
+   "우리는 가방이 네 개다"
+  ],
+  "set": "daily",
+  "rank": 693,
+  "tag": "travel",
+  "note": "영국식 luggage trolley"
+ },
+ {
+  "id": "dl0694",
+  "w": "carousel",
+  "pos": "n.",
+  "ko": "수하물 컨베이어; 회전목마",
+  "ex": "Our bags are on carousel 5.",
+  "exKo": "우리 가방은 5번 컨베이어에 있다.",
+  "order": [
+   "우리 가방은",
+   "있다",
+   "5번 [컨베이어]에"
+  ],
+  "set": "daily",
+  "rank": 694,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0695",
+  "w": "shuttle bus",
+  "pos": "n.",
+  "ko": "셔틀버스",
+  "ex": "A free shuttle bus runs to the hotel.",
+  "exKo": "호텔까지 무료 셔틀버스가 다닌다.",
+  "order": [
+   "무료 [셔틀버스]가",
+   "다닌다",
+   "호텔까지"
+  ],
+  "set": "daily",
+  "rank": 695,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0696",
+  "w": "platform number",
+  "pos": "n.",
+  "ko": "승강장 번호",
+  "ex": "Check the platform number on the screen.",
+  "exKo": "화면에서 승강장 번호를 확인해.",
+  "order": [
+   "확인해",
+   "[승강장 번호]를",
+   "화면에서"
+  ],
+  "set": "daily",
+  "rank": 696,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0697",
+  "w": "ticket counter",
+  "pos": "n.",
+  "ko": "매표 창구",
+  "ex": "You can buy a ticket at the ticket counter.",
+  "exKo": "매표 창구에서 표를 살 수 있다.",
+  "order": [
+   "당신은",
+   "살 수 있다",
+   "표를",
+   "[매표 창구]에서"
+  ],
+  "set": "daily",
+  "rank": 697,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0698",
+  "w": "turnstile",
+  "pos": "n.",
+  "ko": "개찰구; 회전식 출입문",
+  "ex": "Tap your card at the turnstile.",
+  "exKo": "개찰구에 카드를 대세요.",
+  "order": [
+   "대세요",
+   "당신의 카드를",
+   "[개찰구]에"
+  ],
+  "set": "daily",
+  "rank": 698,
+  "tag": "travel",
+  "note": "ticket gate라고도 함"
+ },
+ {
+  "id": "dl0699",
+  "w": "transfer station",
+  "pos": "n.",
+  "ko": "환승역",
+  "ex": "Change trains at the next transfer station.",
+  "exKo": "다음 환승역에서 갈아타세요.",
+  "order": [
+   "갈아타세요",
+   "기차를",
+   "다음 [환승역]에서"
+  ],
+  "set": "daily",
+  "rank": 699,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0700",
+  "w": "exit number",
+  "pos": "n.",
+  "ko": "출구 번호",
+  "ex": "Meet me at exit number 3.",
+  "exKo": "3번 출구에서 만나.",
+  "order": [
+   "만나",
+   "나를",
+   "[출구] 3번에서"
+  ],
+  "set": "daily",
+  "rank": 700,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0701",
+  "w": "reserved seat",
+  "pos": "n.",
+  "ko": "지정석; 예약석",
+  "ex": "This is a reserved seat, sorry.",
+  "exKo": "죄송하지만 여기는 지정석이에요.",
+  "order": [
+   "이것은",
+   "[지정석]이다",
+   "죄송해요"
+  ],
+  "set": "daily",
+  "rank": 701,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0702",
+  "w": "priority seat",
+  "pos": "n.",
+  "ko": "노약자석",
+  "ex": "Please give the priority seat to the old man.",
+  "exKo": "할아버지께 노약자석을 양보해 주세요.",
+  "order": [
+   "양보해 주세요",
+   "[노약자석]을",
+   "그 노인에게"
+  ],
+  "set": "daily",
+  "rank": 702,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0703",
+  "w": "sleeper train",
+  "pos": "n.",
+  "ko": "침대 열차",
+  "ex": "We took a sleeper train to Hanoi.",
+  "exKo": "우리는 침대 열차를 타고 하노이에 갔다.",
+  "order": [
+   "우리는",
+   "탔다",
+   "[침대 열차]를",
+   "하노이로"
+  ],
+  "set": "daily",
+  "rank": 703,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0704",
+  "w": "high-speed train",
+  "pos": "n.",
+  "ko": "고속 열차",
+  "ex": "The high-speed train takes about two hours.",
+  "exKo": "고속 열차로 약 두 시간 걸린다.",
+  "order": [
+   "[고속 열차]는",
+   "걸린다",
+   "약 두 시간"
+  ],
+  "set": "daily",
+  "rank": 704,
+  "tag": "travel",
+  "note": "KTX 같은 열차"
+ },
+ {
+  "id": "dl0705",
+  "w": "first train",
+  "pos": "n.",
+  "ko": "첫차",
+  "ex": "I took the first train to the airport.",
+  "exKo": "공항 가는 첫차를 탔다.",
+  "order": [
+   "나는",
+   "탔다",
+   "[첫차]를",
+   "공항으로"
+  ],
+  "set": "daily",
+  "rank": 705,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0706",
+  "w": "day pass",
+  "pos": "n.",
+  "ko": "1일 이용권",
+  "ex": "A day pass gives you unlimited bus rides.",
+  "exKo": "1일 이용권으로 버스를 무제한 탈 수 있다.",
+  "order": [
+   "[1일 이용권]은",
+   "준다",
+   "당신에게",
+   "무제한 버스 탑승을"
+  ],
+  "set": "daily",
+  "rank": 706,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0707",
+  "w": "rail pass",
+  "pos": "n.",
+  "ko": "철도 패스",
+  "ex": "We used a rail pass to travel around Europe.",
+  "exKo": "우리는 철도 패스로 유럽을 여행했다.",
+  "order": [
+   "우리는",
+   "썼다",
+   "[철도 패스]를",
+   "여행하려고",
+   "유럽 곳곳을"
+  ],
+  "set": "daily",
+  "rank": 707,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0708",
+  "w": "tram",
+  "pos": "n.",
+  "ko": "트램; 노면 전차",
+  "ex": "You can take the tram to the city center.",
+  "exKo": "트램을 타고 시내로 갈 수 있다.",
+  "order": [
+   "당신은",
+   "탈 수 있다",
+   "[트램]을",
+   "시내로"
+  ],
+  "set": "daily",
+  "rank": 708,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0709",
+  "w": "double-decker",
+  "pos": "n.",
+  "ko": "2층 버스",
+  "ex": "We sat on the top deck of a double-decker.",
+  "exKo": "우리는 2층 버스의 위층에 앉았다.",
+  "order": [
+   "우리는",
+   "앉았다",
+   "위층에",
+   "[2층 버스]의"
+  ],
+  "set": "daily",
+  "rank": 709,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0710",
+  "w": "announcement",
+  "pos": "n.",
+  "ko": "안내 방송; 발표",
+  "ex": "Did you hear the announcement about our train?",
+  "exKo": "우리 기차에 대한 안내 방송 들었어?",
+  "order": [
+   "너는 들었니",
+   "[안내 방송]을",
+   "우리 기차에 대한"
+  ],
+  "set": "daily",
+  "rank": 710,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0711",
+  "w": "escalator",
+  "pos": "n.",
+  "ko": "에스컬레이터",
+  "ex": "Stand on the right side of the escalator.",
+  "exKo": "에스컬레이터에서는 오른쪽에 서세요.",
+  "order": [
+   "서세요",
+   "오른쪽에",
+   "[에스컬레이터]의"
+  ],
+  "set": "daily",
+  "rank": 711,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0712",
+  "w": "highway",
+  "pos": "n.",
+  "ko": "고속도로; 큰 도로",
+  "ex": "Traffic on the highway was terrible.",
+  "exKo": "고속도로 교통이 끔찍했다.",
+  "order": [
+   "교통은",
+   "[고속도로]의",
+   "끔찍했다"
+  ],
+  "set": "daily",
+  "rank": 712,
+  "tag": "travel",
+  "note": "미국 고속도로 = freeway, interstate"
+ },
+ {
+  "id": "dl0713",
+  "w": "expressway",
+  "pos": "n.",
+  "ko": "고속도로",
+  "ex": "Take the expressway to get there faster.",
+  "exKo": "거기 더 빨리 가려면 고속도로를 타.",
+  "order": [
+   "타",
+   "[고속도로]를",
+   "거기 더 빨리 가려면"
+  ],
+  "set": "daily",
+  "rank": 713,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0714",
+  "w": "rest area",
+  "pos": "n.",
+  "ko": "휴게소",
+  "ex": "Let's stop at the next rest area for coffee.",
+  "exKo": "다음 휴게소에서 커피 마시러 서자.",
+  "order": [
+   "서자",
+   "다음 [휴게소]에서",
+   "커피를 위해"
+  ],
+  "set": "daily",
+  "rank": 714,
+  "tag": "travel",
+  "note": "service area도 같은 뜻"
+ },
+ {
+  "id": "dl0715",
+  "w": "toll gate",
+  "pos": "n.",
+  "ko": "톨게이트; 요금소",
+  "ex": "We paid at the toll gate with a card.",
+  "exKo": "요금소에서 카드로 냈다.",
+  "order": [
+   "우리는",
+   "냈다",
+   "[요금소]에서",
+   "카드로"
+  ],
+  "set": "daily",
+  "rank": 715,
+  "tag": "travel",
+  "note": "toll = 통행료"
+ },
+ {
+  "id": "dl0716",
+  "w": "speed limit",
+  "pos": "n.",
+  "ko": "제한 속도",
+  "ex": "The speed limit here is 50.",
+  "exKo": "여기 제한 속도는 50이다.",
+  "order": [
+   "[제한 속도]는",
+   "여기",
+   "50이다"
+  ],
+  "set": "daily",
+  "rank": 716,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0717",
+  "w": "speed camera",
+  "pos": "n.",
+  "ko": "과속 단속 카메라",
+  "ex": "Slow down, there's a speed camera ahead.",
+  "exKo": "속도 줄여, 앞에 단속 카메라 있어.",
+  "order": [
+   "속도 줄여",
+   "있다",
+   "[과속 단속 카메라]가",
+   "앞에"
+  ],
+  "set": "daily",
+  "rank": 717,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0718",
+  "w": "speeding",
+  "pos": "n.",
+  "ko": "과속",
+  "ex": "I got a ticket for speeding.",
+  "exKo": "과속으로 딱지를 뗐다.",
+  "order": [
+   "나는",
+   "받았다",
+   "딱지를",
+   "[과속]으로"
+  ],
+  "set": "daily",
+  "rank": 718,
+  "tag": "travel",
+  "note": "speeding ticket = 과속 딱지"
+ },
+ {
+  "id": "dl0719",
+  "w": "parking ticket",
+  "pos": "n.",
+  "ko": "주차 위반 딱지",
+  "ex": "I got a parking ticket in front of the bank.",
+  "exKo": "은행 앞에서 주차 딱지를 뗐다.",
+  "order": [
+   "나는",
+   "받았다",
+   "[주차 위반 딱지]를",
+   "은행 앞에서"
+  ],
+  "set": "daily",
+  "rank": 719,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0720",
+  "w": "drunk driving",
+  "pos": "n.",
+  "ko": "음주 운전",
+  "ex": "Drunk driving is a serious crime.",
+  "exKo": "음주 운전은 심각한 범죄다.",
+  "order": [
+   "[음주 운전]은",
+   "심각한 범죄다"
+  ],
+  "set": "daily",
+  "rank": 720,
+  "tag": "travel",
+  "note": "영국식 drink driving"
+ },
+ {
+  "id": "dl0721",
+  "w": "detour",
+  "pos": "n.",
+  "ko": "우회로; 돌아가는 길",
+  "ex": "The road is closed, so we took a detour.",
+  "exKo": "길이 막혀서 돌아서 갔다.",
+  "order": [
+   "길이",
+   "닫혔다",
+   "그래서 우리는 갔다",
+   "[우회로]로"
+  ],
+  "set": "daily",
+  "rank": 721,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0722",
+  "w": "road work",
+  "pos": "n.",
+  "ko": "도로 공사",
+  "ex": "There's road work on Main Street this week.",
+  "exKo": "이번 주에 메인 스트리트에서 도로 공사를 한다.",
+  "order": [
+   "있다",
+   "[도로 공사]가",
+   "메인 스트리트에",
+   "이번 주"
+  ],
+  "set": "daily",
+  "rank": 722,
+  "tag": "travel",
+  "note": "roadworks(영국)"
+ },
+ {
+  "id": "dl0723",
+  "w": "one-way street",
+  "pos": "n.",
+  "ko": "일방통행 길",
+  "ex": "You can't turn here; it's a one-way street.",
+  "exKo": "여기서 돌면 안 돼, 일방통행이야.",
+  "order": [
+   "너는 돌 수 없다",
+   "여기서",
+   "그것은 [일방통행 길]이다"
+  ],
+  "set": "daily",
+  "rank": 723,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0724",
+  "w": "dead end",
+  "pos": "n.",
+  "ko": "막다른 길",
+  "ex": "This road is a dead end.",
+  "exKo": "이 길은 막다른 길이다.",
+  "order": [
+   "이 길은",
+   "[막다른 길]이다"
+  ],
+  "set": "daily",
+  "rank": 724,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0725",
+  "w": "U-turn",
+  "pos": "n.",
+  "ko": "유턴",
+  "ex": "Make a U-turn at the next light.",
+  "exKo": "다음 신호등에서 유턴하세요.",
+  "order": [
+   "하세요",
+   "[유턴]을",
+   "다음 신호등에서"
+  ],
+  "set": "daily",
+  "rank": 725,
+  "tag": "travel",
+  "note": "make a U-turn"
+ },
+ {
+  "id": "dl0726",
+  "w": "roundabout",
+  "pos": "n.",
+  "ko": "로터리; 회전 교차로",
+  "ex": "Take the second exit at the roundabout.",
+  "exKo": "로터리에서 두 번째 출구로 나가세요.",
+  "order": [
+   "나가세요",
+   "두 번째 출구로",
+   "[로터리]에서"
+  ],
+  "set": "daily",
+  "rank": 726,
+  "tag": "travel",
+  "note": "미국식 traffic circle"
+ },
+ {
+  "id": "dl0727",
+  "w": "speed bump",
+  "pos": "n.",
+  "ko": "과속 방지턱",
+  "ex": "Slow down for the speed bump.",
+  "exKo": "과속 방지턱이 있으니 속도를 줄여.",
+  "order": [
+   "속도를 줄여",
+   "[과속 방지턱] 때문에"
+  ],
+  "set": "daily",
+  "rank": 727,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0728",
+  "w": "pothole",
+  "pos": "n.",
+  "ko": "(도로의) 움푹 팬 곳",
+  "ex": "I hit a big pothole and got a flat tire.",
+  "exKo": "큰 구멍에 빠져서 타이어가 펑크 났다.",
+  "order": [
+   "나는",
+   "쳤다",
+   "큰 [움푹 팬 곳]을",
+   "그리고 펑크가 났다"
+  ],
+  "set": "daily",
+  "rank": 728,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0729",
+  "w": "flat tire",
+  "pos": "n.",
+  "ko": "펑크 난 타이어",
+  "ex": "We had a flat tire on the way home.",
+  "exKo": "집에 오는 길에 타이어가 펑크 났다.",
+  "order": [
+   "우리는",
+   "가졌다",
+   "[펑크 난 타이어]를",
+   "집으로 오는 길에"
+  ],
+  "set": "daily",
+  "rank": 729,
+  "tag": "travel",
+  "note": "'빵꾸'는 일본식 말"
+ },
+ {
+  "id": "dl0730",
+  "w": "spare tire",
+  "pos": "n.",
+  "ko": "스페어타이어",
+  "ex": "There's a spare tire in the trunk.",
+  "exKo": "트렁크에 스페어타이어가 있다.",
+  "order": [
+   "있다",
+   "[스페어타이어]가",
+   "트렁크에"
+  ],
+  "set": "daily",
+  "rank": 730,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0731",
+  "w": "tow truck",
+  "pos": "n.",
+  "ko": "견인차",
+  "ex": "We had to call a tow truck.",
+  "exKo": "견인차를 불러야 했다.",
+  "order": [
+   "우리는",
+   "불러야 했다",
+   "[견인차]를"
+  ],
+  "set": "daily",
+  "rank": 731,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0732",
+  "w": "breakdown",
+  "pos": "n.",
+  "ko": "고장; (정신적) 쇠약",
+  "ex": "Our car had a breakdown on the highway.",
+  "exKo": "고속도로에서 차가 고장 났다.",
+  "order": [
+   "우리 차는",
+   "가졌다",
+   "[고장]을",
+   "고속도로에서"
+  ],
+  "set": "daily",
+  "rank": 732,
+  "tag": "travel",
+  "note": "동사는 break down"
+ },
+ {
+  "id": "dl0733",
+  "w": "fender bender",
+  "pos": "n.",
+  "ko": "가벼운 접촉 사고",
+  "ex": "It was just a small fender bender.",
+  "exKo": "그냥 가벼운 접촉 사고였어.",
+  "order": [
+   "그것은",
+   "그냥 작은 [접촉 사고]였다"
+  ],
+  "set": "daily",
+  "rank": 733,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0734",
+  "w": "dent",
+  "pos": "n.",
+  "ko": "움푹 들어간 곳; 찌그러짐",
+  "ex": "There's a dent in the car door.",
+  "exKo": "차 문이 찌그러져 있다.",
+  "order": [
+   "있다",
+   "[찌그러진 곳]이",
+   "차 문에"
+  ],
+  "set": "daily",
+  "rank": 734,
+  "tag": "travel",
+  "note": "scratch = 긁힌 자국"
+ },
+ {
+  "id": "dl0735",
+  "w": "car wash",
+  "pos": "n.",
+  "ko": "세차장; 세차",
+  "ex": "The car is dirty; let's go to the car wash.",
+  "exKo": "차가 더러우니 세차장에 가자.",
+  "order": [
+   "차가",
+   "더럽다",
+   "가자",
+   "[세차장]에"
+  ],
+  "set": "daily",
+  "rank": 735,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0736",
+  "w": "steering wheel",
+  "pos": "n.",
+  "ko": "(자동차) 핸들",
+  "ex": "Keep both hands on the steering wheel.",
+  "exKo": "두 손을 핸들에 두세요.",
+  "order": [
+   "두세요",
+   "두 손을",
+   "[핸들]에"
+  ],
+  "set": "daily",
+  "rank": 736,
+  "tag": "travel",
+  "note": "'핸들'은 콩글리시"
+ },
+ {
+  "id": "dl0737",
+  "w": "windshield",
+  "pos": "n.",
+  "ko": "(자동차) 앞 유리",
+  "ex": "A small stone cracked my windshield.",
+  "exKo": "작은 돌이 앞 유리에 금을 냈다.",
+  "order": [
+   "작은 돌이",
+   "금 가게 했다",
+   "나의 [앞 유리]를"
+  ],
+  "set": "daily",
+  "rank": 737,
+  "tag": "travel",
+  "note": "영국식 windscreen"
+ },
+ {
+  "id": "dl0738",
+  "w": "wipers",
+  "pos": "n.",
+  "ko": "(자동차) 와이퍼",
+  "ex": "Turn on the wipers; it's raining.",
+  "exKo": "비 오니까 와이퍼 켜.",
+  "order": [
+   "켜",
+   "[와이퍼]를",
+   "비가 온다"
+  ],
+  "set": "daily",
+  "rank": 738,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0739",
+  "w": "turn signal",
+  "pos": "n.",
+  "ko": "방향 지시등; 깜빡이",
+  "ex": "He changed lanes without his turn signal.",
+  "exKo": "그는 깜빡이 없이 차선을 바꿨다.",
+  "order": [
+   "그는",
+   "바꿨다",
+   "차선을",
+   "[깜빡이] 없이"
+  ],
+  "set": "daily",
+  "rank": 739,
+  "tag": "travel",
+  "note": "blinker도 씀"
+ },
+ {
+  "id": "dl0740",
+  "w": "hazard lights",
+  "pos": "n.",
+  "ko": "비상등",
+  "ex": "Turn on your hazard lights if you stop on the road.",
+  "exKo": "도로에서 멈추면 비상등을 켜세요.",
+  "order": [
+   "켜세요",
+   "당신의 [비상등]을",
+   "당신이 멈추면",
+   "도로에서"
+  ],
+  "set": "daily",
+  "rank": 740,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0741",
+  "w": "headlight",
+  "pos": "n.",
+  "ko": "전조등; 헤드라이트",
+  "ex": "One of your headlights is broken.",
+  "f": "headlights",
+  "exKo": "전조등 하나가 고장 났어요.",
+  "order": [
+   "하나가",
+   "당신의 [전조등] 중",
+   "고장 났다"
+  ],
+  "set": "daily",
+  "rank": 741,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0742",
+  "w": "rearview mirror",
+  "pos": "n.",
+  "ko": "백미러",
+  "ex": "Check your rearview mirror before you stop.",
+  "exKo": "멈추기 전에 백미러를 확인해.",
+  "order": [
+   "확인해",
+   "너의 [백미러]를",
+   "멈추기 전에"
+  ],
+  "set": "daily",
+  "rank": 742,
+  "tag": "travel",
+  "note": "'백미러'는 콩글리시"
+ },
+ {
+  "id": "dl0743",
+  "w": "blind spot",
+  "pos": "n.",
+  "ko": "사각지대",
+  "ex": "A bike was in my blind spot.",
+  "exKo": "자전거가 내 사각지대에 있었다.",
+  "order": [
+   "자전거가",
+   "있었다",
+   "나의 [사각지대]에"
+  ],
+  "set": "daily",
+  "rank": 743,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0744",
+  "w": "license plate",
+  "pos": "n.",
+  "ko": "자동차 번호판",
+  "ex": "Did you see the license plate number?",
+  "exKo": "번호판 숫자 봤어?",
+  "order": [
+   "너는 봤니",
+   "[번호판] 숫자를"
+  ],
+  "set": "daily",
+  "rank": 744,
+  "tag": "travel",
+  "note": "영국식 number plate"
+ },
+ {
+  "id": "dl0745",
+  "w": "overtake",
+  "pos": "v.",
+  "ko": "추월하다",
+  "ex": "Don't overtake on a curve.",
+  "exKo": "커브에서 추월하지 마.",
+  "order": [
+   "[추월하지] 마",
+   "커브에서"
+  ],
+  "set": "daily",
+  "rank": 745,
+  "tag": "travel",
+  "note": "pass도 같은 뜻"
+ },
+ {
+  "id": "dl0746",
+  "w": "carpool",
+  "pos": "n. / v.",
+  "ko": "카풀(하다)",
+  "ex": "I carpool to work with two coworkers.",
+  "exKo": "동료 두 명과 카풀로 출근한다.",
+  "order": [
+   "나는",
+   "[카풀한다]",
+   "직장에",
+   "동료 두 명과"
+  ],
+  "set": "daily",
+  "rank": 746,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0747",
+  "w": "driving test",
+  "pos": "n.",
+  "ko": "운전면허 시험",
+  "ex": "My son passed his driving test today.",
+  "exKo": "아들이 오늘 운전면허 시험에 합격했다.",
+  "order": [
+   "내 아들이",
+   "합격했다",
+   "그의 [운전면허 시험]에",
+   "오늘"
+  ],
+  "set": "daily",
+  "rank": 747,
+  "tag": "travel"
+ },
+ {
+  "id": "dl0748",
+  "w": "scooter",
+  "pos": "n.",
+  "ko": "스쿠터; 킥보드",
+  "ex": "Many people ride electric scooters downtown.",
+  "f": "scooters",
+  "exKo": "시내에서 전동 킥보드를 타는 사람이 많다.",
+  "order": [
+   "많은 사람들이",
+   "탄다",
+   "전동 [킥보드]를",
+   "시내에서"
+  ],
+  "set": "daily",
+  "rank": 748,
+  "tag": "travel",
+  "note": "kick scooter = 킥보드"
+ },
+ {
+  "id": "dl0749",
+  "w": "motorcycle",
+  "pos": "n.",
+  "ko": "오토바이",
+  "ex": "He rides a motorcycle to work.",
+  "exKo": "그는 오토바이를 타고 출근한다.",
+  "order": [
+   "그는",
+   "탄다",
+   "[오토바이]를",
+   "직장으로"
+  ],
+  "set": "daily",
+  "rank": 749,
+  "tag": "travel",
+  "note": "'오토바이'는 콩글리시"
+ },
+ {
+  "id": "dl0750",
+  "w": "helmet",
+  "pos": "n.",
+  "ko": "헬멧; 안전모",
+  "ex": "Always wear a helmet on a bike.",
+  "exKo": "자전거 탈 때는 늘 헬멧을 써.",
+  "order": [
+   "항상 써",
+   "[헬멧]을",
+   "자전거에서"
+  ],
+  "set": "daily",
+  "rank": 750,
+  "tag": "travel"
+ }
+]

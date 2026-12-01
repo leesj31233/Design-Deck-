@@ -1,5 +1,6 @@
 "use client";
 import * as React from "react";
+import { StudyCalendar } from "../calendar";
 import { BookOpen, ChevronDown } from "lucide-react";
 import { SKILLS, SKILL_GROUPS, skillName } from "../../content";
 import type { SkillGroup } from "../../content/skills";
@@ -48,6 +49,8 @@ export function ProgressScreen() {
         <Eyebrow>진도</Eyebrow>
         <h1 className="mt-1.5 text-[28px] font-semibold tracking-[-.04em]">문법별 숙련도와 학습 흐름</h1>
       </div>
+
+      <StudyCalendar />
 
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
         <Card className="p-4">

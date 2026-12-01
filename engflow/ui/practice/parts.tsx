@@ -3,7 +3,7 @@ import * as React from "react";
 import { motion } from "motion/react";
 import { Check, ChevronRight, X } from "lucide-react";
 import { Button, Tag, cn, useReduced } from "../kit";
-import { SpeakButton } from "../speech";
+import { ListenText } from "../speech";
 import type { DialogueTurn, ErrorSpan, MeaningCheck, ScoreBucket } from "../../core/types";
 
 /* ───────────── Meaning chunks (numbered like process streams) ───────────── */
@@ -273,10 +273,11 @@ export function ChatThread({ turns, showKo, mine, slow }: { turns: DialogueTurn[
               <div className={cn("text-[11px] font-semibold", me ? "text-right text-[var(--ef-accent-ink)]" : "text-[var(--muted)]")}>
                 {me ? (said.has(i) ? (said.get(i)!.fixed ? "나 (문법을 고친 내 말)" : "나 (내가 한 말)") : "나") : t.speaker}
               </div>
-              <div className="flex items-start gap-1">
+              {typeof text === "string" ? (
+                <ListenText text={text} label={me ? "내 말" : `${t.speaker}의 말`} className={cn("-mr-2 leading-snug md:[&_p]:text-[17px]", me && "flex-row-reverse text-right")} />
+              ) : (
                 <p className={cn("ef-en min-w-0 flex-1 text-[16px] leading-snug md:text-[17px]", me && "text-right")}>{text}</p>
-                {!me ? <SpeakButton text={t.en} slow={slow} className="-mr-2 -mt-1" label={`${t.speaker}의 말 읽어 주기`} /> : null}
-              </div>
+              )}
               {showKo && t.ko && !said.has(i) ? <p className={cn("ef-ko mt-0.5 text-[13px] text-[var(--muted)]", me && "text-right")}>{t.ko}</p> : null}
             </div>
           </motion.li>
