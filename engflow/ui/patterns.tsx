@@ -97,7 +97,7 @@ export function PatternStudy() {
   if (!PATTERNS.length) return null;
   return (
     <div ref={ref} className="scroll-mt-20">
-    <Card className="p-4 md:p-5" data-testid="pattern-study">
+    <Card className="min-w-0 overflow-hidden p-4 md:p-5" data-testid="pattern-study">
       <div className="flex items-center gap-2">
         <Layers className="size-4 text-[var(--ef-accent-ink)]" />
         <Eyebrow>문장 패턴 · 문장을 매끄럽게 만드는 뼈대</Eyebrow>
@@ -113,11 +113,11 @@ export function PatternStudy() {
         })}
       </div>
       <p className="ef-ko mt-2 text-[13px] text-[var(--muted)]">{PATTERN_GROUP_KO[group].blurb}</p>
-      <div className="mt-3 grid gap-2 sm:grid-cols-2">
+      <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
         {inGroup.map((p) => {
           const n = drills.filter((q) => q.pattern === p.id).length;
           return (
-            <Pressable key={p.id} onClick={() => setOpen(p)} className="rounded-2xl border border-[var(--line)] bg-[var(--surface-strong)] p-3">
+            <Pressable key={p.id} onClick={() => setOpen(p)} className="block w-full min-w-0 text-left rounded-2xl border border-[var(--line)] bg-[var(--surface-strong)] p-3">
               <div className="flex items-baseline justify-between gap-2">
                 <span className="ef-ko text-[14px] font-semibold">{p.title}</span>
                 <Tag>{n}문제</Tag>
