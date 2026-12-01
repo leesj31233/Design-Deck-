@@ -4,13 +4,14 @@
   "w": "headache",
   "pos": "n.",
   "ko": "두통",
-  "ex": "I have a terrible headache today.",
-  "exKo": "오늘 머리가 너무 아프다.",
+  "ex": "I get headaches when I don't sleep enough.",
+  "f": "headaches",
+  "exKo": "잠을 충분히 못 자면 두통이 생긴다.",
   "order": [
    "나는",
-   "있다",
-   "심한 [두통]이",
-   "오늘"
+   "생긴다",
+   "[두통들]이",
+   "내가 충분히 자지 않을 때"
   ],
   "set": "daily",
   "rank": 751,
@@ -110,17 +111,18 @@
   "w": "dizzy",
   "pos": "adj.",
   "ko": "어지러운",
-  "ex": "I feel dizzy when I stand up fast.",
-  "exKo": "빨리 일어나면 어지럽다.",
+  "ex": "Dizziness is a side effect of this medicine.",
+  "f": "dizziness",
+  "exKo": "어지러움은 이 약의 부작용이다.",
   "order": [
-   "나는",
-   "느낀다",
-   "[어지러움]을",
-   "내가 빨리 일어날 때"
+   "[어지러움]은",
+   "부작용이다",
+   "이 약의"
   ],
   "set": "daily",
   "rank": 757,
-  "tag": "health"
+  "tag": "health",
+  "note": "-ness: 상태 명사"
  },
  {
   "id": "dl0758",
@@ -248,13 +250,13 @@
   "w": "itch",
   "pos": "v. / n.",
   "ko": "가렵다; 가려움",
-  "ex": "This sweater makes my skin itch.",
-  "exKo": "이 스웨터를 입으면 피부가 가렵다.",
+  "ex": "This wool sweater itches a lot.",
+  "f": "itches",
+  "exKo": "이 울 스웨터는 많이 가렵다.",
   "order": [
-   "이 스웨터는",
-   "만든다",
-   "내 피부를",
-   "[가렵게]"
+   "이 울 스웨터는",
+   "[가렵게 한다]",
+   "많이"
   ],
   "set": "daily",
   "rank": 765,
@@ -299,13 +301,14 @@
   "w": "bruise",
   "pos": "n.",
   "ko": "멍",
-  "ex": "I have a big bruise on my leg.",
-  "exKo": "다리에 큰 멍이 들었다.",
+  "ex": "His legs were covered in bruises after the game.",
+  "f": "bruises",
+  "exKo": "경기 후 그의 다리는 멍투성이였다.",
   "order": [
-   "나는",
-   "있다",
-   "큰 [멍]이",
-   "내 다리에"
+   "그의 다리는",
+   "뒤덮였다",
+   "[멍들]로",
+   "경기 후에"
   ],
   "set": "daily",
   "rank": 768,
@@ -316,13 +319,14 @@
   "w": "blister",
   "pos": "n.",
   "ko": "물집",
-  "ex": "My new shoes gave me a blister.",
-  "exKo": "새 신발 때문에 물집이 생겼다.",
+  "ex": "I got blisters on both feet.",
+  "f": "blisters",
+  "exKo": "나는 양발에 물집이 생겼다.",
   "order": [
-   "내 새 신발이",
-   "줬다",
-   "나에게",
-   "[물집]을"
+   "나는",
+   "생겼다",
+   "[물집들]이",
+   "양발에"
   ],
   "set": "daily",
   "rank": 769,
@@ -407,13 +411,13 @@
   "w": "allergy",
   "pos": "n.",
   "ko": "알레르기",
-  "ex": "I have an allergy to cats.",
-  "exKo": "나는 고양이 알레르기가 있다.",
+  "ex": "Many kids have food allergies.",
+  "f": "allergies",
+  "exKo": "많은 아이들이 음식 알레르기가 있다.",
   "order": [
-   "나는",
+   "많은 아이들이",
    "있다",
-   "[알레르기]가",
-   "고양이에"
+   "음식 [알레르기들]이"
   ],
   "set": "daily",
   "rank": 774,
@@ -630,17 +634,19 @@
   "w": "numb",
   "pos": "adj.",
   "ko": "감각이 없는; 저린",
-  "ex": "My leg went numb after sitting on the floor.",
-  "exKo": "바닥에 앉아 있었더니 다리가 저렸다.",
+  "ex": "I feel numbness in my fingers.",
+  "f": "numbness",
+  "exKo": "손가락이 저리다.",
   "order": [
-   "내 다리가",
-   "[저렸다]",
-   "바닥에 앉은 후"
+   "나는",
+   "느낀다",
+   "[저림]을",
+   "내 손가락에"
   ],
   "set": "daily",
   "rank": 787,
   "tag": "health",
-  "note": "b는 묵음 [넘]"
+  "note": "-ness: 상태 명사"
  },
  {
   "id": "dl0788",
@@ -785,12 +791,13 @@
   "w": "burp",
   "pos": "v. / n.",
   "ko": "트림(하다)",
-  "ex": "It's rude to burp at the table.",
-  "exKo": "식탁에서 트림하는 것은 무례하다.",
+  "ex": "The baby burped after drinking milk.",
+  "f": "burped",
+  "exKo": "아기가 우유를 먹고 트림을 했다.",
   "order": [
-   "무례하다",
-   "[트림하는 것]은",
-   "식탁에서"
+   "아기가",
+   "[트림했다]",
+   "우유를 마신 후에"
   ],
   "set": "daily",
   "rank": 796,
@@ -971,11 +978,13 @@
   "w": "mosquito bite",
   "pos": "n.",
   "ko": "모기 물린 곳",
-  "ex": "Don't scratch that mosquito bite.",
-  "exKo": "모기 물린 데 긁지 마.",
+  "ex": "My arms are covered in mosquito bites.",
+  "f": "mosquito bites",
+  "exKo": "내 팔이 모기 물린 자국투성이다.",
   "order": [
-   "긁지 마",
-   "그 [모기 물린 곳]을"
+   "내 팔은",
+   "뒤덮여 있다",
+   "[모기 물린 자국들]로"
   ],
   "set": "daily",
   "rank": 807,
@@ -1036,13 +1045,13 @@
   "w": "pharmacy",
   "pos": "n.",
   "ko": "약국",
-  "ex": "Is there a pharmacy open on Sunday?",
-  "exKo": "일요일에 여는 약국이 있나요?",
+  "ex": "Most pharmacies close at 9 p.m.",
+  "f": "pharmacies",
+  "exKo": "대부분의 약국은 밤 9시에 문을 닫는다.",
   "order": [
-   "있나요",
-   "[약국]이",
-   "열려 있는",
-   "일요일에"
+   "대부분의 [약국들]은",
+   "닫는다",
+   "밤 9시에"
   ],
   "set": "daily",
   "rank": 811,
@@ -1087,13 +1096,12 @@
   "w": "painkiller",
   "pos": "n.",
   "ko": "진통제",
-  "ex": "I took a painkiller for my headache.",
-  "exKo": "두통 때문에 진통제를 먹었다.",
+  "ex": "Don't take too many painkillers.",
+  "f": "painkillers",
+  "exKo": "진통제를 너무 많이 먹지 마.",
   "order": [
-   "나는",
-   "먹었다",
-   "[진통제]를",
-   "내 두통 때문에"
+   "먹지 마",
+   "너무 많은 [진통제들]을"
   ],
   "set": "daily",
   "rank": 814,
@@ -1104,11 +1112,12 @@
   "w": "pill",
   "pos": "n.",
   "ko": "알약",
-  "ex": "Take one pill after each meal.",
-  "exKo": "매 식후 한 알씩 드세요.",
+  "ex": "Take two pills after each meal.",
+  "f": "pills",
+  "exKo": "매 식후 두 알씩 드세요.",
   "order": [
    "드세요",
-   "한 [알]을",
+   "두 [알]을",
    "매 식사 후에"
   ],
   "set": "daily",
@@ -1257,13 +1266,14 @@
   "w": "band-aid",
   "pos": "n.",
   "ko": "반창고; 일회용 밴드",
-  "ex": "Do you have a band-aid? I cut my finger.",
-  "exKo": "밴드 있어? 손가락을 베었어.",
+  "ex": "Kids love band-aids with cartoon characters.",
+  "f": "band-aids",
+  "exKo": "아이들은 만화 캐릭터 반창고를 좋아한다.",
   "order": [
-   "너 있니",
-   "[반창고]",
-   "나는 베었다",
-   "내 손가락을"
+   "아이들은",
+   "좋아한다",
+   "[반창고들]을",
+   "만화 캐릭터가 있는"
   ],
   "set": "daily",
   "rank": 824,
@@ -1291,11 +1301,13 @@
   "w": "side effect",
   "pos": "n.",
   "ko": "부작용",
-  "ex": "Feeling sleepy is a common side effect.",
-  "exKo": "졸린 것은 흔한 부작용이다.",
+  "ex": "This medicine has very few side effects.",
+  "f": "side effects",
+  "exKo": "이 약은 부작용이 거의 없다.",
   "order": [
-   "졸린 것은",
-   "흔한 [부작용]이다"
+   "이 약은",
+   "가지고 있다",
+   "아주 적은 [부작용들]을"
   ],
   "set": "daily",
   "rank": 826,
@@ -1307,12 +1319,14 @@
   "w": "vaccine",
   "pos": "n.",
   "ko": "백신",
-  "ex": "Did you get the flu vaccine this year?",
-  "exKo": "올해 독감 백신 맞았어?",
+  "ex": "Babies get several vaccines in their first year.",
+  "f": "vaccines",
+  "exKo": "아기들은 첫해에 여러 가지 백신을 맞는다.",
   "order": [
-   "너는 맞았니",
-   "독감 [백신]을",
-   "올해"
+   "아기들은",
+   "맞는다",
+   "여러 [백신들]을",
+   "첫해에"
   ],
   "set": "daily",
   "rank": 827,
@@ -1360,12 +1374,13 @@
   "w": "blood test",
   "pos": "n.",
   "ko": "혈액 검사",
-  "ex": "Don't eat anything before your blood test.",
-  "exKo": "혈액 검사 전에는 아무것도 먹지 마.",
+  "ex": "The doctor ordered some blood tests.",
+  "f": "blood tests",
+  "exKo": "의사가 몇 가지 혈액 검사를 지시했다.",
   "order": [
-   "먹지 마",
-   "아무것도",
-   "너의 [혈액 검사] 전에"
+   "의사가",
+   "지시했다",
+   "몇 가지 [혈액 검사]를"
   ],
   "set": "daily",
   "rank": 830,
@@ -1515,12 +1530,13 @@
   "w": "clinic",
   "pos": "n.",
   "ko": "의원; 병원",
-  "ex": "There's a small clinic near my office.",
-  "exKo": "사무실 근처에 작은 의원이 있다.",
+  "ex": "There are many clinics on this street.",
+  "f": "clinics",
+  "exKo": "이 거리에는 의원이 많다.",
   "order": [
    "있다",
-   "작은 [의원]이",
-   "내 사무실 근처에"
+   "많은 [의원들]이",
+   "이 거리에"
   ],
   "set": "daily",
   "rank": 839,
@@ -1548,13 +1564,14 @@
   "w": "specialist",
   "pos": "n.",
   "ko": "전문의; 전문가",
-  "ex": "My doctor sent me to a heart specialist.",
-  "exKo": "의사가 나를 심장 전문의에게 보냈다.",
+  "ex": "I've seen three specialists about my knee.",
+  "f": "specialists",
+  "exKo": "나는 무릎 때문에 전문의를 세 명이나 만났다.",
   "order": [
-   "내 의사가",
-   "보냈다",
-   "나를",
-   "심장 [전문의]에게"
+   "나는",
+   "만나 봤다",
+   "[전문의] 세 명을",
+   "내 무릎 때문에"
   ],
   "set": "daily",
   "rank": 841,
@@ -2179,12 +2196,14 @@
   "w": "floss",
   "pos": "v. / n.",
   "ko": "치실(질하다)",
-  "ex": "Floss your teeth every night.",
-  "exKo": "매일 밤 치실을 써.",
+  "ex": "I flossed my teeth before the dentist appointment.",
+  "f": "flossed",
+  "exKo": "나는 치과 예약 전에 치실질을 했다.",
   "order": [
-   "[치실질해]",
-   "너의 이를",
-   "매일 밤"
+   "나는",
+   "[치실질했다]",
+   "내 이를",
+   "치과 예약 전에"
   ],
   "set": "daily",
   "rank": 878,
@@ -2233,18 +2252,18 @@
   "w": "wisdom tooth",
   "pos": "n.",
   "ko": "사랑니",
-  "ex": "I had my wisdom tooth pulled yesterday.",
-  "exKo": "어제 사랑니를 뽑았다.",
+  "ex": "I had two wisdom teeth pulled.",
+  "f": "wisdom teeth",
+  "exKo": "나는 사랑니 두 개를 뽑았다.",
   "order": [
    "나는",
    "뽑았다",
-   "나의 [사랑니]를",
-   "어제"
+   "[사랑니] 두 개를"
   ],
   "set": "daily",
   "rank": 881,
   "tag": "health",
-  "note": "복수형 wisdom teeth"
+  "note": "tooth의 복수형 teeth"
  },
  {
   "id": "dl0882",
@@ -2302,13 +2321,14 @@
   "w": "toothbrush",
   "pos": "n.",
   "ko": "칫솔",
-  "ex": "I forgot my toothbrush at the hotel.",
-  "exKo": "호텔에 칫솔을 두고 왔다.",
+  "ex": "We change our toothbrushes every three months.",
+  "f": "toothbrushes",
+  "exKo": "우리는 3개월마다 칫솔을 바꾼다.",
   "order": [
-   "나는",
-   "잊었다",
-   "내 [칫솔]을",
-   "호텔에"
+   "우리는",
+   "바꾼다",
+   "우리의 [칫솔들]을",
+   "3개월마다"
   ],
   "set": "daily",
   "rank": 885,
@@ -2372,13 +2392,13 @@
   "w": "eyelash",
   "pos": "n.",
   "ko": "속눈썹",
-  "ex": "I think I have an eyelash in my eye.",
-  "exKo": "눈에 속눈썹이 들어간 것 같다.",
+  "ex": "She has long eyelashes.",
+  "f": "eyelashes",
+  "exKo": "그녀는 속눈썹이 길다.",
   "order": [
-   "나는 생각한다",
-   "나는 있다",
-   "[속눈썹]이",
-   "내 눈에"
+   "그녀는",
+   "가지고 있다",
+   "긴 [속눈썹들]을"
   ],
   "set": "daily",
   "rank": 889,
@@ -2524,13 +2544,14 @@
   "w": "rib",
   "pos": "n.",
   "ko": "갈비뼈",
-  "ex": "He cracked a rib when he fell.",
-  "exKo": "그는 넘어져서 갈비뼈에 금이 갔다.",
+  "ex": "He broke two ribs in the accident.",
+  "f": "ribs",
+  "exKo": "그는 사고로 갈비뼈 두 대가 부러졌다.",
   "order": [
    "그는",
-   "금 가게 했다",
-   "[갈비뼈]를",
-   "그가 넘어졌을 때"
+   "부러뜨렸다",
+   "[갈비뼈] 두 대를",
+   "사고에서"
   ],
   "set": "daily",
   "rank": 898,
@@ -2593,12 +2614,13 @@
   "w": "workout",
   "pos": "n.",
   "ko": "운동; 운동 시간",
-  "ex": "I do a short workout before work.",
-  "exKo": "출근 전에 짧게 운동한다.",
+  "ex": "I do short workouts before work.",
+  "f": "workouts",
+  "exKo": "나는 출근 전에 짧게 운동을 한다.",
   "order": [
    "나는",
    "한다",
-   "짧은 [운동]을",
+   "짧은 [운동들]을",
    "출근 전에"
   ],
   "set": "daily",
@@ -2611,13 +2633,13 @@
   "w": "treadmill",
   "pos": "n.",
   "ko": "러닝머신",
-  "ex": "I run on the treadmill for 30 minutes.",
-  "exKo": "러닝머신에서 30분 뛴다.",
+  "ex": "All the treadmills at the gym were busy.",
+  "f": "treadmills",
+  "exKo": "헬스장 러닝머신이 전부 사용 중이었다.",
   "order": [
-   "나는",
-   "뛴다",
-   "[러닝머신] 위에서",
-   "30분 동안"
+   "모든 [러닝머신들]이",
+   "헬스장의",
+   "사용 중이었다"
   ],
   "set": "daily",
   "rank": 903,
@@ -3008,11 +3030,14 @@
   "w": "healthy",
   "pos": "adj.",
   "ko": "건강한; 건강에 좋은",
-  "ex": "Walking is a healthy habit.",
-  "exKo": "걷기는 건강에 좋은 습관이다.",
+  "ex": "My dad eats healthier food now.",
+  "f": "healthier",
+  "exKo": "아빠는 요즘 더 건강한 음식을 드신다.",
   "order": [
-   "걷기는",
-   "[건강한] 습관이다"
+   "아빠는",
+   "드신다",
+   "[더 건강한] 음식을",
+   "요즘"
   ],
   "set": "daily",
   "rank": 926,
@@ -3072,13 +3097,13 @@
   "w": "nap",
   "pos": "n. / v.",
   "ko": "낮잠(을 자다)",
-  "ex": "I take a short nap after lunch.",
-  "exKo": "점심 후에 잠깐 낮잠을 잔다.",
+  "ex": "Grandpa is napping on the sofa.",
+  "f": "napping",
+  "exKo": "할아버지는 소파에서 낮잠을 주무시고 계신다.",
   "order": [
-   "나는",
-   "잔다",
-   "짧은 [낮잠]을",
-   "점심 후에"
+   "할아버지는",
+   "[낮잠 주무시고] 계신다",
+   "소파에서"
   ],
   "set": "daily",
   "rank": 930,
@@ -3107,13 +3132,14 @@
   "w": "nightmare",
   "pos": "n.",
   "ko": "악몽",
-  "ex": "I had a nightmare last night.",
-  "exKo": "어젯밤 악몽을 꿨다.",
+  "ex": "My son has nightmares after scary movies.",
+  "f": "nightmares",
+  "exKo": "아들은 무서운 영화를 보면 악몽을 꾼다.",
   "order": [
-   "나는",
-   "꿨다",
-   "[악몽]을",
-   "어젯밤"
+   "내 아들은",
+   "꾼다",
+   "[악몽들]을",
+   "무서운 영화 후에"
   ],
   "set": "daily",
   "rank": 932,
@@ -3361,13 +3387,14 @@
   "w": "shave",
   "pos": "v.",
   "ko": "면도하다; 깎다",
-  "ex": "I shave every morning before work.",
-  "exKo": "나는 매일 아침 출근 전에 면도한다.",
+  "ex": "He shaved his beard for the interview.",
+  "f": "shaved",
+  "exKo": "그는 면접을 위해 수염을 깎았다.",
   "order": [
-   "나는",
-   "[면도한다]",
-   "매일 아침",
-   "출근 전에"
+   "그는",
+   "[깎았다]",
+   "그의 수염을",
+   "면접을 위해"
   ],
   "set": "daily",
   "rank": 947,
@@ -3446,13 +3473,13 @@
   "w": "hair salon",
   "pos": "n.",
   "ko": "미용실",
-  "ex": "My wife goes to the hair salon every month.",
-  "exKo": "아내는 매달 미용실에 간다.",
+  "ex": "There are three hair salons on my street.",
+  "f": "hair salons",
+  "exKo": "우리 거리에는 미용실이 세 곳 있다.",
   "order": [
-   "내 아내는",
-   "간다",
-   "[미용실]에",
-   "매달"
+   "있다",
+   "[미용실] 세 곳이",
+   "내 거리에"
   ],
   "set": "daily",
   "rank": 952,
@@ -3548,13 +3575,14 @@
   "w": "blow-dry",
   "pos": "v.",
   "ko": "(드라이어로) 머리를 말리다",
-  "ex": "I blow-dry my hair every morning.",
-  "exKo": "매일 아침 드라이어로 머리를 말린다.",
+  "ex": "She is blow-drying her hair in the bathroom.",
+  "f": "blow-drying",
+  "exKo": "그녀는 욕실에서 머리를 드라이어로 말리고 있다.",
   "order": [
-   "나는",
-   "[드라이어로 말린다]",
-   "내 머리를",
-   "매일 아침"
+   "그녀는",
+   "[드라이어로 말리고] 있다",
+   "그녀의 머리를",
+   "욕실에서"
   ],
   "set": "daily",
   "rank": 958,
@@ -3582,12 +3610,14 @@
   "w": "comb",
   "pos": "n. / v.",
   "ko": "빗; 빗다",
-  "ex": "Comb your hair before we leave.",
-  "exKo": "나가기 전에 머리 빗어.",
+  "ex": "He combed his hair before the photo.",
+  "f": "combed",
+  "exKo": "그는 사진 찍기 전에 머리를 빗었다.",
   "order": [
-   "[빗어]",
-   "너의 머리를",
-   "우리가 나가기 전에"
+   "그는",
+   "[빗었다]",
+   "그의 머리를",
+   "사진 전에"
   ],
   "set": "daily",
   "rank": 960,
@@ -3715,13 +3745,14 @@
   "w": "lipstick",
   "pos": "n.",
   "ko": "립스틱",
-  "ex": "You have lipstick on your teeth.",
-  "exKo": "이에 립스틱이 묻었어.",
+  "ex": "She has five lipsticks in her bag.",
+  "f": "lipsticks",
+  "exKo": "그녀는 가방에 립스틱이 다섯 개 있다.",
   "order": [
-   "너는",
-   "있다",
-   "[립스틱]이",
-   "너의 이에"
+   "그녀는",
+   "가지고 있다",
+   "[립스틱] 다섯 개를",
+   "그녀의 가방에"
   ],
   "set": "daily",
   "rank": 968,
@@ -3831,13 +3862,14 @@
   "w": "sheet mask",
   "pos": "n.",
   "ko": "시트 마스크팩",
-  "ex": "I put on a sheet mask before bed.",
-  "exKo": "자기 전에 마스크팩을 붙였다.",
+  "ex": "I bought ten sheet masks in Myeongdong.",
+  "f": "sheet masks",
+  "exKo": "나는 명동에서 마스크팩 열 장을 샀다.",
   "order": [
    "나는",
-   "붙였다",
-   "[마스크팩]을",
-   "자기 전에"
+   "샀다",
+   "[마스크팩] 열 장을",
+   "명동에서"
   ],
   "set": "daily",
   "rank": 975,
@@ -3948,12 +3980,14 @@
   "w": "pimple",
   "pos": "n.",
   "ko": "여드름; 뾰루지",
-  "ex": "Don't touch that pimple on your chin.",
-  "exKo": "턱에 난 그 뾰루지 만지지 마.",
+  "ex": "I get pimples when I'm stressed.",
+  "f": "pimples",
+  "exKo": "나는 스트레스를 받으면 뾰루지가 난다.",
   "order": [
-   "만지지 마",
-   "그 [뾰루지]를",
-   "너의 턱에 난"
+   "나는",
+   "생긴다",
+   "[뾰루지들]이",
+   "내가 스트레스를 받을 때"
   ],
   "set": "daily",
   "rank": 982,
@@ -4104,13 +4138,13 @@
   "w": "blurry",
   "pos": "adj.",
   "ko": "흐릿한; 뿌연",
-  "ex": "Everything looks blurry without my glasses.",
-  "exKo": "안경 없으면 다 흐릿하게 보인다.",
+  "ex": "My vision gets blurrier at night.",
+  "f": "blurrier",
+  "exKo": "밤이 되면 시야가 더 흐려진다.",
   "order": [
-   "모든 게",
-   "보인다",
-   "[흐릿하게]",
-   "내 안경 없이"
+   "내 시야는",
+   "[더 흐릿해진다]",
+   "밤에"
   ],
   "set": "daily",
   "rank": 991,
@@ -4137,12 +4171,13 @@
   "w": "vitamin",
   "pos": "n.",
   "ko": "비타민",
-  "ex": "I take vitamin D every morning.",
-  "exKo": "매일 아침 비타민 D를 먹는다.",
+  "ex": "I take vitamins every morning.",
+  "f": "vitamins",
+  "exKo": "나는 매일 아침 비타민을 먹는다.",
   "order": [
    "나는",
    "먹는다",
-   "[비타민] D를",
+   "[비타민들]을",
    "매일 아침"
   ],
   "set": "daily",
