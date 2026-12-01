@@ -1,4 +1,5 @@
 import { ingestAuthorized } from "@/lib/paperflow/intel/ingest-auth";
+import { forwardToNews } from "@/lib/paperflow/news/forward";
 import { blobEnabled } from "@/lib/paperflow/news/blob";
 import { rebuildDelta, receive } from "@/lib/paperflow/news/store";
 
@@ -12,6 +13,9 @@ const LIMIT = 4_400_000;
  * kept as delivered, then the public delta the page reads is rebuilt. ?rebuild=1 with an empty body only rebuilds.
  */
 export async function POST(request: Request) {
+  // PAPERFLOW passes the call to NAYSOR News, which checks the token itself.
+  const forwarded = await forwardToNews(request);
+  if (forwarded) return forwarded;
   if (!ingestAuthorized(request)) return Response.json({ error: "unauthorized" }, { status: 401 });
   if (!blobEnabled()) return Response.json({ error: "store not configured" }, { status: 503 });
   const url = new URL(request.url), body = await request.text();
