@@ -873,8 +873,8 @@ export const PATTERN_TO_DRILLS: Question[] = [
     contextKo: "고객이 지금 장비 크기를 정하자고 합니다.",
     promptKo: "결정하기엔 아직 너무 이른 것 같아요.",
     segments: ["너무 이른 것 같아요", "결정하기엔"],
-    reference: "I think it's too early to decide.",
-    accepted: ["I think it is too early to decide.", "It's too early to decide, I think.", "I think it's still too early to decide."],
+    reference: "I think it's still too early to decide.",
+    accepted: ["I think it is still too early to decide.", "It's still too early to decide, I think.", "I think it's too early to decide."],
     meaning: [
       { id: "too-early", en: "too early", ko: "너무 이르다", any: ["too early|soon"], critical: true },
       { id: "to-decide", en: "to decide", ko: "결정하기엔", any: ["to decide|make|choose"], critical: true },
@@ -883,11 +883,11 @@ export const PATTERN_TO_DRILLS: Question[] = [
       { id: "so-early", pattern: "so|very early|soon to", category: "word-choice", severity: "major", fix: "too early to", messageKo: "'~하기엔 너무 ~하다'는 too … to입니다. so/very early to는 틀립니다.", skill: "too-adj" },
       { id: "no-to", pattern: "early|soon decide", category: "verb-form", severity: "major", fix: "early to decide", messageKo: "too early 뒤에 to가 필요합니다: too early to decide.", skill: "too-adj" },
     ],
-    hints: { pattern: "It's too + 형용사 + to + 동사원형", skeleton: "I think it's ____ early ____ decide.", partial: "I think it's too early …" },
+    hints: { pattern: "It's too + 형용사 + to + 동사원형", skeleton: "I think it's still ____ early ____ decide.", partial: "I think it's still too early …" },
     explanationKo: "too … to는 '너무 ~해서 할 수 없다'는 뜻입니다. so early to는 쓰지 않습니다.",
     probes: [
       { answer: "I think it's a bit too early to decide.", expect: "pass" },
-      { answer: "I think it's so early to decide.", expect: "fail" },
+      { answer: "I think it's still so early to decide.", expect: "fail" },
     ],
   }),
   drill("to-too-enough", 2, {
