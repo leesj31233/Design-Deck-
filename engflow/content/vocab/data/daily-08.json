@@ -4,13 +4,14 @@
   "w": "mom",
   "pos": "n.",
   "ko": "엄마",
-  "ex": "My mom calls me every Sunday.",
-  "exKo": "엄마가 일요일마다 전화하셔.",
+  "ex": "The moms chat at the school gate every morning.",
+  "f": "moms",
+  "exKo": "엄마들은 매일 아침 교문 앞에서 수다를 떤다.",
   "order": [
-   "나의 [엄마]는",
-   "전화한다",
-   "나에게",
-   "일요일마다"
+   "[엄마들]은",
+   "수다를 떤다",
+   "교문 앞에서",
+   "매일 아침"
   ],
   "set": "daily",
   "rank": 1751,
@@ -38,12 +39,13 @@
   "w": "app",
   "pos": "n.",
   "ko": "앱; 애플리케이션",
-  "ex": "Which app do you use for maps?",
-  "exKo": "지도는 어떤 앱 써?",
+  "ex": "How many apps do you have on your phone?",
+  "f": "apps",
+  "exKo": "폰에 앱이 몇 개 있어?",
   "order": [
-   "어떤 [앱]을",
-   "너는 쓰니",
-   "지도용으로"
+   "얼마나 많은 [앱들]을",
+   "너는 가지고 있니",
+   "너의 폰에"
   ],
   "set": "daily",
   "rank": 1753,
@@ -54,13 +56,13 @@
   "w": "password",
   "pos": "n.",
   "ko": "비밀번호",
-  "ex": "I forgot my password again.",
-  "exKo": "비밀번호를 또 잊어버렸어.",
+  "ex": "I can't remember all my passwords.",
+  "f": "passwords",
+  "exKo": "비밀번호를 다 기억 못 하겠어.",
   "order": [
    "나는",
-   "잊었다",
-   "나의 [비밀번호]를",
-   "또"
+   "기억할 수 없다",
+   "나의 모든 [비밀번호들]을"
   ],
   "set": "daily",
   "rank": 1754,
@@ -71,12 +73,14 @@
   "w": "photo",
   "pos": "n.",
   "ko": "사진",
-  "ex": "Can you take a photo of us?",
-  "exKo": "우리 사진 좀 찍어 줄래요?",
+  "ex": "We took a lot of photos in Jeju.",
+  "f": "photos",
+  "exKo": "제주에서 사진을 많이 찍었어.",
   "order": [
-   "찍어 줄래요",
-   "[사진]을",
-   "우리의"
+   "우리는",
+   "찍었다",
+   "많은 [사진들]을",
+   "제주에서"
   ],
   "set": "daily",
   "rank": 1755,
@@ -172,11 +176,14 @@
   "w": "coffee break",
   "pos": "n.",
   "ko": "커피 타임; 잠깐 휴식",
-  "ex": "Let's take a coffee break.",
-  "exKo": "잠깐 커피 한잔하며 쉬자.",
+  "ex": "We take two coffee breaks a day.",
+  "f": "coffee breaks",
+  "exKo": "우리는 하루에 두 번 커피 타임을 가져.",
   "order": [
-   "갖자",
-   "[커피 타임]을"
+   "우리는",
+   "갖는다",
+   "두 번의 [커피 타임들]을",
+   "하루에"
   ],
   "set": "daily",
   "rank": 1761,
@@ -203,13 +210,14 @@
   "w": "sick day",
   "pos": "n.",
   "ko": "병가 (하루)",
-  "ex": "I'm taking a sick day today.",
-  "exKo": "오늘 병가 냈어.",
+  "ex": "I've used all my sick days this year.",
+  "f": "sick days",
+  "exKo": "올해 병가를 다 썼어.",
   "order": [
    "나는",
-   "쓴다",
-   "[병가]를",
-   "오늘"
+   "다 썼다",
+   "나의 모든 [병가들]을",
+   "올해"
   ],
   "set": "daily",
   "rank": 1763,
@@ -357,12 +365,14 @@
   "w": "order in",
   "pos": "phr.v.",
   "ko": "음식을 시켜 먹다",
-  "ex": "Let's just order in tonight.",
-  "exKo": "오늘은 그냥 시켜 먹자.",
+  "ex": "We ordered in last night because we were tired.",
+  "f": "ordered in",
+  "exKo": "어젯밤엔 피곤해서 시켜 먹었어.",
   "order": [
-   "그냥",
-   "[시켜 먹자]",
-   "오늘 밤"
+   "우리는",
+   "[시켜 먹었다]",
+   "어젯밤",
+   "우리가 피곤했기 때문에"
   ],
   "set": "daily",
   "rank": 1772,
@@ -409,11 +419,13 @@
   "w": "trash bag",
   "pos": "n.",
   "ko": "쓰레기봉투",
-  "ex": "Can you grab a new trash bag?",
-  "exKo": "새 쓰레기봉투 좀 갖다줄래?",
+  "ex": "We're out of trash bags.",
+  "f": "trash bags",
+  "exKo": "쓰레기봉투가 다 떨어졌어.",
   "order": [
-   "가져다줄래",
-   "새 [쓰레기봉투]를"
+   "우리는",
+   "다 떨어졌다",
+   "[쓰레기봉투들]이"
   ],
   "set": "daily",
   "rank": 1775,
@@ -425,16 +437,18 @@
   "w": "walk the dog",
   "pos": "v.",
   "ko": "개를 산책시키다",
-  "ex": "I walk the dog every evening.",
-  "exKo": "매일 저녁 개를 산책시켜.",
+  "ex": "My husband walks the dog every evening.",
+  "f": "walks the dog",
+  "exKo": "남편이 매일 저녁 개를 산책시켜.",
   "order": [
-   "나는",
+   "내 남편은",
    "[개를 산책시킨다]",
    "매일 저녁"
   ],
   "set": "daily",
   "rank": 1776,
-  "tag": "life"
+  "tag": "life",
+  "note": "3인칭 단수 walks"
  },
  {
   "id": "dl1777",
@@ -525,10 +539,11 @@
   "w": "elevator",
   "pos": "n.",
   "ko": "엘리베이터",
-  "ex": "The elevator is out of order.",
-  "exKo": "엘리베이터가 고장 났어.",
+  "ex": "Both elevators are out of order.",
+  "f": "elevators",
+  "exKo": "엘리베이터 두 대가 다 고장 났어.",
   "order": [
-   "[엘리베이터]가",
+   "두 [엘리베이터들] 다",
    "고장 났다"
   ],
   "set": "daily",
@@ -541,29 +556,34 @@
   "w": "download",
   "pos": "v. / n.",
   "ko": "다운로드하다",
-  "ex": "I'll download the app now.",
-  "exKo": "지금 그 앱 다운받을게.",
+  "ex": "I downloaded the app last night.",
+  "f": "downloaded",
+  "exKo": "어젯밤에 그 앱을 다운받았어.",
   "order": [
    "나는",
-   "[다운로드할] 것이다",
+   "[다운로드했다]",
    "그 앱을",
-   "지금"
+   "어젯밤"
   ],
   "set": "daily",
   "rank": 1783,
-  "tag": "life"
+  "tag": "life",
+  "note": "과거형 downloaded"
  },
  {
   "id": "dl1784",
   "w": "screenshot",
   "pos": "n.",
   "ko": "스크린샷; 화면 캡처",
-  "ex": "Can you send me a screenshot?",
-  "exKo": "스크린샷 좀 보내 줄래?",
+  "ex": "She sent me screenshots of the chat.",
+  "f": "screenshots",
+  "exKo": "그녀가 대화 캡처 화면들을 보내 줬어.",
   "order": [
-   "보내 줄래",
+   "그녀가",
+   "보냈다",
    "나에게",
-   "[스크린샷]을"
+   "[스크린샷들]을",
+   "그 대화의"
   ],
   "set": "daily",
   "rank": 1784,
@@ -722,17 +742,19 @@
   "w": "snooze",
   "pos": "v. / n.",
   "ko": "(알람을) 다시 울림으로 미루다",
-  "ex": "I hit snooze three times.",
+  "ex": "I snoozed my alarm three times.",
+  "f": "snoozed",
   "exKo": "알람을 세 번이나 미뤘어.",
   "order": [
    "나는",
-   "눌렀다",
-   "[다시 알림]을",
+   "[다시 알림으로 미뤘다]",
+   "내 알람을",
    "세 번"
   ],
   "set": "daily",
   "rank": 1794,
-  "tag": "life"
+  "tag": "life",
+  "note": "동사 과거 snoozed"
  },
  {
   "id": "dl1795",
@@ -772,15 +794,18 @@
   "w": "get dressed",
   "pos": "v.",
   "ko": "옷을 입다",
-  "ex": "Hurry up and get dressed.",
-  "exKo": "얼른 옷 입어.",
+  "ex": "The kids are still getting dressed.",
+  "f": "getting dressed",
+  "exKo": "애들이 아직 옷 입는 중이야.",
   "order": [
-   "서둘러",
-   "그리고 [옷 입어]"
+   "아이들이",
+   "아직",
+   "[옷을 입고 있다]"
   ],
   "set": "daily",
   "rank": 1797,
-  "tag": "life"
+  "tag": "life",
+  "note": "be + -ing"
  },
  {
   "id": "dl1798",
@@ -918,13 +943,14 @@
   "w": "application",
   "pos": "n.",
   "ko": "신청서; 지원서; 앱",
-  "ex": "I filled out the application online.",
-  "exKo": "온라인으로 신청서를 작성했어.",
+  "ex": "We got over 100 applications for the job.",
+  "f": "applications",
+  "exKo": "그 일자리에 지원서가 100개 넘게 들어왔어.",
   "order": [
-   "나는",
-   "작성했다",
-   "[신청서]를",
-   "온라인으로"
+   "우리는",
+   "받았다",
+   "100개가 넘는 [지원서들]을",
+   "그 일자리에"
   ],
   "set": "daily",
   "rank": 1806,
@@ -1081,12 +1107,14 @@
   "w": "tire",
   "pos": "n.",
   "ko": "타이어",
-  "ex": "I have a flat tire.",
-  "exKo": "타이어가 펑크 났어.",
+  "ex": "I need new tires for winter.",
+  "f": "tires",
+  "exKo": "겨울용 새 타이어가 필요해.",
   "order": [
    "나는",
-   "가지고 있다",
-   "바람 빠진 [타이어]를"
+   "필요하다",
+   "새 [타이어들]이",
+   "겨울을 위해"
   ],
   "set": "daily",
   "rank": 1816,
@@ -1098,11 +1126,13 @@
   "w": "seatbelt",
   "pos": "n.",
   "ko": "안전벨트",
-  "ex": "Put on your seatbelt, please.",
-  "exKo": "안전벨트 매세요.",
+  "ex": "Everyone, fasten your seatbelts, please.",
+  "f": "seatbelts",
+  "exKo": "모두 안전벨트 매 주세요.",
   "order": [
+   "모두",
    "매세요",
-   "당신의 [안전벨트]를"
+   "당신들의 [안전벨트들]을"
   ],
   "set": "daily",
   "rank": 1817,
@@ -1130,13 +1160,14 @@
   "w": "speeding ticket",
   "pos": "n.",
   "ko": "과속 딱지",
-  "ex": "I got a speeding ticket yesterday.",
-  "exKo": "어제 과속 딱지 끊었어.",
+  "ex": "He got two speeding tickets this month.",
+  "f": "speeding tickets",
+  "exKo": "그는 이번 달에 과속 딱지를 두 번 받았어.",
   "order": [
-   "나는",
+   "그는",
    "받았다",
-   "[과속 딱지]를",
-   "어제"
+   "두 장의 [과속 딱지들]을",
+   "이번 달"
   ],
   "set": "daily",
   "rank": 1819,
@@ -1246,16 +1277,18 @@
   "w": "glitch",
   "pos": "n.",
   "ko": "작은 오류; 결함",
-  "ex": "There was a glitch in the app.",
-  "exKo": "앱에 작은 오류가 있었어.",
+  "ex": "The new update has a lot of glitches.",
+  "f": "glitches",
+  "exKo": "새 업데이트에 오류가 많아.",
   "order": [
-   "있었다",
-   "[작은 오류]가",
-   "앱에"
+   "새 업데이트는",
+   "가지고 있다",
+   "많은 [작은 오류들]을"
   ],
   "set": "daily",
   "rank": 1826,
-  "tag": "life"
+  "tag": "life",
+  "note": "복수형 glitches"
  },
  {
   "id": "dl1827",
@@ -1294,12 +1327,14 @@
   "w": "sync",
   "pos": "v.",
   "ko": "동기화하다",
-  "ex": "My photos sync to my laptop.",
-  "exKo": "사진이 노트북에 동기화돼.",
+  "ex": "My phone syncs with my laptop automatically.",
+  "f": "syncs",
+  "exKo": "내 폰은 노트북과 자동으로 동기화돼.",
   "order": [
-   "나의 사진들은",
+   "나의 폰은",
    "[동기화된다]",
-   "나의 노트북에"
+   "나의 노트북과",
+   "자동으로"
   ],
   "set": "daily",
   "rank": 1829,
@@ -1394,13 +1429,14 @@
   "w": "voice message",
   "pos": "n.",
   "ko": "음성 메시지",
-  "ex": "She sent me a long voice message.",
-  "exKo": "그녀가 긴 음성 메시지를 보냈어.",
+  "ex": "She sends me long voice messages.",
+  "f": "voice messages",
+  "exKo": "그녀는 나한테 긴 음성 메시지를 보내.",
   "order": [
-   "그녀가",
-   "보냈다",
+   "그녀는",
+   "보낸다",
    "나에게",
-   "긴 [음성 메시지]를"
+   "긴 [음성 메시지들]을"
   ],
   "set": "daily",
   "rank": 1835,
@@ -1481,12 +1517,14 @@
   "w": "sticker",
   "pos": "n.",
   "ko": "스티커; 이모티콘",
-  "ex": "She replied with a cute sticker.",
-  "exKo": "그녀가 귀여운 이모티콘으로 답했어.",
+  "ex": "She uses cute stickers in every chat.",
+  "f": "stickers",
+  "exKo": "그녀는 채팅마다 귀여운 이모티콘을 써.",
   "order": [
-   "그녀가",
-   "답했다",
-   "귀여운 [이모티콘]으로"
+   "그녀는",
+   "쓴다",
+   "귀여운 [이모티콘들]을",
+   "모든 채팅에서"
   ],
   "set": "daily",
   "rank": 1840,
@@ -1498,48 +1536,57 @@
   "w": "unfollow",
   "pos": "v.",
   "ko": "팔로우를 끊다",
-  "ex": "Why did you unfollow me?",
-  "exKo": "왜 나 언팔했어?",
+  "ex": "She unfollowed me after our fight.",
+  "f": "unfollowed",
+  "exKo": "그녀가 싸운 뒤에 나를 언팔했어.",
   "order": [
-   "왜",
-   "너는 [언팔했니]",
-   "나를"
+   "그녀가",
+   "[언팔했다]",
+   "나를",
+   "우리 싸움 후에"
   ],
   "set": "daily",
   "rank": 1841,
-  "tag": "life"
+  "tag": "life",
+  "note": "과거형 unfollowed"
  },
  {
   "id": "dl1842",
   "w": "repost",
   "pos": "v. / n.",
   "ko": "다시 게시하다; 리포스트",
-  "ex": "Can I repost your photo?",
-  "exKo": "네 사진 리포스트해도 돼?",
+  "ex": "He reposted my photo without asking.",
+  "f": "reposted",
+  "exKo": "그가 묻지도 않고 내 사진을 리포스트했어.",
   "order": [
-   "내가 [다시 올려도] 될까",
-   "너의 사진을"
+   "그가",
+   "[다시 올렸다]",
+   "내 사진을",
+   "묻지 않고"
   ],
   "set": "daily",
   "rank": 1842,
-  "tag": "life"
+  "tag": "life",
+  "note": "과거형 reposted"
  },
  {
   "id": "dl1843",
   "w": "livestream",
   "pos": "n. / v.",
   "ko": "라이브 방송",
-  "ex": "She's doing a livestream tonight.",
-  "exKo": "그녀가 오늘 밤 라이브 방송해.",
+  "ex": "She's livestreaming the concert right now.",
+  "f": "livestreaming",
+  "exKo": "그녀가 지금 콘서트를 라이브로 방송하고 있어.",
   "order": [
    "그녀는",
-   "한다",
-   "[라이브 방송]을",
-   "오늘 밤"
+   "[라이브 방송하고 있다]",
+   "그 콘서트를",
+   "지금"
   ],
   "set": "daily",
   "rank": 1843,
-  "tag": "life"
+  "tag": "life",
+  "note": "be + -ing"
  },
  {
   "id": "dl1844",
@@ -1580,17 +1627,19 @@
   "w": "swipe",
   "pos": "v.",
   "ko": "화면을 밀다; 넘기다",
-  "ex": "Swipe left to see more photos.",
-  "exKo": "왼쪽으로 넘기면 사진이 더 있어.",
+  "ex": "She quickly swiped through the photos.",
+  "f": "swiped",
+  "exKo": "그녀는 사진들을 빠르게 넘겨 봤어.",
   "order": [
-   "[넘겨]",
-   "왼쪽으로",
-   "보려면",
-   "더 많은 사진을"
+   "그녀는",
+   "빠르게",
+   "[넘겨 봤다]",
+   "사진들을"
   ],
   "set": "daily",
   "rank": 1846,
-  "tag": "life"
+  "tag": "life",
+  "note": "과거형 swiped"
  },
  {
   "id": "dl1847",
@@ -1872,12 +1921,13 @@
   "w": "scam",
   "pos": "n.",
   "ko": "사기",
-  "ex": "Be careful, it might be a scam.",
-  "exKo": "조심해, 사기일 수도 있어.",
+  "ex": "There are many phone scams these days.",
+  "f": "scams",
+  "exKo": "요즘 전화 사기가 많아.",
   "order": [
-   "조심해",
-   "그것은",
-   "[사기]일 수도 있다"
+   "있다",
+   "많은 전화 [사기들]이",
+   "요즘"
   ],
   "set": "daily",
   "rank": 1864,
@@ -2052,12 +2102,12 @@
   "w": "pop-up",
   "pos": "n.",
   "ko": "팝업 (창)",
-  "ex": "Close the pop-up and try again.",
-  "exKo": "팝업 창 닫고 다시 해 봐.",
+  "ex": "These pop-ups are so annoying.",
+  "f": "pop-ups",
+  "exKo": "이 팝업들 정말 짜증 나.",
   "order": [
-   "닫아라",
-   "[팝업]을",
-   "그리고 다시 해 봐"
+   "이 [팝업들]은",
+   "정말 짜증 난다"
   ],
   "set": "daily",
   "rank": 1875,
@@ -2084,13 +2134,14 @@
   "w": "niece",
   "pos": "n.",
   "ko": "조카딸; 여자 조카",
-  "ex": "My niece just started school.",
-  "exKo": "내 조카가 이제 막 학교에 들어갔어.",
+  "ex": "My nieces visit us every summer.",
+  "f": "nieces",
+  "exKo": "조카딸들이 매년 여름 우리 집에 와.",
   "order": [
-   "나의 [조카딸]이",
-   "막",
-   "시작했다",
-   "학교를"
+   "나의 [조카딸들]이",
+   "방문한다",
+   "우리를",
+   "매년 여름"
   ],
   "set": "daily",
   "rank": 1877,
@@ -2137,13 +2188,13 @@
   "w": "newborn",
   "pos": "n.",
   "ko": "신생아",
-  "ex": "They just had a newborn.",
-  "exKo": "그 집에 막 아기가 태어났어.",
+  "ex": "Newborns sleep most of the day.",
+  "f": "Newborns",
+  "exKo": "신생아는 하루 대부분을 자.",
   "order": [
-   "그들은",
-   "막",
-   "가졌다",
-   "[신생아]를"
+   "[신생아들]은",
+   "잔다",
+   "하루 대부분을"
   ],
   "set": "daily",
   "rank": 1880,
@@ -2154,12 +2205,13 @@
   "w": "stroller",
   "pos": "n.",
   "ko": "유모차",
-  "ex": "Can I bring a stroller inside?",
-  "exKo": "유모차 안에 가지고 들어가도 돼요?",
+  "ex": "Strollers aren't allowed inside.",
+  "f": "Strollers",
+  "exKo": "유모차는 안에 들일 수 없어요.",
   "order": [
-   "내가 가지고 들어가도 되나요",
-   "[유모차]를",
-   "안으로"
+   "[유모차들]은",
+   "허용되지 않는다",
+   "안에"
   ],
   "set": "daily",
   "rank": 1881,
@@ -2219,12 +2271,13 @@
   "w": "working parent",
   "pos": "n.",
   "ko": "일하는 부모; 워킹맘·워킹대디",
-  "ex": "Being a working parent is hard.",
-  "exKo": "일하면서 애 키우는 건 힘들어.",
+  "ex": "Working parents need more help.",
+  "f": "Working parents",
+  "exKo": "일하는 부모들은 더 많은 도움이 필요해.",
   "order": [
-   "되는 것은",
-   "[일하는 부모]가",
-   "힘들다"
+   "[일하는 부모들]은",
+   "필요하다",
+   "더 많은 도움이"
   ],
   "set": "daily",
   "rank": 1885,
@@ -2302,13 +2355,14 @@
   "w": "playdate",
   "pos": "n.",
   "ko": "아이들 놀이 약속",
-  "ex": "My son has a playdate on Saturday.",
-  "exKo": "아들이 토요일에 친구랑 놀기로 했어.",
+  "ex": "The kids have two playdates this week.",
+  "f": "playdates",
+  "exKo": "아이들은 이번 주에 놀이 약속이 두 번 있어.",
   "order": [
-   "나의 아들은",
+   "아이들은",
    "가지고 있다",
-   "[놀이 약속]을",
-   "토요일에"
+   "두 번의 [놀이 약속들]을",
+   "이번 주"
   ],
   "set": "daily",
   "rank": 1890,
@@ -2385,12 +2439,14 @@
   "w": "academy",
   "pos": "n.",
   "ko": "학원",
-  "ex": "My son goes to an English academy.",
-  "exKo": "아들이 영어 학원에 다녀.",
+  "ex": "Many kids go to academies after school.",
+  "f": "academies",
+  "exKo": "많은 아이들이 방과 후에 학원에 다녀.",
   "order": [
-   "나의 아들은",
+   "많은 아이들이",
    "다닌다",
-   "영어 [학원]에"
+   "[학원들]에",
+   "방과 후에"
   ],
   "set": "daily",
   "rank": 1895,
@@ -2419,12 +2475,13 @@
   "w": "school uniform",
   "pos": "n.",
   "ko": "교복",
-  "ex": "Her school uniform is too small now.",
-  "exKo": "그 애 교복이 이제 너무 작아.",
+  "ex": "School uniforms are expensive in Korea.",
+  "f": "School uniforms",
+  "exKo": "한국에서는 교복이 비싸.",
   "order": [
-   "그녀의 [교복]은",
-   "너무 작다",
-   "이제"
+   "[교복들]은",
+   "비싸다",
+   "한국에서"
   ],
   "set": "daily",
   "rank": 1897,
@@ -2654,13 +2711,14 @@
   "w": "wedding invitation",
   "pos": "n.",
   "ko": "청첩장",
-  "ex": "I got a wedding invitation from a coworker.",
-  "exKo": "회사 동료한테 청첩장 받았어.",
+  "ex": "I got three wedding invitations this month.",
+  "f": "wedding invitations",
+  "exKo": "이번 달에 청첩장을 세 장 받았어.",
   "order": [
    "나는",
    "받았다",
-   "[청첩장]을",
-   "동료에게서"
+   "세 장의 [청첩장들]을",
+   "이번 달"
   ],
   "set": "daily",
   "rank": 1911,
@@ -2736,12 +2794,13 @@
   "w": "caregiver",
   "pos": "n.",
   "ko": "간병인; 돌보는 사람",
-  "ex": "She works as a caregiver.",
-  "exKo": "그녀는 간병인으로 일해.",
+  "ex": "Caregivers work long hours.",
+  "f": "Caregivers",
+  "exKo": "간병인들은 긴 시간 일해.",
   "order": [
-   "그녀는",
+   "[간병인들]은",
    "일한다",
-   "[간병인]으로"
+   "긴 시간을"
   ],
   "set": "daily",
   "rank": 1916,
@@ -2912,17 +2971,18 @@
   "w": "cook at home",
   "pos": "v.",
   "ko": "집에서 요리해 먹다",
-  "ex": "I try to cook at home more.",
-  "exKo": "집밥을 더 해 먹으려고 해.",
+  "ex": "Cooking at home saves a lot of money.",
+  "f": "Cooking at home",
+  "exKo": "집에서 요리하면 돈이 많이 절약돼.",
   "order": [
-   "나는",
-   "노력한다",
-   "[집에서 요리하려고]",
-   "더"
+   "[집에서 요리하는 것]은",
+   "아낀다",
+   "많은 돈을"
   ],
   "set": "daily",
   "rank": 1927,
-  "tag": "life"
+  "tag": "life",
+  "note": "-ing 주어"
  },
  {
   "id": "dl1928",
@@ -3060,11 +3120,13 @@
   "w": "water the plants",
   "pos": "v.",
   "ko": "화분에 물을 주다",
-  "ex": "Can you water the plants while I'm away?",
-  "exKo": "나 없는 동안 화분에 물 좀 줄래?",
+  "ex": "I watered the plants this morning.",
+  "f": "watered the plants",
+  "exKo": "오늘 아침에 화분에 물을 줬어.",
   "order": [
-   "[화분에 물을 줄] 수 있니",
-   "내가 없는 동안"
+   "나는",
+   "[화분에 물을 줬다]",
+   "오늘 아침"
   ],
   "set": "daily",
   "rank": 1936,
@@ -3154,17 +3216,19 @@
   "w": "mosquito",
   "pos": "n.",
   "ko": "모기",
-  "ex": "A mosquito kept me up all night.",
-  "exKo": "모기 때문에 밤새 못 잤어.",
+  "ex": "The mosquitoes kept me up all night.",
+  "f": "mosquitoes",
+  "exKo": "모기들 때문에 밤새 못 잤어.",
   "order": [
-   "[모기]가",
+   "[모기들]이",
    "깨어 있게 했다",
    "나를",
    "밤새"
   ],
   "set": "daily",
   "rank": 1942,
-  "tag": "life"
+  "tag": "life",
+  "note": "복수형 mosquitoes"
  },
  {
   "id": "dl1943",
@@ -3354,12 +3418,13 @@
   "w": "vaccination",
   "pos": "n.",
   "ko": "예방 접종",
-  "ex": "The baby needs another vaccination.",
-  "exKo": "아기가 예방 접종을 또 맞아야 해.",
+  "ex": "The baby needs two more vaccinations.",
+  "f": "vaccinations",
+  "exKo": "아기가 예방 접종을 두 번 더 맞아야 해.",
   "order": [
    "아기는",
    "필요하다",
-   "또 다른 [예방 접종]이"
+   "두 번의 [예방 접종들]이 더"
   ],
   "set": "daily",
   "rank": 1954,
@@ -3419,13 +3484,13 @@
   "w": "side job",
   "pos": "n.",
   "ko": "부업",
-  "ex": "He does delivery as a side job.",
-  "exKo": "그는 부업으로 배달을 해.",
+  "ex": "He works two side jobs.",
+  "f": "side jobs",
+  "exKo": "그는 부업을 두 개 해.",
   "order": [
    "그는",
-   "한다",
-   "배달을",
-   "[부업]으로"
+   "일한다",
+   "두 개의 [부업들]을"
   ],
   "set": "daily",
   "rank": 1958,
@@ -3437,12 +3502,15 @@
   "w": "clock out",
   "pos": "phr.v.",
   "ko": "퇴근 기록을 하다",
-  "ex": "I clock out at six.",
-  "exKo": "나는 6시에 퇴근 찍어.",
+  "ex": "I clocked out late again yesterday.",
+  "f": "clocked out",
+  "exKo": "어제 또 늦게 퇴근 찍었어.",
   "order": [
    "나는",
-   "[퇴근을 찍는다]",
-   "6시에"
+   "[퇴근을 찍었다]",
+   "늦게",
+   "또",
+   "어제"
   ],
   "set": "daily",
   "rank": 1959,
@@ -3487,11 +3555,14 @@
   "w": "reusable bag",
   "pos": "n.",
   "ko": "장바구니; 재사용 가방",
-  "ex": "Don't forget your reusable bag.",
-  "exKo": "장바구니 잊지 마.",
+  "ex": "I keep reusable bags in my car.",
+  "f": "reusable bags",
+  "exKo": "차에 장바구니를 두고 다녀.",
   "order": [
-   "잊지 마",
-   "너의 [장바구니]를"
+   "나는",
+   "둔다",
+   "[장바구니들]을",
+   "내 차에"
   ],
   "set": "daily",
   "rank": 1962,
@@ -3915,12 +3986,13 @@
   "w": "fishing rod",
   "pos": "n.",
   "ko": "낚싯대",
-  "ex": "I bought a new fishing rod.",
-  "exKo": "새 낚싯대를 샀어.",
+  "ex": "My dad has five fishing rods.",
+  "f": "fishing rods",
+  "exKo": "아빠는 낚싯대가 다섯 개 있어.",
   "order": [
-   "나는",
-   "샀다",
-   "새 [낚싯대]를"
+   "나의 아빠는",
+   "가지고 있다",
+   "다섯 개의 [낚싯대들]을"
   ],
   "set": "daily",
   "rank": 1988,
@@ -3931,13 +4003,13 @@
   "w": "golf course",
   "pos": "n.",
   "ko": "골프장",
-  "ex": "We're going to the golf course on Sunday.",
-  "exKo": "일요일에 골프장 가.",
+  "ex": "There are many golf courses on Jeju.",
+  "f": "golf courses",
+  "exKo": "제주에는 골프장이 많아.",
   "order": [
-   "우리는",
-   "간다",
-   "[골프장]에",
-   "일요일에"
+   "있다",
+   "많은 [골프장들]이",
+   "제주에"
   ],
   "set": "daily",
   "rank": 1989,
@@ -4033,16 +4105,18 @@
   "w": "art gallery",
   "pos": "n.",
   "ko": "미술관; 화랑",
-  "ex": "Let's visit the art gallery downtown.",
-  "exKo": "시내 미술관에 가 보자.",
+  "ex": "There are many art galleries in Insadong.",
+  "f": "art galleries",
+  "exKo": "인사동에는 미술관이 많아.",
   "order": [
-   "가 보자",
-   "[미술관]에",
-   "시내의"
+   "있다",
+   "많은 [미술관들]이",
+   "인사동에"
   ],
   "set": "daily",
   "rank": 1995,
-  "tag": "life"
+  "tag": "life",
+  "note": "복수형 galleries"
  },
  {
   "id": "dl1996",

@@ -38,13 +38,14 @@
   "w": "reactor",
   "pos": "n.",
   "ko": "반응기",
-  "ex": "We charge the raw materials into the reactor.",
-  "exKo": "우리는 원료를 반응기에 투입한다.",
+  "ex": "We have four reactors in this building.",
+  "f": "reactors",
+  "exKo": "이 건물에는 반응기가 네 대 있다.",
   "order": [
    "우리는",
-   "투입한다",
-   "원료를",
-   "[반응기]에"
+   "가지고 있다",
+   "네 대의 [반응기]를",
+   "이 건물에"
   ],
   "set": "engineering",
   "rank": 3,
@@ -56,10 +57,11 @@
   "w": "heat exchanger",
   "pos": "n.",
   "ko": "열교환기",
-  "ex": "The heat exchanger is fouled, so the cooling is poor.",
-  "exKo": "열교환기가 오염되어서 냉각이 잘 안 된다.",
+  "ex": "The heat exchangers are fouled, so the cooling is poor.",
+  "f": "heat exchangers",
+  "exKo": "열교환기들이 오염되어 냉각이 잘 안 된다.",
   "order": [
-   "그 [열교환기]가",
+   "그 [열교환기들]이",
    "오염되어 있다",
    "그래서 냉각이",
    "나쁘다"
@@ -161,14 +163,14 @@
   "w": "shutdown",
   "pos": "n.",
   "ko": "가동 정지; 셧다운",
-  "ex": "We have a plant shutdown for two weeks in August.",
-  "exKo": "8월에 2주 동안 공장 셧다운이 있다.",
+  "ex": "We have two plant shutdowns every year.",
+  "f": "shutdowns",
+  "exKo": "우리는 매년 두 번 공장 셧다운을 한다.",
   "order": [
    "우리는",
    "가진다",
-   "공장 [셧다운]을",
-   "2주 동안",
-   "8월에"
+   "두 번의 공장 [셧다운]을",
+   "매년"
   ],
   "set": "engineering",
   "rank": 10,
@@ -180,13 +182,14 @@
   "w": "interlock",
   "pos": "n.",
   "ko": "인터록; 연동 차단",
-  "ex": "The interlock stops the pump when the tank is empty.",
-  "exKo": "탱크가 비면 인터록이 펌프를 멈춘다.",
+  "ex": "Two interlocks protect the pump from running dry.",
+  "f": "interlocks",
+  "exKo": "인터록 두 개가 펌프가 공회전하지 않도록 보호한다.",
   "order": [
-   "그 [인터록]은",
-   "멈춘다",
-   "그 펌프를",
-   "탱크가 비어 있을 때"
+   "두 개의 [인터록]이",
+   "보호한다",
+   "펌프를",
+   "액 없이 도는 것으로부터"
   ],
   "set": "engineering",
   "rank": 11,
@@ -232,13 +235,13 @@
   "w": "datasheet",
   "pos": "n.",
   "ko": "데이터시트; 사양서",
-  "ex": "The pump datasheet says the maximum flow is 20 cubic meters per hour.",
-  "exKo": "펌프 데이터시트에 최대 유량이 시간당 20 m³라고 되어 있다.",
+  "ex": "Please send the datasheets for all three pumps.",
+  "f": "datasheets",
+  "exKo": "펌프 세 대의 데이터시트를 모두 보내 주세요.",
   "order": [
-   "그 펌프 [데이터시트]는",
-   "말한다",
-   "최대 유량이",
-   "시간당 20 m³라고"
+   "보내 주세요",
+   "[데이터시트들]을",
+   "세 펌프 모두의"
   ],
   "set": "engineering",
   "rank": 14,
@@ -335,13 +338,14 @@
   "w": "continuous",
   "pos": "adj.",
   "ko": "연속(식)의",
-  "ex": "We want to change from batch to a continuous process.",
-  "exKo": "회분식에서 연속 공정으로 바꾸고 싶다.",
+  "ex": "The new line runs continuously, day and night.",
+  "f": "continuously",
+  "exKo": "새 라인은 밤낮으로 연속 운전된다.",
   "order": [
-   "우리는",
-   "바꾸고 싶다",
-   "회분식에서",
-   "[연속] 공정으로"
+   "새 라인은",
+   "돈다",
+   "[연속으로]",
+   "밤낮으로"
   ],
   "set": "engineering",
   "rank": 20,
@@ -371,12 +375,13 @@
   "w": "raw material",
   "pos": "n.",
   "ko": "원료; 원자재",
-  "ex": "We received the raw material from a new supplier.",
-  "exKo": "새 공급업체에서 원료를 받았다.",
+  "ex": "We received the raw materials from a new supplier.",
+  "f": "raw materials",
+  "exKo": "우리는 새 공급업체로부터 원료를 받았다.",
   "order": [
    "우리는",
    "받았다",
-   "그 [원료]를",
+   "그 [원료들]을",
    "새 공급업체로부터"
   ],
   "set": "engineering",
@@ -459,12 +464,14 @@
   "w": "centrifuge",
   "pos": "n. / v.",
   "ko": "원심분리기; 원심분리하다",
-  "ex": "The wet cake comes out of the centrifuge.",
-  "exKo": "젖은 케이크가 원심분리기에서 나온다.",
+  "ex": "We centrifuged the slurry for ten minutes.",
+  "f": "centrifuged",
+  "exKo": "우리는 슬러리를 10분 동안 원심분리했다.",
   "order": [
-   "젖은 케이크가",
-   "나온다",
-   "[원심분리기]에서"
+   "우리는",
+   "[원심분리했다]",
+   "슬러리를",
+   "10분 동안"
   ],
   "set": "engineering",
   "rank": 27,
@@ -493,11 +500,12 @@
   "w": "agitator",
   "pos": "n.",
   "ko": "교반기",
-  "ex": "Start the agitator before you add the powder.",
-  "exKo": "분말을 넣기 전에 교반기를 켜세요.",
+  "ex": "Start both agitators before you add the powder.",
+  "f": "agitators",
+  "exKo": "분말을 넣기 전에 교반기 두 대를 모두 켜세요.",
   "order": [
    "켜세요",
-   "그 [교반기]를",
+   "두 [교반기]를 모두",
    "분말을 넣기 전에"
   ],
   "set": "engineering",
@@ -667,10 +675,11 @@
   "w": "compressor",
   "pos": "n.",
   "ko": "압축기",
-  "ex": "The air compressor tripped this morning.",
-  "exKo": "오늘 아침 공기 압축기가 트립됐다.",
+  "ex": "Both air compressors tripped this morning.",
+  "f": "compressors",
+  "exKo": "오늘 아침 공기 압축기 두 대가 모두 트립됐다.",
   "order": [
-   "그 공기 [압축기]가",
+   "두 대의 공기 [압축기]가 모두",
    "트립됐다",
    "오늘 아침"
   ],
@@ -734,10 +743,11 @@
   "w": "steam trap",
   "pos": "n.",
   "ko": "스팀 트랩",
-  "ex": "This steam trap is leaking steam.",
-  "exKo": "이 스팀 트랩에서 스팀이 새고 있다.",
+  "ex": "Three steam traps are leaking steam.",
+  "f": "steam traps",
+  "exKo": "스팀 트랩 세 개에서 스팀이 새고 있다.",
   "order": [
-   "이 [스팀 트랩]은",
+   "세 개의 [스팀 트랩]이",
    "새고 있다",
    "스팀을"
   ],
@@ -750,10 +760,12 @@
   "w": "purge",
   "pos": "v. / n.",
   "ko": "퍼지하다; (가스로) 치환하다",
-  "ex": "Purge the vessel with nitrogen before you open it.",
-  "exKo": "열기 전에 용기를 질소로 퍼지하세요.",
+  "ex": "We purged the vessel with nitrogen before opening it.",
+  "f": "purged",
+  "exKo": "우리는 용기를 열기 전에 질소로 퍼지했다.",
   "order": [
-   "[퍼지하세요]",
+   "우리는",
+   "[퍼지했다]",
    "그 용기를",
    "질소로",
    "열기 전에"
@@ -786,12 +798,13 @@
   "w": "transmitter",
   "pos": "n.",
   "ko": "트랜스미터; 전송기",
-  "ex": "The level transmitter shows the wrong value.",
-  "exKo": "레벨 트랜스미터가 틀린 값을 보여 준다.",
+  "ex": "The two level transmitters show different values.",
+  "f": "transmitters",
+  "exKo": "레벨 트랜스미터 두 개가 서로 다른 값을 보여 준다.",
   "order": [
-   "그 레벨 [트랜스미터]는",
+   "두 레벨 [트랜스미터]가",
    "보여 준다",
-   "틀린 값을"
+   "다른 값을"
   ],
   "set": "engineering",
   "rank": 46,
@@ -803,10 +816,11 @@
   "w": "pressure gauge",
   "pos": "n.",
   "ko": "압력계",
-  "ex": "The pressure gauge reads 3 bar.",
-  "exKo": "압력계가 3 bar를 가리킨다.",
+  "ex": "Both pressure gauges read 3 bar.",
+  "f": "pressure gauges",
+  "exKo": "압력계 두 개 모두 3 bar를 가리킨다.",
   "order": [
-   "그 [압력계]는",
+   "두 [압력계] 모두",
    "가리킨다",
    "3 bar를"
   ],
@@ -820,11 +834,12 @@
   "w": "thermocouple",
   "pos": "n.",
   "ko": "열전대",
-  "ex": "Replace the broken thermocouple on the dryer.",
-  "exKo": "건조기의 고장 난 열전대를 교체하세요.",
+  "ex": "Replace the broken thermocouples on the dryer.",
+  "f": "thermocouples",
+  "exKo": "건조기의 고장 난 열전대들을 교체하세요.",
   "order": [
    "교체하세요",
-   "고장 난 [열전대]를",
+   "고장 난 [열전대들]을",
    "건조기의"
   ],
   "set": "engineering",
@@ -837,10 +852,11 @@
   "w": "flow meter",
   "pos": "n.",
   "ko": "유량계",
-  "ex": "The flow meter needs calibration.",
-  "exKo": "유량계는 교정이 필요하다.",
+  "ex": "All the flow meters need calibration.",
+  "f": "flow meters",
+  "exKo": "모든 유량계는 교정이 필요하다.",
   "order": [
-   "그 [유량계]는",
+   "모든 [유량계들]은",
    "필요하다",
    "교정이"
   ],
@@ -872,11 +888,13 @@
   "w": "control valve",
   "pos": "n.",
   "ko": "제어 밸브; 조절 밸브",
-  "ex": "The control valve is 60 percent open.",
-  "exKo": "제어 밸브가 60% 열려 있다.",
+  "ex": "This unit has six control valves.",
+  "f": "control valves",
+  "exKo": "이 장치에는 제어 밸브가 여섯 개 있다.",
   "order": [
-   "그 [제어 밸브]는",
-   "60% 열려 있다"
+   "이 장치는",
+   "가지고 있다",
+   "여섯 개의 [제어 밸브]를"
   ],
   "set": "engineering",
   "rank": 51,
@@ -888,10 +906,11 @@
   "w": "check valve",
   "pos": "n.",
   "ko": "체크 밸브; 역지 밸브",
-  "ex": "A check valve stops backflow into the pump.",
+  "ex": "Check valves stop backflow into the pumps.",
+  "f": "Check valves",
   "exKo": "체크 밸브는 펌프로의 역류를 막는다.",
   "order": [
-   "[체크 밸브]는",
+   "[체크 밸브들]은",
    "막는다",
    "역류를",
    "펌프로의"
@@ -974,12 +993,14 @@
   "w": "safety valve",
   "pos": "n.",
   "ko": "안전 밸브",
-  "ex": "The safety valve opens at 10 bar.",
-  "exKo": "안전 밸브는 10 bar에서 열린다.",
+  "ex": "We test the safety valves every year.",
+  "f": "safety valves",
+  "exKo": "우리는 매년 안전 밸브들을 시험한다.",
   "order": [
-   "그 [안전 밸브]는",
-   "열린다",
-   "10 bar에서"
+   "우리는",
+   "시험한다",
+   "[안전 밸브들]을",
+   "매년"
   ],
   "set": "engineering",
   "rank": 57,
@@ -1042,10 +1063,11 @@
   "w": "actuator",
   "pos": "n.",
   "ko": "구동기; 액추에이터",
-  "ex": "The valve actuator needs air to move.",
-  "exKo": "밸브 액추에이터는 움직이려면 공기가 필요하다.",
+  "ex": "The valve actuators need air to move.",
+  "f": "actuators",
+  "exKo": "밸브 액추에이터들은 움직이려면 공기가 필요하다.",
   "order": [
-   "그 밸브 [액추에이터]는",
+   "밸브 [액추에이터들]은",
    "필요하다",
    "공기가",
    "움직이기 위해"
@@ -1179,11 +1201,14 @@
   "w": "inlet",
   "pos": "n.",
   "ko": "입구; 유입구",
-  "ex": "The inlet temperature is 25 degrees.",
-  "exKo": "입구 온도는 25도이다.",
+  "ex": "The tank has two inlets and one outlet.",
+  "f": "inlets",
+  "exKo": "그 탱크에는 입구가 두 개, 출구가 하나 있다.",
   "order": [
-   "그 [입구] 온도는",
-   "25도이다"
+   "그 탱크는",
+   "가지고 있다",
+   "두 개의 [입구]와",
+   "하나의 출구를"
   ],
   "set": "engineering",
   "rank": 69,
@@ -1212,13 +1237,14 @@
   "w": "flange",
   "pos": "n.",
   "ko": "플랜지",
-  "ex": "Tighten the bolts on the flange evenly.",
-  "exKo": "플랜지 볼트를 고르게 조이세요.",
+  "ex": "Check all flanges for leaks after the start-up.",
+  "f": "flanges",
+  "exKo": "가동 후에 모든 플랜지에 누설이 있는지 점검하세요.",
   "order": [
-   "조이세요",
-   "볼트들을",
-   "[플랜지]의",
-   "고르게"
+   "점검하세요",
+   "모든 [플랜지들]을",
+   "누설이 있는지",
+   "가동 후에"
   ],
   "set": "engineering",
   "rank": 71,
@@ -1229,12 +1255,13 @@
   "w": "gasket",
   "pos": "n.",
   "ko": "개스킷",
-  "ex": "We replaced the gasket, but the flange still leaks.",
-  "exKo": "개스킷을 교체했지만 플랜지에서 아직 샌다.",
+  "ex": "We replaced the gaskets, but the flange still leaks.",
+  "f": "gaskets",
+  "exKo": "개스킷들을 교체했지만 플랜지가 아직 샌다.",
   "order": [
    "우리는",
    "교체했다",
-   "그 [개스킷]을",
+   "그 [개스킷들]을",
    "하지만 플랜지가 아직 샌다"
   ],
   "set": "engineering",
@@ -1246,12 +1273,14 @@
   "w": "nozzle",
   "pos": "n.",
   "ko": "노즐",
-  "ex": "Connect the hose to the bottom nozzle.",
-  "exKo": "호스를 하단 노즐에 연결하세요.",
+  "ex": "The tank has four nozzles on the top.",
+  "f": "nozzles",
+  "exKo": "그 탱크 상부에는 노즐이 네 개 있다.",
   "order": [
-   "연결하세요",
-   "호스를",
-   "하단 [노즐]에"
+   "그 탱크는",
+   "가지고 있다",
+   "네 개의 [노즐]을",
+   "상부에"
   ],
   "set": "engineering",
   "rank": 73,
@@ -1367,16 +1396,19 @@
   "w": "impurity",
   "pos": "n.",
   "ko": "불순물",
-  "ex": "The main impurity comes from the raw material.",
-  "exKo": "주요 불순물은 원료에서 온다.",
+  "ex": "We removed most of the impurities by washing.",
+  "f": "impurities",
+  "exKo": "우리는 세척으로 불순물 대부분을 제거했다.",
   "order": [
-   "그 주요 [불순물]은",
-   "온다",
-   "원료로부터"
+   "우리는",
+   "제거했다",
+   "대부분의 [불순물들]을",
+   "세척으로"
   ],
   "set": "engineering",
   "rank": 80,
-  "tag": "reaction"
+  "tag": "reaction",
+  "note": "복수형 -ies"
  },
  {
   "id": "en0081",
@@ -1400,13 +1432,14 @@
   "w": "byproduct",
   "pos": "n.",
   "ko": "부산물",
-  "ex": "We can sell this byproduct to another company.",
-  "exKo": "이 부산물은 다른 회사에 팔 수 있다.",
+  "ex": "We sell two byproducts to other companies.",
+  "f": "byproducts",
+  "exKo": "우리는 부산물 두 가지를 다른 회사에 판다.",
   "order": [
    "우리는",
-   "팔 수 있다",
-   "이 [부산물]을",
-   "다른 회사에"
+   "판다",
+   "두 가지 [부산물]을",
+   "다른 회사들에"
   ],
   "set": "engineering",
   "rank": 82,
@@ -1418,13 +1451,14 @@
   "w": "solvent",
   "pos": "n.",
   "ko": "용매; 용제",
-  "ex": "We recover the solvent and use it again.",
-  "exKo": "용제를 회수해서 다시 사용한다.",
+  "ex": "We use three different solvents in this process.",
+  "f": "solvents",
+  "exKo": "이 공정에서는 세 가지 다른 용제를 쓴다.",
   "order": [
    "우리는",
-   "회수한다",
-   "그 [용제]를",
-   "그리고 다시 사용한다"
+   "쓴다",
+   "세 가지 다른 [용제]를",
+   "이 공정에서"
   ],
   "set": "engineering",
   "rank": 83,
@@ -1435,11 +1469,12 @@
   "w": "reagent",
   "pos": "n.",
   "ko": "시약",
-  "ex": "Add the reagent slowly over 30 minutes.",
-  "exKo": "시약을 30분에 걸쳐 천천히 넣으세요.",
+  "ex": "Add the reagents slowly over 30 minutes.",
+  "f": "reagents",
+  "exKo": "시약들을 30분에 걸쳐 천천히 넣으세요.",
   "order": [
    "넣으세요",
-   "그 [시약]을",
+   "그 [시약들]을",
    "천천히",
    "30분에 걸쳐"
   ],
@@ -1452,12 +1487,13 @@
   "w": "additive",
   "pos": "n.",
   "ko": "첨가제",
-  "ex": "We add a small amount of additive to stop foaming.",
-  "exKo": "거품을 막기 위해 첨가제를 소량 넣는다.",
+  "ex": "We use two additives to stop foaming.",
+  "f": "additives",
+  "exKo": "우리는 거품을 막으려고 첨가제 두 가지를 쓴다.",
   "order": [
    "우리는",
-   "넣는다",
-   "소량의 [첨가제]를",
+   "쓴다",
+   "두 가지 [첨가제]를",
    "거품을 막기 위해"
   ],
   "set": "engineering",
@@ -1553,12 +1589,13 @@
   "w": "runaway reaction",
   "pos": "n.",
   "ko": "폭주 반응",
-  "ex": "Good cooling prevents a runaway reaction.",
-  "exKo": "냉각을 잘하면 폭주 반응을 막을 수 있다.",
+  "ex": "Good cooling prevents runaway reactions.",
+  "f": "runaway reactions",
+  "exKo": "냉각이 잘 되면 폭주 반응을 막을 수 있다.",
   "order": [
    "좋은 냉각은",
    "막는다",
-   "[폭주 반응]을"
+   "[폭주 반응들]을"
   ],
   "set": "engineering",
   "rank": 91,
@@ -1569,10 +1606,12 @@
   "w": "quench",
   "pos": "v.",
   "ko": "급랭하다; (반응을) 정지시키다",
-  "ex": "Quench the reaction with cold water.",
-  "exKo": "찬물로 반응을 정지시키세요.",
+  "ex": "We quenched the reaction with cold water.",
+  "f": "quenched",
+  "exKo": "우리는 찬물로 반응을 정지시켰다.",
   "order": [
-   "[정지시키세요]",
+   "우리는",
+   "[정지시켰다]",
    "그 반응을",
    "찬물로"
   ],
@@ -1635,12 +1674,13 @@
   "w": "batch record",
   "pos": "n.",
   "ko": "배치 기록서",
-  "ex": "The operator fills in the batch record during the run.",
-  "exKo": "운전원이 운전 중에 배치 기록서를 작성한다.",
+  "ex": "The operator fills in the batch records during the run.",
+  "f": "batch records",
+  "exKo": "운전원이 운전 중에 배치 기록서들을 작성한다.",
   "order": [
    "그 운전원이",
    "작성한다",
-   "그 [배치 기록서]를",
+   "[배치 기록서들]을",
    "운전 중에"
   ],
   "set": "engineering",
@@ -1737,10 +1777,11 @@
   "w": "field operator",
   "pos": "n.",
   "ko": "현장 운전원",
-  "ex": "The field operator checks the pumps every two hours.",
-  "exKo": "현장 운전원이 2시간마다 펌프를 점검한다.",
+  "ex": "The field operators check the pumps every two hours.",
+  "f": "field operators",
+  "exKo": "현장 운전원들은 2시간마다 펌프를 점검한다.",
   "order": [
-   "그 [현장 운전원]은",
+   "[현장 운전원들]은",
    "점검한다",
    "펌프들을",
    "2시간마다"
@@ -1825,12 +1866,13 @@
   "w": "emergency stop",
   "pos": "n.",
   "ko": "비상 정지",
-  "ex": "Press the emergency stop if anything goes wrong.",
-  "exKo": "문제가 생기면 비상 정지 버튼을 누르세요.",
+  "ex": "There are emergency stops on every machine.",
+  "f": "emergency stops",
+  "exKo": "모든 기계에 비상 정지 버튼이 있다.",
   "order": [
-   "누르세요",
-   "[비상 정지]를",
-   "무엇이든 잘못되면"
+   "있다",
+   "[비상 정지 버튼들]이",
+   "모든 기계에"
   ],
   "set": "engineering",
   "rank": 107,
@@ -1964,28 +2006,33 @@
   "w": "near miss",
   "pos": "n.",
   "ko": "아차 사고",
-  "ex": "Please report every near miss to the safety team.",
-  "exKo": "모든 아차 사고를 안전팀에 보고하세요.",
+  "ex": "We had three near misses last month.",
+  "f": "near misses",
+  "exKo": "지난달에 아차 사고가 세 건 있었다.",
   "order": [
-   "보고하세요",
-   "모든 [아차 사고]를",
-   "안전팀에"
+   "우리는",
+   "겪었다",
+   "세 건의 [아차 사고]를",
+   "지난달에"
   ],
   "set": "engineering",
   "rank": 115,
-  "tag": "safety"
+  "tag": "safety",
+  "note": "복수형 -es"
  },
  {
   "id": "en0116",
   "w": "spill",
   "pos": "n. / v.",
   "ko": "유출; 엎지르다",
-  "ex": "Clean up the spill with the absorbent pads.",
-  "exKo": "흡착 패드로 유출물을 치우세요.",
+  "ex": "Someone spilled acid on the floor.",
+  "f": "spilled",
+  "exKo": "누군가 바닥에 산을 흘렸다.",
   "order": [
-   "치우세요",
-   "그 [유출물]을",
-   "흡착 패드로"
+   "누군가가",
+   "[엎질렀다]",
+   "산을",
+   "바닥에"
   ],
   "set": "engineering",
   "rank": 116,
@@ -2031,12 +2078,13 @@
   "w": "respirator",
   "pos": "n.",
   "ko": "방독면; 호흡 보호구",
-  "ex": "Wear a respirator when you open the drum.",
-  "exKo": "드럼을 열 때 방독면을 착용하세요.",
+  "ex": "Keep two spare respirators in the cabinet.",
+  "f": "respirators",
+  "exKo": "캐비닛에 예비 방독면 두 개를 두세요.",
   "order": [
-   "착용하세요",
-   "[방독면]을",
-   "드럼을 열 때"
+   "두세요",
+   "두 개의 예비 [방독면]을",
+   "캐비닛에"
   ],
   "set": "engineering",
   "rank": 119,
@@ -2065,11 +2113,13 @@
   "w": "hard hat",
   "pos": "n.",
   "ko": "안전모",
-  "ex": "Don't forget your hard hat.",
-  "exKo": "안전모 잊지 마세요.",
+  "ex": "Hard hats are required in the plant.",
+  "f": "Hard hats",
+  "exKo": "공장 안에서는 안전모가 필수이다.",
   "order": [
-   "잊지 마세요",
-   "당신의 [안전모]를"
+   "[안전모들]은",
+   "필수이다",
+   "공장 안에서"
   ],
   "set": "engineering",
   "rank": 121,
@@ -2098,14 +2148,14 @@
   "w": "leak test",
   "pos": "n.",
   "ko": "누설 시험",
-  "ex": "We did a leak test with nitrogen at 5 bar.",
-  "exKo": "5 bar 질소로 누설 시험을 했다.",
+  "ex": "We did two leak tests with nitrogen.",
+  "f": "leak tests",
+  "exKo": "우리는 질소로 누설 시험을 두 번 했다.",
   "order": [
    "우리는",
    "했다",
-   "[누설 시험]을",
-   "질소로",
-   "5 bar에서"
+   "두 번의 [누설 시험]을",
+   "질소로"
   ],
   "set": "engineering",
   "rank": 123,
@@ -2577,12 +2627,13 @@
   "w": "corrosive",
   "pos": "adj.",
   "ko": "부식성의",
-  "ex": "This acid is very corrosive to carbon steel.",
-  "exKo": "이 산은 탄소강을 심하게 부식시킨다.",
+  "ex": "Hot acid is more corrosive than cold acid.",
+  "f": "more corrosive",
+  "exKo": "뜨거운 산은 차가운 산보다 부식성이 더 강하다.",
   "order": [
-   "이 산은",
-   "매우 [부식성]이다",
-   "탄소강에"
+   "뜨거운 산은",
+   "[더 부식성이 강하다]",
+   "차가운 산보다"
   ],
   "set": "engineering",
   "rank": 151,
@@ -2679,12 +2730,12 @@
   "w": "recycle",
   "pos": "v. / n.",
   "ko": "재순환하다; 재활용하다",
-  "ex": "We recycle the unreacted gas back to the reactor.",
-  "exKo": "미반응 가스를 반응기로 재순환한다.",
+  "ex": "The unreacted gas is recycled back to the reactor.",
+  "f": "recycled",
+  "exKo": "미반응 가스는 다시 반응기로 재순환된다.",
   "order": [
-   "우리는",
-   "[재순환한다]",
-   "미반응 가스를",
+   "미반응 가스는",
+   "[재순환된다]",
    "다시 반응기로"
   ],
   "set": "engineering",
@@ -2765,12 +2816,14 @@
   "w": "mixer",
   "pos": "n.",
   "ko": "믹서; 혼합기",
-  "ex": "Load the powder into the mixer.",
-  "exKo": "분말을 혼합기에 넣으세요.",
+  "ex": "We have three mixers for powders.",
+  "f": "mixers",
+  "exKo": "우리는 분말용 혼합기가 세 대 있다.",
   "order": [
-   "넣으세요",
-   "분말을",
-   "[혼합기]에"
+   "우리는",
+   "가지고 있다",
+   "세 대의 [혼합기]를",
+   "분말용"
   ],
   "set": "engineering",
   "rank": 162,
@@ -2799,10 +2852,11 @@
   "w": "storage tank",
   "pos": "n.",
   "ko": "저장 탱크",
-  "ex": "The storage tank is almost full.",
-  "exKo": "저장 탱크가 거의 찼다.",
+  "ex": "The storage tanks are almost full.",
+  "f": "storage tanks",
+  "exKo": "저장 탱크들이 거의 차 있다.",
   "order": [
-   "그 [저장 탱크]는",
+   "그 [저장 탱크들]이",
    "거의 차 있다"
   ],
   "set": "engineering",
@@ -2848,12 +2902,14 @@
   "w": "vacuum pump",
   "pos": "n.",
   "ko": "진공 펌프",
-  "ex": "The vacuum pump cannot reach 50 millibar.",
-  "exKo": "진공 펌프가 50 mbar까지 도달하지 못한다.",
+  "ex": "We run two vacuum pumps on this dryer.",
+  "f": "vacuum pumps",
+  "exKo": "이 건조기에는 진공 펌프 두 대를 돌린다.",
   "order": [
-   "그 [진공 펌프]는",
-   "도달하지 못한다",
-   "50 mbar까지"
+   "우리는",
+   "돌린다",
+   "두 대의 [진공 펌프]를",
+   "이 건조기에"
   ],
   "set": "engineering",
   "rank": 167,
@@ -2915,12 +2971,13 @@
   "w": "silo",
   "pos": "n.",
   "ko": "사일로",
-  "ex": "The silo holds 50 tons of resin.",
-  "exKo": "사일로에는 수지 50톤이 들어간다.",
+  "ex": "The two silos hold 100 tons of resin.",
+  "f": "silos",
+  "exKo": "사일로 두 개에 수지 100톤이 들어 있다.",
   "order": [
-   "그 [사일로]는",
+   "두 개의 [사일로]는",
    "담는다",
-   "50톤의 수지를"
+   "100톤의 수지를"
   ],
   "set": "engineering",
   "rank": 171,
@@ -2981,29 +3038,31 @@
   "w": "sight glass",
   "pos": "n.",
   "ko": "사이트 글라스; 투시창",
-  "ex": "You can see the flow through the sight glass.",
-  "exKo": "사이트 글라스로 흐름을 볼 수 있다.",
+  "ex": "The tank has two sight glasses.",
+  "f": "sight glasses",
+  "exKo": "그 탱크에는 사이트 글라스가 두 개 있다.",
   "order": [
-   "당신은",
-   "볼 수 있다",
-   "흐름을",
-   "[사이트 글라스]를 통해"
+   "그 탱크는",
+   "가지고 있다",
+   "두 개의 [사이트 글라스]를"
   ],
   "set": "engineering",
   "rank": 175,
-  "tag": "equipment"
+  "tag": "equipment",
+  "note": "복수형 -es"
  },
  {
   "id": "en0176",
   "w": "sample point",
   "pos": "n.",
   "ko": "샘플 채취구",
-  "ex": "The sample point is at the pump discharge.",
-  "exKo": "샘플 채취구는 펌프 토출 쪽에 있다.",
+  "ex": "There are three sample points on this line.",
+  "f": "sample points",
+  "exKo": "이 라인에는 샘플 채취구가 세 개 있다.",
   "order": [
-   "그 [샘플 채취구]는",
    "있다",
-   "펌프 토출 쪽에"
+   "세 개의 [샘플 채취구]가",
+   "이 라인에"
   ],
   "set": "engineering",
   "rank": 176,
@@ -3068,10 +3127,11 @@
   "w": "process engineer",
   "pos": "n.",
   "ko": "공정 엔지니어",
-  "ex": "The process engineer is looking at the trend data.",
-  "exKo": "공정 엔지니어가 트렌드 데이터를 보고 있다.",
+  "ex": "Two process engineers are looking at the trend data.",
+  "f": "process engineers",
+  "exKo": "공정 엔지니어 두 명이 트렌드 데이터를 보고 있다.",
   "order": [
-   "그 [공정 엔지니어]가",
+   "두 명의 [공정 엔지니어]가",
    "보고 있다",
    "트렌드 데이터를"
   ],
@@ -3084,12 +3144,12 @@
   "w": "unit operation",
   "pos": "n.",
   "ko": "단위 조작",
-  "ex": "Distillation is the most common unit operation here.",
-  "exKo": "증류가 여기서 가장 흔한 단위 조작이다.",
+  "ex": "Distillation and filtration are common unit operations.",
+  "f": "unit operations",
+  "exKo": "증류와 여과는 흔한 단위 조작이다.",
   "order": [
-   "증류는",
-   "가장 흔한 [단위 조작]이다",
-   "여기서"
+   "증류와 여과는",
+   "흔한 [단위 조작들]이다"
   ],
   "set": "engineering",
   "rank": 181,
@@ -3100,12 +3160,13 @@
   "w": "process stream",
   "pos": "n.",
   "ko": "공정 흐름; 스트림",
-  "ex": "This process stream contains 5 percent water.",
-  "exKo": "이 공정 스트림에는 물이 5% 들어 있다.",
+  "ex": "The two process streams mix in this tank.",
+  "f": "process streams",
+  "exKo": "두 공정 스트림이 이 탱크에서 섞인다.",
   "order": [
-   "이 [공정 스트림]은",
-   "포함한다",
-   "5%의 물을"
+   "두 [공정 스트림]이",
+   "섞인다",
+   "이 탱크에서"
   ],
   "set": "engineering",
   "rank": 182,
@@ -3268,12 +3329,13 @@
   "w": "dosing pump",
   "pos": "n.",
   "ko": "정량 펌프; 도징 펌프",
-  "ex": "The dosing pump adds 2 liters per hour.",
-  "exKo": "정량 펌프가 시간당 2 L를 넣는다.",
+  "ex": "Two dosing pumps add the chemicals.",
+  "f": "dosing pumps",
+  "exKo": "정량 펌프 두 대가 약품을 넣는다.",
   "order": [
-   "그 [정량 펌프]는",
+   "두 대의 [정량 펌프]가",
    "넣는다",
-   "시간당 2 L를"
+   "약품을"
   ],
   "set": "engineering",
   "rank": 192,
@@ -3391,17 +3453,19 @@
   "w": "gearbox",
   "pos": "n.",
   "ko": "기어박스; 감속기",
-  "ex": "The gearbox on the agitator is making noise.",
-  "exKo": "교반기 감속기에서 소음이 난다.",
+  "ex": "We replaced two gearboxes this year.",
+  "f": "gearboxes",
+  "exKo": "우리는 올해 감속기 두 개를 교체했다.",
   "order": [
-   "그 [감속기]가",
-   "교반기의",
-   "내고 있다",
-   "소음을"
+   "우리는",
+   "교체했다",
+   "두 개의 [감속기]를",
+   "올해"
   ],
   "set": "engineering",
   "rank": 199,
-  "tag": "equipment"
+  "tag": "equipment",
+  "note": "복수형 -es"
  },
  {
   "id": "en0200",
@@ -3442,10 +3506,11 @@
   "w": "bearing",
   "pos": "n.",
   "ko": "베어링",
-  "ex": "The pump bearing is too hot.",
-  "exKo": "펌프 베어링이 너무 뜨겁다.",
+  "ex": "The pump bearings are too hot.",
+  "f": "bearings",
+  "exKo": "펌프 베어링들이 너무 뜨겁다.",
   "order": [
-   "그 펌프 [베어링]이",
+   "그 펌프 [베어링들]이",
    "너무 뜨겁다"
   ],
   "set": "engineering",
@@ -3576,12 +3641,13 @@
   "w": "side reaction",
   "pos": "n.",
   "ko": "부반응",
-  "ex": "A high temperature causes a side reaction.",
+  "ex": "High temperatures cause side reactions.",
+  "f": "side reactions",
   "exKo": "온도가 높으면 부반응이 생긴다.",
   "order": [
    "높은 온도는",
    "일으킨다",
-   "[부반응]을"
+   "[부반응들]을"
   ],
   "set": "engineering",
   "rank": 210,
@@ -3714,12 +3780,12 @@
   "w": "process parameter",
   "pos": "n.",
   "ko": "공정 변수; 공정 파라미터",
-  "ex": "Temperature is the most important process parameter here.",
-  "exKo": "여기서는 온도가 가장 중요한 공정 변수다.",
+  "ex": "Temperature and pressure are key process parameters.",
+  "f": "process parameters",
+  "exKo": "온도와 압력은 핵심 공정 변수이다.",
   "order": [
-   "온도가",
-   "가장 중요한 [공정 변수]이다",
-   "여기서"
+   "온도와 압력은",
+   "핵심 [공정 변수들]이다"
   ],
   "set": "engineering",
   "rank": 218,
@@ -3747,12 +3813,13 @@
   "w": "process upset",
   "pos": "n.",
   "ko": "공정 이상; 공정 교란",
-  "ex": "A power dip caused a process upset last night.",
-  "exKo": "어젯밤 순간 정전으로 공정 이상이 생겼다.",
+  "ex": "We had two process upsets last night.",
+  "f": "process upsets",
+  "exKo": "어젯밤 공정 이상이 두 번 있었다.",
   "order": [
-   "순간 정전이",
-   "일으켰다",
-   "[공정 이상]을",
+   "우리는",
+   "겪었다",
+   "두 번의 [공정 이상]을",
    "어젯밤"
   ],
   "set": "engineering",
@@ -3765,13 +3832,14 @@
   "w": "power failure",
   "pos": "n.",
   "ko": "정전",
-  "ex": "After a power failure, restart the cooling first.",
-  "exKo": "정전 후에는 냉각부터 재가동하세요.",
+  "ex": "We had three power failures this summer.",
+  "f": "power failures",
+  "exKo": "이번 여름에 정전이 세 번 있었다.",
   "order": [
-   "[정전] 후에",
-   "재가동하세요",
-   "냉각을",
-   "먼저"
+   "우리는",
+   "겪었다",
+   "세 번의 [정전]을",
+   "이번 여름에"
   ],
   "set": "engineering",
   "rank": 221,
@@ -3783,11 +3851,12 @@
   "w": "manual valve",
   "pos": "n.",
   "ko": "수동 밸브",
-  "ex": "Open the manual valve next to the pump.",
-  "exKo": "펌프 옆 수동 밸브를 여세요.",
+  "ex": "Open the two manual valves next to the pump.",
+  "f": "manual valves",
+  "exKo": "펌프 옆의 수동 밸브 두 개를 여세요.",
   "order": [
    "여세요",
-   "그 [수동 밸브]를",
+   "두 개의 [수동 밸브]를",
    "펌프 옆의"
   ],
   "set": "engineering",
@@ -3835,11 +3904,12 @@
   "w": "drain valve",
   "pos": "n.",
   "ko": "드레인 밸브",
-  "ex": "Open the drain valve to empty the line.",
-  "exKo": "라인을 비우려면 드레인 밸브를 여세요.",
+  "ex": "Open all the drain valves to empty the line.",
+  "f": "drain valves",
+  "exKo": "라인을 비우려면 드레인 밸브를 모두 여세요.",
   "order": [
    "여세요",
-   "[드레인 밸브]를",
+   "모든 [드레인 밸브들]을",
    "라인을 비우기 위해"
   ],
   "set": "engineering",
@@ -3987,12 +4057,13 @@
   "w": "fume hood",
   "pos": "n.",
   "ko": "흄 후드",
-  "ex": "Open the bottle only inside the fume hood.",
-  "exKo": "병은 흄 후드 안에서만 여세요.",
+  "ex": "Our lab has four fume hoods.",
+  "f": "fume hoods",
+  "exKo": "우리 실험실에는 흄 후드가 네 개 있다.",
   "order": [
-   "여세요",
-   "병을",
-   "오직 [흄 후드] 안에서만"
+   "우리 실험실은",
+   "가지고 있다",
+   "네 개의 [흄 후드]를"
   ],
   "set": "engineering",
   "rank": 234,
@@ -4052,12 +4123,13 @@
   "w": "muster point",
   "pos": "n.",
   "ko": "비상 집결지",
-  "ex": "Go to the muster point when the siren sounds.",
-  "exKo": "사이렌이 울리면 비상 집결지로 가세요.",
+  "ex": "The site has three muster points.",
+  "f": "muster points",
+  "exKo": "그 현장에는 비상 집결지가 세 곳 있다.",
   "order": [
-   "가세요",
-   "[비상 집결지]로",
-   "사이렌이 울릴 때"
+   "그 현장은",
+   "가지고 있다",
+   "세 곳의 [비상 집결지]를"
   ],
   "set": "engineering",
   "rank": 238,
@@ -4087,11 +4159,12 @@
   "w": "work instruction",
   "pos": "n.",
   "ko": "작업 지시서; 작업 표준",
-  "ex": "Follow the work instruction step by step.",
+  "ex": "Follow the work instructions step by step.",
+  "f": "work instructions",
   "exKo": "작업 지시서를 단계별로 따르세요.",
   "order": [
    "따르세요",
-   "그 [작업 지시서]를",
+   "그 [작업 지시서들]을",
    "단계별로"
   ],
   "set": "engineering",
@@ -4120,12 +4193,13 @@
   "w": "isometric drawing",
   "pos": "n.",
   "ko": "아이소 도면; 배관 입체도",
-  "ex": "The fitter needs the isometric drawing to build the pipe.",
+  "ex": "The fitter needs isometric drawings to build the pipes.",
+  "f": "isometric drawings",
   "exKo": "배관공은 배관을 만들려면 아이소 도면이 필요하다.",
   "order": [
    "그 배관공은",
    "필요하다",
-   "[아이소 도면]이",
+   "[아이소 도면들]이",
    "배관을 만들기 위해"
   ],
   "set": "engineering",
@@ -4173,11 +4247,12 @@
   "w": "operating procedure",
   "pos": "n.",
   "ko": "운전 절차",
-  "ex": "Read the operating procedure before your first shift.",
+  "ex": "Read the operating procedures before your first shift.",
+  "f": "operating procedures",
   "exKo": "첫 근무 전에 운전 절차를 읽으세요.",
   "order": [
    "읽으세요",
-   "그 [운전 절차]를",
+   "그 [운전 절차들]을",
    "당신의 첫 근무 전에"
   ],
   "set": "engineering",
@@ -4275,12 +4350,14 @@
   "w": "trial run",
   "pos": "n.",
   "ko": "시험 운전",
-  "ex": "The first trial run will use water only.",
-  "exKo": "첫 시험 운전은 물만 사용한다.",
+  "ex": "We did three trial runs with water only.",
+  "f": "trial runs",
+  "exKo": "우리는 물만으로 시험 운전을 세 번 했다.",
   "order": [
-   "첫 [시험 운전]은",
-   "사용할 것이다",
-   "물만"
+   "우리는",
+   "했다",
+   "세 번의 [시험 운전]을",
+   "물만으로"
   ],
   "set": "engineering",
   "rank": 251,
@@ -4327,12 +4404,14 @@
   "w": "changeover",
   "pos": "n.",
   "ko": "제품 전환; 교체 작업",
-  "ex": "A product changeover takes about four hours.",
-  "exKo": "제품 전환에는 약 4시간 걸린다.",
+  "ex": "We have two product changeovers every week.",
+  "f": "changeovers",
+  "exKo": "우리는 매주 제품 전환을 두 번 한다.",
   "order": [
-   "제품 [전환]은",
-   "걸린다",
-   "약 4시간"
+   "우리는",
+   "가진다",
+   "두 번의 제품 [전환]을",
+   "매주"
   ],
   "set": "engineering",
   "rank": 254,
@@ -4460,12 +4539,14 @@
   "w": "weld",
   "pos": "n. / v.",
   "ko": "용접부; 용접하다",
-  "ex": "There is a crack in the weld.",
-  "exKo": "용접부에 균열이 있다.",
+  "ex": "They welded the new nozzle onto the tank.",
+  "f": "welded",
+  "exKo": "그들은 새 노즐을 탱크에 용접했다.",
   "order": [
-   "있다",
-   "균열이",
-   "[용접부]에"
+   "그들은",
+   "[용접했다]",
+   "새 노즐을",
+   "탱크에"
   ],
   "set": "engineering",
   "rank": 262,
@@ -4530,11 +4611,12 @@
   "w": "flexible hose",
   "pos": "n.",
   "ko": "플렉시블 호스",
-  "ex": "Check the flexible hose for cracks before use.",
-  "exKo": "사용 전에 플렉시블 호스에 균열이 있는지 확인하세요.",
+  "ex": "Check the flexible hoses for cracks before use.",
+  "f": "flexible hoses",
+  "exKo": "사용 전에 플렉시블 호스들에 균열이 있는지 확인하세요.",
   "order": [
    "확인하세요",
-   "그 [플렉시블 호스]를",
+   "그 [플렉시블 호스들]을",
    "균열이 있는지",
    "사용 전에"
   ],
@@ -4710,11 +4792,13 @@
   "w": "retain sample",
   "pos": "n.",
   "ko": "보관 샘플",
-  "ex": "Keep a retain sample of every batch for two years.",
-  "exKo": "모든 배치의 보관 샘플을 2년간 보관하세요.",
+  "ex": "We keep retain samples of every batch for two years.",
+  "f": "retain samples",
+  "exKo": "우리는 모든 배치의 보관 샘플을 2년 동안 보관한다.",
   "order": [
-   "보관하세요",
-   "[보관 샘플]을",
+   "우리는",
+   "보관한다",
+   "[보관 샘플들]을",
    "모든 배치의",
    "2년 동안"
   ],
@@ -4727,13 +4811,14 @@
   "w": "certificate of analysis",
   "pos": "n.",
   "ko": "시험 성적서",
-  "ex": "The supplier sends a certificate of analysis with each lot.",
-  "exKo": "공급업체는 로트마다 시험 성적서를 보낸다.",
+  "ex": "We checked the certificates of analysis for all five lots.",
+  "f": "certificates of analysis",
+  "exKo": "우리는 다섯 로트 모두의 시험 성적서를 확인했다.",
   "order": [
-   "그 공급업체는",
-   "보낸다",
-   "[시험 성적서]를",
-   "각 로트와 함께"
+   "우리는",
+   "확인했다",
+   "[시험 성적서들]을",
+   "다섯 로트 모두의"
   ],
   "set": "engineering",
   "rank": 278,
@@ -4815,10 +4900,11 @@
   "w": "membrane",
   "pos": "n.",
   "ko": "막; 멤브레인",
-  "ex": "The membrane needs cleaning every week.",
-  "exKo": "멤브레인은 매주 세척이 필요하다.",
+  "ex": "The membranes need cleaning every week.",
+  "f": "membranes",
+  "exKo": "멤브레인들은 매주 세척이 필요하다.",
   "order": [
-   "그 [멤브레인]은",
+   "그 [멤브레인들]은",
    "필요하다",
    "세척이",
    "매주"
@@ -4885,12 +4971,14 @@
   "w": "sieve",
   "pos": "n. / v.",
   "ko": "체; 체로 거르다",
-  "ex": "Pass the powder through a 1 mm sieve.",
-  "exKo": "분말을 1 mm 체에 통과시키세요.",
+  "ex": "We sieved the powder before packing.",
+  "f": "sieved",
+  "exKo": "우리는 포장 전에 분말을 체로 걸렀다.",
   "order": [
-   "통과시키세요",
+   "우리는",
+   "[체로 걸렀다]",
    "분말을",
-   "1 mm [체]에"
+   "포장 전에"
   ],
   "set": "engineering",
   "rank": 287,
@@ -5025,10 +5113,11 @@
   "w": "o-ring",
   "pos": "n.",
   "ko": "오링",
-  "ex": "The O-ring is swollen because of the solvent.",
-  "exKo": "용제 때문에 오링이 부풀었다.",
+  "ex": "The O-rings are swollen because of the solvent.",
+  "f": "O-rings",
+  "exKo": "용제 때문에 오링들이 부풀었다.",
   "order": [
-   "그 [오링]이",
+   "그 [오링들]이",
    "부풀었다",
    "용제 때문에"
   ],
@@ -5075,12 +5164,14 @@
   "w": "forklift",
   "pos": "n.",
   "ko": "지게차",
-  "ex": "Move the pallets with the forklift.",
-  "exKo": "지게차로 팔레트를 옮기세요.",
+  "ex": "We have three forklifts in the warehouse.",
+  "f": "forklifts",
+  "exKo": "창고에 지게차가 세 대 있다.",
   "order": [
-   "옮기세요",
-   "팔레트를",
-   "[지게차]로"
+   "우리는",
+   "가지고 있다",
+   "세 대의 [지게차]를",
+   "창고에"
   ],
   "set": "engineering",
   "rank": 298,
@@ -5091,28 +5182,31 @@
   "w": "overshoot",
   "pos": "n. / v.",
   "ko": "오버슈트; 목표를 넘다",
-  "ex": "The temperature had an overshoot of 5 degrees.",
+  "ex": "The temperature overshot by 5 degrees.",
+  "f": "overshot",
   "exKo": "온도가 목표보다 5도 넘었다.",
   "order": [
-   "그 온도는",
-   "가졌다",
-   "5도의 [오버슈트]를"
+   "그 온도가",
+   "[목표를 넘었다]",
+   "5도만큼"
   ],
   "set": "engineering",
   "rank": 299,
-  "tag": "operation"
+  "tag": "operation",
+  "note": "overshoot의 과거 overshot"
  },
  {
   "id": "en0300",
   "w": "fluctuation",
   "pos": "n.",
   "ko": "변동; 흔들림",
-  "ex": "We see a big fluctuation in the feed pressure.",
-  "exKo": "피드 압력에 큰 변동이 보인다.",
+  "ex": "We see big fluctuations in the feed pressure.",
+  "f": "fluctuations",
+  "exKo": "피드 압력에 큰 변동들이 보인다.",
   "order": [
    "우리는",
    "본다",
-   "큰 [변동]을",
+   "큰 [변동들]을",
    "피드 압력에서"
   ],
   "set": "engineering",

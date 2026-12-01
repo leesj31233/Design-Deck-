@@ -56,13 +56,13 @@
   "w": "fridge",
   "pos": "n.",
   "ko": "냉장고",
-  "ex": "Put the milk back in the fridge.",
-  "exKo": "우유를 냉장고에 다시 넣어 둬.",
+  "ex": "Big fridges use a lot of electricity.",
+  "f": "fridges",
+  "exKo": "큰 냉장고는 전기를 많이 쓴다.",
   "order": [
-   "넣어 둬",
-   "우유를",
-   "다시",
-   "[냉장고]에"
+   "큰 [냉장고들]은",
+   "쓴다",
+   "많은 전기를"
   ],
   "set": "daily",
   "rank": 4,
@@ -74,12 +74,13 @@
   "w": "microwave",
   "pos": "n. / v.",
   "ko": "전자레인지; 전자레인지에 데우다",
-  "ex": "Heat the soup in the microwave for two minutes.",
-  "exKo": "수프를 전자레인지에 2분 데워.",
+  "ex": "I microwaved the leftover rice for two minutes.",
+  "f": "microwaved",
+  "exKo": "나는 남은 밥을 전자레인지에 2분 동안 데웠다.",
   "order": [
-   "데워",
-   "수프를",
-   "[전자레인지]에서",
+   "나는",
+   "[전자레인지에 데웠다]",
+   "남은 밥을",
    "2분 동안"
   ],
   "set": "daily",
@@ -156,12 +157,14 @@
   "w": "heater",
   "pos": "n.",
   "ko": "히터; 난방기",
-  "ex": "The heater in my room doesn't work.",
-  "exKo": "내 방 히터가 작동하지 않는다.",
+  "ex": "We have heaters in every room.",
+  "f": "heaters",
+  "exKo": "우리 집은 방마다 히터가 있다.",
   "order": [
-   "[히터]는",
-   "내 방의",
-   "작동하지 않는다"
+   "우리는",
+   "가지고 있다",
+   "[히터들]을",
+   "모든 방에"
   ],
   "set": "daily",
   "rank": 10,
@@ -260,12 +263,13 @@
   "w": "take out the trash",
   "pos": "expr.",
   "ko": "쓰레기를 내다 버리다",
-  "ex": "Can you take out the trash tonight?",
-  "exKo": "오늘 밤에 쓰레기 좀 내다 버려 줄래?",
+  "ex": "My husband already took out the trash.",
+  "f": "took out the trash",
+  "exKo": "남편이 벌써 쓰레기를 내다 버렸다.",
   "order": [
-   "해 줄 수 있니",
-   "[쓰레기를 내다 버리는 것을]",
-   "오늘 밤"
+   "내 남편이",
+   "벌써",
+   "[쓰레기를 내다 버렸다]"
   ],
   "set": "daily",
   "rank": 16,
@@ -326,12 +330,13 @@
   "w": "trash can",
   "pos": "n.",
   "ko": "쓰레기통",
-  "ex": "Throw it in the trash can, please.",
-  "exKo": "그거 쓰레기통에 버려 주세요.",
+  "ex": "There are trash cans on every floor.",
+  "f": "trash cans",
+  "exKo": "층마다 쓰레기통이 있다.",
   "order": [
-   "버려 주세요",
-   "그것을",
-   "[쓰레기통]에"
+   "있다",
+   "[쓰레기통들]이",
+   "모든 층에"
   ],
   "set": "daily",
   "rank": 20,
@@ -444,10 +449,11 @@
   "w": "sponge",
   "pos": "n.",
   "ko": "스펀지; 수세미",
-  "ex": "This sponge is old and smells bad.",
-  "exKo": "이 수세미는 오래돼서 냄새가 난다.",
+  "ex": "These sponges are old and smell bad.",
+  "f": "sponges",
+  "exKo": "이 수세미들은 오래돼서 냄새가 나쁘다.",
   "order": [
-   "이 [수세미]는",
+   "이 [수세미들]은",
    "오래됐다",
    "그리고 냄새가 나쁘다"
   ],
@@ -460,12 +466,14 @@
   "w": "rag",
   "pos": "n.",
   "ko": "걸레; 헝겊",
-  "ex": "Wipe the table with a wet rag.",
-  "exKo": "젖은 걸레로 식탁을 닦아.",
+  "ex": "We use old T-shirts as rags.",
+  "f": "rags",
+  "exKo": "우리는 오래된 티셔츠를 걸레로 쓴다.",
   "order": [
-   "닦아",
-   "식탁을",
-   "젖은 [걸레]로"
+   "우리는",
+   "쓴다",
+   "오래된 티셔츠를",
+   "[걸레들]로"
   ],
   "set": "daily",
   "rank": 28,
@@ -493,13 +501,13 @@
   "w": "paper towel",
   "pos": "n.",
   "ko": "키친타월; 종이 타월",
-  "ex": "Grab a paper towel and wipe up the milk.",
-  "exKo": "키친타월 한 장 가져와서 우유를 닦아.",
+  "ex": "Use two paper towels to wipe up the milk.",
+  "f": "paper towels",
+  "exKo": "키친타월 두 장으로 우유를 닦아.",
   "order": [
-   "가져와",
-   "[키친타월]을",
-   "그리고 닦아",
-   "우유를"
+   "사용해",
+   "[키친타월] 두 장을",
+   "우유를 닦기 위해"
   ],
   "set": "daily",
   "rank": 30,
@@ -545,10 +553,12 @@
   "w": "faucet",
   "pos": "n.",
   "ko": "수도꼭지",
-  "ex": "The kitchen faucet is dripping.",
-  "exKo": "부엌 수도꼭지에서 물이 똑똑 샌다.",
+  "ex": "Both faucets in the bathroom are dripping.",
+  "f": "faucets",
+  "exKo": "욕실 수도꼭지 두 개가 다 똑똑 새고 있다.",
   "order": [
-   "부엌 [수도꼭지]가",
+   "두 [수도꼭지]가 다",
+   "욕실의",
    "똑똑 새고 있다"
   ],
   "set": "daily",
@@ -629,12 +639,14 @@
   "w": "light bulb",
   "pos": "n.",
   "ko": "전구",
-  "ex": "Can you change the light bulb in the bathroom?",
-  "exKo": "욕실 전구 좀 갈아 줄래?",
+  "ex": "We replaced all the light bulbs with LEDs.",
+  "f": "light bulbs",
+  "exKo": "우리는 모든 전구를 LED로 교체했다.",
   "order": [
-   "갈아 줄 수 있니",
-   "[전구]를",
-   "욕실의"
+   "우리는",
+   "교체했다",
+   "모든 [전구들]을",
+   "LED로"
   ],
   "set": "daily",
   "rank": 38,
@@ -679,11 +691,14 @@
   "w": "charger",
   "pos": "n.",
   "ko": "충전기",
-  "ex": "Did you bring your phone charger?",
-  "exKo": "휴대폰 충전기 가져왔어?",
+  "ex": "I have three chargers, but none of them work.",
+  "f": "chargers",
+  "exKo": "나는 충전기가 세 개 있는데 하나도 작동하지 않는다.",
   "order": [
-   "가져왔니",
-   "네 휴대폰 [충전기]를"
+   "나는",
+   "가지고 있다",
+   "[충전기] 세 개를",
+   "하지만 하나도 작동하지 않는다"
   ],
   "set": "daily",
   "rank": 41,
@@ -1012,13 +1027,13 @@
   "w": "armchair",
   "pos": "n.",
   "ko": "안락의자; 팔걸이의자",
-  "ex": "My dad reads the newspaper in his armchair.",
-  "exKo": "아버지는 안락의자에 앉아 신문을 읽으신다.",
+  "ex": "There are two armchairs by the window.",
+  "f": "armchairs",
+  "exKo": "창가에 안락의자가 두 개 있다.",
   "order": [
-   "내 아빠는",
-   "읽는다",
-   "신문을",
-   "그의 [안락의자]에서"
+   "있다",
+   "[안락의자] 두 개가",
+   "창가에"
   ],
   "set": "daily",
   "rank": 61,
@@ -1062,14 +1077,14 @@
   "w": "stool",
   "pos": "n.",
   "ko": "등받이 없는 의자; 스툴",
-  "ex": "I stood on a stool to reach the top shelf.",
-  "exKo": "맨 위 선반에 닿으려고 스툴 위에 올라섰다.",
+  "ex": "We bought four bar stools for the kitchen.",
+  "f": "stools",
+  "exKo": "우리는 부엌에 둘 바 스툴 네 개를 샀다.",
   "order": [
-   "나는",
-   "올라섰다",
-   "[스툴] 위에",
-   "닿기 위해",
-   "맨 위 선반에"
+   "우리는",
+   "샀다",
+   "바 [스툴] 네 개를",
+   "부엌을 위해"
   ],
   "set": "daily",
   "rank": 64,
@@ -1081,28 +1096,32 @@
   "w": "bookshelf",
   "pos": "n.",
   "ko": "책장; 책꽂이",
-  "ex": "The bookshelf is full of my son's comics.",
-  "exKo": "책장이 아들 만화책으로 꽉 찼다.",
+  "ex": "We need more bookshelves for my son's comics.",
+  "f": "bookshelves",
+  "exKo": "아들 만화책 때문에 책장이 더 필요하다.",
   "order": [
-   "[책장]은",
-   "가득 차 있다",
-   "내 아들의 만화책으로"
+   "우리는",
+   "필요하다",
+   "더 많은 [책장들]이",
+   "내 아들의 만화책을 위해"
   ],
   "set": "daily",
   "rank": 65,
-  "tag": "home"
+  "tag": "home",
+  "note": "복수형 shelf → shelves"
  },
  {
   "id": "dl0066",
   "w": "drawer",
   "pos": "n.",
   "ko": "서랍",
-  "ex": "The scissors are in the top drawer.",
-  "exKo": "가위는 맨 위 서랍에 있다.",
+  "ex": "The drawers in my desk are all full.",
+  "f": "drawers",
+  "exKo": "내 책상 서랍들이 다 꽉 찼다.",
   "order": [
-   "가위는",
-   "있다",
-   "맨 위 [서랍]에"
+   "[서랍들]은",
+   "내 책상의",
+   "모두 꽉 찼다"
   ],
   "set": "daily",
   "rank": 66,
@@ -1165,12 +1184,13 @@
   "w": "mattress",
   "pos": "n.",
   "ko": "매트리스",
-  "ex": "This mattress is too soft for my back.",
-  "exKo": "이 매트리스는 내 허리에 너무 푹신하다.",
+  "ex": "Mattresses are on sale this week.",
+  "f": "mattresses",
+  "exKo": "이번 주에 매트리스가 할인 중이다.",
   "order": [
-   "이 [매트리스]는",
-   "너무 푹신하다",
-   "내 허리에"
+   "[매트리스들]이",
+   "할인 중이다",
+   "이번 주에"
   ],
   "set": "daily",
   "rank": 70,
@@ -1233,12 +1253,14 @@
   "w": "hanger",
   "pos": "n.",
   "ko": "옷걸이",
-  "ex": "Hang your coat on a hanger.",
-  "exKo": "코트를 옷걸이에 걸어.",
+  "ex": "We need more hangers for the closet.",
+  "f": "hangers",
+  "exKo": "옷장에 옷걸이가 더 필요하다.",
   "order": [
-   "걸어",
-   "네 코트를",
-   "[옷걸이]에"
+   "우리는",
+   "필요하다",
+   "더 많은 [옷걸이]가",
+   "옷장을 위해"
   ],
   "set": "daily",
   "rank": 74,
@@ -1598,12 +1620,13 @@
   "w": "dusty",
   "pos": "adj.",
   "ko": "먼지투성이인",
-  "ex": "The old fan is very dusty.",
-  "exKo": "오래된 선풍기에 먼지가 잔뜩 끼었다.",
+  "ex": "The old fan is dustier than I thought.",
+  "f": "dustier",
+  "exKo": "오래된 선풍기는 생각보다 먼지가 더 많다.",
   "order": [
    "오래된 선풍기는",
-   "아주",
-   "[먼지투성이다]"
+   "[먼지가 더 많다]",
+   "내가 생각한 것보다"
   ],
   "set": "daily",
   "rank": 96,
@@ -1632,12 +1655,13 @@
   "w": "cockroach",
   "pos": "n.",
   "ko": "바퀴벌레",
-  "ex": "I saw a cockroach in the kitchen last night.",
-  "exKo": "어젯밤 부엌에서 바퀴벌레를 봤다.",
+  "ex": "We found cockroaches in the kitchen last night.",
+  "f": "cockroaches",
+  "exKo": "어젯밤 부엌에서 바퀴벌레들을 발견했다.",
   "order": [
-   "나는",
-   "봤다",
-   "[바퀴벌레]를",
+   "우리는",
+   "발견했다",
+   "[바퀴벌레들]을",
    "부엌에서",
    "어젯밤"
   ],
@@ -1684,12 +1708,13 @@
   "w": "mousetrap",
   "pos": "n.",
   "ko": "쥐덫",
-  "ex": "We put a mousetrap in the garage.",
-  "exKo": "차고에 쥐덫을 놓았다.",
+  "ex": "We put two mousetraps in the garage.",
+  "f": "mousetraps",
+  "exKo": "우리는 차고에 쥐덫 두 개를 놓았다.",
   "order": [
    "우리는",
    "놓았다",
-   "[쥐덫]을",
+   "[쥐덫] 두 개를",
    "차고에"
   ],
   "set": "daily",
@@ -1734,12 +1759,12 @@
   "w": "bleach",
   "pos": "n. / v.",
   "ko": "표백제; 표백하다",
-  "ex": "Don't use bleach on colored clothes.",
-  "exKo": "색깔 옷에는 표백제를 쓰지 마.",
+  "ex": "These white towels have been bleached.",
+  "f": "bleached",
+  "exKo": "이 흰 수건들은 표백되었다.",
   "order": [
-   "쓰지 마",
-   "[표백제]를",
-   "색깔 있는 옷에"
+   "이 흰 수건들은",
+   "[표백되었다]"
   ],
   "set": "daily",
   "rank": 104,
@@ -1768,14 +1793,14 @@
   "w": "declutter",
   "pos": "v.",
   "ko": "(안 쓰는 물건을) 정리하다; 비우다",
-  "ex": "I want to declutter my closet this weekend.",
-  "exKo": "이번 주말에 옷장을 정리하고 싶다.",
+  "ex": "I decluttered my closet last weekend.",
+  "f": "decluttered",
+  "exKo": "나는 지난 주말에 옷장을 정리했다.",
   "order": [
    "나는",
-   "원한다",
-   "[정리하기를]",
+   "[정리했다]",
    "내 옷장을",
-   "이번 주말에"
+   "지난 주말에"
   ],
   "set": "daily",
   "rank": 106,
@@ -1840,28 +1865,33 @@
   "w": "hang the laundry",
   "pos": "expr.",
   "ko": "빨래를 널다",
-  "ex": "I hang the laundry on the balcony.",
-  "exKo": "나는 베란다에 빨래를 넌다.",
+  "ex": "I hung the laundry on the balcony this morning.",
+  "f": "hung the laundry",
+  "exKo": "나는 오늘 아침 베란다에 빨래를 널었다.",
   "order": [
    "나는",
-   "[빨래를 넌다]",
-   "베란다에"
+   "[빨래를 널었다]",
+   "베란다에",
+   "오늘 아침"
   ],
   "set": "daily",
   "rank": 110,
-  "tag": "home"
+  "tag": "home",
+  "note": "hang의 과거 hung"
  },
  {
   "id": "dl0111",
   "w": "unload",
   "pos": "v.",
   "ko": "(짐·식기 등을) 꺼내다; 내리다",
-  "ex": "Can you unload the dishwasher?",
-  "exKo": "식기세척기에서 그릇 좀 꺼내 줄래?",
+  "ex": "Have you unloaded the dishwasher yet?",
+  "f": "unloaded",
+  "exKo": "식기세척기에서 그릇 다 꺼냈어?",
   "order": [
-   "해 줄 수 있니",
-   "[꺼내는 것을]",
-   "식기세척기를"
+   "너는",
+   "[꺼냈니]",
+   "식기세척기를",
+   "벌써"
   ],
   "set": "daily",
   "rank": 111,
@@ -2102,12 +2132,13 @@
   "w": "plumber",
   "pos": "n.",
   "ko": "배관공",
-  "ex": "The plumber is coming at 3 p.m.",
-  "exKo": "배관공이 오후 3시에 온다.",
+  "ex": "Plumbers charge a lot on weekends.",
+  "f": "plumbers",
+  "exKo": "배관공들은 주말에 요금을 많이 받는다.",
   "order": [
-   "[배관공]이",
-   "온다",
-   "오후 3시에"
+   "[배관공들]은",
+   "요금을 많이 받는다",
+   "주말에"
   ],
   "set": "daily",
   "rank": 126,
@@ -2118,13 +2149,13 @@
   "w": "electrician",
   "pos": "n.",
   "ko": "전기 기사",
-  "ex": "Call an electrician. Don't fix it yourself.",
-  "exKo": "전기 기사를 불러. 직접 고치지 마.",
+  "ex": "Two electricians are fixing the wiring.",
+  "f": "electricians",
+  "exKo": "전기 기사 두 명이 배선을 고치고 있다.",
   "order": [
-   "불러",
-   "[전기 기사]를",
-   "고치지 마",
-   "직접"
+   "[전기 기사] 두 명이",
+   "고치고 있다",
+   "배선을"
   ],
   "set": "daily",
   "rank": 127,
@@ -2151,13 +2182,14 @@
   "w": "screwdriver",
   "pos": "n.",
   "ko": "드라이버",
-  "ex": "I need a small screwdriver to open the battery cover.",
-  "exKo": "배터리 덮개를 열려면 작은 드라이버가 필요하다.",
+  "ex": "I keep three screwdrivers in the toolbox.",
+  "f": "screwdrivers",
+  "exKo": "나는 공구함에 드라이버 세 개를 둔다.",
   "order": [
    "나는",
-   "필요하다",
-   "작은 [드라이버]가",
-   "배터리 덮개를 열기 위해"
+   "둔다",
+   "[드라이버] 세 개를",
+   "공구함에"
   ],
   "set": "daily",
   "rank": 129,
@@ -2254,12 +2286,13 @@
   "w": "smoke detector",
   "pos": "n.",
   "ko": "화재경보기; 연기 감지기",
-  "ex": "The smoke detector beeps when I cook fish.",
-  "exKo": "생선을 구우면 화재경보기가 삑삑 울린다.",
+  "ex": "Test your smoke detectors every month.",
+  "f": "smoke detectors",
+  "exKo": "매달 연기 감지기를 점검하세요.",
   "order": [
-   "[연기 감지기]가",
-   "삑삑 울린다",
-   "내가 생선을 요리할 때"
+   "점검하세요",
+   "당신의 [연기 감지기들]을",
+   "매달"
   ],
   "set": "daily",
   "rank": 135,
@@ -2402,13 +2435,14 @@
   "w": "storage box",
   "pos": "n.",
   "ko": "수납함; 보관 상자",
-  "ex": "I keep winter clothes in a storage box.",
-  "exKo": "겨울옷은 수납함에 보관한다.",
+  "ex": "I keep winter clothes in storage boxes.",
+  "f": "storage boxes",
+  "exKo": "나는 겨울옷을 수납함들에 보관한다.",
   "order": [
    "나는",
    "보관한다",
    "겨울옷을",
-   "[수납함]에"
+   "[수납함들]에"
   ],
   "set": "daily",
   "rank": 144,
@@ -2436,13 +2470,14 @@
   "w": "cushion",
   "pos": "n.",
   "ko": "쿠션; 방석",
-  "ex": "She put a soft cushion on the chair.",
-  "exKo": "그녀는 의자에 부드러운 방석을 깔았다.",
+  "ex": "She put soft cushions on the chairs.",
+  "f": "cushions",
+  "exKo": "그녀는 의자들에 부드러운 방석을 놓았다.",
   "order": [
    "그녀는",
    "놓았다",
-   "부드러운 [방석]을",
-   "의자에"
+   "부드러운 [방석들]을",
+   "의자들에"
   ],
   "set": "daily",
   "rank": 146,
@@ -2453,12 +2488,13 @@
   "w": "picture frame",
   "pos": "n.",
   "ko": "액자",
-  "ex": "There is a family photo in the picture frame.",
-  "exKo": "액자에 가족사진이 있다.",
+  "ex": "The hallway is full of picture frames.",
+  "f": "picture frames",
+  "exKo": "복도가 액자로 가득하다.",
   "order": [
-   "있다",
-   "가족사진이",
-   "[액자]에"
+   "복도는",
+   "가득하다",
+   "[액자들]로"
   ],
   "set": "daily",
   "rank": 147,
@@ -2469,13 +2505,13 @@
   "w": "vase",
   "pos": "n.",
   "ko": "꽃병",
-  "ex": "Put the flowers in a vase with water.",
-  "exKo": "꽃을 물 담긴 꽃병에 꽂아.",
+  "ex": "My mom collects old vases.",
+  "f": "vases",
+  "exKo": "엄마는 오래된 꽃병을 모으신다.",
   "order": [
-   "꽂아",
-   "꽃을",
-   "[꽃병]에",
-   "물이 담긴"
+   "엄마는",
+   "모으신다",
+   "오래된 [꽃병들]을"
   ],
   "set": "daily",
   "rank": 148,
@@ -2505,12 +2541,14 @@
   "w": "flowerpot",
   "pos": "n.",
   "ko": "화분",
-  "ex": "The cat knocked over my flowerpot.",
-  "exKo": "고양이가 내 화분을 넘어뜨렸다.",
+  "ex": "We have ten flowerpots on the balcony.",
+  "f": "flowerpots",
+  "exKo": "우리 베란다에는 화분이 열 개 있다.",
   "order": [
-   "고양이가",
-   "넘어뜨렸다",
-   "내 [화분]을"
+   "우리는",
+   "가지고 있다",
+   "[화분] 열 개를",
+   "베란다에"
   ],
   "set": "daily",
   "rank": 150,
@@ -2652,12 +2690,13 @@
   "w": "cozy",
   "pos": "adj.",
   "ko": "아늑한",
-  "ex": "We stayed in a small, cozy cabin.",
-  "exKo": "우리는 작고 아늑한 오두막에 묵었다.",
+  "ex": "This café is cozier than the one near my office.",
+  "f": "cozier",
+  "exKo": "이 카페가 회사 근처 카페보다 더 아늑하다.",
   "order": [
-   "우리는",
-   "묵었다",
-   "작고 [아늑한] 오두막에"
+   "이 카페가",
+   "[더 아늑하다]",
+   "내 사무실 근처의 것보다"
   ],
   "set": "daily",
   "rank": 159,
@@ -2789,13 +2828,14 @@
   "w": "alarm clock",
   "pos": "n.",
   "ko": "자명종; 알람 시계",
-  "ex": "I didn't hear my alarm clock this morning.",
-  "exKo": "오늘 아침 알람 소리를 못 들었다.",
+  "ex": "I set two alarm clocks so I don't oversleep.",
+  "f": "alarm clocks",
+  "exKo": "늦잠 자지 않으려고 알람 시계를 두 개 맞춘다.",
   "order": [
    "나는",
-   "듣지 못했다",
-   "내 [알람 시계]를",
-   "오늘 아침"
+   "맞춘다",
+   "[알람 시계] 두 개를",
+   "늦잠 자지 않으려고"
   ],
   "set": "daily",
   "rank": 167,
@@ -2806,12 +2846,13 @@
   "w": "dispose of",
   "pos": "v.",
   "ko": "처리하다; 버리다",
-  "ex": "How do I dispose of old batteries?",
-  "exKo": "다 쓴 배터리는 어떻게 버려요?",
+  "ex": "Old batteries must be disposed of safely.",
+  "f": "disposed of",
+  "exKo": "오래된 배터리는 안전하게 버려야 한다.",
   "order": [
-   "어떻게",
-   "내가 [버리나요]",
-   "오래된 배터리를"
+   "오래된 배터리는",
+   "[버려져야] 한다",
+   "안전하게"
   ],
   "set": "daily",
   "rank": 168,
@@ -2856,13 +2897,13 @@
   "w": "cupboard",
   "pos": "n.",
   "ko": "찬장; 수납장",
-  "ex": "The cups are in the cupboard above the sink.",
-  "exKo": "컵은 싱크대 위 찬장에 있다.",
+  "ex": "The kitchen cupboards are full of snacks.",
+  "f": "cupboards",
+  "exKo": "부엌 찬장들이 간식으로 가득하다.",
   "order": [
-   "컵들은",
-   "있다",
-   "[찬장]에",
-   "싱크대 위의"
+   "부엌 [찬장들]은",
+   "가득하다",
+   "간식으로"
   ],
   "set": "daily",
   "rank": 171,
@@ -2874,12 +2915,13 @@
   "w": "coaster",
   "pos": "n.",
   "ko": "컵 받침",
-  "ex": "Please use a coaster on the wooden table.",
-  "exKo": "나무 탁자에는 컵 받침을 써 주세요.",
+  "ex": "Please put coasters under the cups.",
+  "f": "coasters",
+  "exKo": "컵 밑에 컵 받침을 깔아 주세요.",
   "order": [
-   "사용해 주세요",
-   "[컵 받침]을",
-   "나무 탁자 위에서"
+   "깔아 주세요",
+   "[컵 받침들]을",
+   "컵들 밑에"
   ],
   "set": "daily",
   "rank": 172,
@@ -2940,12 +2982,13 @@
   "w": "cutting board",
   "pos": "n.",
   "ko": "도마",
-  "ex": "Use a different cutting board for raw meat.",
-  "exKo": "날고기에는 다른 도마를 써.",
+  "ex": "Use different cutting boards for meat and vegetables.",
+  "f": "cutting boards",
+  "exKo": "고기와 채소는 서로 다른 도마를 써라.",
   "order": [
    "사용해",
-   "다른 [도마]를",
-   "날고기에"
+   "서로 다른 [도마들]을",
+   "고기와 채소에"
   ],
   "set": "daily",
   "rank": 176,
@@ -2990,10 +3033,12 @@
   "w": "whisk",
   "pos": "n. / v.",
   "ko": "거품기; 휘젓다",
-  "ex": "Whisk the eggs and milk together.",
-  "exKo": "달걀과 우유를 함께 휘저어.",
+  "ex": "She whisked the eggs and milk together.",
+  "f": "whisked",
+  "exKo": "그녀는 달걀과 우유를 함께 휘저었다.",
   "order": [
-   "[휘저어]",
+   "그녀는",
+   "[휘저었다]",
    "달걀과 우유를",
    "함께"
   ],
@@ -3236,13 +3281,14 @@
   "w": "mug",
   "pos": "n.",
   "ko": "머그잔",
-  "ex": "I drink coffee from my favorite mug.",
-  "exKo": "나는 가장 좋아하는 머그잔으로 커피를 마신다.",
+  "ex": "We got matching mugs as a wedding gift.",
+  "f": "mugs",
+  "exKo": "우리는 결혼 선물로 커플 머그잔을 받았다.",
   "order": [
-   "나는",
-   "마신다",
-   "커피를",
-   "내가 가장 좋아하는 [머그잔]으로"
+   "우리는",
+   "받았다",
+   "똑같은 [머그잔들]을",
+   "결혼 선물로"
   ],
   "set": "daily",
   "rank": 194,
@@ -3288,12 +3334,13 @@
   "w": "zip bag",
   "pos": "n.",
   "ko": "지퍼백",
-  "ex": "Put the leftovers in a zip bag.",
-  "exKo": "남은 음식은 지퍼백에 넣어.",
+  "ex": "Put the leftovers in zip bags.",
+  "f": "zip bags",
+  "exKo": "남은 음식을 지퍼백들에 넣어.",
   "order": [
    "넣어",
    "남은 음식을",
-   "[지퍼백]에"
+   "[지퍼백들]에"
   ],
   "set": "daily",
   "rank": 197,
@@ -3305,12 +3352,13 @@
   "w": "lunch box",
   "pos": "n.",
   "ko": "도시락통",
-  "ex": "I forgot my lunch box at home.",
-  "exKo": "도시락통을 집에 두고 왔다.",
+  "ex": "The kids forgot their lunch boxes at home.",
+  "f": "lunch boxes",
+  "exKo": "아이들이 도시락통을 집에 두고 왔다.",
   "order": [
-   "나는",
+   "아이들이",
    "잊었다",
-   "내 [도시락통]을",
+   "그들의 [도시락통들]을",
    "집에"
   ],
   "set": "daily",
@@ -3653,11 +3701,12 @@
   "w": "air vent",
   "pos": "n.",
   "ko": "통풍구; 환기구",
-  "ex": "Don't block the air vent with boxes.",
+  "ex": "Don't block the air vents with boxes.",
+  "f": "air vents",
   "exKo": "상자로 통풍구를 막지 마.",
   "order": [
    "막지 마",
-   "[통풍구]를",
+   "[통풍구들]을",
    "상자들로"
   ],
   "set": "daily",
@@ -3686,10 +3735,11 @@
   "w": "hinge",
   "pos": "n.",
   "ko": "경첩",
-  "ex": "The door hinge needs some oil.",
-  "exKo": "문 경첩에 기름칠이 필요하다.",
+  "ex": "The door hinges need some oil.",
+  "f": "hinges",
+  "exKo": "문 경첩들에 기름칠이 좀 필요하다.",
   "order": [
-   "문 [경첩]은",
+   "문 [경첩들]은",
    "필요하다",
    "약간의 기름이"
   ],
@@ -3835,12 +3885,14 @@
   "w": "unplug",
   "pos": "v.",
   "ko": "플러그를 뽑다",
-  "ex": "Unplug the iron when you're done.",
-  "exKo": "다 쓰면 다리미 플러그를 뽑아.",
+  "ex": "I unplugged the iron before I left.",
+  "f": "unplugged",
+  "exKo": "나는 나가기 전에 다리미 플러그를 뽑았다.",
   "order": [
-   "[플러그를 뽑아]",
+   "나는",
+   "[플러그를 뽑았다]",
    "다리미의",
-   "네가 다 끝나면"
+   "내가 나가기 전에"
   ],
   "set": "daily",
   "rank": 230,
@@ -3884,13 +3936,14 @@
   "w": "air out",
   "pos": "phr.v.",
   "ko": "환기하다; 바람을 쐬다",
-  "ex": "Open the windows to air out the room.",
-  "exKo": "방을 환기하게 창문을 열어.",
+  "ex": "We aired out the room after painting.",
+  "f": "aired out",
+  "exKo": "우리는 페인트칠 후에 방을 환기했다.",
   "order": [
-   "열어",
-   "창문들을",
-   "[환기하기] 위해",
-   "방을"
+   "우리는",
+   "[환기했다]",
+   "방을",
+   "페인트칠 후에"
   ],
   "set": "daily",
   "rank": 233,
@@ -3935,10 +3988,12 @@
   "w": "hand wash",
   "pos": "v.",
   "ko": "손빨래하다",
-  "ex": "Hand wash this sweater in cold water.",
-  "exKo": "이 스웨터는 찬물에 손빨래하세요.",
+  "ex": "I hand washed this sweater in cold water.",
+  "f": "hand washed",
+  "exKo": "나는 이 스웨터를 찬물에 손빨래했다.",
   "order": [
-   "[손빨래하세요]",
+   "나는",
+   "[손빨래했다]",
    "이 스웨터를",
    "찬물에"
   ],
@@ -3984,12 +4039,13 @@
   "w": "safety pin",
   "pos": "n.",
   "ko": "옷핀",
-  "ex": "I used a safety pin to fix my skirt.",
-  "exKo": "옷핀으로 치마를 고정했다.",
+  "ex": "I used two safety pins to fix my skirt.",
+  "f": "safety pins",
+  "exKo": "나는 옷핀 두 개로 치마를 고정했다.",
   "order": [
    "나는",
    "사용했다",
-   "[옷핀]을",
+   "[옷핀] 두 개를",
    "내 치마를 고정하기 위해"
   ],
   "set": "daily",
@@ -4018,13 +4074,14 @@
   "w": "roommate",
   "pos": "n.",
   "ko": "룸메이트; 함께 사는 사람",
-  "ex": "My roommate always forgets to buy toilet paper.",
-  "exKo": "룸메이트는 늘 휴지 사는 걸 잊는다.",
+  "ex": "I had three roommates in college.",
+  "f": "roommates",
+  "exKo": "나는 대학 때 룸메이트가 세 명 있었다.",
   "order": [
-   "내 [룸메이트]는",
-   "항상",
-   "잊는다",
-   "휴지 사는 것을"
+   "나는",
+   "있었다",
+   "[룸메이트] 세 명이",
+   "대학 때"
   ],
   "set": "daily",
   "rank": 241,

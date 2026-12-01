@@ -481,17 +481,18 @@
   "w": "lucky",
   "pos": "adj.",
   "ko": "운이 좋은",
-  "ex": "You're so lucky to have such nice neighbors.",
-  "exKo": "그렇게 좋은 이웃이 있다니 넌 정말 운이 좋다.",
+  "ex": "I'm the luckiest person in the world.",
+  "f": "luckiest",
+  "exKo": "나는 세상에서 가장 운이 좋은 사람이다.",
   "order": [
-   "너는",
-   "정말",
-   "[운이 좋다]",
-   "그렇게 좋은 이웃이 있다니"
+   "나는",
+   "[가장 운 좋은] 사람이다",
+   "세상에서"
   ],
   "set": "daily",
   "rank": 1529,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "최상급 luckiest"
  },
  {
   "id": "dl1530",
@@ -1078,16 +1079,20 @@
   "w": "realize",
   "pos": "v.",
   "ko": "깨닫다; 알아차리다",
-  "ex": "I didn't realize it was so late.",
-  "exKo": "이렇게 늦은 줄 몰랐어.",
+  "ex": "I realized I left my phone at home.",
+  "f": "realized",
+  "exKo": "폰을 집에 두고 온 걸 깨달았다.",
   "order": [
    "나는",
-   "[알아차리지] 못했다",
-   "그렇게 늦었다는 것을"
+   "[깨달았다]",
+   "내가 두고 왔다는 것을",
+   "내 폰을",
+   "집에"
   ],
   "set": "daily",
   "rank": 1565,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "과거형 realized"
  },
  {
   "id": "dl1566",
@@ -3145,43 +3150,49 @@
   "w": "noisy",
   "pos": "adj.",
   "ko": "시끄러운",
-  "ex": "My neighbors are really noisy.",
-  "exKo": "우리 이웃들 진짜 시끄러워.",
+  "ex": "My new neighbors are noisier than the old ones.",
+  "f": "noisier",
+  "exKo": "새 이웃들은 예전 이웃들보다 더 시끄럽다.",
   "order": [
-   "나의 이웃들은",
-   "정말",
-   "[시끄럽다]"
+   "나의 새 이웃들은",
+   "[더 시끄럽다]",
+   "예전 이웃들보다"
   ],
   "set": "daily",
   "rank": 1688,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "비교급 noisier"
  },
  {
   "id": "dl1689",
   "w": "tricky",
   "pos": "adj.",
   "ko": "까다로운; 곤란한",
-  "ex": "That's a tricky question.",
-  "exKo": "그거 까다로운 질문이네.",
+  "ex": "This question is trickier than it looks.",
+  "f": "trickier",
+  "exKo": "이 질문은 보기보다 더 까다롭다.",
   "order": [
-   "그것은",
-   "[까다로운] 질문이다"
+   "이 질문은",
+   "[더 까다롭다]",
+   "보이는 것보다"
   ],
   "set": "daily",
   "rank": 1689,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "비교급 trickier"
  },
  {
   "id": "dl1690",
   "w": "reasonable",
   "pos": "adj.",
   "ko": "적당한; 합리적인",
-  "ex": "The prices here are reasonable.",
-  "exKo": "여기 가격이 적당해.",
+  "ex": "The rooms are reasonably priced.",
+  "f": "reasonably",
+  "exKo": "객실 가격이 적당하게 매겨져 있다.",
   "order": [
-   "가격들이",
-   "여기",
-   "[적당하다]"
+   "방들은",
+   "[적당하게]",
+   "가격이 매겨져 있다"
   ],
   "set": "daily",
   "rank": 1690,
@@ -3225,12 +3236,13 @@
   "w": "comfy",
   "pos": "adj.",
   "ko": "편안한 (구어)",
-  "ex": "These shoes are so comfy.",
-  "exKo": "이 신발 정말 편해.",
+  "ex": "These are the comfiest shoes I own.",
+  "f": "comfiest",
+  "exKo": "이게 내가 가진 신발 중 제일 편하다.",
   "order": [
-   "이 신발은",
-   "정말",
-   "[편하다]"
+   "이것들은",
+   "[가장 편한] 신발이다",
+   "내가 가진"
   ],
   "set": "daily",
   "rank": 1693,
@@ -3322,15 +3334,19 @@
   "w": "unusual",
   "pos": "adj.",
   "ko": "특이한; 드문",
-  "ex": "That's an unusual name.",
-  "exKo": "특이한 이름이네.",
+  "ex": "It's unusually warm for December.",
+  "f": "unusually",
+  "exKo": "12월치고는 유난히 따뜻하다.",
   "order": [
-   "그것은",
-   "[특이한] 이름이다"
+   "날씨가",
+   "[유난히]",
+   "따뜻하다",
+   "12월치고는"
   ],
   "set": "daily",
   "rank": 1699,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "-ly 부사: 유난히"
  },
  {
   "id": "dl1700",
@@ -3643,12 +3659,15 @@
   "w": "disagree",
   "pos": "v.",
   "ko": "동의하지 않다",
-  "ex": "Sorry, but I disagree.",
-  "exKo": "미안하지만 난 생각이 달라.",
+  "ex": "My wife often disagrees with me about money.",
+  "f": "disagrees",
+  "exKo": "아내는 돈 문제로 나와 자주 의견이 다르다.",
   "order": [
-   "미안하지만",
-   "나는",
-   "[동의하지 않는다]"
+   "내 아내는",
+   "자주",
+   "[의견이 다르다]",
+   "나와",
+   "돈에 대해"
   ],
   "set": "daily",
   "rank": 1719,
@@ -3660,31 +3679,37 @@
   "w": "request",
   "pos": "n. / v.",
   "ko": "요청; 요청하다",
-  "ex": "Can I make a request?",
-  "exKo": "부탁 하나 해도 될까요?",
+  "ex": "I requested a window seat.",
+  "f": "requested",
+  "exKo": "창가 자리를 요청했다.",
   "order": [
-   "내가 해도 될까요",
-   "[요청]을"
+   "나는",
+   "[요청했다]",
+   "창가 자리를"
   ],
   "set": "daily",
   "rank": 1720,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "동사 과거 requested"
  },
  {
   "id": "dl1721",
   "w": "translate",
   "pos": "v.",
   "ko": "번역하다; 통역하다",
-  "ex": "Can you translate this for me?",
-  "exKo": "이것 좀 번역해 줄래?",
+  "ex": "She translated the menu for us.",
+  "f": "translated",
+  "exKo": "그녀가 우리에게 메뉴를 번역해 줬다.",
   "order": [
-   "[번역해] 줄래",
-   "이것을",
-   "나를 위해"
+   "그녀가",
+   "[번역했다]",
+   "메뉴를",
+   "우리를 위해"
   ],
   "set": "daily",
   "rank": 1721,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "과거형 translated"
  },
  {
   "id": "dl1722",
@@ -3708,64 +3733,77 @@
   "w": "summarize",
   "pos": "v.",
   "ko": "요약하다",
-  "ex": "Can you summarize the story?",
-  "exKo": "그 이야기 요약해 줄래?",
+  "ex": "He summarized the story in two sentences.",
+  "f": "summarized",
+  "exKo": "그는 그 이야기를 두 문장으로 요약했다.",
   "order": [
-   "[요약해] 줄래",
-   "그 이야기를"
+   "그는",
+   "[요약했다]",
+   "그 이야기를",
+   "두 문장으로"
   ],
   "set": "daily",
   "rank": 1723,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "과거형 summarized"
  },
  {
   "id": "dl1724",
   "w": "emphasize",
   "pos": "v.",
   "ko": "강조하다",
-  "ex": "I want to emphasize one thing.",
-  "exKo": "한 가지를 강조하고 싶어요.",
+  "ex": "The doctor emphasized the importance of sleep.",
+  "f": "emphasized",
+  "exKo": "의사는 수면의 중요성을 강조했다.",
   "order": [
-   "나는",
-   "[강조하고] 싶다",
-   "한 가지를"
+   "의사는",
+   "[강조했다]",
+   "중요성을",
+   "수면의"
   ],
   "set": "daily",
   "rank": 1724,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "과거형 emphasized"
  },
  {
   "id": "dl1725",
   "w": "communicate",
   "pos": "v.",
   "ko": "소통하다; 의사소통하다",
-  "ex": "We communicate mostly by text.",
-  "exKo": "우리는 주로 문자로 소통해.",
+  "ex": "We have trouble communicating in English.",
+  "f": "communicating",
+  "exKo": "우리는 영어로 소통하는 데 어려움이 있다.",
   "order": [
    "우리는",
-   "[소통한다]",
-   "주로",
-   "문자로"
+   "가지고 있다",
+   "어려움을",
+   "[소통하는 것]에",
+   "영어로"
   ],
   "set": "daily",
   "rank": 1725,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "have trouble + -ing"
  },
  {
   "id": "dl1726",
   "w": "criticize",
   "pos": "v.",
   "ko": "비판하다; 흠잡다",
-  "ex": "Don't criticize her in front of others.",
-  "exKo": "남들 앞에서 그녀를 비판하지 마.",
+  "ex": "He always criticizes my cooking.",
+  "f": "criticizes",
+  "exKo": "그는 늘 내 요리를 흠잡는다.",
   "order": [
-   "[비판하지] 마",
-   "그녀를",
-   "다른 사람들 앞에서"
+   "그는",
+   "늘",
+   "[비판한다]",
+   "내 요리를"
   ],
   "set": "daily",
   "rank": 1726,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "3인칭 단수 criticizes"
  },
  {
   "id": "dl1727",
@@ -3809,16 +3847,20 @@
   "w": "mumble",
   "pos": "v.",
   "ko": "중얼거리다",
-  "ex": "Don't mumble. Speak clearly.",
-  "exKo": "중얼거리지 말고 또박또박 말해.",
+  "ex": "He's always mumbling, so I can't understand him.",
+  "f": "mumbling",
+  "exKo": "그는 늘 중얼거려서 무슨 말인지 모르겠다.",
   "order": [
-   "[중얼거리지] 마",
-   "말해",
-   "또렷하게"
+   "그는",
+   "늘",
+   "[중얼거리고] 있다",
+   "그래서 나는 이해할 수 없다",
+   "그를"
   ],
   "set": "daily",
   "rank": 1729,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "be + -ing"
  },
  {
   "id": "dl1730",
@@ -3913,12 +3955,14 @@
   "w": "ask around",
   "pos": "phr.v.",
   "ko": "여기저기 물어보다",
-  "ex": "I'll ask around for a good dentist.",
-  "exKo": "좋은 치과 있는지 여기저기 물어볼게.",
+  "ex": "I asked around, but nobody knew a good dentist.",
+  "f": "asked around",
+  "exKo": "여기저기 물어봤지만 좋은 치과를 아는 사람이 없었다.",
   "order": [
    "나는",
-   "[여기저기 물어볼] 것이다",
-   "좋은 치과를 위해"
+   "[여기저기 물어봤다]",
+   "하지만 아무도 알지 못했다",
+   "좋은 치과를"
   ],
   "set": "daily",
   "rank": 1735,
@@ -3946,11 +3990,14 @@
   "w": "rumor",
   "pos": "n.",
   "ko": "소문",
-  "ex": "Is that rumor true?",
-  "exKo": "그 소문 사실이야?",
+  "ex": "I heard rumors about the new boss.",
+  "f": "rumors",
+  "exKo": "새 상사에 대한 소문을 들었다.",
   "order": [
-   "그 [소문]은",
-   "사실이니"
+   "나는",
+   "들었다",
+   "[소문들]을",
+   "새 상사에 대한"
   ],
   "set": "daily",
   "rank": 1737,
@@ -4011,16 +4058,18 @@
   "w": "couch potato",
   "pos": "n.",
   "ko": "소파에서 TV만 보는 사람",
-  "ex": "I'm a couch potato on Sundays.",
-  "exKo": "일요일엔 나 소파에 붙어서 TV만 봐.",
+  "ex": "My kids are couch potatoes on weekends.",
+  "f": "couch potatoes",
+  "exKo": "우리 애들은 주말엔 소파에 붙어 산다.",
   "order": [
-   "나는",
-   "[소파 붙박이]다",
-   "일요일마다"
+   "내 아이들은",
+   "[소파 붙박이들]이다",
+   "주말에"
   ],
   "set": "daily",
   "rank": 1741,
-  "tag": "talk"
+  "tag": "talk",
+  "note": "복수형 potatoes"
  },
  {
   "id": "dl1742",
@@ -4044,11 +4093,13 @@
   "w": "foodie",
   "pos": "n.",
   "ko": "미식가; 먹는 거 좋아하는 사람",
-  "ex": "My sister is a real foodie.",
-  "exKo": "우리 언니는 진짜 미식가야.",
+  "ex": "This street is popular with foodies.",
+  "f": "foodies",
+  "exKo": "이 거리는 미식가들에게 인기다.",
   "order": [
-   "나의 언니는",
-   "진짜 [미식가]다"
+   "이 거리는",
+   "인기 있다",
+   "[미식가들]에게"
   ],
   "set": "daily",
   "rank": 1743,
@@ -4075,12 +4126,13 @@
   "w": "huge fan",
   "pos": "n.",
   "ko": "열렬한 팬",
-  "ex": "I'm a huge fan of your work.",
-  "exKo": "당신 작품 정말 좋아해요.",
+  "ex": "We're huge fans of this band.",
+  "f": "huge fans",
+  "exKo": "우리는 이 밴드의 열렬한 팬이다.",
   "order": [
-   "나는",
-   "[열렬한 팬]이다",
-   "당신의 작품의"
+   "우리는",
+   "[열렬한 팬들]이다",
+   "이 밴드의"
   ],
   "set": "daily",
   "rank": 1745,
@@ -4123,11 +4175,12 @@
   "w": "skinny",
   "pos": "adj.",
   "ko": "비쩍 마른",
-  "ex": "He was skinny as a kid.",
-  "exKo": "그는 어릴 때 비쩍 말랐었어.",
+  "ex": "He was skinnier as a kid.",
+  "f": "skinnier",
+  "exKo": "그는 어릴 때 더 말랐었다.",
   "order": [
    "그는",
-   "[비쩍 말랐다]",
+   "[더 말랐다]",
    "어렸을 때"
   ],
   "set": "daily",

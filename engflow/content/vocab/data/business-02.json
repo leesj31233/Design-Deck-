@@ -4,13 +4,13 @@
   "w": "meeting room",
   "pos": "n.",
   "ko": "회의실",
-  "ex": "I booked a meeting room for two o'clock.",
-  "exKo": "2시로 회의실을 예약했다.",
+  "ex": "Both meeting rooms are booked this afternoon.",
+  "f": "meeting rooms",
+  "exKo": "오늘 오후에는 회의실 두 곳이 모두 예약되어 있다.",
   "order": [
-   "나는",
-   "예약했다",
-   "[회의실]을",
-   "2시로"
+   "두 [회의실]이 모두",
+   "예약되어 있다",
+   "오늘 오후에"
   ],
   "set": "business",
   "rank": 301,
@@ -39,11 +39,14 @@
   "w": "agenda item",
   "pos": "n.",
   "ko": "안건",
-  "ex": "Let's move to the next agenda item.",
-  "exKo": "다음 안건으로 넘어갑시다.",
+  "ex": "We have five agenda items today.",
+  "f": "agenda items",
+  "exKo": "오늘은 안건이 다섯 개 있다.",
   "order": [
-   "넘어갑시다",
-   "다음 [안건]으로"
+   "우리는",
+   "있다",
+   "다섯 개의 [안건]이",
+   "오늘"
   ],
   "set": "business",
   "rank": 303,
@@ -87,13 +90,15 @@
   "w": "teleconference",
   "pos": "n.",
   "ko": "원격 회의; 화상·전화 회의",
-  "ex": "The teleconference starts at 9 p.m. Korean time.",
-  "exKo": "원격 회의는 한국 시간 밤 9시에 시작한다.",
+  "ex": "We have two teleconferences with Germany this week.",
+  "f": "teleconferences",
+  "exKo": "이번 주에 독일과 원격 회의가 두 번 있다.",
   "order": [
-   "[원격 회의]는",
-   "시작한다",
-   "밤 9시에",
-   "한국 시간"
+   "우리는",
+   "있다",
+   "두 번의 [원격 회의]가",
+   "독일과",
+   "이번 주에"
   ],
   "set": "business",
   "rank": 306,
@@ -137,12 +142,14 @@
   "w": "speaker",
   "pos": "n.",
   "ko": "연사; 발표자",
-  "ex": "Our first speaker is from the R&D team.",
-  "exKo": "첫 번째 연사는 연구개발팀에서 오셨습니다.",
+  "ex": "We have three speakers from the R&D team.",
+  "f": "speakers",
+  "exKo": "연구개발팀에서 온 연사가 세 명 있다.",
   "order": [
-   "우리의 첫 번째 [연사]는",
-   "왔다",
-   "연구개발팀에서"
+   "우리는",
+   "있다",
+   "세 명의 [연사]가",
+   "연구개발팀에서 온"
   ],
   "set": "business",
   "rank": 309,
@@ -153,12 +160,13 @@
   "w": "webinar",
   "pos": "n.",
   "ko": "웨비나; 온라인 세미나",
-  "ex": "I joined a webinar on new safety rules.",
-  "exKo": "새 안전 규정에 관한 웨비나에 참여했다.",
+  "ex": "I joined two webinars on new safety rules.",
+  "f": "webinars",
+  "exKo": "나는 새 안전 규정에 관한 웨비나 두 개에 참여했다.",
   "order": [
    "나는",
    "참여했다",
-   "[웨비나]에",
+   "두 번의 [웨비나]에",
    "새 안전 규정에 관한"
   ],
   "set": "business",
@@ -170,13 +178,14 @@
   "w": "slide deck",
   "pos": "n.",
   "ko": "발표 자료; 슬라이드 묶음",
-  "ex": "Can you send me the slide deck after the meeting?",
-  "exKo": "회의 후에 발표 자료 좀 보내 주실래요?",
+  "ex": "I prepared two slide decks for the client.",
+  "f": "slide decks",
+  "exKo": "나는 고객사를 위해 발표 자료 두 개를 준비했다.",
   "order": [
-   "보내 주실래요",
-   "나에게",
-   "[발표 자료]를",
-   "회의 후에"
+   "나는",
+   "준비했다",
+   "두 개의 [발표 자료]를",
+   "고객사를 위해"
   ],
   "set": "business",
   "rank": 311,
@@ -187,11 +196,12 @@
   "w": "bullet point",
   "pos": "n.",
   "ko": "글머리 기호; 요점",
-  "ex": "Keep each bullet point short.",
-  "exKo": "각 요점은 짧게 쓰세요.",
+  "ex": "Keep your bullet points short.",
+  "f": "bullet points",
+  "exKo": "요점은 짧게 쓰세요.",
   "order": [
    "유지하세요",
-   "각 [요점]을",
+   "당신의 [요점들]을",
    "짧게"
   ],
   "set": "business",
@@ -235,12 +245,13 @@
   "w": "takeaway",
   "pos": "n.",
   "ko": "핵심 요점; 시사점",
-  "ex": "The main takeaway is that we need more testers.",
-  "exKo": "핵심은 시험 인력이 더 필요하다는 것이다.",
+  "ex": "What were the main takeaways from the seminar?",
+  "f": "takeaways",
+  "exKo": "세미나에서 얻은 주요 요점은 무엇이었나요?",
   "order": [
-   "주요 [핵심 요점]은",
-   "~라는 것이다",
-   "우리가 더 많은 시험 인력이 필요하다"
+   "무엇이었나요",
+   "주요 [핵심 요점들]은",
+   "세미나에서 얻은"
   ],
   "set": "business",
   "rank": 315,
@@ -252,13 +263,13 @@
   "w": "pie chart",
   "pos": "n.",
   "ko": "원그래프",
-  "ex": "This pie chart shows our sales by region.",
-  "exKo": "이 원그래프는 지역별 매출을 보여 준다.",
+  "ex": "The report has two pie charts.",
+  "f": "pie charts",
+  "exKo": "보고서에는 원그래프가 두 개 있다.",
   "order": [
-   "이 [원그래프]는",
-   "보여 준다",
-   "우리 매출을",
-   "지역별로"
+   "보고서에는",
+   "있다",
+   "두 개의 [원그래프]가"
   ],
   "set": "business",
   "rank": 316,
@@ -320,13 +331,14 @@
   "w": "weekly report",
   "pos": "n.",
   "ko": "주간 보고서",
-  "ex": "I write a weekly report every Friday.",
-  "exKo": "매주 금요일에 주간 보고서를 쓴다.",
+  "ex": "I write weekly reports for my manager.",
+  "f": "weekly reports",
+  "exKo": "나는 팀장님께 드릴 주간 보고서를 쓴다.",
   "order": [
    "나는",
    "쓴다",
-   "[주간 보고서]를",
-   "매주 금요일"
+   "[주간 보고서들]을",
+   "팀장님을 위해"
   ],
   "set": "business",
   "rank": 320,
@@ -369,13 +381,14 @@
   "w": "sales target",
   "pos": "n.",
   "ko": "판매 목표; 매출 목표",
-  "ex": "We didn't hit our sales target this month.",
-  "exKo": "이번 달 매출 목표를 달성하지 못했다.",
+  "ex": "We hit all our sales targets this year.",
+  "f": "sales targets",
+  "exKo": "우리는 올해 매출 목표를 모두 달성했다.",
   "order": [
    "우리는",
-   "달성하지 못했다",
-   "우리 [매출 목표]를",
-   "이번 달"
+   "달성했다",
+   "모든 [매출 목표들]을",
+   "올해"
   ],
   "set": "business",
   "rank": 323,
@@ -454,12 +467,13 @@
   "w": "sales channel",
   "pos": "n.",
   "ko": "판매 채널; 유통 경로",
-  "ex": "Online is now our main sales channel.",
-  "exKo": "이제 온라인이 우리 주요 판매 채널이다.",
+  "ex": "We sell through three sales channels.",
+  "f": "sales channels",
+  "exKo": "우리는 세 가지 판매 채널을 통해 판매한다.",
   "order": [
-   "온라인이",
-   "이제",
-   "우리 주요 [판매 채널]이다"
+   "우리는",
+   "판매한다",
+   "세 개의 [판매 채널]을 통해"
   ],
   "set": "business",
   "rank": 328,
@@ -504,13 +518,13 @@
   "w": "loyal customer",
   "pos": "n.",
   "ko": "충성 고객; 단골",
-  "ex": "She has been a loyal customer for ten years.",
-  "exKo": "그녀는 10년 동안 단골 고객이었다.",
+  "ex": "Loyal customers get a ten percent discount.",
+  "f": "Loyal customers",
+  "exKo": "단골 고객은 10퍼센트 할인을 받는다.",
   "order": [
-   "그녀는",
-   "되어 왔다",
-   "[단골 고객]이",
-   "10년 동안"
+   "[단골 고객들]은",
+   "받는다",
+   "10퍼센트 할인을"
   ],
   "set": "business",
   "rank": 331,
@@ -521,12 +535,13 @@
   "w": "customer complaint",
   "pos": "n.",
   "ko": "고객 불만",
-  "ex": "We answer every customer complaint within a day.",
-  "exKo": "모든 고객 불만에 하루 안에 답변한다.",
+  "ex": "We answer all customer complaints within a day.",
+  "f": "customer complaints",
+  "exKo": "우리는 모든 고객 불만에 하루 안에 답한다.",
   "order": [
    "우리는",
    "답한다",
-   "모든 [고객 불만]에",
+   "모든 [고객 불만들]에",
    "하루 안에"
   ],
   "set": "business",
@@ -573,13 +588,14 @@
   "w": "quote request",
   "pos": "n.",
   "ko": "견적 요청",
-  "ex": "We received a quote request from a new client.",
-  "exKo": "신규 고객사로부터 견적 요청을 받았다.",
+  "ex": "We received five quote requests this week.",
+  "f": "quote requests",
+  "exKo": "우리는 이번 주에 견적 요청을 다섯 건 받았다.",
   "order": [
    "우리는",
    "받았다",
-   "[견적 요청]을",
-   "신규 고객사로부터"
+   "다섯 건의 [견적 요청]을",
+   "이번 주에"
   ],
   "set": "business",
   "rank": 335,
@@ -591,13 +607,14 @@
   "w": "price quote",
   "pos": "n.",
   "ko": "가격 견적",
-  "ex": "Could you give me a price quote for 500 units?",
-  "exKo": "500개에 대한 가격 견적을 주시겠어요?",
+  "ex": "We compared price quotes from three vendors.",
+  "f": "price quotes",
+  "exKo": "우리는 세 업체의 가격 견적을 비교했다.",
   "order": [
-   "주시겠어요",
-   "나에게",
-   "[가격 견적]을",
-   "500개에 대한"
+   "우리는",
+   "비교했다",
+   "[가격 견적들]을",
+   "세 업체의"
   ],
   "set": "business",
   "rank": 336,
@@ -658,13 +675,14 @@
   "w": "payment reminder",
   "pos": "n.",
   "ko": "지급 독촉장; 결제 안내",
-  "ex": "We sent a payment reminder last week.",
-  "exKo": "지난주에 결제 독촉 메일을 보냈다.",
+  "ex": "We sent two payment reminders last month.",
+  "f": "payment reminders",
+  "exKo": "우리는 지난달에 결제 독촉장을 두 번 보냈다.",
   "order": [
    "우리는",
    "보냈다",
-   "[결제 독촉장]을",
-   "지난주에"
+   "두 번의 [결제 독촉장]을",
+   "지난달에"
   ],
   "set": "business",
   "rank": 340,
@@ -854,13 +872,14 @@
   "w": "cost saving",
   "pos": "n.",
   "ko": "비용 절감(액)",
-  "ex": "This change gives us a big cost saving.",
-  "exKo": "이 변경으로 비용이 크게 절감된다.",
+  "ex": "The new pump gives us big cost savings.",
+  "f": "cost savings",
+  "exKo": "새 펌프로 비용이 크게 절감된다.",
   "order": [
-   "이 변경은",
+   "새 펌프는",
    "준다",
    "우리에게",
-   "큰 [비용 절감]을"
+   "큰 [비용 절감들]을"
   ],
   "set": "business",
   "rank": 352,
@@ -1090,17 +1109,19 @@
   "w": "journal entry",
   "pos": "n.",
   "ko": "분개; 회계 전표",
-  "ex": "The accountant made a journal entry for the refund.",
-  "exKo": "회계 담당자가 환불 건을 전표로 처리했다.",
+  "ex": "The accountant made two journal entries for the refund.",
+  "f": "journal entries",
+  "exKo": "회계 담당자가 환불 건으로 전표 두 개를 만들었다.",
   "order": [
    "회계 담당자가",
    "만들었다",
-   "[회계 전표]를",
+   "두 건의 [회계 전표]를",
    "환불에 대해"
   ],
   "set": "business",
   "rank": 366,
-  "tag": "finance"
+  "tag": "finance",
+  "note": "복수형 -ies"
  },
  {
   "id": "bz0367",
@@ -1160,13 +1181,14 @@
   "w": "tax deduction",
   "pos": "n.",
   "ko": "세금 공제",
-  "ex": "You can get a tax deduction for this training.",
-  "exKo": "이 교육비는 세금 공제를 받을 수 있다.",
+  "ex": "You can get tax deductions for training costs.",
+  "f": "tax deductions",
+  "exKo": "교육비에 대해 세금 공제를 받을 수 있다.",
   "order": [
    "당신은",
    "받을 수 있다",
-   "[세금 공제]를",
-   "이 교육에 대해"
+   "[세금 공제들]을",
+   "교육비에 대해"
   ],
   "set": "business",
   "rank": 370,
@@ -1409,13 +1431,14 @@
   "w": "company dinner",
   "pos": "n.",
   "ko": "회식",
-  "ex": "We have a company dinner on Friday.",
-  "exKo": "금요일에 회식이 있다.",
+  "ex": "We have too many company dinners in December.",
+  "f": "company dinners",
+  "exKo": "12월에는 회식이 너무 많다.",
   "order": [
    "우리는",
    "있다",
-   "[회식]이",
-   "금요일에"
+   "너무 많은 [회식]이",
+   "12월에"
   ],
   "set": "business",
   "rank": 385,
@@ -1459,12 +1482,13 @@
   "w": "job posting",
   "pos": "n.",
   "ko": "채용 공고",
-  "ex": "I saw the job posting on LinkedIn.",
-  "exKo": "링크드인에서 채용 공고를 봤다.",
+  "ex": "I saw three job postings on LinkedIn.",
+  "f": "job postings",
+  "exKo": "나는 링크드인에서 채용 공고 세 개를 봤다.",
   "order": [
    "나는",
    "봤다",
-   "[채용 공고]를",
+   "세 개의 [채용 공고]를",
    "링크드인에서"
   ],
   "set": "business",
@@ -1509,17 +1533,19 @@
   "w": "shortlist",
   "pos": "n. / v.",
   "ko": "최종 후보 명단; 후보로 선정하다",
-  "ex": "You are on the shortlist for the job.",
-  "exKo": "당신은 그 자리의 최종 후보 명단에 있습니다.",
+  "ex": "We shortlisted five applicants for the job.",
+  "f": "shortlisted",
+  "exKo": "우리는 그 일자리에 지원자 다섯 명을 최종 후보로 추렸다.",
   "order": [
-   "당신은",
-   "있다",
-   "[최종 후보 명단]에",
-   "그 일자리의"
+   "우리는",
+   "[후보로 선정했다]",
+   "지원자 다섯 명을",
+   "그 일자리에"
   ],
   "set": "business",
   "rank": 391,
-  "tag": "hr"
+  "tag": "hr",
+  "note": "동사 과거 shortlisted"
  },
  {
   "id": "bz0392",
@@ -1608,13 +1634,14 @@
   "w": "headhunter",
   "pos": "n.",
   "ko": "헤드헌터; 인재 스카우트 담당자",
-  "ex": "A headhunter called me about a new job.",
-  "exKo": "헤드헌터가 새 일자리 건으로 전화했다.",
+  "ex": "Headhunters call me every month.",
+  "f": "Headhunters",
+  "exKo": "헤드헌터들이 매달 나에게 전화한다.",
   "order": [
-   "[헤드헌터]가",
-   "전화했다",
+   "[헤드헌터들]이",
+   "전화한다",
    "나에게",
-   "새 일자리에 대해"
+   "매달"
   ],
   "set": "business",
   "rank": 397,
@@ -1641,12 +1668,13 @@
   "w": "certification",
   "pos": "n.",
   "ko": "자격증; 인증",
-  "ex": "He has a safety manager certification.",
-  "exKo": "그는 안전 관리자 자격증이 있다.",
+  "ex": "He has two safety certifications.",
+  "f": "certifications",
+  "exKo": "그는 안전 자격증이 두 개 있다.",
   "order": [
    "그는",
    "가지고 있다",
-   "안전 관리자 [자격증]을"
+   "두 개의 안전 [자격증]을"
   ],
   "set": "business",
   "rank": 399,
@@ -1739,12 +1767,13 @@
   "w": "warning letter",
   "pos": "n.",
   "ko": "경고장",
-  "ex": "He got a warning letter for being late.",
-  "exKo": "그는 지각으로 경고장을 받았다.",
+  "ex": "He got two warning letters for being late.",
+  "f": "warning letters",
+  "exKo": "그는 지각 때문에 경고장을 두 번 받았다.",
   "order": [
    "그는",
    "받았다",
-   "[경고장]을",
+   "두 장의 [경고장]을",
    "지각 때문에"
   ],
   "set": "business",
@@ -1820,12 +1849,13 @@
   "w": "amendment",
   "pos": "n.",
   "ko": "(계약) 수정; 개정",
-  "ex": "We need to sign an amendment to the contract.",
-  "exKo": "계약 수정안에 서명해야 한다.",
+  "ex": "We made two amendments to the contract.",
+  "f": "amendments",
+  "exKo": "우리는 계약서 수정안 두 건을 만들었다.",
   "order": [
    "우리는",
-   "서명해야 한다",
-   "[수정안]에",
+   "만들었다",
+   "두 건의 [수정안]을",
    "계약에 대한"
   ],
   "set": "business",
@@ -1950,12 +1980,13 @@
   "w": "lawsuit",
   "pos": "n.",
   "ko": "소송",
-  "ex": "The customer threatened a lawsuit.",
-  "exKo": "고객이 소송을 하겠다고 위협했다.",
+  "ex": "The company is facing three lawsuits.",
+  "f": "lawsuits",
+  "exKo": "그 회사는 소송 세 건에 직면해 있다.",
   "order": [
-   "고객이",
-   "위협했다",
-   "[소송]을"
+   "그 회사는",
+   "직면해 있다",
+   "세 건의 [소송]에"
   ],
   "set": "business",
   "rank": 418,
@@ -2062,12 +2093,14 @@
   "w": "service agreement",
   "pos": "n.",
   "ko": "서비스 계약",
-  "ex": "We signed a two-year service agreement.",
-  "exKo": "2년짜리 서비스 계약을 맺었다.",
+  "ex": "We have service agreements with five customers.",
+  "f": "service agreements",
+  "exKo": "우리는 다섯 고객사와 서비스 계약을 맺고 있다.",
   "order": [
    "우리는",
-   "서명했다",
-   "2년 [서비스 계약]에"
+   "맺고 있다",
+   "[서비스 계약들]을",
+   "다섯 고객사와"
   ],
   "set": "business",
   "rank": 425,
@@ -2211,11 +2244,13 @@
   "w": "trademark",
   "pos": "n.",
   "ko": "상표",
-  "ex": "The logo is a registered trademark.",
-  "exKo": "그 로고는 등록 상표다.",
+  "ex": "The company owns many trademarks.",
+  "f": "trademarks",
+  "exKo": "그 회사는 많은 상표를 가지고 있다.",
   "order": [
-   "그 로고는",
-   "등록된 [상표]다"
+   "그 회사는",
+   "소유한다",
+   "많은 [상표들]을"
   ],
   "set": "business",
   "rank": 434,
@@ -2360,12 +2395,14 @@
   "w": "work order",
   "pos": "n.",
   "ko": "작업 지시서",
-  "ex": "Please create a work order for the pump repair.",
-  "exKo": "펌프 수리 작업 지시서를 만들어 주세요.",
+  "ex": "We closed twelve work orders today.",
+  "f": "work orders",
+  "exKo": "우리는 오늘 작업 지시서 12건을 종결했다.",
   "order": [
-   "만들어 주세요",
-   "[작업 지시서]를",
-   "펌프 수리를 위한"
+   "우리는",
+   "종결했다",
+   "12건의 [작업 지시서]를",
+   "오늘"
   ],
   "set": "business",
   "rank": 443,
@@ -2376,12 +2413,13 @@
   "w": "change order",
   "pos": "n.",
   "ko": "변경 지시서; 설계 변경 계약",
-  "ex": "The change order added two weeks to the schedule.",
-  "exKo": "변경 지시로 일정이 2주 늘어났다.",
+  "ex": "Two change orders added a month to the schedule.",
+  "f": "change orders",
+  "exKo": "변경 지시 두 건 때문에 일정이 한 달 늘었다.",
   "order": [
-   "[변경 지시]가",
+   "두 건의 [변경 지시]가",
    "더했다",
-   "2주를",
+   "한 달을",
    "일정에"
   ],
   "set": "business",
@@ -2593,12 +2631,13 @@
   "w": "end user",
   "pos": "n.",
   "ko": "최종 사용자",
-  "ex": "We must think about the end user.",
-  "exKo": "최종 사용자를 생각해야 한다.",
+  "ex": "We must think about our end users.",
+  "f": "end users",
+  "exKo": "우리는 최종 사용자들을 생각해야 한다.",
   "order": [
    "우리는",
    "생각해야 한다",
-   "[최종 사용자]에 대해"
+   "우리 [최종 사용자들]에 대해"
   ],
   "set": "business",
   "rank": 457,
@@ -2695,11 +2734,12 @@
   "w": "deviation",
   "pos": "n.",
   "ko": "편차; 이탈",
-  "ex": "Report any deviation from the procedure.",
+  "ex": "Report all deviations from the procedure.",
+  "f": "deviations",
   "exKo": "절차에서 벗어난 것은 모두 보고하세요.",
   "order": [
    "보고하세요",
-   "어떤 [이탈]이든",
+   "모든 [이탈들]을",
    "절차로부터의"
   ],
   "set": "business",
@@ -2950,12 +2990,13 @@
   "w": "supplier audit",
   "pos": "n.",
   "ko": "공급업체 감사",
-  "ex": "We do a supplier audit every year.",
-  "exKo": "매년 공급업체 감사를 한다.",
+  "ex": "We do ten supplier audits every year.",
+  "f": "supplier audits",
+  "exKo": "우리는 매년 공급업체 감사를 10건 한다.",
   "order": [
    "우리는",
    "한다",
-   "[공급업체 감사]를",
+   "10건의 [공급업체 감사]를",
    "매년"
   ],
   "set": "business",
@@ -3534,11 +3575,12 @@
   "w": "profit center",
   "pos": "n.",
   "ko": "이익 부서; 수익 센터",
-  "ex": "Each plant is a separate profit center.",
-  "exKo": "각 공장은 별도의 수익 센터다.",
+  "ex": "Our plants are separate profit centers.",
+  "f": "profit centers",
+  "exKo": "우리 공장들은 각각 별도의 수익 센터다.",
   "order": [
-   "각 공장은",
-   "별도의 [수익 센터]다"
+   "우리 공장들은",
+   "별도의 [수익 센터들]이다"
   ],
   "set": "business",
   "rank": 513,
@@ -3633,13 +3675,14 @@
   "w": "expense claim",
   "pos": "n.",
   "ko": "경비 청구",
-  "ex": "I submitted an expense claim for the hotel.",
-  "exKo": "호텔비 경비 청구를 올렸다.",
+  "ex": "I submitted three expense claims for the trip.",
+  "f": "expense claims",
+  "exKo": "나는 출장 경비 청구서 세 건을 제출했다.",
   "order": [
    "나는",
    "제출했다",
-   "[경비 청구]를",
-   "호텔에 대한"
+   "세 건의 [경비 청구]를",
+   "출장에 대한"
   ],
   "set": "business",
   "rank": 519,
@@ -3767,12 +3810,13 @@
   "w": "trial order",
   "pos": "n.",
   "ko": "시험 주문; 샘플 주문",
-  "ex": "We'd like to place a small trial order first.",
-  "exKo": "먼저 소량 시험 주문을 하고 싶습니다.",
+  "ex": "We placed two small trial orders first.",
+  "f": "trial orders",
+  "exKo": "우리는 먼저 작은 시험 주문을 두 건 넣었다.",
   "order": [
    "우리는",
-   "하고 싶다",
-   "작은 [시험 주문]을",
+   "넣었다",
+   "두 건의 작은 [시험 주문]을",
    "먼저"
   ],
   "set": "business",
@@ -3784,13 +3828,14 @@
   "w": "sample request",
   "pos": "n.",
   "ko": "샘플 요청",
-  "ex": "We got a sample request from a German company.",
-  "exKo": "독일 회사로부터 샘플 요청을 받았다.",
+  "ex": "We got sample requests from two German companies.",
+  "f": "sample requests",
+  "exKo": "우리는 독일 회사 두 곳에서 샘플 요청을 받았다.",
   "order": [
    "우리는",
    "받았다",
-   "[샘플 요청]을",
-   "독일 회사로부터"
+   "[샘플 요청들]을",
+   "두 독일 회사로부터"
   ],
   "set": "business",
   "rank": 528,
@@ -3852,13 +3897,14 @@
   "w": "product demo",
   "pos": "n.",
   "ko": "제품 시연",
-  "ex": "We gave a product demo at their office.",
-  "exKo": "그들 사무실에서 제품 시연을 했다.",
+  "ex": "We gave four product demos last week.",
+  "f": "product demos",
+  "exKo": "우리는 지난주에 제품 시연을 네 번 했다.",
   "order": [
    "우리는",
    "했다",
-   "[제품 시연]을",
-   "그들의 사무실에서"
+   "네 번의 [제품 시연]을",
+   "지난주에"
   ],
   "set": "business",
   "rank": 532,
@@ -3869,12 +3915,14 @@
   "w": "plant tour",
   "pos": "n.",
   "ko": "공장 견학",
-  "ex": "We'll start with a short plant tour.",
-  "exKo": "짧은 공장 견학으로 시작하겠습니다.",
+  "ex": "We run two plant tours every Friday.",
+  "f": "plant tours",
+  "exKo": "우리는 매주 금요일 공장 견학을 두 번 진행한다.",
   "order": [
    "우리는",
-   "시작할 것이다",
-   "짧은 [공장 견학]으로"
+   "진행한다",
+   "두 번의 [공장 견학]을",
+   "매주 금요일"
   ],
   "set": "business",
   "rank": 533,
@@ -3885,18 +3933,19 @@
   "w": "business lunch",
   "pos": "n.",
   "ko": "업무상 점심 식사",
-  "ex": "I have a business lunch with a client today.",
-  "exKo": "오늘 고객과 업무 점심이 있다.",
+  "ex": "I have two business lunches this week.",
+  "f": "business lunches",
+  "exKo": "나는 이번 주에 업무 점심이 두 번 있다.",
   "order": [
    "나는",
    "있다",
-   "[업무 점심]이",
-   "고객과",
-   "오늘"
+   "두 번의 [업무 점심]이",
+   "이번 주에"
   ],
   "set": "business",
   "rank": 534,
-  "tag": "sales"
+  "tag": "sales",
+  "note": "복수형 -es"
  },
  {
   "id": "bz0535",
@@ -3952,11 +4001,12 @@
   "w": "selling point",
   "pos": "n.",
   "ko": "판매 포인트; 장점",
-  "ex": "Low energy use is the main selling point.",
-  "exKo": "낮은 에너지 사용이 주요 판매 포인트다.",
+  "ex": "Low energy use and quiet operation are its main selling points.",
+  "f": "selling points",
+  "exKo": "낮은 에너지 사용과 조용한 작동이 주요 판매 포인트다.",
   "order": [
-   "낮은 에너지 사용이",
-   "주요 [판매 포인트]다"
+   "낮은 에너지 사용과 조용한 작동이",
+   "그것의 주요 [판매 포인트들]이다"
   ],
   "set": "business",
   "rank": 538,
@@ -3998,11 +4048,12 @@
   "w": "target market",
   "pos": "n.",
   "ko": "목표 시장",
-  "ex": "Our target market is Southeast Asia.",
-  "exKo": "우리 목표 시장은 동남아시아다.",
+  "ex": "Our target markets are Vietnam and Thailand.",
+  "f": "target markets",
+  "exKo": "우리의 목표 시장은 베트남과 태국이다.",
   "order": [
-   "우리 [목표 시장]은",
-   "동남아시아다"
+   "우리 [목표 시장들]은",
+   "베트남과 태국이다"
   ],
   "set": "business",
   "rank": 541,
@@ -4096,12 +4147,14 @@
   "w": "upsell",
   "pos": "v.",
   "ko": "추가 판매하다; 상위 제품을 권하다",
-  "ex": "Try to upsell the premium model.",
-  "exKo": "고급 모델을 권해서 추가 판매해 보세요.",
+  "ex": "She upsold the premium model to the customer.",
+  "f": "upsold",
+  "exKo": "그녀는 고객에게 상위 제품인 고급 모델을 판매했다.",
   "order": [
-   "해 보세요",
-   "[상위 제품으로 판매하는 것을]",
-   "고급 모델을"
+   "그녀는",
+   "[상위 제품으로 판매했다]",
+   "고급 모델을",
+   "그 고객에게"
   ],
   "set": "business",
   "rank": 547,
@@ -4113,17 +4166,19 @@
   "w": "cross-sell",
   "pos": "v.",
   "ko": "교차 판매하다",
-  "ex": "We can cross-sell filters with the pumps.",
-  "exKo": "펌프와 함께 필터도 교차 판매할 수 있다.",
+  "ex": "We are cross-selling filters with the pumps.",
+  "f": "cross-selling",
+  "exKo": "우리는 펌프와 함께 필터를 교차 판매하고 있다.",
   "order": [
    "우리는",
-   "[교차 판매할] 수 있다",
+   "[교차 판매하고 있다]",
    "필터를",
    "펌프와 함께"
   ],
   "set": "business",
   "rank": 548,
-  "tag": "sales"
+  "tag": "sales",
+  "note": "be + -ing: 진행 중"
  },
  {
   "id": "bz0549",
@@ -4148,12 +4203,14 @@
   "w": "merger",
   "pos": "n.",
   "ko": "합병",
-  "ex": "The merger will create a bigger company.",
-  "exKo": "합병으로 더 큰 회사가 생길 것이다.",
+  "ex": "There were many mergers in the industry this year.",
+  "f": "mergers",
+  "exKo": "올해 업계에서 합병이 많았다.",
   "order": [
-   "[합병]은",
-   "만들 것이다",
-   "더 큰 회사를"
+   "있었다",
+   "많은 [합병]이",
+   "업계에서",
+   "올해"
   ],
   "set": "business",
   "rank": 550,
@@ -4165,12 +4222,14 @@
   "w": "acquisition",
   "pos": "n.",
   "ko": "인수; 획득",
-  "ex": "The acquisition was completed last month.",
-  "exKo": "인수가 지난달에 완료됐다.",
+  "ex": "The company made two acquisitions last year.",
+  "f": "acquisitions",
+  "exKo": "그 회사는 작년에 두 건의 인수를 했다.",
   "order": [
-   "[인수]가",
-   "완료됐다",
-   "지난달에"
+   "그 회사는",
+   "했다",
+   "두 건의 [인수]를",
+   "작년에"
   ],
   "set": "business",
   "rank": 551,
@@ -4199,13 +4258,13 @@
   "w": "startup",
   "pos": "n.",
   "ko": "스타트업; 신생 기업",
-  "ex": "She left to join a startup.",
-  "exKo": "그녀는 스타트업에 들어가려고 퇴사했다.",
+  "ex": "She has worked at three startups.",
+  "f": "startups",
+  "exKo": "그녀는 스타트업 세 곳에서 일해 왔다.",
   "order": [
    "그녀는",
-   "떠났다",
-   "들어가려고",
-   "[스타트업]에"
+   "일해 왔다",
+   "세 곳의 [스타트업]에서"
   ],
   "set": "business",
   "rank": 553,
@@ -4217,12 +4276,14 @@
   "w": "subcontractor",
   "pos": "n.",
   "ko": "하청 업체; 협력 업체",
-  "ex": "The subcontractor will do the electrical work.",
-  "exKo": "하청 업체가 전기 공사를 할 것이다.",
+  "ex": "We use two subcontractors for the electrical work.",
+  "f": "subcontractors",
+  "exKo": "우리는 전기 공사에 하청 업체 두 곳을 쓴다.",
   "order": [
-   "[하청 업체]가",
-   "할 것이다",
-   "전기 공사를"
+   "우리는",
+   "쓴다",
+   "두 곳의 [하청 업체]를",
+   "전기 공사에"
   ],
   "set": "business",
   "rank": 554,
@@ -4265,12 +4326,13 @@
   "w": "cubicle",
   "pos": "n.",
   "ko": "칸막이 자리",
-  "ex": "My cubicle is next to the window.",
-  "exKo": "내 칸막이 자리는 창가 옆이다.",
+  "ex": "There are forty cubicles on this floor.",
+  "f": "cubicles",
+  "exKo": "이 층에는 칸막이 자리가 40개 있다.",
   "order": [
-   "내 [칸막이 자리]는",
    "있다",
-   "창가 옆에"
+   "40개의 [칸막이 자리]가",
+   "이 층에"
   ],
   "set": "business",
   "rank": 557,
@@ -4330,10 +4392,11 @@
   "w": "copier",
   "pos": "n.",
   "ko": "복사기",
-  "ex": "The copier on the second floor is broken.",
-  "exKo": "2층 복사기가 고장 났다.",
+  "ex": "Both copiers on the second floor are broken.",
+  "f": "copiers",
+  "exKo": "2층 복사기 두 대가 모두 고장 났다.",
   "order": [
-   "[복사기]가",
+   "두 대의 [복사기]가 모두",
    "2층의",
    "고장 났다"
   ],
@@ -4379,12 +4442,13 @@
   "w": "voicemail",
   "pos": "n.",
   "ko": "음성 메시지; 음성 사서함",
-  "ex": "I left a voicemail for him this morning.",
-  "exKo": "오늘 아침에 그에게 음성 메시지를 남겼다.",
+  "ex": "I left two voicemails for him this morning.",
+  "f": "voicemails",
+  "exKo": "나는 오늘 아침 그에게 음성 메시지를 두 개 남겼다.",
   "order": [
    "나는",
    "남겼다",
-   "[음성 메시지]를",
+   "두 개의 [음성 메시지]를",
    "그에게",
    "오늘 아침"
   ],
@@ -4479,17 +4543,19 @@
   "w": "redline",
   "pos": "n. / v.",
   "ko": "수정 표시본; 수정 표시를 하다",
-  "ex": "Please send me the redline of the contract.",
-  "exKo": "계약서 수정 표시본을 보내 주세요.",
+  "ex": "Our lawyer redlined the contract yesterday.",
+  "f": "redlined",
+  "exKo": "우리 변호사가 어제 계약서에 수정 표시를 했다.",
   "order": [
-   "보내 주세요",
-   "나에게",
-   "[수정 표시본]을",
-   "계약서의"
+   "우리 변호사가",
+   "[수정 표시를 했다]",
+   "계약서에",
+   "어제"
   ],
   "set": "business",
   "rank": 570,
-  "tag": "legal"
+  "tag": "legal",
+  "note": "동사 과거 redlined"
  },
  {
   "id": "bz0571",
@@ -4577,28 +4643,32 @@
   "w": "auto-reply",
   "pos": "n.",
   "ko": "자동 응답",
-  "ex": "I got an auto-reply saying he's on vacation.",
-  "exKo": "그가 휴가 중이라는 자동 응답을 받았다.",
+  "ex": "I got three auto-replies from the client's team.",
+  "f": "auto-replies",
+  "exKo": "나는 고객사 팀에게서 자동 응답을 세 개 받았다.",
   "order": [
    "나는",
    "받았다",
-   "[자동 응답]을",
-   "그가 휴가 중이라는"
+   "세 개의 [자동 응답]을",
+   "고객사 팀으로부터"
   ],
   "set": "business",
   "rank": 576,
-  "tag": "email"
+  "tag": "email",
+  "note": "복수형 -ies"
  },
  {
   "id": "bz0577",
   "w": "email address",
   "pos": "n.",
   "ko": "이메일 주소",
-  "ex": "Can I have your email address?",
-  "exKo": "이메일 주소 좀 알려 주실래요?",
+  "ex": "Please check the email addresses on the list.",
+  "f": "email addresses",
+  "exKo": "목록에 있는 이메일 주소들을 확인해 주세요.",
   "order": [
-   "제가 받을 수 있을까요",
-   "당신의 [이메일 주소]를"
+   "확인해 주세요",
+   "[이메일 주소들]을",
+   "목록에 있는"
   ],
   "set": "business",
   "rank": 577,
@@ -4627,12 +4697,14 @@
   "w": "overrun",
   "pos": "n.",
   "ko": "초과; (비용·시간) 초과분",
-  "ex": "We had a cost overrun of fifteen percent.",
-  "exKo": "비용이 15퍼센트 초과됐다.",
+  "ex": "We had several cost overruns last year.",
+  "f": "overruns",
+  "exKo": "작년에 비용 초과가 여러 번 있었다.",
   "order": [
    "우리는",
-   "가졌다",
-   "15퍼센트의 비용 [초과]를"
+   "겪었다",
+   "여러 번의 비용 [초과]를",
+   "작년에"
   ],
   "set": "business",
   "rank": 579,
@@ -4793,13 +4865,14 @@
   "w": "internal memo",
   "pos": "n.",
   "ko": "사내 메모; 내부 공문",
-  "ex": "HR sent an internal memo about the holiday.",
-  "exKo": "인사팀이 휴일에 관한 사내 공문을 보냈다.",
+  "ex": "HR sends internal memos every Monday.",
+  "f": "internal memos",
+  "exKo": "인사팀은 매주 월요일 사내 공문을 보낸다.",
   "order": [
-   "인사팀이",
-   "보냈다",
-   "[사내 공문]을",
-   "휴일에 관한"
+   "인사팀은",
+   "보낸다",
+   "[사내 공문들]을",
+   "매주 월요일"
   ],
   "set": "business",
   "rank": 589,
@@ -4826,13 +4899,14 @@
   "w": "approval request",
   "pos": "n.",
   "ko": "결재 요청; 승인 요청",
-  "ex": "I sent an approval request to my manager.",
-  "exKo": "팀장님께 결재 요청을 보냈다.",
+  "ex": "I have five approval requests in my inbox.",
+  "f": "approval requests",
+  "exKo": "내 받은 편지함에 결재 요청이 다섯 건 있다.",
   "order": [
    "나는",
-   "보냈다",
-   "[결재 요청]을",
-   "팀장님께"
+   "있다",
+   "다섯 건의 [결재 요청]이",
+   "내 받은 편지함에"
   ],
   "set": "business",
   "rank": 591,
@@ -4875,10 +4949,11 @@
   "w": "buyer",
   "pos": "n.",
   "ko": "구매 담당자; 바이어",
-  "ex": "The buyer asked for a lower price.",
-  "exKo": "구매 담당자가 더 낮은 가격을 요청했다.",
+  "ex": "The buyers asked for a lower price.",
+  "f": "buyers",
+  "exKo": "구매 담당자들이 더 낮은 가격을 요청했다.",
   "order": [
-   "[구매 담당자]가",
+   "[구매 담당자들]이",
    "요청했다",
    "더 낮은 가격을"
   ],
@@ -4908,13 +4983,13 @@
   "w": "plant manager",
   "pos": "n.",
   "ko": "공장장",
-  "ex": "The plant manager walks the floor every morning.",
-  "exKo": "공장장은 매일 아침 현장을 돈다.",
+  "ex": "All plant managers meet once a month.",
+  "f": "plant managers",
+  "exKo": "모든 공장장은 한 달에 한 번 모인다.",
   "order": [
-   "[공장장]은",
-   "돈다",
-   "현장을",
-   "매일 아침"
+   "모든 [공장장들]은",
+   "모인다",
+   "한 달에 한 번"
   ],
   "set": "business",
   "rank": 596,
@@ -4925,12 +5000,13 @@
   "w": "shift leader",
   "pos": "n.",
   "ko": "교대 근무 조장; 반장",
-  "ex": "Tell the shift leader if the machine stops.",
-  "exKo": "기계가 멈추면 조장에게 말하세요.",
+  "ex": "The shift leaders meet before each shift.",
+  "f": "shift leaders",
+  "exKo": "조장들은 매 교대 전에 모인다.",
   "order": [
-   "말하세요",
-   "[조장]에게",
-   "기계가 멈추면"
+   "[조장들]은",
+   "모인다",
+   "매 교대 전에"
   ],
   "set": "business",
   "rank": 597,

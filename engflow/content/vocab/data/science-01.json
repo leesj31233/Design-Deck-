@@ -21,12 +21,13 @@
   "w": "measurement",
   "pos": "n.",
   "ko": "측정; 측정값",
-  "ex": "We need one more measurement to be sure.",
-  "exKo": "확실히 하려면 측정을 한 번 더 해야 한다.",
+  "ex": "We took three measurements to be sure.",
+  "f": "measurements",
+  "exKo": "우리는 확실히 하려고 세 번 측정했다.",
   "order": [
    "우리는",
-   "필요하다",
-   "한 번 더의 [측정]이",
+   "했다",
+   "세 번의 [측정]을",
    "확실히 하기 위해"
   ],
   "set": "science",
@@ -162,10 +163,12 @@
   "w": "dilute",
   "pos": "v. / adj.",
   "ko": "희석하다; 묽은",
-  "ex": "Dilute the sample ten times with water.",
-  "exKo": "샘플을 물로 10배 희석하세요.",
+  "ex": "We diluted the sample ten times with water.",
+  "f": "diluted",
+  "exKo": "우리는 샘플을 물로 10배 희석했다.",
   "order": [
-   "[희석하세요]",
+   "우리는",
+   "[희석했다]",
    "샘플을",
    "10배",
    "물로"
@@ -391,12 +394,13 @@
   "w": "chemical bond",
   "pos": "n.",
   "ko": "화학 결합",
-  "ex": "Heat can break the chemical bond.",
+  "ex": "Heat can break chemical bonds.",
+  "f": "chemical bonds",
   "exKo": "열은 화학 결합을 끊을 수 있다.",
   "order": [
    "열은",
    "끊을 수 있다",
-   "그 [화학 결합]을"
+   "[화학 결합들]을"
   ],
   "set": "science",
   "rank": 23,
@@ -408,12 +412,13 @@
   "w": "chemical formula",
   "pos": "n.",
   "ko": "화학식",
-  "ex": "The chemical formula for water is H2O.",
-  "exKo": "물의 화학식은 H2O이다.",
+  "ex": "Learn the chemical formulas of common acids.",
+  "f": "chemical formulas",
+  "exKo": "흔한 산들의 화학식을 외우세요.",
   "order": [
-   "그 [화학식]은",
-   "물의",
-   "H2O이다"
+   "외우세요",
+   "[화학식들]을",
+   "흔한 산들의"
   ],
   "set": "science",
   "rank": 24,
@@ -425,11 +430,12 @@
   "w": "chemical equation",
   "pos": "n.",
   "ko": "화학 반응식",
-  "ex": "Write the chemical equation and balance it.",
+  "ex": "Write the chemical equations and balance them.",
+  "f": "chemical equations",
   "exKo": "화학 반응식을 쓰고 계수를 맞추세요.",
   "order": [
    "쓰세요",
-   "그 [화학 반응식]을",
+   "그 [화학 반응식들]을",
    "그리고 계수를 맞추세요"
   ],
   "set": "science",
@@ -1014,12 +1020,13 @@
   "w": "oxide",
   "pos": "n.",
   "ko": "산화물",
-  "ex": "A thin oxide layer protects the metal.",
-  "exKo": "얇은 산화막이 금속을 보호한다.",
+  "ex": "Metal oxides are often used as catalysts.",
+  "f": "oxides",
+  "exKo": "금속 산화물은 촉매로 자주 쓰인다.",
   "order": [
-   "얇은 [산화물] 층이",
-   "보호한다",
-   "금속을"
+   "금속 [산화물들]은",
+   "자주 쓰인다",
+   "촉매로"
   ],
   "set": "science",
   "rank": 59,
@@ -1048,11 +1055,12 @@
   "w": "polymer",
   "pos": "n.",
   "ko": "고분자; 폴리머",
-  "ex": "Plastic is a polymer made of long chains.",
-  "exKo": "플라스틱은 긴 사슬로 된 고분자다.",
+  "ex": "Plastics are polymers made of long chains.",
+  "f": "polymers",
+  "exKo": "플라스틱은 긴 사슬로 된 고분자이다.",
   "order": [
    "플라스틱은",
-   "[고분자]이다",
+   "[고분자들]이다",
    "긴 사슬로 만들어진"
   ],
   "set": "science",
@@ -1239,13 +1247,14 @@
   "w": "wavelength",
   "pos": "n.",
   "ko": "파장",
-  "ex": "We measure the absorbance at a wavelength of 254 nanometers.",
-  "exKo": "파장 254 nm에서 흡광도를 측정한다.",
+  "ex": "We measure the absorbance at two wavelengths.",
+  "f": "wavelengths",
+  "exKo": "우리는 두 파장에서 흡광도를 측정한다.",
   "order": [
    "우리는",
    "측정한다",
    "흡광도를",
-   "[파장] 254 nm에서"
+   "두 [파장]에서"
   ],
   "set": "science",
   "rank": 72,
@@ -1326,11 +1335,12 @@
   "w": "conductor",
   "pos": "n.",
   "ko": "도체",
-  "ex": "Copper is a good conductor of heat.",
-  "exKo": "구리는 열을 잘 전하는 도체다.",
+  "ex": "Copper and silver are good conductors of heat.",
+  "f": "conductors",
+  "exKo": "구리와 은은 열을 잘 전달하는 도체이다.",
   "order": [
-   "구리는",
-   "좋은 [도체]이다",
+   "구리와 은은",
+   "좋은 [도체들]이다",
    "열의"
   ],
   "set": "science",
@@ -1343,11 +1353,12 @@
   "w": "insulator",
   "pos": "n.",
   "ko": "절연체; 단열재",
-  "ex": "Rubber is a good insulator.",
-  "exKo": "고무는 좋은 절연체다.",
+  "ex": "Rubber and glass are good insulators.",
+  "f": "insulators",
+  "exKo": "고무와 유리는 좋은 절연체이다.",
   "order": [
-   "고무는",
-   "좋은 [절연체]이다"
+   "고무와 유리는",
+   "좋은 [절연체들]이다"
   ],
   "set": "science",
   "rank": 78,
@@ -1358,11 +1369,12 @@
   "w": "electrode",
   "pos": "n.",
   "ko": "전극",
-  "ex": "Clean the pH electrode after each use.",
-  "exKo": "매번 사용 후 pH 전극을 세척하세요.",
+  "ex": "Clean the electrodes after each use.",
+  "f": "electrodes",
+  "exKo": "매번 사용 후에 전극들을 세척하세요.",
   "order": [
    "세척하세요",
-   "pH [전극]을",
+   "그 [전극들]을",
    "매번 사용 후에"
   ],
   "set": "science",
@@ -1528,12 +1540,12 @@
   "w": "physical change",
   "pos": "n.",
   "ko": "물리적 변화",
-  "ex": "Melting ice is a physical change, not a chemical one.",
-  "exKo": "얼음이 녹는 것은 화학 변화가 아니라 물리적 변화다.",
+  "ex": "Melting and boiling are physical changes.",
+  "f": "physical changes",
+  "exKo": "녹는 것과 끓는 것은 물리적 변화이다.",
   "order": [
-   "얼음이 녹는 것은",
-   "[물리적 변화]이다",
-   "화학적인 것이 아니라"
+   "녹는 것과 끓는 것은",
+   "[물리적 변화들]이다"
   ],
   "set": "science",
   "rank": 89,
@@ -1579,12 +1591,13 @@
   "w": "chemist",
   "pos": "n.",
   "ko": "화학자; 분석 담당자",
-  "ex": "Ask the lab chemist to check this sample.",
-  "exKo": "실험실 분석 담당자에게 이 샘플 확인을 부탁하세요.",
+  "ex": "Two lab chemists will check this sample.",
+  "f": "chemists",
+  "exKo": "실험실 분석 담당자 두 명이 이 샘플을 확인할 것이다.",
   "order": [
-   "부탁하세요",
-   "실험실 [분석 담당자]에게",
-   "이 샘플을 확인하도록"
+   "두 명의 실험실 [분석 담당자]가",
+   "확인할 것이다",
+   "이 샘플을"
   ],
   "set": "science",
   "rank": 92,
@@ -1596,11 +1609,12 @@
   "w": "observation",
   "pos": "n.",
   "ko": "관찰; 관찰 내용",
-  "ex": "Write down every observation in your notebook.",
-  "exKo": "모든 관찰 내용을 노트에 적으세요.",
+  "ex": "Write down all your observations in your notebook.",
+  "f": "observations",
+  "exKo": "관찰 내용을 모두 노트에 적으세요.",
   "order": [
    "적으세요",
-   "모든 [관찰 내용]을",
+   "모든 [관찰 내용들]을",
    "당신의 노트에"
   ],
   "set": "science",
@@ -1613,12 +1627,12 @@
   "w": "variable",
   "pos": "n.",
   "ko": "변수",
-  "ex": "Change only one variable at a time.",
-  "exKo": "한 번에 하나의 변수만 바꾸세요.",
+  "ex": "Temperature and time are the two main variables.",
+  "f": "variables",
+  "exKo": "온도와 시간이 두 가지 주요 변수이다.",
   "order": [
-   "바꾸세요",
-   "오직 하나의 [변수]만",
-   "한 번에"
+   "온도와 시간이",
+   "두 가지 주요 [변수]이다"
   ],
   "set": "science",
   "rank": 94,
@@ -1629,11 +1643,12 @@
   "w": "control sample",
   "pos": "n.",
   "ko": "대조 시료",
-  "ex": "Run a control sample with every test.",
-  "exKo": "매 시험마다 대조 시료를 같이 돌리세요.",
+  "ex": "Run two control samples with every test.",
+  "f": "control samples",
+  "exKo": "매 시험마다 대조 시료 두 개를 함께 돌리세요.",
   "order": [
    "돌리세요",
-   "[대조 시료]를",
+   "두 개의 [대조 시료]를",
    "매 시험과 함께"
   ],
   "set": "science",
@@ -1729,12 +1744,14 @@
   "w": "outlier",
   "pos": "n.",
   "ko": "이상값; 특이값",
-  "ex": "This point is an outlier, so we will test again.",
-  "exKo": "이 점은 이상값이라 다시 시험할 것이다.",
+  "ex": "We removed two outliers from the data.",
+  "f": "outliers",
+  "exKo": "우리는 데이터에서 이상값 두 개를 제거했다.",
   "order": [
-   "이 점은",
-   "[이상값]이다",
-   "그래서 우리는 다시 시험할 것이다"
+   "우리는",
+   "제거했다",
+   "두 개의 [이상값]을",
+   "데이터에서"
   ],
   "set": "science",
   "rank": 101,
@@ -1797,11 +1814,12 @@
   "w": "reference standard",
   "pos": "n.",
   "ko": "표준품",
-  "ex": "Keep the reference standard in the fridge.",
-  "exKo": "표준품은 냉장고에 보관하세요.",
+  "ex": "Keep the reference standards in the fridge.",
+  "f": "reference standards",
+  "exKo": "표준품들은 냉장고에 보관하세요.",
   "order": [
    "보관하세요",
-   "그 [표준품]을",
+   "그 [표준품들]을",
    "냉장고에"
   ],
   "set": "science",
@@ -1863,12 +1881,13 @@
   "w": "beaker",
   "pos": "n.",
   "ko": "비커",
-  "ex": "Pour the sample into a clean beaker.",
-  "exKo": "샘플을 깨끗한 비커에 부으세요.",
+  "ex": "Pour the samples into three clean beakers.",
+  "f": "beakers",
+  "exKo": "샘플들을 깨끗한 비커 세 개에 부으세요.",
   "order": [
    "부으세요",
-   "샘플을",
-   "깨끗한 [비커]에"
+   "샘플들을",
+   "세 개의 깨끗한 [비커]에"
   ],
   "set": "science",
   "rank": 109,
@@ -1879,11 +1898,12 @@
   "w": "flask",
   "pos": "n.",
   "ko": "플라스크",
-  "ex": "Heat the flask slowly on the hot plate.",
-  "exKo": "핫플레이트 위에서 플라스크를 천천히 가열하세요.",
+  "ex": "Heat the flasks slowly on the hot plate.",
+  "f": "flasks",
+  "exKo": "플라스크들을 핫플레이트 위에서 천천히 가열하세요.",
   "order": [
    "가열하세요",
-   "그 [플라스크]를",
+   "그 [플라스크들]을",
    "천천히",
    "핫플레이트 위에서"
   ],
@@ -1897,12 +1917,13 @@
   "w": "test tube",
   "pos": "n.",
   "ko": "시험관",
-  "ex": "Put 5 milliliters of the sample in a test tube.",
-  "exKo": "샘플 5 mL를 시험관에 넣으세요.",
+  "ex": "Put the samples in five test tubes.",
+  "f": "test tubes",
+  "exKo": "샘플들을 시험관 다섯 개에 넣으세요.",
   "order": [
    "넣으세요",
-   "5 mL의 샘플을",
-   "[시험관]에"
+   "샘플들을",
+   "다섯 개의 [시험관]에"
   ],
   "set": "science",
   "rank": 111,
@@ -2048,12 +2069,13 @@
   "w": "microscope",
   "pos": "n.",
   "ko": "현미경",
-  "ex": "Look at the crystals under the microscope.",
-  "exKo": "현미경으로 결정을 보세요.",
+  "ex": "Our lab has two microscopes.",
+  "f": "microscopes",
+  "exKo": "우리 실험실에는 현미경이 두 대 있다.",
   "order": [
-   "보세요",
-   "결정들을",
-   "[현미경] 아래에서"
+   "우리 실험실은",
+   "가지고 있다",
+   "두 대의 [현미경]을"
   ],
   "set": "science",
   "rank": 120,
@@ -2064,12 +2086,13 @@
   "w": "lab coat",
   "pos": "n.",
   "ko": "실험복",
-  "ex": "Wear a lab coat and safety glasses in the lab.",
-  "exKo": "실험실에서는 실험복과 보안경을 착용하세요.",
+  "ex": "Lab coats hang next to the door.",
+  "f": "Lab coats",
+  "exKo": "실험복들은 문 옆에 걸려 있다.",
   "order": [
-   "착용하세요",
-   "[실험복]과 보안경을",
-   "실험실에서"
+   "[실험복들]은",
+   "걸려 있다",
+   "문 옆에"
   ],
   "set": "science",
   "rank": 121,
@@ -2255,12 +2278,14 @@
   "w": "phase change",
   "pos": "n.",
   "ko": "상변화",
-  "ex": "Boiling is a phase change from liquid to gas.",
-  "exKo": "끓음은 액체에서 기체로의 상변화다.",
+  "ex": "Water goes through two phase changes when ice becomes steam.",
+  "f": "phase changes",
+  "exKo": "얼음이 증기가 될 때 물은 두 번의 상변화를 거친다.",
   "order": [
-   "끓음은",
-   "[상변화]이다",
-   "액체에서 기체로의"
+   "물은",
+   "거친다",
+   "두 번의 [상변화]를",
+   "얼음이 증기가 될 때"
   ],
   "set": "science",
   "rank": 132,
@@ -2380,12 +2405,12 @@
   "w": "sterilize",
   "pos": "v.",
   "ko": "멸균하다; 살균하다",
-  "ex": "We sterilize the tools at 121 degrees.",
-  "exKo": "도구를 121도에서 멸균한다.",
+  "ex": "The tools are sterilized at 121 degrees.",
+  "f": "sterilized",
+  "exKo": "도구들은 121도에서 멸균된다.",
   "order": [
-   "우리는",
-   "[멸균한다]",
-   "도구들을",
+   "그 도구들은",
+   "[멸균된다]",
    "121도에서"
   ],
   "set": "science",
@@ -2414,11 +2439,12 @@
   "w": "irritant",
   "pos": "n.",
   "ko": "자극성 물질",
-  "ex": "This powder is a skin irritant.",
-  "exKo": "이 분말은 피부 자극성 물질이다.",
+  "ex": "These powders are skin irritants.",
+  "f": "irritants",
+  "exKo": "이 분말들은 피부 자극성 물질이다.",
   "order": [
-   "이 분말은",
-   "피부 [자극성 물질]이다"
+   "이 분말들은",
+   "피부 [자극성 물질들]이다"
   ],
   "set": "science",
   "rank": 141,
@@ -2430,11 +2456,12 @@
   "w": "carcinogen",
   "pos": "n.",
   "ko": "발암 물질",
-  "ex": "Benzene is a known carcinogen.",
-  "exKo": "벤젠은 알려진 발암 물질이다.",
+  "ex": "Benzene and asbestos are known carcinogens.",
+  "f": "carcinogens",
+  "exKo": "벤젠과 석면은 알려진 발암 물질이다.",
   "order": [
-   "벤젠은",
-   "알려진 [발암 물질]이다"
+   "벤젠과 석면은",
+   "알려진 [발암 물질들]이다"
   ],
   "set": "science",
   "rank": 142,
@@ -2446,12 +2473,13 @@
   "w": "reactive",
   "pos": "adj.",
   "ko": "반응성이 큰",
-  "ex": "Sodium metal is very reactive with water.",
-  "exKo": "금속 나트륨은 물과 반응성이 매우 크다.",
+  "ex": "Potassium is more reactive than sodium.",
+  "f": "more reactive",
+  "exKo": "칼륨은 나트륨보다 반응성이 더 크다.",
   "order": [
-   "금속 나트륨은",
-   "매우 [반응성이 크다]",
-   "물과"
+   "칼륨은",
+   "[반응성이 더 크다]",
+   "나트륨보다"
   ],
   "set": "science",
   "rank": 143,
@@ -2513,12 +2541,12 @@
   "w": "greenhouse gas",
   "pos": "n.",
   "ko": "온실가스",
-  "ex": "Carbon dioxide is the main greenhouse gas from our plant.",
-  "exKo": "이산화탄소가 우리 공장의 주요 온실가스다.",
+  "ex": "Carbon dioxide and methane are greenhouse gases.",
+  "f": "greenhouse gases",
+  "exKo": "이산화탄소와 메탄은 온실가스이다.",
   "order": [
-   "이산화탄소가",
-   "주요 [온실가스]이다",
-   "우리 공장으로부터의"
+   "이산화탄소와 메탄은",
+   "[온실가스들]이다"
   ],
   "set": "science",
   "rank": 147,

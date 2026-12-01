@@ -4,12 +4,13 @@
   "w": "weekend",
   "pos": "n.",
   "ko": "주말",
-  "ex": "What did you do on the weekend?",
-  "exKo": "주말에 뭐 했어?",
+  "ex": "What do you usually do on weekends?",
+  "f": "weekends",
+  "exKo": "너는 주말에 보통 뭐 해?",
   "order": [
    "무엇을",
-   "너는 했니",
-   "[주말]에"
+   "너는 보통 하니",
+   "[주말들]에"
   ],
   "set": "daily",
   "rank": 1251,
@@ -397,17 +398,18 @@
   "w": "birthday party",
   "pos": "n.",
   "ko": "생일 파티",
-  "ex": "My son is invited to a birthday party on Saturday.",
-  "exKo": "아들이 토요일 생일 파티에 초대받았다.",
+  "ex": "My son goes to a lot of birthday parties.",
+  "f": "birthday parties",
+  "exKo": "아들은 생일 파티에 많이 간다.",
   "order": [
    "내 아들은",
-   "초대받았다",
-   "[생일 파티]에",
-   "토요일에"
+   "간다",
+   "많은 [생일 파티들]에"
   ],
   "set": "daily",
   "rank": 1274,
-  "tag": "life"
+  "tag": "life",
+  "note": "복수형 parties"
  },
  {
   "id": "dl1275",
@@ -529,13 +531,14 @@
   "w": "greeting card",
   "pos": "n.",
   "ko": "축하 카드; 연하장",
-  "ex": "I sent my teacher a greeting card.",
-  "exKo": "선생님께 축하 카드를 보냈다.",
+  "ex": "I sent greeting cards to all my teachers.",
+  "f": "greeting cards",
+  "exKo": "모든 선생님께 축하 카드를 보냈다.",
   "order": [
    "나는",
    "보냈다",
-   "나의 선생님께",
-   "[축하 카드]를"
+   "[축하 카드들]을",
+   "나의 모든 선생님께"
   ],
   "set": "daily",
   "rank": 1282,
@@ -631,12 +634,13 @@
   "w": "brother-in-law",
   "pos": "n.",
   "ko": "처남; 매형; 시아주버니",
-  "ex": "My brother-in-law works in Busan.",
-  "exKo": "처남은 부산에서 일한다.",
+  "ex": "I have two brothers-in-law.",
+  "f": "brothers-in-law",
+  "exKo": "나는 처남이 둘 있다.",
   "order": [
-   "나의 [처남]은",
-   "일한다",
-   "부산에서"
+   "나는",
+   "있다",
+   "두 명의 [처남들]이"
   ],
   "set": "daily",
   "rank": 1288,
@@ -861,13 +865,14 @@
   "w": "grandson",
   "pos": "n.",
   "ko": "손자",
-  "ex": "My father plays soccer with his grandson.",
-  "exKo": "아버지는 손자와 축구를 하신다.",
+  "ex": "My father plays soccer with his grandsons.",
+  "f": "grandsons",
+  "exKo": "아버지는 손자들과 축구를 하신다.",
   "order": [
    "내 아버지는",
    "하신다",
    "축구를",
-   "그의 [손자]와"
+   "그의 [손자들]과"
   ],
   "set": "daily",
   "rank": 1302,
@@ -1029,31 +1034,37 @@
   "w": "cloudy",
   "pos": "adj.",
   "ko": "흐린; 구름 낀",
-  "ex": "It was cloudy all day yesterday.",
-  "exKo": "어제는 하루 종일 흐렸다.",
+  "ex": "It's cloudier today than yesterday.",
+  "f": "cloudier",
+  "exKo": "오늘은 어제보다 더 흐리다.",
   "order": [
-   "[흐렸다]",
-   "하루 종일",
-   "어제"
+   "날씨가",
+   "[더 흐리다]",
+   "오늘",
+   "어제보다"
   ],
   "set": "daily",
   "rank": 1312,
-  "tag": "life"
+  "tag": "life",
+  "note": "비교급 cloudier"
  },
  {
   "id": "dl1313",
   "w": "windy",
   "pos": "adj.",
   "ko": "바람이 많이 부는",
-  "ex": "It's too windy to ride a bike.",
-  "exKo": "바람이 너무 세서 자전거를 못 타겠다.",
+  "ex": "March is the windiest month here.",
+  "f": "windiest",
+  "exKo": "여기서는 3월이 바람이 가장 많이 부는 달이다.",
   "order": [
-   "너무 [바람이 분다]",
-   "자전거를 타기에는"
+   "3월은",
+   "[바람이 가장 많이 부는] 달이다",
+   "여기서"
   ],
   "set": "daily",
   "rank": 1313,
-  "tag": "life"
+  "tag": "life",
+  "note": "최상급 windiest"
  },
  {
   "id": "dl1314",
@@ -1092,12 +1103,13 @@
   "w": "chilly",
   "pos": "adj.",
   "ko": "쌀쌀한",
-  "ex": "It's a bit chilly; bring a jacket.",
-  "exKo": "좀 쌀쌀하니 재킷 챙겨.",
+  "ex": "It gets chillier at night.",
+  "f": "chillier",
+  "exKo": "밤에는 더 쌀쌀해진다.",
   "order": [
-   "조금 [쌀쌀하다]",
-   "가져와",
-   "재킷을"
+   "날씨가",
+   "[더 쌀쌀해]진다",
+   "밤에"
   ],
   "set": "daily",
   "rank": 1316,
@@ -1158,17 +1170,17 @@
   "w": "drizzle",
   "pos": "n. / v.",
   "ko": "이슬비; 보슬비가 내리다",
-  "ex": "It's just a light drizzle; we don't need umbrellas.",
-  "exKo": "그냥 보슬비니까 우산 필요 없어.",
+  "ex": "It drizzled all morning.",
+  "f": "drizzled",
+  "exKo": "아침 내내 보슬비가 내렸다.",
   "order": [
-   "그것은",
-   "그냥 가벼운 [보슬비]다",
-   "우리는 필요 없다",
-   "우산이"
+   "[보슬비가 내렸다]",
+   "아침 내내"
   ],
   "set": "daily",
   "rank": 1320,
-  "tag": "life"
+  "tag": "life",
+  "note": "동사 과거 drizzled"
  },
  {
   "id": "dl1321",
@@ -1191,12 +1203,14 @@
   "w": "thunderstorm",
   "pos": "n.",
   "ko": "뇌우; 천둥 번개를 동반한 폭풍",
-  "ex": "The flight was delayed by a thunderstorm.",
-  "exKo": "뇌우 때문에 비행기가 지연됐다.",
+  "ex": "Thunderstorms are common here in summer.",
+  "f": "Thunderstorms",
+  "exKo": "여기는 여름에 뇌우가 잦다.",
   "order": [
-   "비행기가",
-   "지연됐다",
-   "[뇌우]로"
+   "[뇌우들]은",
+   "흔하다",
+   "여기서",
+   "여름에"
   ],
   "set": "daily",
   "rank": 1322,
@@ -1311,13 +1325,14 @@
   "w": "typhoon",
   "pos": "n.",
   "ko": "태풍",
-  "ex": "The typhoon canceled all flights to Jeju.",
-  "exKo": "태풍으로 제주행 항공편이 모두 취소됐다.",
+  "ex": "Two typhoons hit Korea last summer.",
+  "f": "typhoons",
+  "exKo": "지난여름 태풍 두 개가 한국을 덮쳤다.",
   "order": [
-   "[태풍]이",
-   "취소시켰다",
-   "모든 항공편을",
-   "제주로 가는"
+   "두 개의 [태풍들]이",
+   "덮쳤다",
+   "한국을",
+   "지난여름"
   ],
   "set": "daily",
   "rank": 1329,
@@ -1345,10 +1360,11 @@
   "w": "gust",
   "pos": "n.",
   "ko": "돌풍; 세찬 바람",
-  "ex": "A gust of wind blew my hat away.",
-  "exKo": "돌풍이 불어 모자가 날아갔다.",
+  "ex": "Strong gusts of wind blew my hat away.",
+  "f": "gusts",
+  "exKo": "강한 돌풍이 불어 모자가 날아갔다.",
   "order": [
-   "한 [돌풍]이",
+   "강한 [돌풍들]이",
    "날려 보냈다",
    "내 모자를"
   ],
@@ -1463,17 +1479,19 @@
   "w": "snowman",
   "pos": "n.",
   "ko": "눈사람",
-  "ex": "The kids built a snowman in the yard.",
-  "exKo": "아이들이 마당에 눈사람을 만들었다.",
+  "ex": "The kids built two snowmen in the yard.",
+  "f": "snowmen",
+  "exKo": "아이들이 마당에 눈사람 두 개를 만들었다.",
   "order": [
    "아이들이",
    "만들었다",
-   "[눈사람]을",
+   "두 개의 [눈사람들]을",
    "마당에"
   ],
   "set": "daily",
   "rank": 1338,
-  "tag": "life"
+  "tag": "life",
+  "note": "복수형 snowmen"
  },
  {
   "id": "dl1339",
@@ -1497,12 +1515,13 @@
   "w": "sunset",
   "pos": "n.",
   "ko": "일몰; 해 질 녘",
-  "ex": "The sunset over the sea was beautiful.",
-  "exKo": "바다 위로 지는 해가 아름다웠다.",
+  "ex": "The sunsets here are beautiful.",
+  "f": "sunsets",
+  "exKo": "여기 노을은 정말 아름답다.",
   "order": [
-   "[일몰]이",
-   "바다 위의",
-   "아름다웠다"
+   "[일몰들]은",
+   "여기의",
+   "아름답다"
   ],
   "set": "daily",
   "rank": 1340,
@@ -1562,12 +1581,14 @@
   "w": "neighborhood",
   "pos": "n.",
   "ko": "동네; 이웃",
-  "ex": "I love this quiet neighborhood.",
-  "exKo": "이 조용한 동네가 정말 좋다.",
+  "ex": "We looked at houses in three neighborhoods.",
+  "f": "neighborhoods",
+  "exKo": "우리는 세 동네의 집들을 보러 다녔다.",
   "order": [
-   "나는",
-   "아주 좋아한다",
-   "이 조용한 [동네]를"
+   "우리는",
+   "봤다",
+   "집들을",
+   "세 [동네들]에서"
   ],
   "set": "daily",
   "rank": 1344,
@@ -1578,13 +1599,13 @@
   "w": "suburb",
   "pos": "n.",
   "ko": "교외; 근교",
-  "ex": "We moved to a suburb with good schools.",
-  "exKo": "우리는 학교가 좋은 교외로 이사했다.",
+  "ex": "Many families moved to the suburbs.",
+  "f": "suburbs",
+  "exKo": "많은 가족들이 교외로 이사했다.",
   "order": [
-   "우리는",
+   "많은 가족들이",
    "이사했다",
-   "[교외]로",
-   "좋은 학교가 있는"
+   "[교외 지역들]로"
   ],
   "set": "daily",
   "rank": 1345,
@@ -1695,12 +1716,13 @@
   "w": "playground",
   "pos": "n.",
   "ko": "놀이터; 운동장",
-  "ex": "The kids are playing at the playground.",
-  "exKo": "애들이 놀이터에서 놀고 있다.",
+  "ex": "There are two playgrounds in our apartment complex.",
+  "f": "playgrounds",
+  "exKo": "우리 아파트 단지에는 놀이터가 두 개 있다.",
   "order": [
-   "아이들이",
-   "놀고 있다",
-   "[놀이터]에서"
+   "있다",
+   "두 개의 [놀이터들]이",
+   "우리 아파트 단지에"
   ],
   "set": "daily",
   "rank": 1352,
@@ -1777,13 +1799,14 @@
   "w": "street vendor",
   "pos": "n.",
   "ko": "노점상",
-  "ex": "I bought some fruit from a street vendor.",
-  "exKo": "노점상에게서 과일을 좀 샀다.",
+  "ex": "Street vendors sell fruit near the station.",
+  "f": "Street vendors",
+  "exKo": "역 근처에서 노점상들이 과일을 판다.",
   "order": [
-   "나는",
-   "샀다",
-   "과일을 좀",
-   "[노점상]에게서"
+   "[노점상들]이",
+   "판다",
+   "과일을",
+   "역 근처에서"
   ],
   "set": "daily",
   "rank": 1357,
@@ -1844,11 +1867,12 @@
   "w": "streetlight",
   "pos": "n.",
   "ko": "가로등",
-  "ex": "The streetlight in front of my house is broken.",
-  "exKo": "우리 집 앞 가로등이 고장 났다.",
+  "ex": "The streetlights on my street are broken.",
+  "f": "streetlights",
+  "exKo": "우리 길의 가로등들이 고장 났다.",
   "order": [
-   "[가로등]이",
-   "내 집 앞의",
+   "[가로등들]이",
+   "내 거리의",
    "고장 났다"
   ],
   "set": "daily",
@@ -1860,12 +1884,13 @@
   "w": "bookstore",
   "pos": "n.",
   "ko": "서점",
-  "ex": "Let's meet at the bookstore on the corner.",
-  "exKo": "모퉁이에 있는 서점에서 만나자.",
+  "ex": "Small bookstores are closing these days.",
+  "f": "bookstores",
+  "exKo": "요즘 작은 서점들이 문을 닫고 있다.",
   "order": [
-   "만나자",
-   "[서점]에서",
-   "모퉁이의"
+   "작은 [서점들]이",
+   "문을 닫고 있다",
+   "요즘"
   ],
   "set": "daily",
   "rank": 1362,
@@ -1930,13 +1955,14 @@
   "w": "puppy",
   "pos": "n.",
   "ko": "강아지",
-  "ex": "My daughter wants a puppy for her birthday.",
-  "exKo": "딸이 생일 선물로 강아지를 원한다.",
+  "ex": "Our dog had four puppies last week.",
+  "f": "puppies",
+  "exKo": "우리 개가 지난주에 강아지 네 마리를 낳았다.",
   "order": [
-   "내 딸은",
-   "원한다",
-   "[강아지]를",
-   "그녀의 생일에"
+   "우리 개가",
+   "낳았다",
+   "네 마리의 [강아지들]을",
+   "지난주에"
   ],
   "set": "daily",
   "rank": 1366,
@@ -1948,10 +1974,11 @@
   "w": "kitten",
   "pos": "n.",
   "ko": "새끼 고양이",
-  "ex": "The kitten is sleeping on the sofa.",
-  "exKo": "새끼 고양이가 소파에서 자고 있다.",
+  "ex": "The kittens are sleeping on the sofa.",
+  "f": "kittens",
+  "exKo": "새끼 고양이들이 소파에서 자고 있다.",
   "order": [
-   "[새끼 고양이]가",
+   "[새끼 고양이들]이",
    "자고 있다",
    "소파 위에서"
   ],
@@ -1982,13 +2009,13 @@
   "w": "paw",
   "pos": "n.",
   "ko": "(동물의) 발",
-  "ex": "The dog gave me his paw.",
-  "exKo": "강아지가 나에게 앞발을 내밀었다.",
+  "ex": "The dog came in with muddy paws.",
+  "f": "paws",
+  "exKo": "개가 진흙 묻은 발로 들어왔다.",
   "order": [
    "그 개가",
-   "줬다",
-   "나에게",
-   "그의 [발]을"
+   "들어왔다",
+   "진흙 묻은 [발들]로"
   ],
   "set": "daily",
   "rank": 1369,
@@ -2152,12 +2179,13 @@
   "w": "classmate",
   "pos": "n.",
   "ko": "반 친구",
-  "ex": "He was my classmate in college.",
-  "exKo": "그는 대학 때 같은 반 친구였다.",
+  "ex": "I still meet my high school classmates.",
+  "f": "classmates",
+  "exKo": "아직도 고등학교 동창들을 만난다.",
   "order": [
-   "그는",
-   "나의 [동기]였다",
-   "대학에서"
+   "나는",
+   "아직도 만난다",
+   "나의 고등학교 [동창들]을"
   ],
   "set": "daily",
   "rank": 1379,
@@ -2168,12 +2196,14 @@
   "w": "first grader",
   "pos": "n.",
   "ko": "1학년생",
-  "ex": "My daughter is a first grader this year.",
-  "exKo": "딸은 올해 1학년이다.",
+  "ex": "First graders finish school at noon.",
+  "f": "First graders",
+  "exKo": "1학년생들은 정오에 수업이 끝난다.",
   "order": [
-   "내 딸은",
-   "[1학년생]이다",
-   "올해"
+   "[1학년생들]은",
+   "끝낸다",
+   "학교를",
+   "정오에"
   ],
   "set": "daily",
   "rank": 1380,
@@ -2559,46 +2589,51 @@
   "w": "bedtime story",
   "pos": "n.",
   "ko": "잠자리 동화",
-  "ex": "I read my daughter a bedtime story every night.",
-  "exKo": "매일 밤 딸에게 잠자리 동화를 읽어 준다.",
+  "ex": "My kids love bedtime stories.",
+  "f": "bedtime stories",
+  "exKo": "우리 아이들은 잠자리 동화를 아주 좋아한다.",
   "order": [
-   "나는",
-   "읽어 준다",
-   "내 딸에게",
-   "[잠자리 동화]를",
-   "매일 밤"
+   "내 아이들은",
+   "아주 좋아한다",
+   "[잠자리 동화들]을"
   ],
   "set": "daily",
   "rank": 1403,
-  "tag": "life"
+  "tag": "life",
+  "note": "복수형 stories"
  },
  {
   "id": "dl1404",
   "w": "lullaby",
   "pos": "n.",
   "ko": "자장가",
-  "ex": "My wife sang a lullaby to the baby.",
-  "exKo": "아내가 아기에게 자장가를 불러 줬다.",
+  "ex": "My mother sang lullabies to me every night.",
+  "f": "lullabies",
+  "exKo": "엄마는 매일 밤 자장가를 불러 주셨다.",
   "order": [
-   "내 아내가",
-   "불렀다",
-   "[자장가]를",
-   "아기에게"
+   "내 엄마는",
+   "불러 주셨다",
+   "[자장가들]을",
+   "나에게",
+   "매일 밤"
   ],
   "set": "daily",
   "rank": 1404,
-  "tag": "life"
+  "tag": "life",
+  "note": "복수형 lullabies"
  },
  {
   "id": "dl1405",
   "w": "diaper",
   "pos": "n.",
   "ko": "기저귀",
-  "ex": "Can you change the baby's diaper?",
-  "exKo": "아기 기저귀 좀 갈아 줄래?",
+  "ex": "We need to buy more diapers.",
+  "f": "diapers",
+  "exKo": "기저귀를 더 사야 한다.",
   "order": [
-   "갈아 줄 수 있니",
-   "아기의 [기저귀]를"
+   "우리는",
+   "사야 한다",
+   "더 많은 [기저귀들]을"
   ],
   "set": "daily",
   "rank": 1405,
@@ -3101,13 +3136,13 @@
   "w": "marathon",
   "pos": "n.",
   "ko": "마라톤",
-  "ex": "He ran his first marathon last year.",
-  "exKo": "그는 작년에 첫 마라톤을 뛰었다.",
+  "ex": "He has run five marathons.",
+  "f": "marathons",
+  "exKo": "그는 마라톤을 다섯 번 뛰었다.",
   "order": [
    "그는",
    "뛰었다",
-   "그의 첫 [마라톤]을",
-   "작년에"
+   "다섯 번의 [마라톤들]을"
   ],
   "set": "daily",
   "rank": 1435,
@@ -3356,14 +3391,13 @@
   "w": "drawing",
   "pos": "n.",
   "ko": "그림 (연필 등으로 그린 것)",
-  "ex": "My daughter gave me a drawing of our family.",
-  "exKo": "딸이 우리 가족 그림을 그려 줬다.",
+  "ex": "My daughter's drawings are on the fridge.",
+  "f": "drawings",
+  "exKo": "딸의 그림들이 냉장고에 붙어 있다.",
   "order": [
-   "내 딸이",
-   "줬다",
-   "나에게",
-   "[그림]을",
-   "우리 가족의"
+   "내 딸의 [그림들]이",
+   "있다",
+   "냉장고에"
   ],
   "set": "daily",
   "rank": 1450,
@@ -3617,11 +3651,12 @@
   "w": "sequel",
   "pos": "n.",
   "ko": "속편",
-  "ex": "The sequel was better than the first movie.",
-  "exKo": "속편이 첫 영화보다 나았다.",
+  "ex": "Sequels are usually worse than the first movie.",
+  "f": "Sequels",
+  "exKo": "속편은 보통 첫 영화보다 못하다.",
   "order": [
-   "[속편]이",
-   "더 좋았다",
+   "[속편들]은",
+   "보통 더 못하다",
    "첫 영화보다"
   ],
   "set": "daily",
@@ -3633,12 +3668,14 @@
   "w": "trailer",
   "pos": "n.",
   "ko": "예고편; 트레일러",
-  "ex": "Have you seen the trailer for the new movie?",
-  "exKo": "새 영화 예고편 봤어?",
+  "ex": "I watched all the trailers before the movie.",
+  "f": "trailers",
+  "exKo": "영화 전에 예고편을 다 봤다.",
   "order": [
-   "너는 봤니",
-   "[예고편]을",
-   "새 영화의"
+   "나는",
+   "봤다",
+   "모든 [예고편들]을",
+   "영화 전에"
   ],
   "set": "daily",
   "rank": 1466,
@@ -3787,11 +3824,14 @@
   "w": "influencer",
   "pos": "n.",
   "ko": "인플루언서",
-  "ex": "She is a famous travel influencer.",
-  "exKo": "그녀는 유명한 여행 인플루언서다.",
+  "ex": "Many influencers post ads on Instagram.",
+  "f": "influencers",
+  "exKo": "많은 인플루언서들이 인스타그램에 광고를 올린다.",
   "order": [
-   "그녀는",
-   "유명한 여행 [인플루언서]다"
+   "많은 [인플루언서들]이",
+   "올린다",
+   "광고를",
+   "인스타그램에"
   ],
   "set": "daily",
   "rank": 1475,
@@ -3837,12 +3877,13 @@
   "w": "selfie",
   "pos": "n.",
   "ko": "셀카",
-  "ex": "Let's take a selfie in front of the tower.",
-  "exKo": "탑 앞에서 셀카 찍자.",
+  "ex": "She takes a lot of selfies.",
+  "f": "selfies",
+  "exKo": "그녀는 셀카를 많이 찍는다.",
   "order": [
-   "찍자",
-   "[셀카]를",
-   "탑 앞에서"
+   "그녀는",
+   "찍는다",
+   "많은 [셀카들]을"
   ],
   "set": "daily",
   "rank": 1478,
@@ -3923,12 +3964,14 @@
   "w": "emoji",
   "pos": "n.",
   "ko": "이모티콘; 이모지",
-  "ex": "She replied with a heart emoji.",
-  "exKo": "그녀는 하트 이모티콘으로 답했다.",
+  "ex": "She uses too many emojis in her texts.",
+  "f": "emojis",
+  "exKo": "그녀는 문자에 이모티콘을 너무 많이 쓴다.",
   "order": [
    "그녀는",
-   "답했다",
-   "하트 [이모티콘]으로"
+   "쓴다",
+   "너무 많은 [이모티콘들]을",
+   "그녀의 문자에"
   ],
   "set": "daily",
   "rank": 1483,
@@ -3939,13 +3982,15 @@
   "w": "meme",
   "pos": "n.",
   "ko": "밈; 유행 짤",
-  "ex": "My son sent me a funny meme.",
-  "exKo": "아들이 웃긴 짤을 보내 줬다.",
+  "ex": "My son sends me funny memes every day.",
+  "f": "memes",
+  "exKo": "아들이 매일 웃긴 짤을 보내 준다.",
   "order": [
    "내 아들이",
-   "보냈다",
+   "보낸다",
    "나에게",
-   "웃긴 [밈]을"
+   "웃긴 [밈들]을",
+   "매일"
   ],
   "set": "daily",
   "rank": 1484,
@@ -4092,16 +4137,19 @@
   "w": "dragonfly",
   "pos": "n.",
   "ko": "잠자리",
-  "ex": "A red dragonfly sat on my finger.",
-  "exKo": "빨간 잠자리가 내 손가락에 앉았다.",
+  "ex": "Red dragonflies fly everywhere in the fall.",
+  "f": "dragonflies",
+  "exKo": "가을이면 빨간 잠자리가 여기저기 날아다닌다.",
   "order": [
-   "빨간 [잠자리]가",
-   "앉았다",
-   "내 손가락에"
+   "빨간 [잠자리들]이",
+   "날아다닌다",
+   "모든 곳에",
+   "가을에"
   ],
   "set": "daily",
   "rank": 1493,
-  "tag": "life"
+  "tag": "life",
+  "note": "복수형 dragonflies"
  },
  {
   "id": "dl1494",
@@ -4125,12 +4173,13 @@
   "w": "caterpillar",
   "pos": "n.",
   "ko": "애벌레",
-  "ex": "A caterpillar turns into a butterfly.",
+  "ex": "Caterpillars turn into butterflies.",
+  "f": "Caterpillars",
   "exKo": "애벌레는 나비가 된다.",
   "order": [
-   "[애벌레]는",
+   "[애벌레들]은",
    "변한다",
-   "나비로"
+   "나비들로"
   ],
   "set": "daily",
   "rank": 1495,
@@ -4141,12 +4190,13 @@
   "w": "bug",
   "pos": "n.",
   "ko": "벌레; (프로그램) 오류",
-  "ex": "There's a bug on your shirt.",
-  "exKo": "네 셔츠에 벌레 붙어 있어.",
+  "ex": "There are bugs in the kitchen.",
+  "f": "bugs",
+  "exKo": "부엌에 벌레들이 있다.",
   "order": [
    "있다",
-   "[벌레]가",
-   "너의 셔츠에"
+   "[벌레들]이",
+   "부엌에"
   ],
   "set": "daily",
   "rank": 1496,

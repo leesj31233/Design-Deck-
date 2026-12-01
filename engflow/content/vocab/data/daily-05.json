@@ -2229,13 +2229,12 @@
   "w": "spare part",
   "pos": "n.",
   "ko": "예비 부품",
-  "ex": "They have to order spare parts from Japan.",
-  "f": "spare parts",
-  "exKo": "일본에서 예비 부품들을 주문해야 한다.",
+  "ex": "They have to order a spare part from Japan.",
+  "exKo": "일본에서 예비 부품을 주문해야 한다.",
   "order": [
    "그들은",
    "주문해야 한다",
-   "[예비 부품들]을",
+   "[예비 부품]을",
    "일본에서"
   ],
   "set": "daily",
@@ -2418,11 +2417,10 @@
   "w": "alteration",
   "pos": "n.",
   "ko": "옷 수선",
-  "ex": "The alterations will take three days.",
-  "f": "alterations",
+  "ex": "The alteration will take three days.",
   "exKo": "수선은 3일 걸린다.",
   "order": [
-   "[수선들]은",
+   "[수선]은",
    "걸릴 것이다",
    "3일"
   ],

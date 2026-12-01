@@ -131,13 +131,13 @@
   "w": "halve",
   "pos": "v.",
   "ko": "반으로 줄이다",
-  "ex": "We can halve the batch time with a bigger pump.",
-  "exKo": "더 큰 펌프로 배치 시간을 절반으로 줄일 수 있다.",
+  "ex": "The bigger pump halved the batch time.",
+  "f": "halved",
+  "exKo": "더 큰 펌프 덕분에 배치 시간이 절반으로 줄었다.",
   "order": [
-   "우리는",
-   "[절반으로 줄일] 수 있다",
-   "배치 시간을",
-   "더 큰 펌프로"
+   "더 큰 펌프가",
+   "[절반으로 줄였다]",
+   "배치 시간을"
   ],
   "set": "math",
   "rank": 8,
@@ -300,10 +300,12 @@
   "w": "subtract",
   "pos": "v.",
   "ko": "빼다",
-  "ex": "Subtract the weight of the empty drum.",
-  "exKo": "빈 드럼 무게를 빼세요.",
+  "ex": "I subtracted the weight of the empty drum.",
+  "f": "subtracted",
+  "exKo": "나는 빈 드럼의 무게를 뺐다.",
   "order": [
-   "[빼세요]",
+   "나는",
+   "[뺐다]",
    "무게를",
    "빈 드럼의"
   ],
@@ -317,11 +319,12 @@
   "w": "calculation",
   "pos": "n.",
   "ko": "계산",
-  "ex": "Please check my calculation.",
-  "exKo": "제 계산 좀 확인해 주세요.",
+  "ex": "Please check my calculations.",
+  "f": "calculations",
+  "exKo": "제 계산들을 확인해 주세요.",
   "order": [
    "확인해 주세요",
-   "제 [계산]을"
+   "제 [계산들]을"
   ],
   "set": "math",
   "rank": 19,
@@ -518,10 +521,12 @@
   "w": "round up",
   "pos": "phr.v.",
   "ko": "올림하다",
-  "ex": "Round up 2.6 to 3.",
-  "exKo": "2.6을 3으로 올림하세요.",
+  "ex": "I rounded up 2.6 to 3.",
+  "f": "rounded up",
+  "exKo": "나는 2.6을 3으로 올림했다.",
   "order": [
-   "[올림하세요]",
+   "나는",
+   "[올림했다]",
    "2.6을",
    "3으로"
   ],
@@ -535,10 +540,12 @@
   "w": "round down",
   "pos": "phr.v.",
   "ko": "내림하다",
-  "ex": "Round down 2.4 to 2.",
-  "exKo": "2.4를 2로 내림하세요.",
+  "ex": "The system rounds down 2.4 to 2.",
+  "f": "rounds down",
+  "exKo": "그 시스템은 2.4를 2로 내림한다.",
   "order": [
-   "[내림하세요]",
+   "그 시스템은",
+   "[내림한다]",
    "2.4를",
    "2로"
   ],
@@ -688,13 +695,13 @@
   "w": "negative number",
   "pos": "n.",
   "ko": "음수",
-  "ex": "The result is a negative number, so check the sign.",
-  "exKo": "결과가 음수이니 부호를 확인하세요.",
+  "ex": "Negative numbers are less than zero.",
+  "f": "Negative numbers",
+  "exKo": "음수는 0보다 작다.",
   "order": [
-   "그 결과는",
-   "[음수]이다",
-   "그러니 확인하세요",
-   "부호를"
+   "[음수들]은",
+   "더 작다",
+   "0보다"
   ],
   "set": "math",
   "rank": 41,
@@ -724,12 +731,12 @@
   "w": "even number",
   "pos": "n.",
   "ko": "짝수",
-  "ex": "Use an even number of bolts on the flange.",
-  "exKo": "플랜지에는 짝수 개의 볼트를 쓰세요.",
+  "ex": "Two, four and six are even numbers.",
+  "f": "even numbers",
+  "exKo": "2, 4, 6은 짝수이다.",
   "order": [
-   "쓰세요",
-   "[짝수] 개의 볼트를",
-   "플랜지에"
+   "2, 4 그리고 6은",
+   "[짝수들]이다"
   ],
   "set": "math",
   "rank": 43,
@@ -757,12 +764,13 @@
   "w": "whole number",
   "pos": "n.",
   "ko": "정수",
-  "ex": "Round the result to a whole number.",
-  "exKo": "결과를 정수로 반올림하세요.",
+  "ex": "Use whole numbers only in this table.",
+  "f": "whole numbers",
+  "exKo": "이 표에는 정수만 쓰세요.",
   "order": [
-   "반올림하세요",
-   "결과를",
-   "[정수]로"
+   "쓰세요",
+   "[정수들]만",
+   "이 표에서"
   ],
   "set": "math",
   "rank": 45,
@@ -1000,13 +1008,13 @@
   "w": "inch",
   "pos": "n.",
   "ko": "인치",
-  "ex": "We use a two-inch hose here.",
-  "exKo": "여기선 2인치 호스를 쓴다.",
+  "ex": "The pipe is four inches in diameter.",
+  "f": "inches",
+  "exKo": "그 배관은 지름이 4인치이다.",
   "order": [
-   "우리는",
-   "쓴다",
-   "2[인치] 호스를",
-   "여기서"
+   "그 배관은",
+   "4[인치]이다",
+   "지름이"
   ],
   "set": "math",
   "rank": 59,
@@ -1018,11 +1026,13 @@
   "w": "gallon",
   "pos": "n.",
   "ko": "갤런",
-  "ex": "One US gallon is about 3.8 liters.",
-  "exKo": "1 미국 갤런은 약 3.8리터다.",
+  "ex": "The drum holds 55 gallons.",
+  "f": "gallons",
+  "exKo": "그 드럼에는 55갤런이 들어간다.",
   "order": [
-   "1 미국 [갤런]은",
-   "약 3.8리터이다"
+   "그 드럼은",
+   "담는다",
+   "55[갤런]을"
   ],
   "set": "math",
   "rank": 60,
@@ -1154,12 +1164,14 @@
   "w": "proportional",
   "pos": "adj.",
   "ko": "비례하는",
-  "ex": "The flow is proportional to the valve opening.",
-  "exKo": "유량은 밸브 개도에 비례한다.",
+  "ex": "The flow rises proportionally with the valve opening.",
+  "f": "proportionally",
+  "exKo": "유량은 밸브 개도에 비례하여 늘어난다.",
   "order": [
    "그 유량은",
-   "[비례한다]",
-   "밸브 개도에"
+   "오른다",
+   "[비례하여]",
+   "밸브 개도에 따라"
   ],
   "set": "math",
   "rank": 68,
@@ -1435,10 +1447,11 @@
   "w": "data point",
   "pos": "n.",
   "ko": "데이터 점; 측정점",
-  "ex": "This data point looks strange.",
-  "exKo": "이 데이터 점은 이상해 보인다.",
+  "ex": "These two data points look strange.",
+  "f": "data points",
+  "exKo": "이 두 데이터 점은 이상해 보인다.",
   "order": [
-   "이 [데이터 점]은",
+   "이 두 [데이터 점]은",
    "이상해 보인다"
   ],
   "set": "math",
@@ -1450,12 +1463,14 @@
   "w": "scatter plot",
   "pos": "n.",
   "ko": "산점도",
-  "ex": "Let's make a scatter plot of temperature and yield.",
-  "exKo": "온도와 수율의 산점도를 만들어 봅시다.",
+  "ex": "I made three scatter plots for the report.",
+  "f": "scatter plots",
+  "exKo": "나는 보고서용으로 산점도 세 개를 만들었다.",
   "order": [
-   "만들어 봅시다",
-   "[산점도]를",
-   "온도와 수율의"
+   "나는",
+   "만들었다",
+   "세 개의 [산점도]를",
+   "보고서용으로"
   ],
   "set": "math",
   "rank": 86,
@@ -1517,12 +1532,13 @@
   "w": "trend line",
   "pos": "n.",
   "ko": "추세선",
-  "ex": "Add a trend line to the chart.",
-  "exKo": "차트에 추세선을 추가하세요.",
+  "ex": "Add trend lines to both charts.",
+  "f": "trend lines",
+  "exKo": "두 차트 모두에 추세선을 추가하세요.",
   "order": [
    "추가하세요",
-   "[추세선]을",
-   "차트에"
+   "[추세선들]을",
+   "두 차트 모두에"
   ],
   "set": "math",
   "rank": 90,
@@ -1600,11 +1616,12 @@
   "w": "interpolate",
   "pos": "v.",
   "ko": "보간하다",
-  "ex": "We can interpolate between the two points.",
-  "exKo": "두 점 사이를 보간할 수 있다.",
+  "ex": "We interpolated between the two points.",
+  "f": "interpolated",
+  "exKo": "우리는 두 점 사이를 보간했다.",
   "order": [
    "우리는",
-   "[보간할] 수 있다",
+   "[보간했다]",
    "두 점 사이를"
   ],
   "set": "math",
@@ -1617,12 +1634,13 @@
   "w": "extrapolate",
   "pos": "v.",
   "ko": "외삽하다",
-  "ex": "Be careful when you extrapolate beyond the data.",
-  "exKo": "데이터 범위 밖으로 외삽할 때는 조심하세요.",
+  "ex": "Extrapolating beyond the data can be risky.",
+  "f": "Extrapolating",
+  "exKo": "데이터 범위를 넘어 외삽하는 것은 위험할 수 있다.",
   "order": [
-   "조심하세요",
-   "당신이 [외삽할] 때",
-   "데이터 너머로"
+   "[외삽하는 것]은",
+   "데이터 너머로",
+   "위험할 수 있다"
   ],
   "set": "math",
   "rank": 96,
@@ -1670,13 +1688,14 @@
   "w": "spike",
   "pos": "n.",
   "ko": "급등; 순간 급상승",
-  "ex": "There was a spike in the pressure at 3 a.m.",
-  "exKo": "새벽 3시에 압력이 순간 급등했다.",
+  "ex": "There were two spikes in the pressure last night.",
+  "f": "spikes",
+  "exKo": "어젯밤 압력이 두 번 급등했다.",
   "order": [
    "있었다",
-   "[급등]이",
+   "두 번의 [급등]이",
    "압력에",
-   "새벽 3시에"
+   "어젯밤"
   ],
   "set": "math",
   "rank": 99,

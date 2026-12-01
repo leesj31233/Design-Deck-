@@ -4,13 +4,14 @@
   "w": "reservation",
   "pos": "n.",
   "ko": "예약",
-  "ex": "I have a reservation under the name Kim.",
-  "exKo": "김이라는 이름으로 예약했어요.",
+  "ex": "I made two reservations for Friday.",
+  "f": "reservations",
+  "exKo": "나는 금요일로 예약을 두 개 했다.",
   "order": [
    "나는",
-   "가지고 있다",
-   "[예약]을",
-   "김이라는 이름으로"
+   "했다",
+   "[예약] 두 개를",
+   "금요일로"
   ],
   "set": "daily",
   "rank": 501,
@@ -56,11 +57,12 @@
   "w": "window seat",
   "pos": "n.",
   "ko": "창가 좌석",
-  "ex": "Can I get a window seat, please?",
-  "exKo": "창가 좌석으로 주실 수 있나요?",
+  "ex": "All the window seats are taken.",
+  "f": "window seats",
+  "exKo": "창가 좌석은 모두 찼다.",
   "order": [
-   "받을 수 있나요",
-   "[창가 좌석]을"
+   "모든 [창가 좌석들]이",
+   "찼다"
   ],
   "set": "daily",
   "rank": 504,
@@ -261,13 +263,13 @@
   "w": "bus stop",
   "pos": "n.",
   "ko": "버스 정류장",
-  "ex": "The bus stop is right in front of the bank.",
-  "exKo": "버스 정류장은 은행 바로 앞에 있다.",
+  "ex": "There are two bus stops near my house.",
+  "f": "bus stops",
+  "exKo": "우리 집 근처에 버스 정류장이 두 개 있다.",
   "order": [
-   "[버스 정류장]은",
    "있다",
-   "바로 앞에",
-   "은행의"
+   "[버스 정류장] 두 개가",
+   "우리 집 근처에"
   ],
   "set": "daily",
   "rank": 516,
@@ -278,12 +280,13 @@
   "w": "traffic jam",
   "pos": "n.",
   "ko": "교통 체증",
-  "ex": "Sorry, I'm stuck in a traffic jam.",
-  "exKo": "미안해, 차가 막혀서 꼼짝 못 하고 있어.",
+  "ex": "Traffic jams are common on Friday evenings.",
+  "f": "traffic jams",
+  "exKo": "금요일 저녁에는 교통 체증이 흔하다.",
   "order": [
-   "미안해",
-   "나는 갇혀 있다",
-   "[교통 체증]에"
+   "[교통 체증들]은",
+   "흔하다",
+   "금요일 저녁에"
   ],
   "set": "daily",
   "rank": 517,
@@ -311,13 +314,15 @@
   "w": "commute",
   "pos": "n. / v.",
   "ko": "통근(하다)",
-  "ex": "My commute takes about an hour each way.",
-  "exKo": "출퇴근하는 데 편도로 한 시간쯤 걸린다.",
+  "ex": "She commutes to Seoul by train every day.",
+  "f": "commutes",
+  "exKo": "그녀는 매일 기차로 서울에 통근한다.",
   "order": [
-   "나의 [통근]은",
-   "걸린다",
-   "약 한 시간",
-   "편도로"
+   "그녀는",
+   "[통근한다]",
+   "서울로",
+   "기차로",
+   "매일"
   ],
   "set": "daily",
   "rank": 519,
@@ -413,13 +418,14 @@
   "w": "taxi driver",
   "pos": "n.",
   "ko": "택시 기사",
-  "ex": "The taxi driver helped me with my bags.",
-  "exKo": "택시 기사님이 짐을 들어 주셨다.",
+  "ex": "Most taxi drivers here speak a little English.",
+  "f": "taxi drivers",
+  "exKo": "이곳 택시 기사 대부분은 영어를 조금 한다.",
   "order": [
-   "[택시 기사]가",
-   "도와줬다",
-   "나를",
-   "내 가방들을"
+   "대부분의 [택시 기사들]은",
+   "여기의",
+   "말한다",
+   "영어를 조금"
   ],
   "set": "daily",
   "rank": 525,
@@ -497,11 +503,13 @@
   "w": "gas station",
   "pos": "n.",
   "ko": "주유소",
-  "ex": "Let's stop at the next gas station.",
-  "exKo": "다음 주유소에서 세우자.",
+  "ex": "There are no gas stations on this road.",
+  "f": "gas stations",
+  "exKo": "이 도로에는 주유소가 없다.",
   "order": [
-   "세우자",
-   "다음 [주유소]에서"
+   "없다",
+   "[주유소들]이",
+   "이 도로에는"
   ],
   "set": "daily",
   "rank": 530,
@@ -531,13 +539,13 @@
   "w": "parking space",
   "pos": "n.",
   "ko": "주차 공간",
-  "ex": "It took twenty minutes to find a parking space.",
-  "exKo": "주차 자리를 찾는 데 20분이 걸렸다.",
+  "ex": "There are only three parking spaces left.",
+  "f": "parking spaces",
+  "exKo": "주차 공간이 세 곳밖에 안 남았다.",
   "order": [
-   "걸렸다",
-   "20분이",
-   "찾는 데",
-   "[주차 공간]을"
+   "있다",
+   "[주차 공간] 세 곳만",
+   "남아"
   ],
   "set": "daily",
   "rank": 532,
@@ -549,11 +557,13 @@
   "w": "seat belt",
   "pos": "n.",
   "ko": "안전벨트",
-  "ex": "Please fasten your seat belt.",
-  "exKo": "안전벨트를 매 주세요.",
+  "ex": "All passengers must wear seat belts.",
+  "f": "seat belts",
+  "exKo": "모든 승객은 안전벨트를 매야 한다.",
   "order": [
-   "매 주세요",
-   "당신의 [안전벨트]를"
+   "모든 승객은",
+   "매야 한다",
+   "[안전벨트들]을"
   ],
   "set": "daily",
   "rank": 533,
@@ -565,12 +575,13 @@
   "w": "fasten",
   "pos": "v.",
   "ko": "(벨트 등을) 매다; 고정하다",
-  "ex": "Fasten your seat belt before we start.",
-  "exKo": "출발하기 전에 안전벨트를 매.",
+  "ex": "Make sure your seat belt is fastened.",
+  "f": "fastened",
+  "exKo": "안전벨트가 매여 있는지 확인하세요.",
   "order": [
-   "[매라]",
-   "너의 안전벨트를",
-   "우리가 출발하기 전에"
+   "확인하세요",
+   "당신의 안전벨트가",
+   "[매여] 있는지"
   ],
   "set": "daily",
   "rank": 534,
@@ -582,12 +593,13 @@
   "w": "traffic light",
   "pos": "n.",
   "ko": "신호등",
-  "ex": "Turn right at the second traffic light.",
-  "exKo": "두 번째 신호등에서 오른쪽으로 도세요.",
+  "ex": "Turn right after two traffic lights.",
+  "f": "traffic lights",
+  "exKo": "신호등 두 개를 지나서 오른쪽으로 도세요.",
   "order": [
    "도세요",
    "오른쪽으로",
-   "두 번째 [신호등]에서"
+   "[신호등] 두 개를 지나서"
   ],
   "set": "daily",
   "rank": 535,
@@ -615,12 +627,13 @@
   "w": "pedestrian",
   "pos": "n.",
   "ko": "보행자",
-  "ex": "The driver stopped for a pedestrian.",
-  "exKo": "운전자가 보행자 때문에 멈췄다.",
+  "ex": "Drivers must stop for pedestrians.",
+  "f": "pedestrians",
+  "exKo": "운전자는 보행자를 위해 멈춰야 한다.",
   "order": [
-   "운전자가",
-   "멈췄다",
-   "[보행자]를 위해"
+   "운전자들은",
+   "멈춰야 한다",
+   "[보행자들]을 위해"
   ],
   "set": "daily",
   "rank": 537,
@@ -822,12 +835,12 @@
   "w": "destination",
   "pos": "n.",
   "ko": "목적지; 여행지",
-  "ex": "Jeju is a popular destination for families.",
-  "exKo": "제주는 가족들에게 인기 있는 여행지다.",
+  "ex": "Jeju and Busan are popular destinations.",
+  "f": "destinations",
+  "exKo": "제주와 부산은 인기 있는 여행지다.",
   "order": [
-   "제주는",
-   "인기 있는 [여행지]다",
-   "가족들에게"
+   "제주와 부산은",
+   "인기 있는 [여행지들]이다"
   ],
   "set": "daily",
   "rank": 549,
@@ -874,13 +887,14 @@
   "w": "souvenir",
   "pos": "n.",
   "ko": "기념품",
-  "ex": "I bought a small souvenir for my daughter.",
-  "exKo": "딸에게 줄 작은 기념품을 샀다.",
+  "ex": "I bought souvenirs for my coworkers.",
+  "f": "souvenirs",
+  "exKo": "나는 동료들에게 줄 기념품을 샀다.",
   "order": [
    "나는",
    "샀다",
-   "작은 [기념품]을",
-   "내 딸을 위해"
+   "[기념품들]을",
+   "내 동료들을 위해"
   ],
   "set": "daily",
   "rank": 552,
@@ -892,11 +906,14 @@
   "w": "landmark",
   "pos": "n.",
   "ko": "랜드마크; 주요 건물",
-  "ex": "The tower is the city's most famous landmark.",
-  "exKo": "그 탑은 도시에서 가장 유명한 랜드마크다.",
+  "ex": "We visited all the famous landmarks in Paris.",
+  "f": "landmarks",
+  "exKo": "우리는 파리의 유명한 랜드마크를 모두 방문했다.",
   "order": [
-   "그 탑은",
-   "도시의 가장 유명한 [랜드마크]다"
+   "우리는",
+   "방문했다",
+   "모든 유명한 [랜드마크들]을",
+   "파리의"
   ],
   "set": "daily",
   "rank": 553,
@@ -908,12 +925,13 @@
   "w": "tour guide",
   "pos": "n.",
   "ko": "여행 가이드",
-  "ex": "Our tour guide spoke very good Korean.",
-  "exKo": "우리 가이드는 한국어를 아주 잘했다.",
+  "ex": "The tour guides wear yellow hats.",
+  "f": "tour guides",
+  "exKo": "여행 가이드들은 노란 모자를 쓴다.",
   "order": [
-   "우리 [여행 가이드]는",
-   "말했다",
-   "아주 좋은 한국어를"
+   "[여행 가이드들]은",
+   "쓴다",
+   "노란 모자를"
   ],
   "set": "daily",
   "rank": 554,
@@ -993,13 +1011,13 @@
   "w": "entrance",
   "pos": "n.",
   "ko": "입구",
-  "ex": "I'll wait for you at the main entrance.",
-  "exKo": "정문 입구에서 기다릴게.",
+  "ex": "The museum has two entrances.",
+  "f": "entrances",
+  "exKo": "그 박물관은 입구가 두 개 있다.",
   "order": [
-   "나는",
-   "기다릴게",
-   "너를",
-   "정문 [입구]에서"
+   "그 박물관은",
+   "가지고 있다",
+   "[입구] 두 개를"
   ],
   "set": "daily",
   "rank": 559,
@@ -1027,12 +1045,14 @@
   "w": "suitcase",
   "pos": "n.",
   "ko": "여행 가방; 캐리어",
-  "ex": "My suitcase is too heavy to lift.",
-  "exKo": "내 캐리어가 너무 무거워서 들 수가 없다.",
+  "ex": "We packed two suitcases for the trip.",
+  "f": "suitcases",
+  "exKo": "우리는 여행 가방 두 개를 쌌다.",
   "order": [
-   "내 [여행 가방]은",
-   "너무 무겁다",
-   "들기에"
+   "우리는",
+   "쌌다",
+   "[여행 가방] 두 개를",
+   "그 여행을 위해"
   ],
   "set": "daily",
   "rank": 561,
@@ -1044,13 +1064,14 @@
   "w": "unpack",
   "pos": "v.",
   "ko": "(짐을) 풀다",
-  "ex": "I was too tired to unpack last night.",
-  "exKo": "어젯밤엔 너무 피곤해서 짐을 못 풀었다.",
+  "ex": "I still haven't unpacked my suitcase.",
+  "f": "unpacked",
+  "exKo": "나는 아직 여행 가방을 풀지 않았다.",
   "order": [
    "나는",
-   "너무 피곤했다",
-   "[짐을 풀기]에는",
-   "어젯밤"
+   "아직",
+   "[풀지] 않았다",
+   "내 여행 가방을"
   ],
   "set": "daily",
   "rank": 562,
@@ -1096,14 +1117,13 @@
   "w": "locker",
   "pos": "n.",
   "ko": "보관함; 사물함",
-  "ex": "We left our bags in a locker at the station.",
-  "exKo": "우리는 역 보관함에 가방을 맡겼다.",
+  "ex": "The lockers at the station are all full.",
+  "f": "lockers",
+  "exKo": "역의 보관함이 모두 찼다.",
   "order": [
-   "우리는",
-   "두었다",
-   "우리 가방을",
-   "[보관함]에",
-   "역의"
+   "[보관함들]은",
+   "역의",
+   "모두 찼다"
   ],
   "set": "daily",
   "rank": 565,
@@ -1184,12 +1204,13 @@
   "w": "time zone",
   "pos": "n.",
   "ko": "시간대",
-  "ex": "Our clients are in a different time zone.",
-  "exKo": "우리 고객들은 다른 시간대에 있다.",
+  "ex": "Russia has eleven time zones.",
+  "f": "time zones",
+  "exKo": "러시아에는 시간대가 11개 있다.",
   "order": [
-   "우리 고객들은",
-   "있다",
-   "다른 [시간대]에"
+   "러시아는",
+   "가지고 있다",
+   "열한 개의 [시간대]를"
   ],
   "set": "daily",
   "rank": 570,
@@ -1301,13 +1322,13 @@
   "w": "single room",
   "pos": "n.",
   "ko": "1인실",
-  "ex": "I'd like to book a single room for two nights.",
-  "exKo": "1인실을 이틀 밤 예약하고 싶어요.",
+  "ex": "The hotel has only ten single rooms.",
+  "f": "single rooms",
+  "exKo": "그 호텔에는 1인실이 열 개뿐이다.",
   "order": [
-   "나는 원한다",
-   "예약하기를",
-   "[1인실]을",
-   "이틀 밤 동안"
+   "그 호텔은",
+   "가지고 있다",
+   "[1인실] 열 개만"
   ],
   "set": "daily",
   "rank": 577,
@@ -1655,13 +1676,13 @@
   "w": "vending machine",
   "pos": "n.",
   "ko": "자판기",
-  "ex": "I got a coffee from the vending machine.",
-  "exKo": "자판기에서 커피를 뽑았다.",
+  "ex": "There are vending machines on every floor.",
+  "f": "vending machines",
+  "exKo": "층마다 자판기가 있다.",
   "order": [
-   "나는",
-   "뽑았다",
-   "커피를",
-   "[자판기]에서"
+   "있다",
+   "[자판기들]이",
+   "모든 층에"
   ],
   "set": "daily",
   "rank": 598,
@@ -1672,13 +1693,13 @@
   "w": "hostel",
   "pos": "n.",
   "ko": "호스텔 (저렴한 숙소)",
-  "ex": "We stayed in a cheap hostel near the station.",
-  "exKo": "우리는 역 근처의 싼 호스텔에 묵었다.",
+  "ex": "There are many cheap hostels near the station.",
+  "f": "hostels",
+  "exKo": "역 근처에 싼 호스텔이 많다.",
   "order": [
-   "우리는",
-   "묵었다",
-   "싼 [호스텔]에",
-   "역 근처의"
+   "있다",
+   "많은 싼 [호스텔들]이",
+   "역 근처에"
   ],
   "set": "daily",
   "rank": 599,
@@ -1776,12 +1797,13 @@
   "w": "bunk bed",
   "pos": "n.",
   "ko": "2층 침대",
-  "ex": "I slept on the top bunk bed.",
-  "exKo": "나는 2층 침대 위 칸에서 잤다.",
+  "ex": "The kids sleep in bunk beds.",
+  "f": "bunk beds",
+  "exKo": "아이들은 2층 침대에서 잔다.",
   "order": [
-   "나는",
-   "잤다",
-   "위쪽 [2층 침대]에서"
+   "아이들은",
+   "잔다",
+   "[2층 침대들]에서"
   ],
   "set": "daily",
   "rank": 605,
@@ -1844,13 +1866,13 @@
   "w": "balcony",
   "pos": "n.",
   "ko": "발코니",
-  "ex": "We had breakfast on the balcony.",
-  "exKo": "우리는 발코니에서 아침을 먹었다.",
+  "ex": "All the rooms have balconies.",
+  "f": "balconies",
+  "exKo": "모든 방에 발코니가 있다.",
   "order": [
-   "우리는",
-   "먹었다",
-   "아침을",
-   "[발코니]에서"
+   "모든 방은",
+   "가지고 있다",
+   "[발코니들]을"
   ],
   "set": "daily",
   "rank": 609,
@@ -1878,13 +1900,13 @@
   "w": "hot spring",
   "pos": "n.",
   "ko": "온천",
-  "ex": "We relaxed in a hot spring in Japan.",
-  "exKo": "우리는 일본에서 온천을 즐기며 쉬었다.",
+  "ex": "Japan is famous for its hot springs.",
+  "f": "hot springs",
+  "exKo": "일본은 온천으로 유명하다.",
   "order": [
-   "우리는",
-   "쉬었다",
-   "[온천]에서",
-   "일본에서"
+   "일본은",
+   "유명하다",
+   "그것의 [온천들]로"
   ],
   "set": "daily",
   "rank": 611,
@@ -1944,12 +1966,14 @@
   "w": "day trip",
   "pos": "n.",
   "ko": "당일치기 여행",
-  "ex": "Let's take a day trip to the beach.",
-  "exKo": "바다로 당일치기 여행 가자.",
+  "ex": "We took two day trips from Seoul.",
+  "f": "day trips",
+  "exKo": "우리는 서울에서 당일치기 여행을 두 번 했다.",
   "order": [
-   "하자",
-   "[당일치기 여행]을",
-   "해변으로"
+   "우리는",
+   "했다",
+   "[당일치기 여행] 두 번을",
+   "서울에서"
   ],
   "set": "daily",
   "rank": 615,
@@ -2128,13 +2152,13 @@
   "w": "viewpoint",
   "pos": "n.",
   "ko": "전망 좋은 곳; 관점",
-  "ex": "There is a viewpoint at the top of the hill.",
-  "exKo": "언덕 꼭대기에 전망대가 있다.",
+  "ex": "There are three viewpoints along the trail.",
+  "f": "viewpoints",
+  "exKo": "산책로를 따라 전망 좋은 곳이 세 곳 있다.",
   "order": [
    "있다",
-   "[전망 좋은 곳]이",
-   "꼭대기에",
-   "언덕의"
+   "[전망 좋은 곳] 세 곳이",
+   "산책로를 따라"
   ],
   "set": "daily",
   "rank": 626,
@@ -2178,12 +2202,13 @@
   "w": "night market",
   "pos": "n.",
   "ko": "야시장",
-  "ex": "The night market opens at six.",
-  "exKo": "야시장은 6시에 연다.",
+  "ex": "Taiwan is famous for its night markets.",
+  "f": "night markets",
+  "exKo": "대만은 야시장으로 유명하다.",
   "order": [
-   "[야시장]은",
-   "연다",
-   "6시에"
+   "대만은",
+   "유명하다",
+   "그것의 [야시장들]로"
   ],
   "set": "daily",
   "rank": 629,
@@ -2281,14 +2306,14 @@
   "w": "waterfall",
   "pos": "n.",
   "ko": "폭포",
-  "ex": "We hiked for an hour to see the waterfall.",
-  "exKo": "폭포를 보려고 한 시간 동안 걸었다.",
+  "ex": "We saw three waterfalls on the hike.",
+  "f": "waterfalls",
+  "exKo": "우리는 등산하면서 폭포 세 개를 봤다.",
   "order": [
    "우리는",
-   "걸었다",
-   "한 시간 동안",
-   "보려고",
-   "[폭포]를"
+   "봤다",
+   "[폭포] 세 개를",
+   "등산에서"
   ],
   "set": "daily",
   "rank": 635,
@@ -2364,12 +2389,13 @@
   "w": "souvenir shop",
   "pos": "n.",
   "ko": "기념품 가게",
-  "ex": "There's a souvenir shop at the exit.",
-  "exKo": "출구에 기념품 가게가 있다.",
+  "ex": "The street is full of souvenir shops.",
+  "f": "souvenir shops",
+  "exKo": "그 거리는 기념품 가게로 가득하다.",
   "order": [
-   "있다",
-   "[기념품 가게]가",
-   "출구에"
+   "그 거리는",
+   "가득하다",
+   "[기념품 가게들]로"
   ],
   "set": "daily",
   "rank": 640,
@@ -2417,12 +2443,13 @@
   "w": "campsite",
   "pos": "n.",
   "ko": "캠핑장; 야영지",
-  "ex": "The campsite has clean showers.",
-  "exKo": "그 캠핑장에는 깨끗한 샤워장이 있다.",
+  "ex": "All the campsites were full last weekend.",
+  "f": "campsites",
+  "exKo": "지난 주말에는 캠핑장이 모두 꽉 찼다.",
   "order": [
-   "그 [캠핑장]은",
-   "가지고 있다",
-   "깨끗한 샤워장을"
+   "모든 [캠핑장들]이",
+   "꽉 찼다",
+   "지난 주말에"
   ],
   "set": "daily",
   "rank": 643,
@@ -2434,12 +2461,14 @@
   "w": "sleeping bag",
   "pos": "n.",
   "ko": "침낭",
-  "ex": "Bring a warm sleeping bag; it's cold at night.",
-  "exKo": "밤에는 추우니 따뜻한 침낭을 가져와.",
+  "ex": "We need two sleeping bags for the trip.",
+  "f": "sleeping bags",
+  "exKo": "여행에 침낭 두 개가 필요하다.",
   "order": [
-   "가져와",
-   "따뜻한 [침낭]을",
-   "밤에는 춥다"
+   "우리는",
+   "필요하다",
+   "[침낭] 두 개가",
+   "여행을 위해"
   ],
   "set": "daily",
   "rank": 644,
@@ -2481,12 +2510,13 @@
   "w": "terminal",
   "pos": "n.",
   "ko": "(공항) 터미널; 종점",
-  "ex": "Our flight leaves from Terminal 2.",
-  "exKo": "우리 비행기는 제2터미널에서 출발한다.",
+  "ex": "Incheon Airport has two terminals.",
+  "f": "terminals",
+  "exKo": "인천공항에는 터미널이 두 개 있다.",
   "order": [
-   "우리 비행기는",
-   "떠난다",
-   "제2[터미널]에서"
+   "인천공항은",
+   "가지고 있다",
+   "[터미널] 두 개를"
   ],
   "set": "daily",
   "rank": 647,
@@ -2514,13 +2544,14 @@
   "w": "kiosk",
   "pos": "n.",
   "ko": "무인 단말기; 키오스크",
-  "ex": "You can print your boarding pass at the kiosk.",
-  "exKo": "키오스크에서 탑승권을 출력할 수 있다.",
+  "ex": "Most fast-food places now have kiosks.",
+  "f": "kiosks",
+  "exKo": "요즘 대부분의 패스트푸드점에는 키오스크가 있다.",
   "order": [
-   "당신은",
-   "출력할 수 있다",
-   "당신의 탑승권을",
-   "[키오스크]에서"
+   "대부분의 패스트푸드점은",
+   "이제",
+   "가지고 있다",
+   "[키오스크들]을"
   ],
   "set": "daily",
   "rank": 649,
@@ -2839,14 +2870,14 @@
   "w": "upgrade",
   "pos": "n. / v.",
   "ko": "업그레이드(하다); 좌석 승급",
-  "ex": "They gave us a free upgrade to business class.",
-  "exKo": "그들이 비즈니스석으로 무료 업그레이드를 해 줬다.",
+  "ex": "We were upgraded to business class for free.",
+  "f": "upgraded",
+  "exKo": "우리는 무료로 비즈니스석으로 업그레이드되었다.",
   "order": [
-   "그들은",
-   "줬다",
-   "우리에게",
-   "무료 [업그레이드]를",
-   "비즈니스석으로"
+   "우리는",
+   "[업그레이드되었다]",
+   "비즈니스석으로",
+   "무료로"
   ],
   "set": "daily",
   "rank": 669,
@@ -2936,12 +2967,14 @@
   "w": "flight attendant",
   "pos": "n.",
   "ko": "승무원",
-  "ex": "Ask the flight attendant for a blanket.",
-  "exKo": "승무원에게 담요를 달라고 해.",
+  "ex": "The flight attendants served drinks after takeoff.",
+  "f": "flight attendants",
+  "exKo": "승무원들이 이륙 후 음료를 나눠 줬다.",
   "order": [
-   "요청해",
-   "[승무원]에게",
-   "담요를"
+   "[승무원들]이",
+   "나눠 줬다",
+   "음료를",
+   "이륙 후에"
   ],
   "set": "daily",
   "rank": 675,
@@ -3050,11 +3083,13 @@
   "w": "carsick",
   "pos": "adj.",
   "ko": "차멀미가 난",
-  "ex": "My son gets carsick on long drives.",
-  "exKo": "아들은 장거리 운전 때 차멀미를 한다.",
+  "ex": "My son suffers from carsickness on long drives.",
+  "f": "carsickness",
+  "exKo": "내 아들은 장거리 운전에서 차멀미를 한다.",
   "order": [
    "내 아들은",
-   "[차멀미]를 한다",
+   "겪는다",
+   "[차멀미]를",
    "긴 운전에서"
   ],
   "set": "daily",
@@ -3066,16 +3101,18 @@
   "w": "seasick",
   "pos": "adj.",
   "ko": "뱃멀미가 난",
-  "ex": "I got seasick on the ferry.",
-  "exKo": "페리에서 뱃멀미를 했다.",
+  "ex": "Ginger helps with seasickness.",
+  "f": "seasickness",
+  "exKo": "생강은 뱃멀미에 도움이 된다.",
   "order": [
-   "나는",
-   "[뱃멀미]를 했다",
-   "페리에서"
+   "생강은",
+   "도움이 된다",
+   "[뱃멀미]에"
   ],
   "set": "daily",
   "rank": 683,
-  "tag": "travel"
+  "tag": "travel",
+  "note": "-ness: 상태 명사"
  },
  {
   "id": "dl0684",
@@ -3267,12 +3304,13 @@
   "w": "shuttle bus",
   "pos": "n.",
   "ko": "셔틀버스",
-  "ex": "A free shuttle bus runs to the hotel.",
-  "exKo": "호텔까지 무료 셔틀버스가 다닌다.",
+  "ex": "Shuttle buses run every 20 minutes.",
+  "f": "shuttle buses",
+  "exKo": "셔틀버스는 20분마다 다닌다.",
   "order": [
-   "무료 [셔틀버스]가",
+   "[셔틀버스들]은",
    "다닌다",
-   "호텔까지"
+   "20분마다"
   ],
   "set": "daily",
   "rank": 695,
@@ -3483,13 +3521,13 @@
   "w": "tram",
   "pos": "n.",
   "ko": "트램; 노면 전차",
-  "ex": "You can take the tram to the city center.",
-  "exKo": "트램을 타고 시내로 갈 수 있다.",
+  "ex": "Trams run every five minutes.",
+  "f": "trams",
+  "exKo": "트램은 5분마다 다닌다.",
   "order": [
-   "당신은",
-   "탈 수 있다",
-   "[트램]을",
-   "시내로"
+   "[트램들]은",
+   "다닌다",
+   "5분마다"
   ],
   "set": "daily",
   "rank": 708,
@@ -3533,12 +3571,13 @@
   "w": "escalator",
   "pos": "n.",
   "ko": "에스컬레이터",
-  "ex": "Stand on the right side of the escalator.",
-  "exKo": "에스컬레이터에서는 오른쪽에 서세요.",
+  "ex": "The escalators are not working today.",
+  "f": "escalators",
+  "exKo": "오늘 에스컬레이터가 작동하지 않는다.",
   "order": [
-   "서세요",
-   "오른쪽에",
-   "[에스컬레이터]의"
+   "[에스컬레이터들]이",
+   "작동하지 않는다",
+   "오늘"
   ],
   "set": "daily",
   "rank": 711,
@@ -3582,12 +3621,13 @@
   "w": "rest area",
   "pos": "n.",
   "ko": "휴게소",
-  "ex": "Let's stop at the next rest area for coffee.",
-  "exKo": "다음 휴게소에서 커피 마시러 서자.",
+  "ex": "Korean highway rest areas sell great snacks.",
+  "f": "rest areas",
+  "exKo": "한국 고속도로 휴게소는 맛있는 간식을 판다.",
   "order": [
-   "서자",
-   "다음 [휴게소]에서",
-   "커피를 위해"
+   "한국 고속도로 [휴게소들]은",
+   "판다",
+   "훌륭한 간식을"
   ],
   "set": "daily",
   "rank": 714,
@@ -3633,13 +3673,13 @@
   "w": "speed camera",
   "pos": "n.",
   "ko": "과속 단속 카메라",
-  "ex": "Slow down, there's a speed camera ahead.",
-  "exKo": "속도 줄여, 앞에 단속 카메라 있어.",
+  "ex": "There are many speed cameras on this road.",
+  "f": "speed cameras",
+  "exKo": "이 도로에는 과속 단속 카메라가 많다.",
   "order": [
-   "속도 줄여",
    "있다",
-   "[과속 단속 카메라]가",
-   "앞에"
+   "많은 [과속 단속 카메라들]이",
+   "이 도로에"
   ],
   "set": "daily",
   "rank": 717,
@@ -3668,13 +3708,14 @@
   "w": "parking ticket",
   "pos": "n.",
   "ko": "주차 위반 딱지",
-  "ex": "I got a parking ticket in front of the bank.",
-  "exKo": "은행 앞에서 주차 딱지를 뗐다.",
+  "ex": "He got three parking tickets this month.",
+  "f": "parking tickets",
+  "exKo": "그는 이번 달에 주차 위반 딱지를 세 장 받았다.",
   "order": [
-   "나는",
+   "그는",
    "받았다",
-   "[주차 위반 딱지]를",
-   "은행 앞에서"
+   "[주차 위반 딱지] 세 장을",
+   "이번 달에"
   ],
   "set": "daily",
   "rank": 719,
@@ -3801,11 +3842,13 @@
   "w": "speed bump",
   "pos": "n.",
   "ko": "과속 방지턱",
-  "ex": "Slow down for the speed bump.",
-  "exKo": "과속 방지턱이 있으니 속도를 줄여.",
+  "ex": "There are speed bumps near the school.",
+  "f": "speed bumps",
+  "exKo": "학교 근처에 과속 방지턱이 있다.",
   "order": [
-   "속도를 줄여",
-   "[과속 방지턱] 때문에"
+   "있다",
+   "[과속 방지턱들]이",
+   "학교 근처에"
   ],
   "set": "daily",
   "rank": 727,
@@ -3816,13 +3859,14 @@
   "w": "pothole",
   "pos": "n.",
   "ko": "(도로의) 움푹 팬 곳",
-  "ex": "I hit a big pothole and got a flat tire.",
-  "exKo": "큰 구멍에 빠져서 타이어가 펑크 났다.",
+  "ex": "The road is full of potholes after the rain.",
+  "f": "potholes",
+  "exKo": "비가 온 뒤 도로에 움푹 팬 곳이 가득하다.",
   "order": [
-   "나는",
-   "쳤다",
-   "큰 [움푹 팬 곳]을",
-   "그리고 펑크가 났다"
+   "도로가",
+   "가득하다",
+   "[움푹 팬 곳들]로",
+   "비 온 후에"
   ],
   "set": "daily",
   "rank": 728,
@@ -3833,13 +3877,14 @@
   "w": "flat tire",
   "pos": "n.",
   "ko": "펑크 난 타이어",
-  "ex": "We had a flat tire on the way home.",
-  "exKo": "집에 오는 길에 타이어가 펑크 났다.",
+  "ex": "We had two flat tires on the same day.",
+  "f": "flat tires",
+  "exKo": "우리는 같은 날 타이어 두 개가 펑크 났다.",
   "order": [
    "우리는",
    "가졌다",
-   "[펑크 난 타이어]를",
-   "집으로 오는 길에"
+   "[펑크 난 타이어] 두 개를",
+   "같은 날에"
   ],
   "set": "daily",
   "rank": 729,
@@ -3916,12 +3961,13 @@
   "w": "dent",
   "pos": "n.",
   "ko": "움푹 들어간 곳; 찌그러짐",
-  "ex": "There's a dent in the car door.",
-  "exKo": "차 문이 찌그러져 있다.",
+  "ex": "There are small dents all over the car.",
+  "f": "dents",
+  "exKo": "차 여기저기에 작은 찌그러진 자국이 있다.",
   "order": [
    "있다",
-   "[찌그러진 곳]이",
-   "차 문에"
+   "작은 [찌그러진 곳들]이",
+   "차 여기저기에"
   ],
   "set": "daily",
   "rank": 734,
@@ -4101,29 +4147,33 @@
   "w": "overtake",
   "pos": "v.",
   "ko": "추월하다",
-  "ex": "Don't overtake on a curve.",
-  "exKo": "커브에서 추월하지 마.",
+  "ex": "A truck overtook us on the highway.",
+  "f": "overtook",
+  "exKo": "트럭 한 대가 고속도로에서 우리를 추월했다.",
   "order": [
-   "[추월하지] 마",
-   "커브에서"
+   "트럭 한 대가",
+   "[추월했다]",
+   "우리를",
+   "고속도로에서"
   ],
   "set": "daily",
   "rank": 745,
   "tag": "travel",
-  "note": "pass도 같은 뜻"
+  "note": "overtake의 과거 overtook"
  },
  {
   "id": "dl0746",
   "w": "carpool",
   "pos": "n. / v.",
   "ko": "카풀(하다)",
-  "ex": "I carpool to work with two coworkers.",
-  "exKo": "동료 두 명과 카풀로 출근한다.",
+  "ex": "We've been carpooling to work since March.",
+  "f": "carpooling",
+  "exKo": "우리는 3월부터 카풀로 출근하고 있다.",
   "order": [
-   "나는",
-   "[카풀한다]",
+   "우리는",
+   "[카풀하고] 있다",
    "직장에",
-   "동료 두 명과"
+   "3월부터"
   ],
   "set": "daily",
   "rank": 746,
@@ -4170,13 +4220,14 @@
   "w": "motorcycle",
   "pos": "n.",
   "ko": "오토바이",
-  "ex": "He rides a motorcycle to work.",
-  "exKo": "그는 오토바이를 타고 출근한다.",
+  "ex": "Delivery workers ride motorcycles all day.",
+  "f": "motorcycles",
+  "exKo": "배달원들은 하루 종일 오토바이를 탄다.",
   "order": [
-   "그는",
+   "배달원들은",
    "탄다",
-   "[오토바이]를",
-   "직장으로"
+   "[오토바이들]을",
+   "하루 종일"
   ],
   "set": "daily",
   "rank": 749,
@@ -4188,12 +4239,14 @@
   "w": "helmet",
   "pos": "n.",
   "ko": "헬멧; 안전모",
-  "ex": "Always wear a helmet on a bike.",
-  "exKo": "자전거 탈 때는 늘 헬멧을 써.",
+  "ex": "We bought helmets for the whole family.",
+  "f": "helmets",
+  "exKo": "우리는 온 가족의 헬멧을 샀다.",
   "order": [
-   "항상 써",
-   "[헬멧]을",
-   "자전거에서"
+   "우리는",
+   "샀다",
+   "[헬멧들]을",
+   "온 가족을 위해"
   ],
   "set": "daily",
   "rank": 750,

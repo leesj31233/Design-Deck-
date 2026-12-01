@@ -4,11 +4,12 @@
   "w": "pick up",
   "pos": "phr.v.",
   "ko": "(사람을) 데리러 가다; 집어 들다; (물건을) 찾아오다",
-  "ex": "I'll pick up the kids from school at four.",
-  "exKo": "내가 4시에 학교에서 아이들을 데려올게.",
+  "ex": "I picked up the kids from school at four.",
+  "f": "picked up",
+  "exKo": "4시에 학교에서 아이들을 데려왔다.",
   "order": [
-   "내가",
-   "[데리러 갈게]",
+   "나는",
+   "[데리러 갔다]",
    "아이들을",
    "학교에서",
    "4시에"
@@ -23,31 +24,32 @@
   "w": "find out",
   "pos": "phr.v.",
   "ko": "알아내다; (사실을) 알게 되다",
-  "ex": "Can you find out when the parts will arrive?",
-  "exKo": "부품이 언제 도착하는지 알아봐 줄 수 있어요?",
+  "ex": "I found out the parts will arrive on Monday.",
+  "f": "found out",
+  "exKo": "부품이 월요일에 도착한다는 걸 알아냈다.",
   "order": [
-   "당신이",
-   "[알아봐] 줄 수 있나요",
-   "언제",
-   "부품이",
-   "도착할지"
+   "나는",
+   "[알아냈다]",
+   "부품이 월요일에 도착한다는 것을"
   ],
   "set": "phrasal",
   "rank": 2,
-  "tag": "find"
+  "tag": "find",
+  "note": "find-found-found"
  },
  {
   "id": "pv0003",
   "w": "figure out",
   "pos": "phr.v.",
   "ko": "알아내다; 이해하다; 해결하다",
-  "ex": "We need to figure out why the pump stopped.",
-  "exKo": "펌프가 왜 멈췄는지 알아내야 해요.",
+  "ex": "We finally figured out why the pump stopped.",
+  "f": "figured out",
+  "exKo": "우리는 마침내 펌프가 왜 멈췄는지 알아냈다.",
   "order": [
    "우리는",
-   "[알아내야] 한다",
-   "왜",
-   "펌프가 멈췄는지"
+   "마침내",
+   "[알아냈다]",
+   "왜 펌프가 멈췄는지"
   ],
   "set": "phrasal",
   "rank": 3,
@@ -59,14 +61,14 @@
   "w": "get up",
   "pos": "phr.v.",
   "ko": "(잠자리에서) 일어나다; 일어서다",
-  "ex": "I usually get up at six on weekdays.",
-  "exKo": "나는 평일에 보통 6시에 일어난다.",
+  "ex": "I got up late this morning.",
+  "f": "got up",
+  "exKo": "오늘 아침에 늦게 일어났다.",
   "order": [
    "나는",
-   "보통",
-   "[일어난다]",
-   "6시에",
-   "평일에"
+   "[일어났다]",
+   "늦게",
+   "오늘 아침"
   ],
   "set": "phrasal",
   "rank": 4,
@@ -97,10 +99,12 @@
   "w": "turn on",
   "pos": "phr.v.",
   "ko": "(전기·기계를) 켜다",
-  "ex": "Please turn on the lights in the meeting room.",
-  "exKo": "회의실 불 좀 켜 주세요.",
+  "ex": "Who turned on the lights in the meeting room?",
+  "f": "turned on",
+  "exKo": "누가 회의실 불을 켰어요?",
   "order": [
-   "[켜] 주세요",
+   "누가",
+   "[켰어요]",
    "불을",
    "회의실의"
   ],
@@ -114,12 +118,14 @@
   "w": "turn off",
   "pos": "phr.v.",
   "ko": "(전기·기계를) 끄다",
-  "ex": "Don't forget to turn off the computer.",
-  "exKo": "컴퓨터 끄는 거 잊지 마세요.",
+  "ex": "I turned off the computer before leaving.",
+  "f": "turned off",
+  "exKo": "나는 나가기 전에 컴퓨터를 껐다.",
   "order": [
-   "잊지 마세요",
-   "[끄는 것을]",
-   "컴퓨터를"
+   "나는",
+   "[껐다]",
+   "컴퓨터를",
+   "나가기 전에"
   ],
   "set": "phrasal",
   "rank": 7,
@@ -131,31 +137,37 @@
   "w": "come back",
   "pos": "phr.v.",
   "ko": "돌아오다; 다시 오다",
-  "ex": "I'll come back after lunch.",
-  "exKo": "점심 먹고 다시 올게요.",
+  "ex": "He came back after lunch.",
+  "f": "came back",
+  "exKo": "그는 점심 후에 돌아왔다.",
   "order": [
-   "나는",
-   "[돌아올게요]",
+   "그는",
+   "[돌아왔다]",
    "점심 후에"
   ],
   "set": "phrasal",
   "rank": 8,
-  "tag": "come"
+  "tag": "come",
+  "note": "come-came-come"
  },
  {
   "id": "pv0009",
   "w": "go back",
   "pos": "phr.v.",
   "ko": "돌아가다; 되돌아가다",
-  "ex": "Let's go back to the first slide.",
-  "exKo": "첫 번째 슬라이드로 돌아가 봅시다.",
+  "ex": "She went back to Korea last year.",
+  "f": "went back",
+  "exKo": "그녀는 작년에 한국으로 돌아갔다.",
   "order": [
-   "[돌아갑시다]",
-   "첫 번째 슬라이드로"
+   "그녀는",
+   "[돌아갔다]",
+   "한국으로",
+   "작년에"
   ],
   "set": "phrasal",
   "rank": 9,
-  "tag": "go"
+  "tag": "go",
+  "note": "go-went-gone"
  },
  {
   "id": "pv0010",
@@ -180,12 +192,13 @@
   "w": "look at",
   "pos": "phr.v.",
   "ko": "보다; 살펴보다; 검토하다",
-  "ex": "Could you look at this drawing for me?",
-  "exKo": "이 도면 좀 봐 주시겠어요?",
+  "ex": "Everyone was looking at the drawing.",
+  "f": "looking at",
+  "exKo": "모두가 그 도면을 보고 있었다.",
   "order": [
-   "[봐] 주시겠어요",
-   "이 도면을",
-   "나를 위해"
+   "모두가",
+   "[보고 있었다]",
+   "그 도면을"
   ],
   "set": "phrasal",
   "rank": 11,
@@ -196,12 +209,14 @@
   "w": "check out",
   "pos": "phr.v.",
   "ko": "확인하다; (호텔에서) 체크아웃하다; (책을) 빌리다",
-  "ex": "Check out this new coffee shop near the office.",
-  "exKo": "사무실 근처 이 새 커피숍 한번 가 봐.",
+  "ex": "We checked out of the hotel at ten.",
+  "f": "checked out",
+  "exKo": "우리는 10시에 호텔에서 체크아웃했다.",
   "order": [
-   "[한번 가 봐]",
-   "이 새 커피숍을",
-   "사무실 근처의"
+   "우리는",
+   "[체크아웃했다]",
+   "호텔에서",
+   "10시에"
   ],
   "set": "phrasal",
   "rank": 12,
@@ -248,12 +263,14 @@
   "w": "fill out",
   "pos": "phr.v.",
   "ko": "(서류를) 작성하다; 기입하다",
-  "ex": "Please fill out this form and sign it.",
-  "exKo": "이 양식을 작성하고 서명해 주세요.",
+  "ex": "I've already filled out the form.",
+  "f": "filled out",
+  "exKo": "나는 이미 그 양식을 작성했다.",
   "order": [
-   "[작성해] 주세요",
-   "이 양식을",
-   "그리고 서명해 주세요"
+   "나는",
+   "이미",
+   "[작성했다]",
+   "그 양식을"
   ],
   "set": "phrasal",
   "rank": 15,
@@ -265,11 +282,12 @@
   "w": "set up",
   "pos": "phr.v.",
   "ko": "설치하다; 설정하다; (회의를) 잡다",
-  "ex": "Can you set up a meeting with the vendor?",
-  "exKo": "업체와 회의 좀 잡아 줄래요?",
+  "ex": "She is setting up a meeting with the vendor.",
+  "f": "setting up",
+  "exKo": "그녀가 업체와의 회의를 잡고 있다.",
   "order": [
-   "당신이",
-   "[잡아] 줄래요",
+   "그녀는",
+   "[잡고 있다]",
    "회의를",
    "업체와"
   ],
@@ -301,11 +319,14 @@
   "w": "give up",
   "pos": "phr.v.",
   "ko": "포기하다; (습관을) 끊다",
-  "ex": "Don't give up. You're almost there.",
-  "exKo": "포기하지 마. 거의 다 왔어.",
+  "ex": "He gave up smoking last year.",
+  "f": "gave up",
+  "exKo": "그는 작년에 담배를 끊었다.",
   "order": [
-   "[포기하지] 마",
-   "너는 거의 다 왔어"
+   "그는",
+   "[포기했다]",
+   "흡연을",
+   "작년에"
   ],
   "set": "phrasal",
   "rank": 18,
@@ -317,12 +338,13 @@
   "w": "put on",
   "pos": "phr.v.",
   "ko": "(옷을) 입다; (화장을) 하다; (체중이) 늘다",
-  "ex": "Put on your safety glasses before you go in.",
-  "exKo": "들어가기 전에 보안경을 쓰세요.",
+  "ex": "He is putting on his safety glasses.",
+  "f": "putting on",
+  "exKo": "그는 보안경을 쓰고 있다.",
   "order": [
-   "[쓰세요]",
-   "보안경을",
-   "들어가기 전에"
+   "그는",
+   "[쓰고 있다]",
+   "그의 보안경을"
   ],
   "set": "phrasal",
   "rank": 19,
@@ -369,14 +391,14 @@
   "w": "get back to",
   "pos": "phr.v.",
   "ko": "나중에 다시 연락하다; (일로) 돌아가다",
-  "ex": "I'll get back to you with the price tomorrow.",
-  "exKo": "내일 가격 알려 드릴게요.",
+  "ex": "Sorry for not getting back to you sooner.",
+  "f": "getting back to",
+  "exKo": "더 빨리 연락드리지 못해서 죄송해요.",
   "order": [
-   "제가",
-   "[다시 연락드릴게요]",
+   "미안해요",
+   "[다시 연락드리지] 못해서",
    "당신에게",
-   "가격과 함께",
-   "내일"
+   "더 빨리"
   ],
   "set": "phrasal",
   "rank": 22,
@@ -406,13 +428,13 @@
   "w": "look forward to",
   "pos": "phr.v.",
   "ko": "~을 기대하다; 고대하다",
-  "ex": "I look forward to working with you.",
-  "exKo": "함께 일하게 되기를 기대합니다.",
+  "ex": "I'm looking forward to the holidays.",
+  "f": "looking forward to",
+  "exKo": "나는 휴가를 기대하고 있다.",
   "order": [
-   "저는",
-   "[기대합니다]",
-   "일하는 것을",
-   "당신과 함께"
+   "나는",
+   "[기대하고 있다]",
+   "휴가를"
   ],
   "set": "phrasal",
   "rank": 24,
@@ -424,10 +446,11 @@
   "w": "work out",
   "pos": "phr.v.",
   "ko": "운동하다; (일이) 잘 풀리다; 해결하다",
-  "ex": "I work out at the gym three times a week.",
-  "exKo": "나는 일주일에 세 번 헬스장에서 운동해.",
+  "ex": "She works out at the gym three times a week.",
+  "f": "works out",
+  "exKo": "그녀는 일주일에 세 번 헬스장에서 운동한다.",
   "order": [
-   "나는",
+   "그녀는",
    "[운동한다]",
    "헬스장에서",
    "일주일에 세 번"
@@ -459,11 +482,14 @@
   "w": "calm down",
   "pos": "phr.v.",
   "ko": "진정하다; 진정시키다",
-  "ex": "Calm down and tell me what happened.",
-  "exKo": "진정하고 무슨 일인지 말해 봐.",
+  "ex": "He finally calmed down and told me what happened.",
+  "f": "calmed down",
+  "exKo": "그는 마침내 진정하고 무슨 일이 있었는지 말해 주었다.",
   "order": [
-   "[진정하고]",
-   "말해 봐",
+   "그는",
+   "마침내",
+   "[진정했다]",
+   "그리고 말했다",
    "나에게",
    "무슨 일이 있었는지"
   ],
@@ -476,12 +502,13 @@
   "w": "slow down",
   "pos": "phr.v.",
   "ko": "속도를 줄이다; 천천히 하다",
-  "ex": "Please slow down. You're driving too fast.",
-  "exKo": "속도 좀 줄여. 너무 빨리 달리고 있어.",
+  "ex": "The bus slowed down near the school.",
+  "f": "slowed down",
+  "exKo": "버스가 학교 근처에서 속도를 줄였다.",
   "order": [
-   "[속도 좀 줄여]",
-   "너는 운전하고 있다",
-   "너무 빨리"
+   "버스가",
+   "[속도를 줄였다]",
+   "학교 근처에서"
   ],
   "set": "phrasal",
   "rank": 28,
@@ -510,11 +537,13 @@
   "w": "come in",
   "pos": "phr.v.",
   "ko": "들어오다; (물건이) 들어오다",
-  "ex": "Come in and have a seat.",
-  "exKo": "들어와서 앉으세요.",
+  "ex": "He came in and sat down.",
+  "f": "came in",
+  "exKo": "그는 들어와서 앉았다.",
   "order": [
+   "그는",
    "[들어와서]",
-   "앉으세요"
+   "앉았다"
   ],
   "set": "phrasal",
   "rank": 30,
@@ -525,14 +554,14 @@
   "w": "go out",
   "pos": "phr.v.",
   "ko": "외출하다; (불이) 꺼지다; 사귀다",
-  "ex": "Do you want to go out for dinner tonight?",
-  "exKo": "오늘 저녁 먹으러 나갈래?",
+  "ex": "We went out for dinner last night.",
+  "f": "went out",
+  "exKo": "우리는 어젯밤 저녁 먹으러 나갔다.",
   "order": [
-   "너는",
-   "원하니",
-   "[나가기를]",
+   "우리는",
+   "[나갔다]",
    "저녁 먹으러",
-   "오늘 밤"
+   "어젯밤"
   ],
   "set": "phrasal",
   "rank": 31,
@@ -544,17 +573,18 @@
   "w": "sit down",
   "pos": "phr.v.",
   "ko": "앉다",
-  "ex": "Please sit down. The meeting will start soon.",
-  "exKo": "앉으세요. 회의가 곧 시작됩니다.",
+  "ex": "Everyone sat down when the meeting started.",
+  "f": "sat down",
+  "exKo": "회의가 시작되자 모두 자리에 앉았다.",
   "order": [
-   "[앉으세요]",
-   "회의가",
-   "시작할 것이다",
-   "곧"
+   "모두가",
+   "[앉았다]",
+   "회의가 시작되었을 때"
   ],
   "set": "phrasal",
   "rank": 32,
-  "tag": "sit"
+  "tag": "sit",
+  "note": "sit-sat-sat"
  },
  {
   "id": "pv0033",
@@ -577,10 +607,11 @@
   "w": "get along with",
   "pos": "phr.v.",
   "ko": "~와 잘 지내다; 사이좋게 지내다",
-  "ex": "I get along with all my coworkers.",
-  "exKo": "나는 동료들 모두와 잘 지낸다.",
+  "ex": "She gets along with all her coworkers.",
+  "f": "gets along with",
+  "exKo": "그녀는 모든 동료들과 잘 지낸다.",
   "order": [
-   "나는",
+   "그녀는",
    "[잘 지낸다]",
    "모든 동료들과"
   ],
@@ -594,30 +625,33 @@
   "w": "deal with",
   "pos": "phr.v.",
   "ko": "(문제를) 처리하다; 다루다; 상대하다",
-  "ex": "I'll deal with this problem first.",
-  "exKo": "이 문제부터 처리할게요.",
+  "ex": "I dealt with the problem this morning.",
+  "f": "dealt with",
+  "exKo": "나는 오늘 아침에 그 문제를 처리했다.",
   "order": [
-   "제가",
-   "[처리할게요]",
-   "이 문제를",
-   "먼저"
+   "나는",
+   "[처리했다]",
+   "그 문제를",
+   "오늘 아침"
   ],
   "set": "phrasal",
   "rank": 35,
-  "tag": "deal"
+  "tag": "deal",
+  "note": "deal-dealt-dealt"
  },
  {
   "id": "pv0036",
   "w": "take care of",
   "pos": "phr.v.",
   "ko": "돌보다; 처리하다",
-  "ex": "Don't worry, I'll take care of it.",
-  "exKo": "걱정 마세요, 제가 처리할게요.",
+  "ex": "My sister is taking care of our dog this week.",
+  "f": "taking care of",
+  "exKo": "이번 주에는 여동생이 우리 개를 돌보고 있다.",
   "order": [
-   "걱정 마세요",
-   "제가",
-   "[처리할게요]",
-   "그것을"
+   "내 여동생이",
+   "[돌보고 있다]",
+   "우리 개를",
+   "이번 주에"
   ],
   "set": "phrasal",
   "rank": 36,
@@ -646,11 +680,13 @@
   "w": "put off",
   "pos": "phr.v.",
   "ko": "미루다; 연기하다",
-  "ex": "Don't put off going to the doctor.",
-  "exKo": "병원 가는 거 미루지 마.",
+  "ex": "Stop putting off your homework.",
+  "f": "putting off",
+  "exKo": "숙제 좀 그만 미뤄.",
   "order": [
-   "[미루지] 마",
-   "병원에 가는 것을"
+   "그만해",
+   "[미루는 것을]",
+   "네 숙제를"
   ],
   "set": "phrasal",
   "rank": 38,
@@ -681,11 +717,13 @@
   "w": "show up",
   "pos": "phr.v.",
   "ko": "나타나다; (약속 장소에) 오다",
-  "ex": "He didn't show up for the meeting.",
-  "exKo": "그는 회의에 나타나지 않았다.",
+  "ex": "He showed up late for the meeting.",
+  "f": "showed up",
+  "exKo": "그는 회의에 늦게 나타났다.",
   "order": [
    "그는",
-   "[나타나지] 않았다",
+   "[나타났다]",
+   "늦게",
    "회의에"
   ],
   "set": "phrasal",
@@ -698,13 +736,13 @@
   "w": "turn up",
   "pos": "phr.v.",
   "ko": "(소리를) 키우다; 나타나다",
-  "ex": "Can you turn up the volume a little?",
-  "exKo": "볼륨 좀 키워 줄래요?",
+  "ex": "Someone turned up the music.",
+  "f": "turned up",
+  "exKo": "누군가 음악 소리를 키웠다.",
   "order": [
-   "당신이",
-   "[키워] 줄래요",
-   "볼륨을",
-   "조금"
+   "누군가",
+   "[키웠다]",
+   "음악 소리를"
   ],
   "set": "phrasal",
   "rank": 41,
@@ -733,13 +771,14 @@
   "w": "get in",
   "pos": "phr.v.",
   "ko": "(차에) 타다; 들어가다; 도착하다",
-  "ex": "Get in the car. I'll drive you home.",
-  "exKo": "차에 타. 집까지 태워 줄게.",
+  "ex": "We got in the car and drove home.",
+  "f": "got in",
+  "exKo": "우리는 차에 타고 집으로 갔다.",
   "order": [
-   "[타]",
+   "우리는",
+   "[탔다]",
    "차에",
-   "내가 태워 줄게",
-   "집까지"
+   "그리고 집으로 운전했다"
   ],
   "set": "phrasal",
   "rank": 43,
@@ -786,11 +825,13 @@
   "w": "get off",
   "pos": "phr.v.",
   "ko": "(버스·기차에서) 내리다; 퇴근하다",
-  "ex": "Get off at the next stop.",
-  "exKo": "다음 정류장에서 내리세요.",
+  "ex": "I got off at the wrong stop.",
+  "f": "got off",
+  "exKo": "나는 엉뚱한 정류장에서 내렸다.",
   "order": [
-   "[내리세요]",
-   "다음 정류장에서"
+   "나는",
+   "[내렸다]",
+   "잘못된 정류장에서"
   ],
   "set": "phrasal",
   "rank": 46,
@@ -875,12 +916,14 @@
   "w": "carry on",
   "pos": "phr.v.",
   "ko": "계속하다",
-  "ex": "Carry on with your work. I'll wait.",
-  "exKo": "하던 일 계속하세요. 기다릴게요.",
+  "ex": "They carried on working after lunch.",
+  "f": "carried on",
+  "exKo": "그들은 점심 후에 계속 일했다.",
   "order": [
-   "[계속하세요]",
-   "당신의 일을",
-   "저는 기다릴게요"
+   "그들은",
+   "[계속했다]",
+   "일하는 것을",
+   "점심 후에"
   ],
   "set": "phrasal",
   "rank": 51,
@@ -910,11 +953,13 @@
   "w": "keep up with",
   "pos": "phr.v.",
   "ko": "(뒤처지지 않고) 따라가다",
-  "ex": "It's hard to keep up with all the emails.",
-  "exKo": "이메일을 다 따라가기가 힘들어요.",
+  "ex": "I'm having trouble keeping up with all the emails.",
+  "f": "keeping up with",
+  "exKo": "이메일을 다 따라가기가 힘들다.",
   "order": [
-   "힘들다",
-   "[따라가기가]",
+   "나는",
+   "어려움을 겪고 있다",
+   "[따라가는 데]",
    "모든 이메일을"
   ],
   "set": "phrasal",
@@ -926,12 +971,14 @@
   "w": "catch up",
   "pos": "phr.v.",
   "ko": "따라잡다; (밀린 것을) 만회하다; 근황을 나누다",
-  "ex": "Let's catch up over coffee next week.",
-  "exKo": "다음 주에 커피 마시면서 그동안 얘기 나눠요.",
+  "ex": "We caught up over coffee last week.",
+  "f": "caught up",
+  "exKo": "지난주에 커피 마시며 근황을 나눴다.",
   "order": [
-   "[근황을 나눠요]",
+   "우리는",
+   "[근황을 나눴다]",
    "커피 마시며",
-   "다음 주에"
+   "지난주에"
   ],
   "set": "phrasal",
   "rank": 54,
@@ -943,13 +990,14 @@
   "w": "follow up",
   "pos": "phr.v.",
   "ko": "후속 조치를 하다; 다시 확인하다",
-  "ex": "I'll follow up with the supplier tomorrow.",
-  "exKo": "내일 공급업체에 다시 확인할게요.",
+  "ex": "I followed up with the supplier yesterday.",
+  "f": "followed up",
+  "exKo": "어제 공급업체에 다시 확인했다.",
   "order": [
-   "제가",
-   "[다시 확인할게요]",
+   "나는",
+   "[다시 확인했다]",
    "공급업체와",
-   "내일"
+   "어제"
   ],
   "set": "phrasal",
   "rank": 55,
@@ -961,13 +1009,13 @@
   "w": "back up",
   "pos": "phr.v.",
   "ko": "백업하다; 지지하다; 후진하다",
-  "ex": "Always back up your files before the update.",
-  "exKo": "업데이트 전에 항상 파일을 백업하세요.",
+  "ex": "Have you backed up your files?",
+  "f": "backed up",
+  "exKo": "파일 백업했어요?",
   "order": [
-   "항상",
-   "[백업하세요]",
-   "당신의 파일을",
-   "업데이트 전에"
+   "당신은",
+   "[백업했어요]",
+   "당신의 파일을"
   ],
   "set": "phrasal",
   "rank": 56,
@@ -997,12 +1045,12 @@
   "w": "shut down",
   "pos": "phr.v.",
   "ko": "(기계를) 끄다; (공장 등을) 폐쇄하다",
-  "ex": "We shut down the line for maintenance.",
-  "exKo": "정비를 위해 라인을 세웠다.",
+  "ex": "The plant is shutting down for maintenance.",
+  "f": "shutting down",
+  "exKo": "공장이 정비를 위해 가동을 멈추는 중이다.",
   "order": [
-   "우리는",
-   "[세웠다]",
-   "라인을",
+   "공장이",
+   "[가동을 멈추는 중이다]",
    "정비를 위해"
   ],
   "set": "phrasal",
@@ -1014,12 +1062,13 @@
   "w": "log out",
   "pos": "phr.v.",
   "ko": "로그아웃하다",
-  "ex": "Please log out when you leave your desk.",
-  "exKo": "자리를 비울 때는 로그아웃해 주세요.",
+  "ex": "I logged out and went home.",
+  "f": "logged out",
+  "exKo": "나는 로그아웃하고 집에 갔다.",
   "order": [
-   "[로그아웃해] 주세요",
-   "떠날 때",
-   "당신의 자리를"
+   "나는",
+   "[로그아웃했다]",
+   "그리고 집에 갔다"
   ],
   "set": "phrasal",
   "rank": 59,
@@ -1030,28 +1079,32 @@
   "w": "write down",
   "pos": "phr.v.",
   "ko": "적다; 받아 적다",
-  "ex": "Let me write down your phone number.",
-  "exKo": "전화번호 좀 적을게요.",
+  "ex": "I wrote down your phone number.",
+  "f": "wrote down",
+  "exKo": "당신 전화번호를 적어 두었어요.",
   "order": [
-   "제가",
-   "[적을게요]",
+   "나는",
+   "[적었다]",
    "당신의 전화번호를"
   ],
   "set": "phrasal",
   "rank": 60,
-  "tag": "write"
+  "tag": "write",
+  "note": "write-wrote-written"
  },
  {
   "id": "pv0061",
   "w": "hand in",
   "pos": "phr.v.",
   "ko": "제출하다",
-  "ex": "Please hand in your report by Friday.",
-  "exKo": "금요일까지 보고서를 제출해 주세요.",
+  "ex": "I handed in my report on Friday.",
+  "f": "handed in",
+  "exKo": "나는 금요일에 보고서를 제출했다.",
   "order": [
-   "[제출해] 주세요",
-   "당신의 보고서를",
-   "금요일까지"
+   "나는",
+   "[제출했다]",
+   "내 보고서를",
+   "금요일에"
   ],
   "set": "phrasal",
   "rank": 61,
@@ -1063,11 +1116,12 @@
   "w": "hand out",
   "pos": "phr.v.",
   "ko": "나누어 주다; 배포하다",
-  "ex": "I'll hand out the copies before the meeting.",
-  "exKo": "회의 전에 복사본을 나눠 드릴게요.",
+  "ex": "She handed out the copies before the meeting.",
+  "f": "handed out",
+  "exKo": "그녀가 회의 전에 복사본을 나눠 주었다.",
   "order": [
-   "제가",
-   "[나눠 드릴게요]",
+   "그녀는",
+   "[나눠 주었다]",
    "복사본을",
    "회의 전에"
   ],
@@ -1081,13 +1135,14 @@
   "w": "take out",
   "pos": "phr.v.",
   "ko": "꺼내다; (음식을) 포장해 가다; (쓰레기를) 내다 놓다",
-  "ex": "Can you take out the trash tonight?",
-  "exKo": "오늘 밤에 쓰레기 좀 내다 놓아 줄래?",
+  "ex": "I already took out the trash.",
+  "f": "took out",
+  "exKo": "쓰레기는 내가 벌써 내다 놓았어.",
   "order": [
-   "네가",
-   "[내다 놓아] 줄래",
-   "쓰레기를",
-   "오늘 밤"
+   "나는",
+   "이미",
+   "[내다 놓았다]",
+   "쓰레기를"
   ],
   "set": "phrasal",
   "rank": 63,
@@ -1099,12 +1154,13 @@
   "w": "put away",
   "pos": "phr.v.",
   "ko": "치우다; 제자리에 두다",
-  "ex": "Please put away the tools after use.",
-  "exKo": "사용 후에는 공구를 제자리에 두세요.",
+  "ex": "He is putting away the tools.",
+  "f": "putting away",
+  "exKo": "그는 공구를 정리하고 있다.",
   "order": [
-   "[제자리에 두세요]",
-   "공구를",
-   "사용 후에"
+   "그는",
+   "[제자리에 두고 있다]",
+   "공구를"
   ],
   "set": "phrasal",
   "rank": 64,
@@ -1115,10 +1171,12 @@
   "w": "clean up",
   "pos": "phr.v.",
   "ko": "청소하다; 치우다",
-  "ex": "Let's clean up the kitchen after dinner.",
-  "exKo": "저녁 먹고 부엌 치우자.",
+  "ex": "We cleaned up the kitchen after dinner.",
+  "f": "cleaned up",
+  "exKo": "우리는 저녁 후에 부엌을 치웠다.",
   "order": [
-   "[치우자]",
+   "우리는",
+   "[치웠다]",
    "부엌을",
    "저녁 후에"
   ],
@@ -1185,10 +1243,12 @@
   "w": "go over",
   "pos": "phr.v.",
   "ko": "검토하다; 살펴보다",
-  "ex": "Let's go over the plan one more time.",
-  "exKo": "계획을 한 번 더 검토해 봅시다.",
+  "ex": "We went over the plan one more time.",
+  "f": "went over",
+  "exKo": "우리는 계획을 한 번 더 검토했다.",
   "order": [
-   "[검토합시다]",
+   "우리는",
+   "[검토했다]",
    "계획을",
    "한 번 더"
   ],
@@ -1220,13 +1280,14 @@
   "w": "look into",
   "pos": "phr.v.",
   "ko": "조사하다; 알아보다",
-  "ex": "I'll look into the problem right away.",
-  "exKo": "바로 그 문제를 알아볼게요.",
+  "ex": "We are looking into the problem now.",
+  "f": "looking into",
+  "exKo": "지금 그 문제를 알아보고 있습니다.",
   "order": [
-   "제가",
-   "[알아볼게요]",
+   "우리는",
+   "[알아보고 있다]",
    "그 문제를",
-   "바로"
+   "지금"
   ],
   "set": "phrasal",
   "rank": 71,
@@ -1274,12 +1335,14 @@
   "w": "turn around",
   "pos": "phr.v.",
   "ko": "돌아서다; 방향을 바꾸다; (상황을) 호전시키다",
-  "ex": "Turn around and go back to the main road.",
-  "exKo": "돌아서 큰길로 돌아가세요.",
+  "ex": "She turned around and smiled at me.",
+  "f": "turned around",
+  "exKo": "그녀는 돌아서서 나에게 미소 지었다.",
   "order": [
-   "[돌아서]",
-   "돌아가세요",
-   "큰길로"
+   "그녀는",
+   "[돌아서서]",
+   "미소 지었다",
+   "나에게"
   ],
   "set": "phrasal",
   "rank": 74,
@@ -1307,28 +1370,31 @@
   "w": "throw away",
   "pos": "phr.v.",
   "ko": "버리다",
-  "ex": "Don't throw away the box yet.",
-  "exKo": "상자 아직 버리지 마.",
+  "ex": "I threw away the old box.",
+  "f": "threw away",
+  "exKo": "나는 그 오래된 상자를 버렸다.",
   "order": [
-   "[버리지] 마",
-   "상자를",
-   "아직"
+   "나는",
+   "[버렸다]",
+   "그 오래된 상자를"
   ],
   "set": "phrasal",
   "rank": 76,
-  "tag": "throw"
+  "tag": "throw",
+  "note": "throw-threw-thrown"
  },
  {
   "id": "pv0077",
   "w": "try on",
   "pos": "phr.v.",
   "ko": "(옷을) 입어 보다",
-  "ex": "Can I try on this jacket?",
-  "exKo": "이 재킷 입어 봐도 돼요?",
+  "ex": "She tried on three jackets.",
+  "f": "tried on",
+  "exKo": "그녀는 재킷을 세 벌 입어 봤다.",
   "order": [
-   "제가",
-   "[입어 봐도] 되나요",
-   "이 재킷을"
+   "그녀는",
+   "[입어 봤다]",
+   "재킷 세 벌을"
   ],
   "set": "phrasal",
   "rank": 77,
@@ -1339,12 +1405,13 @@
   "w": "fill up",
   "pos": "phr.v.",
   "ko": "가득 채우다; (기름을) 넣다",
-  "ex": "I need to fill up the car before the trip.",
-  "exKo": "여행 전에 차에 기름을 가득 넣어야 해.",
+  "ex": "I filled up the car before the trip.",
+  "f": "filled up",
+  "exKo": "나는 여행 전에 차에 기름을 가득 넣었다.",
   "order": [
    "나는",
-   "[가득 넣어야] 한다",
-   "차에",
+   "[가득 채웠다]",
+   "차를",
    "여행 전에"
   ],
   "set": "phrasal",
@@ -1356,12 +1423,14 @@
   "w": "get together",
   "pos": "phr.v.",
   "ko": "모이다; 만나다",
-  "ex": "Let's get together for dinner this weekend.",
-  "exKo": "이번 주말에 저녁 먹게 모이자.",
+  "ex": "We got together for dinner last weekend.",
+  "f": "got together",
+  "exKo": "우리는 지난 주말에 저녁 먹으러 모였다.",
   "order": [
-   "[모이자]",
+   "우리는",
+   "[모였다]",
    "저녁 먹으러",
-   "이번 주말에"
+   "지난 주말에"
   ],
   "set": "phrasal",
   "rank": 79,
@@ -1423,47 +1492,51 @@
   "w": "take over",
   "pos": "phr.v.",
   "ko": "인수하다; (업무를) 넘겨받다",
-  "ex": "Mr. Kim will take over my work next month.",
-  "exKo": "다음 달에 김 과장님이 제 업무를 넘겨받으세요.",
+  "ex": "Mr. Kim took over my work last month.",
+  "f": "took over",
+  "exKo": "김 과장님이 지난달에 내 업무를 넘겨받았다.",
   "order": [
    "김 과장님이",
-   "[넘겨받을 것이다]",
+   "[넘겨받았다]",
    "내 업무를",
-   "다음 달에"
+   "지난달에"
   ],
   "set": "phrasal",
   "rank": 83,
-  "tag": "take"
+  "tag": "take",
+  "note": "take-took-taken"
  },
  {
   "id": "pv0084",
   "w": "take on",
   "pos": "phr.v.",
   "ko": "(일을) 맡다; (사람을) 고용하다",
-  "ex": "I can't take on any more projects now.",
-  "exKo": "지금은 프로젝트를 더 맡을 수 없어요.",
+  "ex": "She has taken on too many projects.",
+  "f": "taken on",
+  "exKo": "그녀는 프로젝트를 너무 많이 맡았다.",
   "order": [
-   "나는",
-   "[맡을] 수 없다",
-   "더 이상의 프로젝트를",
-   "지금"
+   "그녀는",
+   "[맡았다]",
+   "너무 많은 프로젝트를"
   ],
   "set": "phrasal",
   "rank": 84,
-  "tag": "take"
+  "tag": "take",
+  "note": "have + 과거분사 taken"
  },
  {
   "id": "pv0085",
   "w": "pass on",
   "pos": "phr.v.",
   "ko": "전달하다; (병을) 옮기다",
-  "ex": "Can you pass on this message to your boss?",
-  "exKo": "이 메시지를 상사분께 전해 주시겠어요?",
+  "ex": "I passed on your message to my boss.",
+  "f": "passed on",
+  "exKo": "당신 메시지를 상사에게 전했어요.",
   "order": [
-   "당신이",
-   "[전해] 주시겠어요",
-   "이 메시지를",
-   "당신의 상사에게"
+   "나는",
+   "[전했다]",
+   "당신의 메시지를",
+   "내 상사에게"
   ],
   "set": "phrasal",
   "rank": 85,
@@ -1492,13 +1565,14 @@
   "w": "mix up",
   "pos": "phr.v.",
   "ko": "혼동하다; 뒤섞다",
-  "ex": "I always mix up their names.",
-  "exKo": "나는 항상 그들의 이름을 헷갈린다.",
+  "ex": "I mixed up their names again.",
+  "f": "mixed up",
+  "exKo": "나는 또 그들의 이름을 헷갈렸다.",
   "order": [
    "나는",
-   "항상",
-   "[헷갈린다]",
-   "그들의 이름을"
+   "[헷갈렸다]",
+   "그들의 이름을",
+   "또"
   ],
   "set": "phrasal",
   "rank": 87,
@@ -1563,12 +1637,12 @@
   "w": "plug in",
   "pos": "phr.v.",
   "ko": "(플러그를) 꽂다",
-  "ex": "Did you plug in the charger?",
-  "exKo": "충전기 꽂았어?",
+  "ex": "Is the charger plugged in?",
+  "f": "plugged in",
+  "exKo": "충전기 꽂혀 있어요?",
   "order": [
-   "너는",
-   "[꽂았니]",
-   "충전기를"
+   "충전기가",
+   "[꽂혀] 있나요"
   ],
   "set": "phrasal",
   "rank": 91,
@@ -1580,10 +1654,12 @@
   "w": "print out",
   "pos": "phr.v.",
   "ko": "출력하다; 인쇄하다",
-  "ex": "Please print out two copies of the contract.",
-  "exKo": "계약서 두 부 출력해 주세요.",
+  "ex": "I printed out two copies of the contract.",
+  "f": "printed out",
+  "exKo": "나는 계약서를 두 부 출력했다.",
   "order": [
-   "[출력해] 주세요",
+   "나는",
+   "[출력했다]",
    "두 부를",
    "계약서의"
   ],
@@ -1633,13 +1709,14 @@
   "w": "get over",
   "pos": "phr.v.",
   "ko": "(병·충격에서) 회복하다; 극복하다",
-  "ex": "It took me a week to get over the cold.",
-  "exKo": "감기가 낫는 데 일주일 걸렸다.",
+  "ex": "She finally got over her cold.",
+  "f": "got over",
+  "exKo": "그녀는 마침내 감기가 나았다.",
   "order": [
-   "걸렸다",
-   "나에게 일주일이",
-   "[낫는 데]",
-   "감기에서"
+   "그녀는",
+   "마침내",
+   "[나았다]",
+   "그녀의 감기에서"
   ],
   "set": "phrasal",
   "rank": 95,
@@ -1686,10 +1763,11 @@
   "w": "rely on",
   "pos": "phr.v.",
   "ko": "의지하다; 믿다",
-  "ex": "We rely on this supplier for most parts.",
-  "exKo": "우리는 대부분의 부품을 이 공급업체에 의존한다.",
+  "ex": "Our plant relies on this supplier for most parts.",
+  "f": "relies on",
+  "exKo": "우리 공장은 대부분의 부품을 이 공급업체에 의존한다.",
   "order": [
-   "우리는",
+   "우리 공장은",
    "[의존한다]",
    "이 공급업체에",
    "대부분의 부품을 위해"
@@ -1722,11 +1800,12 @@
   "w": "wait for",
   "pos": "phr.v.",
   "ko": "기다리다",
-  "ex": "I'll wait for you in the lobby.",
-  "exKo": "로비에서 기다릴게요.",
+  "ex": "I waited for you in the lobby.",
+  "f": "waited for",
+  "exKo": "로비에서 당신을 기다렸어요.",
   "order": [
-   "제가",
-   "[기다릴게요]",
+   "나는",
+   "[기다렸다]",
    "당신을",
    "로비에서"
   ],
@@ -1739,13 +1818,14 @@
   "w": "ask for",
   "pos": "phr.v.",
   "ko": "요청하다; 달라고 하다",
-  "ex": "You can ask for help anytime.",
-  "exKo": "언제든 도움을 요청해도 돼요.",
+  "ex": "He asked for help with the report.",
+  "f": "asked for",
+  "exKo": "그는 보고서 일로 도움을 요청했다.",
   "order": [
-   "당신은",
-   "[요청해도] 된다",
+   "그는",
+   "[요청했다]",
    "도움을",
-   "언제든"
+   "보고서에 대해"
   ],
   "set": "phrasal",
   "rank": 101,
@@ -1773,16 +1853,18 @@
   "w": "think over",
   "pos": "phr.v.",
   "ko": "곰곰이 생각하다; 숙고하다",
-  "ex": "Let me think over your offer.",
-  "exKo": "제안을 좀 생각해 볼게요.",
+  "ex": "I've thought over your offer.",
+  "f": "thought over",
+  "exKo": "당신의 제안을 곰곰이 생각해 봤어요.",
   "order": [
-   "제가",
-   "[생각해 볼게요]",
+   "나는",
+   "[곰곰이 생각해 봤다]",
    "당신의 제안을"
   ],
   "set": "phrasal",
   "rank": 103,
-  "tag": "think"
+  "tag": "think",
+  "note": "think-thought-thought"
  },
  {
   "id": "pv0104",
@@ -1808,12 +1890,14 @@
   "w": "check on",
   "pos": "phr.v.",
   "ko": "(상태를) 확인하다; 살피다",
-  "ex": "Can you check on the oven temperature?",
-  "exKo": "오븐 온도 좀 확인해 줄래요?",
+  "ex": "The nurse checks on the patients every hour.",
+  "f": "checks on",
+  "exKo": "간호사는 매시간 환자들을 살핀다.",
   "order": [
-   "당신이",
-   "[확인해] 줄래요",
-   "오븐 온도를"
+   "간호사는",
+   "[확인한다]",
+   "환자들을",
+   "매시간"
   ],
   "set": "phrasal",
   "rank": 105,
@@ -1824,12 +1908,13 @@
   "w": "fill in",
   "pos": "phr.v.",
   "ko": "(빈칸을) 채우다; 대신하다; 알려 주다",
-  "ex": "Fill in your name and date here.",
-  "exKo": "여기에 이름과 날짜를 적으세요.",
+  "ex": "I filled in my name and the date.",
+  "f": "filled in",
+  "exKo": "나는 이름과 날짜를 적었다.",
   "order": [
-   "[적으세요]",
-   "당신의 이름과 날짜를",
-   "여기에"
+   "나는",
+   "[적었다]",
+   "내 이름과 날짜를"
   ],
   "set": "phrasal",
   "rank": 106,
@@ -1841,11 +1926,12 @@
   "w": "fill in for",
   "pos": "phr.v.",
   "ko": "(남의 일을) 대신하다",
-  "ex": "Can you fill in for me at the meeting?",
-  "exKo": "회의에 저 대신 들어가 줄 수 있어요?",
+  "ex": "Jane is filling in for me at the meeting.",
+  "f": "filling in for",
+  "exKo": "제인이 회의에 나 대신 들어가 있다.",
   "order": [
-   "당신이",
-   "[대신 들어가] 줄 수 있나요",
+   "제인이",
+   "[대신 들어가는 중이다]",
    "나를",
    "회의에"
   ],
@@ -1858,12 +1944,13 @@
   "w": "get rid of",
   "pos": "phr.v.",
   "ko": "없애다; 처리하다; 버리다",
-  "ex": "We need to get rid of these old boxes.",
-  "exKo": "이 오래된 상자들을 치워야 해.",
+  "ex": "We got rid of the old boxes.",
+  "f": "got rid of",
+  "exKo": "우리는 오래된 상자들을 치워 버렸다.",
   "order": [
    "우리는",
-   "[없애야] 한다",
-   "이 오래된 상자들을"
+   "[없앴다]",
+   "그 오래된 상자들을"
   ],
   "set": "phrasal",
   "rank": 108,
@@ -1874,13 +1961,13 @@
   "w": "get ready",
   "pos": "phr.v.",
   "ko": "준비하다",
-  "ex": "I need ten minutes to get ready.",
-  "exKo": "준비하는 데 10분 필요해.",
+  "ex": "The kids are getting ready for school.",
+  "f": "getting ready",
+  "exKo": "아이들이 학교 갈 준비를 하고 있다.",
   "order": [
-   "나는",
-   "필요하다",
-   "10분이",
-   "[준비하는 데]"
+   "아이들이",
+   "[준비하고 있다]",
+   "학교를 위해"
   ],
   "set": "phrasal",
   "rank": 109,
@@ -1910,13 +1997,13 @@
   "w": "get through",
   "pos": "phr.v.",
   "ko": "(어려움을) 헤쳐 나가다; 끝내다; (전화가) 연결되다",
-  "ex": "We'll get through this busy week together.",
-  "exKo": "이 바쁜 한 주를 같이 이겨 낼 거예요.",
+  "ex": "We got through a very busy week.",
+  "f": "got through",
+  "exKo": "우리는 아주 바쁜 한 주를 잘 버텨 냈다.",
   "order": [
    "우리는",
-   "[이겨 낼 것이다]",
-   "이 바쁜 주를",
-   "함께"
+   "[이겨 냈다]",
+   "아주 바쁜 한 주를"
   ],
   "set": "phrasal",
   "rank": 111,
@@ -1928,13 +2015,14 @@
   "w": "get to",
   "pos": "phr.v.",
   "ko": "~에 도착하다; ~하게 되다",
-  "ex": "How do I get to the train station?",
-  "exKo": "기차역에 어떻게 가요?",
+  "ex": "We got to the station at eight.",
+  "f": "got to",
+  "exKo": "우리는 8시에 역에 도착했다.",
   "order": [
-   "어떻게",
-   "내가",
-   "[가나요]",
-   "기차역에"
+   "우리는",
+   "[도착했다]",
+   "역에",
+   "8시에"
   ],
   "set": "phrasal",
   "rank": 112,
@@ -1963,13 +2051,14 @@
   "w": "get away",
   "pos": "phr.v.",
   "ko": "떠나다; 벗어나다; 휴가 가다",
-  "ex": "I want to get away for a few days.",
-  "exKo": "며칠 어디 좀 떠나고 싶어.",
+  "ex": "We got away for a few days last month.",
+  "f": "got away",
+  "exKo": "우리는 지난달에 며칠 동안 떠나 있었다.",
   "order": [
-   "나는",
-   "원한다",
-   "[떠나기를]",
-   "며칠 동안"
+   "우리는",
+   "[떠났다]",
+   "며칠 동안",
+   "지난달에"
   ],
   "set": "phrasal",
   "rank": 114,
@@ -2030,13 +2119,13 @@
   "w": "put together",
   "pos": "phr.v.",
   "ko": "조립하다; (자료를) 모으다; 준비하다",
-  "ex": "I'll put together a short report by Monday.",
-  "exKo": "월요일까지 짧은 보고서를 준비할게요.",
+  "ex": "She is putting together a short report.",
+  "f": "putting together",
+  "exKo": "그녀는 짧은 보고서를 준비하고 있다.",
   "order": [
-   "제가",
-   "[준비할게요]",
-   "짧은 보고서를",
-   "월요일까지"
+   "그녀는",
+   "[준비하고 있다]",
+   "짧은 보고서를"
   ],
   "set": "phrasal",
   "rank": 118,
@@ -2047,13 +2136,14 @@
   "w": "put up with",
   "pos": "phr.v.",
   "ko": "참다; 견디다",
-  "ex": "I can't put up with this noise anymore.",
-  "exKo": "더 이상 이 소음을 못 참겠어.",
+  "ex": "I'm tired of putting up with this noise.",
+  "f": "putting up with",
+  "exKo": "이 소음을 참는 데 지쳤다.",
   "order": [
    "나는",
-   "[참을] 수 없다",
-   "이 소음을",
-   "더 이상"
+   "지쳤다",
+   "[참는 것에]",
+   "이 소음을"
   ],
   "set": "phrasal",
   "rank": 119,
@@ -2065,13 +2155,14 @@
   "w": "put out",
   "pos": "phr.v.",
   "ko": "(불을) 끄다; 내놓다",
-  "ex": "The workers quickly put out the fire.",
-  "exKo": "작업자들이 재빨리 불을 껐다.",
+  "ex": "Firefighters are putting out the fire now.",
+  "f": "putting out",
+  "exKo": "소방관들이 지금 불을 끄고 있다.",
   "order": [
-   "작업자들이",
-   "재빨리",
-   "[껐다]",
-   "불을"
+   "소방관들이",
+   "[끄고 있다]",
+   "불을",
+   "지금"
   ],
   "set": "phrasal",
   "rank": 120,
@@ -2137,29 +2228,32 @@
   "w": "make up for",
   "pos": "phr.v.",
   "ko": "보상하다; 만회하다",
-  "ex": "I'll work late to make up for the lost time.",
-  "exKo": "잃은 시간을 만회하려고 늦게까지 일할게.",
+  "ex": "I made up for the lost time by working late.",
+  "f": "made up for",
+  "exKo": "나는 늦게까지 일해서 잃은 시간을 만회했다.",
   "order": [
    "나는",
-   "늦게까지 일할 것이다",
-   "[만회하기] 위해",
-   "잃은 시간을"
+   "[만회했다]",
+   "잃은 시간을",
+   "늦게까지 일해서"
   ],
   "set": "phrasal",
   "rank": 124,
-  "tag": "make"
+  "tag": "make",
+  "note": "make-made-made"
  },
  {
   "id": "pv0125",
   "w": "come out",
   "pos": "phr.v.",
   "ko": "나오다; 출시되다; 밝혀지다",
-  "ex": "The new model will come out next month.",
-  "exKo": "새 모델이 다음 달에 나와요.",
+  "ex": "The new model came out last month.",
+  "f": "came out",
+  "exKo": "새 모델이 지난달에 나왔다.",
   "order": [
    "새 모델이",
-   "[나올 것이다]",
-   "다음 달에"
+   "[나왔다]",
+   "지난달에"
   ],
   "set": "phrasal",
   "rank": 125,
@@ -2170,12 +2264,12 @@
   "w": "come over",
   "pos": "phr.v.",
   "ko": "(집에) 들르다; 건너오다",
-  "ex": "Do you want to come over for dinner?",
-  "exKo": "저녁 먹으러 우리 집에 올래?",
+  "ex": "My friends came over for dinner.",
+  "f": "came over",
+  "exKo": "친구들이 저녁 먹으러 우리 집에 왔다.",
   "order": [
-   "너는",
-   "원하니",
-   "[우리 집에 오기를]",
+   "내 친구들이",
+   "[우리 집에 왔다]",
    "저녁 먹으러"
   ],
   "set": "phrasal",
@@ -2205,10 +2299,12 @@
   "w": "come by",
   "pos": "phr.v.",
   "ko": "잠깐 들르다; 얻다",
-  "ex": "Come by my office after lunch.",
-  "exKo": "점심 후에 내 사무실에 들러.",
+  "ex": "She came by my office after lunch.",
+  "f": "came by",
+  "exKo": "그녀가 점심 후에 내 사무실에 들렀다.",
   "order": [
-   "[들러]",
+   "그녀가",
+   "[들렀다]",
    "내 사무실에",
    "점심 후에"
   ],
@@ -2239,12 +2335,13 @@
   "w": "go off",
   "pos": "phr.v.",
   "ko": "(알람이) 울리다; 폭발하다; (불이) 꺼지다",
-  "ex": "My alarm didn't go off this morning.",
-  "exKo": "오늘 아침에 알람이 안 울렸어.",
+  "ex": "My alarm went off at six.",
+  "f": "went off",
+  "exKo": "알람이 6시에 울렸다.",
   "order": [
    "내 알람이",
-   "[울리지] 않았다",
-   "오늘 아침에"
+   "[울렸다]",
+   "6시에"
   ],
   "set": "phrasal",
   "rank": 130,
@@ -2255,16 +2352,18 @@
   "w": "go away",
   "pos": "phr.v.",
   "ko": "떠나다; 사라지다",
-  "ex": "The pain will go away in a few days.",
-  "exKo": "통증은 며칠 지나면 사라질 거예요.",
+  "ex": "The pain has finally gone away.",
+  "f": "gone away",
+  "exKo": "통증이 드디어 사라졌다.",
   "order": [
-   "통증은",
-   "[사라질 것이다]",
-   "며칠 후에"
+   "통증이",
+   "마침내",
+   "[사라졌다]"
   ],
   "set": "phrasal",
   "rank": 131,
-  "tag": "go"
+  "tag": "go",
+  "note": "go-went-gone"
  },
  {
   "id": "pv0132",
@@ -2290,12 +2389,13 @@
   "w": "go down",
   "pos": "phr.v.",
   "ko": "내려가다; 떨어지다",
-  "ex": "The temperature will go down tonight.",
-  "exKo": "오늘 밤에 기온이 떨어질 거예요.",
+  "ex": "The temperature went down last night.",
+  "f": "went down",
+  "exKo": "어젯밤 기온이 떨어졌다.",
   "order": [
    "기온이",
-   "[떨어질 것이다]",
-   "오늘 밤"
+   "[떨어졌다]",
+   "어젯밤"
   ],
   "set": "phrasal",
   "rank": 133,
@@ -2324,11 +2424,12 @@
   "w": "go for",
   "pos": "phr.v.",
   "ko": "선택하다; 시도하다; ~하러 가다",
-  "ex": "I'll go for the chicken salad.",
-  "exKo": "저는 치킨 샐러드로 할게요.",
+  "ex": "I went for the chicken salad.",
+  "f": "went for",
+  "exKo": "나는 치킨 샐러드를 골랐다.",
   "order": [
-   "저는",
-   "[고를게요]",
+   "나는",
+   "[골랐다]",
    "치킨 샐러드를"
   ],
   "set": "phrasal",
@@ -2359,11 +2460,12 @@
   "w": "look over",
   "pos": "phr.v.",
   "ko": "훑어보다; 검토하다",
-  "ex": "Can you look over my email before I send it?",
-  "exKo": "보내기 전에 내 이메일 좀 봐 줄래요?",
+  "ex": "My boss looked over my email before I sent it.",
+  "f": "looked over",
+  "exKo": "내가 보내기 전에 상사가 이메일을 검토해 주었다.",
   "order": [
-   "당신이",
-   "[봐] 줄래요",
+   "내 상사가",
+   "[검토했다]",
    "내 이메일을",
    "내가 보내기 전에"
   ],
@@ -2446,12 +2548,13 @@
   "w": "turn in",
   "pos": "phr.v.",
   "ko": "제출하다; 잠자리에 들다",
-  "ex": "Turn in your expense report by Friday.",
-  "exKo": "금요일까지 경비 보고서를 내세요.",
+  "ex": "Have you turned in your expense report?",
+  "f": "turned in",
+  "exKo": "경비 보고서 냈어요?",
   "order": [
-   "[내세요]",
-   "경비 보고서를",
-   "금요일까지"
+   "당신은",
+   "[냈어요]",
+   "경비 보고서를"
   ],
   "set": "phrasal",
   "rank": 142,
@@ -2481,10 +2584,11 @@
   "w": "set aside",
   "pos": "phr.v.",
   "ko": "따로 떼어 두다; (시간·돈을) 마련해 두다",
-  "ex": "I set aside some money every month.",
-  "exKo": "나는 매달 돈을 조금씩 따로 모아 둔다.",
+  "ex": "She sets aside some money every month.",
+  "f": "sets aside",
+  "exKo": "그녀는 매달 돈을 조금씩 따로 떼어 둔다.",
   "order": [
-   "나는",
+   "그녀는",
    "[따로 떼어 둔다]",
    "약간의 돈을",
    "매달"
@@ -2498,14 +2602,14 @@
   "w": "pick out",
   "pos": "phr.v.",
   "ko": "고르다; 골라내다",
-  "ex": "Help me pick out a gift for my wife.",
-  "exKo": "아내 선물 고르는 것 좀 도와줘.",
+  "ex": "My wife picked out this tie for me.",
+  "f": "picked out",
+  "exKo": "아내가 이 넥타이를 골라 주었다.",
   "order": [
-   "도와줘",
-   "내가",
-   "[고르는 것을]",
-   "선물을",
-   "아내를 위한"
+   "내 아내가",
+   "[골랐다]",
+   "이 넥타이를",
+   "나를 위해"
   ],
   "set": "phrasal",
   "rank": 145,
@@ -2533,17 +2637,19 @@
   "w": "give back",
   "pos": "phr.v.",
   "ko": "돌려주다",
-  "ex": "I'll give back your book tomorrow.",
-  "exKo": "내일 책 돌려줄게.",
+  "ex": "He gave back my book yesterday.",
+  "f": "gave back",
+  "exKo": "그는 어제 내 책을 돌려주었다.",
   "order": [
-   "내가",
-   "[돌려줄게]",
-   "네 책을",
-   "내일"
+   "그는",
+   "[돌려주었다]",
+   "내 책을",
+   "어제"
   ],
   "set": "phrasal",
   "rank": 147,
-  "tag": "give"
+  "tag": "give",
+  "note": "give-gave-given"
  },
  {
   "id": "pv0148",
@@ -2693,13 +2799,13 @@
   "w": "keep track of",
   "pos": "phr.v.",
   "ko": "기록하다; 파악하고 있다",
-  "ex": "I use an app to keep track of my spending.",
-  "exKo": "나는 지출을 기록하려고 앱을 쓴다.",
+  "ex": "Are you keeping track of your spending?",
+  "f": "keeping track of",
+  "exKo": "지출을 기록하고 있어요?",
   "order": [
-   "나는",
-   "앱을 쓴다",
-   "[기록하기] 위해",
-   "내 지출을"
+   "당신은",
+   "[기록하고 있어요]",
+   "당신의 지출을"
   ],
   "set": "phrasal",
   "rank": 156,
@@ -2747,13 +2853,14 @@
   "w": "carry out",
   "pos": "phr.v.",
   "ko": "실행하다; 수행하다",
-  "ex": "We will carry out the test next week.",
-  "exKo": "다음 주에 시험을 실시할 겁니다.",
+  "ex": "We carried out the test last week.",
+  "f": "carried out",
+  "exKo": "우리는 지난주에 시험을 실시했다.",
   "order": [
    "우리는",
-   "[실시할 것이다]",
+   "[실시했다]",
    "시험을",
-   "다음 주에"
+   "지난주에"
   ],
   "set": "phrasal",
   "rank": 159,
@@ -2800,13 +2907,14 @@
   "w": "drop by",
   "pos": "phr.v.",
   "ko": "잠깐 들르다",
-  "ex": "Feel free to drop by my desk anytime.",
-  "exKo": "언제든지 제 자리에 들르세요.",
+  "ex": "A friend dropped by my desk this morning.",
+  "f": "dropped by",
+  "exKo": "오늘 아침에 친구가 내 자리에 들렀다.",
   "order": [
-   "편하게",
-   "[들르세요]",
-   "제 자리에",
-   "언제든지"
+   "한 친구가",
+   "[들렀다]",
+   "내 자리에",
+   "오늘 아침"
   ],
   "set": "phrasal",
   "rank": 162,
@@ -2852,11 +2960,13 @@
   "w": "hang up",
   "pos": "phr.v.",
   "ko": "전화를 끊다; (옷을) 걸다",
-  "ex": "Don't hang up. I'm still here.",
-  "exKo": "끊지 마. 아직 여기 있어.",
+  "ex": "She hung up before I could answer.",
+  "f": "hung up",
+  "exKo": "내가 대답하기도 전에 그녀가 전화를 끊었다.",
   "order": [
-   "[끊지] 마",
-   "나는 아직 여기 있다"
+   "그녀는",
+   "[끊었다]",
+   "내가 대답하기 전에"
   ],
   "set": "phrasal",
   "rank": 165,
@@ -2903,13 +3013,13 @@
   "w": "pull over",
   "pos": "phr.v.",
   "ko": "(차를) 길가에 세우다",
-  "ex": "Can you pull over here? I'll get out.",
-  "exKo": "여기 차 좀 세워 줄래요? 내릴게요.",
+  "ex": "The taxi pulled over near the station.",
+  "f": "pulled over",
+  "exKo": "택시가 역 근처에 차를 세웠다.",
   "order": [
-   "당신이",
-   "[차를 세워] 줄래요",
-   "여기에",
-   "내가 내릴게요"
+   "택시가",
+   "[차를 세웠다]",
+   "역 근처에"
   ],
   "set": "phrasal",
   "rank": 168,
@@ -2920,12 +3030,13 @@
   "w": "show off",
   "pos": "phr.v.",
   "ko": "자랑하다; 과시하다",
-  "ex": "He likes to show off his new car.",
-  "exKo": "그는 새 차를 자랑하는 걸 좋아한다.",
+  "ex": "He is always showing off his new car.",
+  "f": "showing off",
+  "exKo": "그는 늘 새 차를 자랑하고 다닌다.",
   "order": [
    "그는",
-   "좋아한다",
-   "[자랑하는 것을]",
+   "항상",
+   "[자랑하고 있다]",
    "그의 새 차를"
   ],
   "set": "phrasal",
@@ -2955,10 +3066,12 @@
   "w": "stick to",
   "pos": "phr.v.",
   "ko": "고수하다; 지키다",
-  "ex": "Let's stick to the original plan.",
-  "exKo": "원래 계획대로 갑시다.",
+  "ex": "We stuck to the original plan.",
+  "f": "stuck to",
+  "exKo": "우리는 원래 계획을 고수했다.",
   "order": [
-   "[고수합시다]",
+   "우리는",
+   "[고수했다]",
    "원래 계획을"
   ],
   "set": "phrasal",
@@ -2990,13 +3103,14 @@
   "w": "try out",
   "pos": "phr.v.",
   "ko": "시험해 보다; 써 보다",
-  "ex": "I want to try out the new software.",
-  "exKo": "새 소프트웨어를 한번 써 보고 싶어.",
+  "ex": "We tried out the new software today.",
+  "f": "tried out",
+  "exKo": "우리는 오늘 새 소프트웨어를 써 봤다.",
   "order": [
-   "나는",
-   "원한다",
-   "[써 보기를]",
-   "새 소프트웨어를"
+   "우리는",
+   "[써 봤다]",
+   "새 소프트웨어를",
+   "오늘"
   ],
   "set": "phrasal",
   "rank": 173,
@@ -3025,11 +3139,12 @@
   "w": "write up",
   "pos": "phr.v.",
   "ko": "(보고서로) 작성하다; 정리하다",
-  "ex": "I'll write up the meeting notes this afternoon.",
-  "exKo": "오늘 오후에 회의록 정리할게요.",
+  "ex": "I wrote up the meeting notes this afternoon.",
+  "f": "wrote up",
+  "exKo": "나는 오늘 오후에 회의록을 정리했다.",
   "order": [
-   "제가",
-   "[정리할게요]",
+   "나는",
+   "[정리했다]",
    "회의록을",
    "오늘 오후"
   ],
@@ -3043,16 +3158,19 @@
   "w": "lie down",
   "pos": "phr.v.",
   "ko": "눕다",
-  "ex": "I need to lie down for a bit.",
-  "exKo": "좀 누워야겠어.",
+  "ex": "She lay down for a bit after lunch.",
+  "f": "lay down",
+  "exKo": "그녀는 점심 후에 잠깐 누웠다.",
   "order": [
-   "나는",
-   "[누워야] 한다",
-   "잠깐"
+   "그녀는",
+   "[누웠다]",
+   "잠깐",
+   "점심 후에"
   ],
   "set": "phrasal",
   "rank": 176,
-  "tag": "lie"
+  "tag": "lie",
+  "note": "lie-lay-lain"
  },
  {
   "id": "pv0177",
@@ -3075,11 +3193,13 @@
   "w": "warm up",
   "pos": "phr.v.",
   "ko": "준비 운동을 하다; 데우다",
-  "ex": "Let's warm up before we run.",
-  "exKo": "달리기 전에 준비 운동 하자.",
+  "ex": "The players are warming up before the game.",
+  "f": "warming up",
+  "exKo": "선수들이 경기 전에 몸을 풀고 있다.",
   "order": [
-   "[준비 운동 하자]",
-   "우리가 달리기 전에"
+   "선수들이",
+   "[준비 운동을 하고 있다]",
+   "경기 전에"
   ],
   "set": "phrasal",
   "rank": 178,
@@ -3091,12 +3211,12 @@
   "w": "dress up",
   "pos": "phr.v.",
   "ko": "차려입다; 분장하다",
-  "ex": "You don't need to dress up for the party.",
-  "exKo": "파티에 차려입고 올 필요 없어.",
+  "ex": "Everyone dressed up for the party.",
+  "f": "dressed up",
+  "exKo": "모두 파티를 위해 차려입었다.",
   "order": [
-   "너는",
-   "필요 없다",
-   "[차려입을]",
+   "모두가",
+   "[차려입었다]",
    "파티를 위해"
   ],
   "set": "phrasal",
@@ -3108,17 +3228,18 @@
   "w": "eat out",
   "pos": "phr.v.",
   "ko": "외식하다",
-  "ex": "We usually eat out on Fridays.",
-  "exKo": "우리는 보통 금요일에 외식한다.",
+  "ex": "We ate out on Friday.",
+  "f": "ate out",
+  "exKo": "우리는 금요일에 외식했다.",
   "order": [
    "우리는",
-   "보통",
-   "[외식한다]",
+   "[외식했다]",
    "금요일에"
   ],
   "set": "phrasal",
   "rank": 180,
-  "tag": "eat"
+  "tag": "eat",
+  "note": "eat-ate-eaten"
  },
  {
   "id": "pv0181",
@@ -3145,12 +3266,12 @@
   "w": "sleep in",
   "pos": "phr.v.",
   "ko": "늦잠 자다",
-  "ex": "I like to sleep in on Sundays.",
-  "exKo": "나는 일요일에 늦잠 자는 게 좋아.",
+  "ex": "I slept in on Sunday.",
+  "f": "slept in",
+  "exKo": "나는 일요일에 늦잠을 잤다.",
   "order": [
    "나는",
-   "좋아한다",
-   "[늦잠 자는 것을]",
+   "[늦잠을 잤다]",
    "일요일에"
   ],
   "set": "phrasal",
@@ -3163,16 +3284,18 @@
   "w": "speed up",
   "pos": "phr.v.",
   "ko": "속도를 높이다; 빨리 진행시키다",
-  "ex": "Can we speed up the delivery?",
-  "exKo": "배송을 좀 빨리 할 수 있을까요?",
+  "ex": "The new machine has sped up production.",
+  "f": "sped up",
+  "exKo": "새 기계 덕분에 생산 속도가 빨라졌다.",
   "order": [
-   "우리가",
-   "[빨리 할] 수 있을까요",
-   "배송을"
+   "새 기계가",
+   "[속도를 높였다]",
+   "생산의"
   ],
   "set": "phrasal",
   "rank": 183,
-  "tag": "speed"
+  "tag": "speed",
+  "note": "speed-sped-sped"
  },
  {
   "id": "pv0184",
@@ -3195,12 +3318,14 @@
   "w": "wrap up",
   "pos": "phr.v.",
   "ko": "마무리하다; 포장하다",
-  "ex": "Let's wrap up the meeting by five.",
-  "exKo": "5시까지 회의를 마무리합시다.",
+  "ex": "We wrapped up the meeting at five.",
+  "f": "wrapped up",
+  "exKo": "우리는 5시에 회의를 마무리했다.",
   "order": [
-   "[마무리합시다]",
+   "우리는",
+   "[마무리했다]",
    "회의를",
-   "5시까지"
+   "5시에"
   ],
   "set": "phrasal",
   "rank": 185,
@@ -3211,13 +3336,13 @@
   "w": "add up",
   "pos": "phr.v.",
   "ko": "합산하다; 앞뒤가 맞다",
-  "ex": "Can you add up these numbers for me?",
-  "exKo": "이 숫자들 좀 더해 줄래요?",
+  "ex": "I added up all the receipts.",
+  "f": "added up",
+  "exKo": "나는 영수증을 전부 합산했다.",
   "order": [
-   "당신이",
-   "[더해] 줄래요",
-   "이 숫자들을",
-   "나를 위해"
+   "나는",
+   "[더했다]",
+   "모든 영수증을"
   ],
   "set": "phrasal",
   "rank": 186,
@@ -3263,12 +3388,13 @@
   "w": "switch off",
   "pos": "phr.v.",
   "ko": "(스위치를) 끄다",
-  "ex": "Switch off the machine before cleaning it.",
-  "exKo": "청소하기 전에 기계를 끄세요.",
+  "ex": "Someone switched off the machine.",
+  "f": "switched off",
+  "exKo": "누군가 그 기계를 껐다.",
   "order": [
-   "[끄세요]",
-   "기계를",
-   "청소하기 전에"
+   "누군가가",
+   "[껐다]",
+   "그 기계를"
   ],
   "set": "phrasal",
   "rank": 189,
@@ -3331,13 +3457,14 @@
   "w": "care about",
   "pos": "phr.v.",
   "ko": "신경 쓰다; 중요하게 여기다",
-  "ex": "I really care about my team.",
-  "exKo": "나는 우리 팀을 정말 아낀다.",
+  "ex": "She really cares about her team.",
+  "f": "cares about",
+  "exKo": "그녀는 자기 팀을 정말 아낀다.",
   "order": [
-   "나는",
+   "그녀는",
    "정말",
    "[아낀다]",
-   "우리 팀을"
+   "그녀의 팀을"
   ],
   "set": "phrasal",
   "rank": 193,
@@ -3382,12 +3509,14 @@
   "w": "reach out",
   "pos": "phr.v.",
   "ko": "연락하다; 손을 내밀다",
-  "ex": "Feel free to reach out if you need help.",
-  "exKo": "도움이 필요하면 편하게 연락하세요.",
+  "ex": "A customer reached out to us yesterday.",
+  "f": "reached out",
+  "exKo": "어제 한 고객이 우리에게 연락해 왔다.",
   "order": [
-   "편하게",
-   "[연락하세요]",
-   "당신이 도움이 필요하면"
+   "한 고객이",
+   "[연락했다]",
+   "우리에게",
+   "어제"
   ],
   "set": "phrasal",
   "rank": 196,
@@ -3416,12 +3545,14 @@
   "w": "brush up on",
   "pos": "phr.v.",
   "ko": "(실력을) 다시 다듬다",
-  "ex": "I need to brush up on my English.",
-  "exKo": "영어 실력을 다시 다듬어야 해.",
+  "ex": "I'm brushing up on my English before the trip.",
+  "f": "brushing up on",
+  "exKo": "여행 전에 영어를 다시 다듬고 있다.",
   "order": [
    "나는",
-   "[다시 다듬어야] 한다",
-   "내 영어를"
+   "[다시 다듬고 있다]",
+   "내 영어를",
+   "여행 전에"
   ],
   "set": "phrasal",
   "rank": 198,
@@ -3432,10 +3563,12 @@
   "w": "hand over",
   "pos": "phr.v.",
   "ko": "넘겨주다; 인계하다",
-  "ex": "Please hand over the keys when you leave.",
-  "exKo": "떠날 때 열쇠를 넘겨주세요.",
+  "ex": "He handed over the keys when he left.",
+  "f": "handed over",
+  "exKo": "그는 떠날 때 열쇠를 넘겨주었다.",
   "order": [
-   "[넘겨주세요]",
+   "그는",
+   "[넘겨주었다]",
    "열쇠를",
    "떠날 때"
   ],
@@ -3449,11 +3582,13 @@
   "w": "fit in",
   "pos": "phr.v.",
   "ko": "어울리다; 적응하다; (일정에) 끼워 넣다",
-  "ex": "It took time to fit in at my new job.",
-  "exKo": "새 직장에 적응하는 데 시간이 걸렸다.",
+  "ex": "He is fitting in well at his new job.",
+  "f": "fitting in",
+  "exKo": "그는 새 직장에 잘 적응하고 있다.",
   "order": [
-   "시간이 걸렸다",
-   "[적응하는 데]",
+   "그는",
+   "[적응하고 있다]",
+   "잘",
    "새 직장에"
   ],
   "set": "phrasal",
