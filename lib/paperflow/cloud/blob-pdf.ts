@@ -35,8 +35,11 @@ export function canonical(pathname: string, entries: [string, string][], operati
   return lines.sort((a, b) => Buffer.compare(Buffer.from(a), Buffer.from(b))).join("\n");
 }
 
-/** The browser sends these with a presigned PUT. */
-export const PUT_HEADERS = { "x-api-version": "12", "x-vercel-blob-access": "private", "x-content-type": "application/pdf", "x-add-random-suffix": "0", "x-allow-overwrite": "1" };
+/**
+ * The browser sends these with a presigned PUT. Random suffix and overwrite travel in the signed query instead:
+ * the Blob API's CORS policy refuses those two headers from a browser.
+ */
+export const PUT_HEADERS = { "x-api-version": "12", "x-vercel-blob-access": "private", "x-content-type": "application/pdf" };
 
 /** A presigned URL for one PDF: GET reads it from the private store, PUT writes it (as a PDF, up to `maxBytes`). */
 export async function blobPresign(operation: "get" | "put", pathname: string, seconds = 600, maxBytes = 52_428_800) {
