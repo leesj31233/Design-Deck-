@@ -38,13 +38,13 @@
   "w": "cashier",
   "pos": "n.",
   "ko": "계산원",
-  "ex": "The cashier gave me the wrong change.",
-  "exKo": "계산원이 거스름돈을 잘못 줬다.",
+  "ex": "The cashiers at this store are always friendly.",
+  "f": "cashiers",
+  "exKo": "이 가게 계산원들은 항상 친절하다.",
   "order": [
-   "[계산원]이",
-   "줬다",
-   "나에게",
-   "잘못된 거스름돈을"
+   "[계산원들]은",
+   "이 가게의",
+   "항상 친절하다"
   ],
   "set": "daily",
   "rank": 1003,
@@ -72,12 +72,13 @@
   "w": "coupon",
   "pos": "n.",
   "ko": "쿠폰; 할인권",
-  "ex": "I have a coupon for 10% off.",
-  "exKo": "10% 할인 쿠폰이 있어요.",
+  "ex": "I have two coupons for 10% off.",
+  "f": "coupons",
+  "exKo": "10% 할인 쿠폰이 두 장 있다.",
   "order": [
    "나는",
-   "있다",
-   "[쿠폰]이",
+   "가지고 있다",
+   "두 장의 [쿠폰들]을",
    "10% 할인의"
   ],
   "set": "daily",
@@ -89,13 +90,14 @@
   "w": "voucher",
   "pos": "n.",
   "ko": "상품권; 쿠폰",
-  "ex": "The hotel gave us a voucher for dinner.",
-  "exKo": "호텔에서 저녁 식사 쿠폰을 줬다.",
+  "ex": "The hotel gave us two vouchers for dinner.",
+  "f": "vouchers",
+  "exKo": "호텔에서 저녁 식사 쿠폰을 두 장 줬다.",
   "order": [
    "호텔이",
    "줬다",
    "우리에게",
-   "[쿠폰]을",
+   "두 장의 [쿠폰들]을",
    "저녁 식사를 위한"
   ],
   "set": "daily",
@@ -107,12 +109,13 @@
   "w": "gift card",
   "pos": "n.",
   "ko": "기프트 카드; 상품권",
-  "ex": "I got a gift card for my birthday.",
-  "exKo": "생일 선물로 기프트 카드를 받았다.",
+  "ex": "I got three gift cards for my birthday.",
+  "f": "gift cards",
+  "exKo": "생일에 기프트 카드를 세 장 받았다.",
   "order": [
    "나는",
    "받았다",
-   "[기프트 카드]를",
+   "세 장의 [기프트 카드들]을",
    "내 생일에"
   ],
   "set": "daily",
@@ -124,11 +127,12 @@
   "w": "price tag",
   "pos": "n.",
   "ko": "가격표",
-  "ex": "Take the price tag off before you give it.",
-  "exKo": "주기 전에 가격표를 떼.",
+  "ex": "Take the price tags off before you give it.",
+  "f": "price tags",
+  "exKo": "주기 전에 가격표들을 떼.",
   "order": [
    "떼",
-   "[가격표]를",
+   "[가격표들]을",
    "네가 주기 전에"
   ],
   "set": "daily",
@@ -140,12 +144,14 @@
   "w": "good deal",
   "pos": "n.",
   "ko": "좋은 거래; 싸게 잘 산 것",
-  "ex": "Fifty dollars for this coat is a good deal.",
-  "exKo": "이 코트를 50달러에 산 건 잘 산 거다.",
+  "ex": "You can find good deals online.",
+  "f": "good deals",
+  "exKo": "온라인에서 좋은 조건의 물건들을 찾을 수 있다.",
   "order": [
-   "50달러는",
-   "이 코트에",
-   "[좋은 거래]다"
+   "너는",
+   "찾을 수 있다",
+   "[좋은 거래들]을",
+   "온라인에서"
   ],
   "set": "daily",
   "rank": 1009,
@@ -207,11 +213,13 @@
   "w": "pricey",
   "pos": "adj.",
   "ko": "값비싼",
-  "ex": "That restaurant is a bit pricey.",
-  "exKo": "그 식당은 좀 비싸다.",
+  "ex": "That restaurant is pricier than this one.",
+  "f": "pricier",
+  "exKo": "그 식당이 여기보다 더 비싸다.",
   "order": [
    "그 식당은",
-   "조금 [비싸다]"
+   "[더 비싸다]",
+   "이곳보다"
   ],
   "set": "daily",
   "rank": 1013,
@@ -240,16 +248,20 @@
   "w": "haggle",
   "pos": "v.",
   "ko": "값을 깎다; 흥정하다",
-  "ex": "You can haggle at the night market.",
-  "exKo": "야시장에서는 값을 깎을 수 있다.",
+  "ex": "I haggled at the night market and got a better price.",
+  "f": "haggled",
+  "exKo": "야시장에서 흥정해서 더 싸게 샀다.",
   "order": [
-   "당신은",
-   "[흥정할] 수 있다",
-   "야시장에서"
+   "나는",
+   "[흥정했다]",
+   "야시장에서",
+   "그리고 얻었다",
+   "더 좋은 가격을"
   ],
   "set": "daily",
   "rank": 1015,
-  "tag": "shopping"
+  "tag": "shopping",
+  "note": "과거형 haggled"
  },
  {
   "id": "dl1016",
@@ -339,28 +351,32 @@
   "w": "restock",
   "pos": "v.",
   "ko": "재입고하다; 다시 채우다",
-  "ex": "When will you restock this item?",
-  "exKo": "이 상품은 언제 재입고되나요?",
+  "ex": "The store restocks this item every Monday.",
+  "f": "restocks",
+  "exKo": "그 가게는 매주 월요일에 이 상품을 재입고한다.",
   "order": [
-   "언제",
-   "당신은 [재입고할] 건가요",
-   "이 상품을"
+   "그 가게는",
+   "[재입고한다]",
+   "이 상품을",
+   "매주 월요일"
   ],
   "set": "daily",
   "rank": 1021,
-  "tag": "shopping"
+  "tag": "shopping",
+  "note": "3인칭 단수 restocks"
  },
  {
   "id": "dl1022",
   "w": "shopping cart",
   "pos": "n.",
   "ko": "쇼핑 카트; 장바구니",
-  "ex": "Put the bags in the shopping cart.",
-  "exKo": "가방들을 쇼핑 카트에 넣어.",
+  "ex": "All the shopping carts are near the entrance.",
+  "f": "shopping carts",
+  "exKo": "쇼핑 카트는 전부 입구 근처에 있다.",
   "order": [
-   "넣어",
-   "가방들을",
-   "[쇼핑 카트]에"
+   "모든 [쇼핑 카트들]이",
+   "있다",
+   "입구 근처에"
   ],
   "set": "daily",
   "rank": 1022,
@@ -388,11 +404,13 @@
   "w": "plastic bag",
   "pos": "n.",
   "ko": "비닐봉지",
-  "ex": "Do you need a plastic bag?",
-  "exKo": "비닐봉지 필요하세요?",
+  "ex": "Plastic bags are ten cents each here.",
+  "f": "Plastic bags",
+  "exKo": "여기서는 비닐봉지가 하나에 10센트다.",
   "order": [
-   "당신은 필요한가요",
-   "[비닐봉지]가"
+   "[비닐봉지들]은",
+   "각각 10센트다",
+   "여기서"
   ],
   "set": "daily",
   "rank": 1024,
@@ -435,27 +453,31 @@
   "w": "salesperson",
   "pos": "n.",
   "ko": "판매원; 영업 사원",
-  "ex": "The salesperson was very friendly.",
-  "exKo": "판매원이 아주 친절했다.",
+  "ex": "The salespeople were very friendly.",
+  "f": "salespeople",
+  "exKo": "판매원들이 아주 친절했다.",
   "order": [
-   "[판매원]은",
+   "[판매원들]은",
    "아주 친절했다"
   ],
   "set": "daily",
   "rank": 1027,
-  "tag": "shopping"
+  "tag": "shopping",
+  "note": "복수형 salespeople"
  },
  {
   "id": "dl1028",
   "w": "regular customer",
   "pos": "n.",
   "ko": "단골손님",
-  "ex": "I'm a regular customer at this café.",
-  "exKo": "나는 이 카페 단골이다.",
+  "ex": "Most of our regular customers live nearby.",
+  "f": "regular customers",
+  "exKo": "우리 단골손님 대부분은 근처에 산다.",
   "order": [
-   "나는",
-   "[단골손님]이다",
-   "이 카페의"
+   "대부분이",
+   "우리 [단골손님들]의",
+   "산다",
+   "근처에"
   ],
   "set": "daily",
   "rank": 1028,
@@ -730,12 +752,13 @@
   "w": "barcode",
   "pos": "n.",
   "ko": "바코드",
-  "ex": "Scan the barcode on the back.",
-  "exKo": "뒷면에 있는 바코드를 찍으세요.",
+  "ex": "Scan the barcodes on the back of each box.",
+  "f": "barcodes",
+  "exKo": "각 상자 뒷면의 바코드를 찍으세요.",
   "order": [
    "찍으세요",
-   "[바코드]를",
-   "뒷면의"
+   "[바코드들]을",
+   "각 상자 뒷면의"
   ],
   "set": "daily",
   "rank": 1045,
@@ -811,11 +834,14 @@
   "w": "knockoff",
   "pos": "n.",
   "ko": "짝퉁; 모조품",
-  "ex": "That bag is a cheap knockoff.",
-  "exKo": "저 가방은 싸구려 짝퉁이다.",
+  "ex": "They sell cheap knockoffs at that market.",
+  "f": "knockoffs",
+  "exKo": "저 시장에서는 싸구려 짝퉁을 판다.",
   "order": [
-   "저 가방은",
-   "싸구려 [짝퉁]이다"
+   "그들은",
+   "판다",
+   "싼 [짝퉁들]을",
+   "저 시장에서"
   ],
   "set": "daily",
   "rank": 1050,
@@ -827,11 +853,14 @@
   "w": "impulse buy",
   "pos": "n.",
   "ko": "충동구매",
-  "ex": "This jacket was an impulse buy.",
-  "exKo": "이 재킷은 충동구매였다.",
+  "ex": "I regret most of my impulse buys.",
+  "f": "impulse buys",
+  "exKo": "충동구매한 것들은 대부분 후회한다.",
   "order": [
-   "이 재킷은",
-   "[충동구매]였다"
+   "나는",
+   "후회한다",
+   "대부분을",
+   "나의 [충동구매들]의"
   ],
   "set": "daily",
   "rank": 1051,
@@ -961,13 +990,15 @@
   "w": "flea market",
   "pos": "n.",
   "ko": "벼룩시장",
-  "ex": "I found this old lamp at a flea market.",
-  "exKo": "벼룩시장에서 이 오래된 램프를 찾았다.",
+  "ex": "I love walking around flea markets on Sundays.",
+  "f": "flea markets",
+  "exKo": "일요일마다 벼룩시장을 돌아다니는 게 정말 좋다.",
   "order": [
    "나는",
-   "찾았다",
-   "이 오래된 램프를",
-   "[벼룩시장]에서"
+   "아주 좋아한다",
+   "돌아다니는 것을",
+   "[벼룩시장들]을",
+   "일요일마다"
   ],
   "set": "daily",
   "rank": 1059,
@@ -1028,11 +1059,12 @@
   "w": "best seller",
   "pos": "n.",
   "ko": "베스트셀러; 가장 잘 팔리는 상품",
-  "ex": "This blue shirt is our best seller.",
-  "exKo": "이 파란 셔츠가 저희 가장 잘 팔리는 상품이에요.",
+  "ex": "These blue shirts are our best sellers.",
+  "f": "best sellers",
+  "exKo": "이 파란 셔츠들이 저희 가장 잘 팔리는 상품이에요.",
   "order": [
-   "이 파란 셔츠가",
-   "우리의 [베스트셀러]다"
+   "이 파란 셔츠들이",
+   "우리의 [베스트셀러들]이다"
   ],
   "set": "daily",
   "rank": 1063,
@@ -1061,12 +1093,14 @@
   "w": "rating",
   "pos": "n.",
   "ko": "평점; 등급",
-  "ex": "This hotel has a rating of 4.5 stars.",
-  "exKo": "이 호텔은 평점이 별 4.5개다.",
+  "ex": "This hotel has great ratings online.",
+  "f": "ratings",
+  "exKo": "이 호텔은 온라인 평점이 아주 좋다.",
   "order": [
    "이 호텔은",
    "가지고 있다",
-   "4.5개 별의 [평점]을"
+   "훌륭한 [평점들]을",
+   "온라인에서"
   ],
   "set": "daily",
   "rank": 1065,
@@ -1093,12 +1127,13 @@
   "w": "shopping mall",
   "pos": "n.",
   "ko": "쇼핑몰",
-  "ex": "Let's meet at the shopping mall at two.",
-  "exKo": "2시에 쇼핑몰에서 만나자.",
+  "ex": "There are two big shopping malls near my house.",
+  "f": "shopping malls",
+  "exKo": "우리 집 근처에 큰 쇼핑몰이 두 개 있다.",
   "order": [
-   "만나자",
-   "[쇼핑몰]에서",
-   "2시에"
+   "있다",
+   "두 개의 큰 [쇼핑몰들]이",
+   "우리 집 근처에"
   ],
   "set": "daily",
   "rank": 1067,
@@ -1125,13 +1160,13 @@
   "w": "department store",
   "pos": "n.",
   "ko": "백화점",
-  "ex": "My wife bought a coat at the department store.",
-  "exKo": "아내가 백화점에서 코트를 샀다.",
+  "ex": "Department stores are crowded before Christmas.",
+  "f": "Department stores",
+  "exKo": "크리스마스 전에는 백화점들이 붐빈다.",
   "order": [
-   "내 아내가",
-   "샀다",
-   "코트를",
-   "[백화점]에서"
+   "[백화점들]은",
+   "붐빈다",
+   "크리스마스 전에"
   ],
   "set": "daily",
   "rank": 1069,
@@ -1142,13 +1177,13 @@
   "w": "convenience store",
   "pos": "n.",
   "ko": "편의점",
-  "ex": "I'll grab some water at the convenience store.",
-  "exKo": "편의점에서 물 좀 사 올게.",
+  "ex": "There are three convenience stores on my street.",
+  "f": "convenience stores",
+  "exKo": "우리 길에 편의점이 세 개 있다.",
   "order": [
-   "나는",
-   "사 올게",
-   "물을",
-   "[편의점]에서"
+   "있다",
+   "세 개의 [편의점들]이",
+   "내 거리에"
   ],
   "set": "daily",
   "rank": 1070,
@@ -1176,10 +1211,11 @@
   "w": "sales clerk",
   "pos": "n.",
   "ko": "점원",
-  "ex": "The sales clerk helped me find my size.",
-  "exKo": "점원이 내 사이즈 찾는 걸 도와줬다.",
+  "ex": "The sales clerks helped me find my size.",
+  "f": "sales clerks",
+  "exKo": "점원들이 내 사이즈 찾는 걸 도와줬다.",
   "order": [
-   "[점원]이",
+   "[점원들]이",
    "도와줬다",
    "나를",
    "내 사이즈를 찾는 걸"
@@ -1359,13 +1395,14 @@
   "w": "postcard",
   "pos": "n.",
   "ko": "엽서",
-  "ex": "I sent my mother a postcard from Paris.",
-  "exKo": "파리에서 엄마에게 엽서를 보냈다.",
+  "ex": "I sent my parents postcards from Paris.",
+  "f": "postcards",
+  "exKo": "파리에서 부모님께 엽서들을 보냈다.",
   "order": [
    "나는",
    "보냈다",
-   "내 엄마에게",
-   "[엽서]를",
+   "내 부모님께",
+   "[엽서들]을",
    "파리에서"
   ],
   "set": "daily",
@@ -1662,13 +1699,14 @@
   "w": "save money",
   "pos": "expr.",
   "ko": "돈을 아끼다; 저축하다",
-  "ex": "We cook at home to save money.",
-  "exKo": "우리는 돈을 아끼려고 집에서 요리한다.",
+  "ex": "We saved money by cooking at home.",
+  "f": "saved money",
+  "exKo": "우리는 집에서 요리해서 돈을 아꼈다.",
   "order": [
    "우리는",
-   "요리한다",
-   "집에서",
-   "[돈을 아끼려고]"
+   "[돈을 아꼈다]",
+   "요리함으로써",
+   "집에서"
   ],
   "set": "daily",
   "rank": 1101,
@@ -1679,12 +1717,14 @@
   "w": "waste money",
   "pos": "expr.",
   "ko": "돈을 낭비하다",
-  "ex": "Don't waste money on things you don't need.",
-  "exKo": "필요 없는 것에 돈을 낭비하지 마.",
+  "ex": "I wasted money on things I didn't need.",
+  "f": "wasted money",
+  "exKo": "필요 없는 것에 돈을 낭비했다.",
   "order": [
-   "[돈을 낭비하지] 마",
+   "나는",
+   "[돈을 낭비했다]",
    "것들에",
-   "네가 필요하지 않은"
+   "내가 필요하지 않았던"
   ],
   "set": "daily",
   "rank": 1102,
@@ -1710,12 +1750,13 @@
   "w": "gas bill",
   "pos": "n.",
   "ko": "가스 요금",
-  "ex": "The gas bill is due next week.",
-  "exKo": "가스 요금은 다음 주까지 내야 한다.",
+  "ex": "Gas bills always go up in winter.",
+  "f": "Gas bills",
+  "exKo": "겨울엔 가스 요금이 항상 오른다.",
   "order": [
-   "[가스 요금]은",
-   "기한이다",
-   "다음 주"
+   "[가스 요금들]은",
+   "항상 오른다",
+   "겨울에"
   ],
   "set": "daily",
   "rank": 1104,
@@ -1759,13 +1800,14 @@
   "w": "real estate agent",
   "pos": "n.",
   "ko": "부동산 중개인",
-  "ex": "The real estate agent showed us three apartments.",
-  "exKo": "부동산 중개인이 아파트 세 곳을 보여 줬다.",
+  "ex": "We talked to three real estate agents last week.",
+  "f": "real estate agents",
+  "exKo": "지난주에 부동산 중개인 세 명과 이야기했다.",
   "order": [
-   "[부동산 중개인]이",
-   "보여 줬다",
-   "우리에게",
-   "세 아파트를"
+   "우리는",
+   "이야기했다",
+   "세 명의 [부동산 중개인들]과",
+   "지난주에"
   ],
   "set": "daily",
   "rank": 1107,
@@ -1776,12 +1818,14 @@
   "w": "subscription",
   "pos": "n.",
   "ko": "구독; 정기 결제",
-  "ex": "I canceled my music subscription.",
-  "exKo": "음악 구독을 취소했다.",
+  "ex": "I have too many subscriptions on my phone.",
+  "f": "subscriptions",
+  "exKo": "내 휴대폰에는 구독이 너무 많다.",
   "order": [
    "나는",
-   "취소했다",
-   "나의 음악 [구독]을"
+   "가지고 있다",
+   "너무 많은 [구독들]을",
+   "내 휴대폰에"
   ],
   "set": "daily",
   "rank": 1108,
@@ -1808,13 +1852,14 @@
   "w": "renew",
   "pos": "v.",
   "ko": "갱신하다; 연장하다",
-  "ex": "I need to renew my passport this year.",
-  "exKo": "올해 여권을 갱신해야 한다.",
+  "ex": "I renewed my passport last month.",
+  "f": "renewed",
+  "exKo": "지난달에 여권을 갱신했다.",
   "order": [
    "나는",
-   "[갱신해야] 한다",
+   "[갱신했다]",
    "내 여권을",
-   "올해"
+   "지난달"
   ],
   "set": "daily",
   "rank": 1110,
@@ -2097,28 +2142,32 @@
   "w": "wireless",
   "pos": "adj.",
   "ko": "무선의",
-  "ex": "Is this mouse wireless or does it need a cable?",
-  "exKo": "이 마우스 무선인가요, 아니면 선이 필요한가요?",
+  "ex": "You can charge this phone wirelessly.",
+  "f": "wirelessly",
+  "exKo": "이 휴대폰은 무선으로 충전할 수 있다.",
   "order": [
-   "이 마우스는",
-   "[무선]인가요",
-   "아니면 선이 필요한가요"
+   "당신은",
+   "충전할 수 있다",
+   "이 휴대폰을",
+   "[무선으로]"
   ],
   "set": "daily",
   "rank": 1127,
-  "tag": "shopping"
+  "tag": "shopping",
+  "note": "-ly 부사: 무선으로"
  },
  {
   "id": "dl1128",
   "w": "smartwatch",
   "pos": "n.",
   "ko": "스마트워치",
-  "ex": "My smartwatch counts my steps.",
-  "exKo": "스마트워치가 내 걸음 수를 센다.",
+  "ex": "Smartwatches can count your steps.",
+  "f": "Smartwatches",
+  "exKo": "스마트워치는 걸음 수를 셀 수 있다.",
   "order": [
-   "나의 [스마트워치]가",
-   "센다",
-   "내 걸음을"
+   "[스마트워치들]은",
+   "셀 수 있다",
+   "너의 걸음을"
   ],
   "set": "daily",
   "rank": 1128,
@@ -2162,11 +2211,12 @@
   "w": "technician",
   "pos": "n.",
   "ko": "기사; 기술자",
-  "ex": "A technician will come to fix the internet.",
-  "exKo": "인터넷 고치러 기사님이 올 것이다.",
+  "ex": "Two technicians came to fix the internet.",
+  "f": "technicians",
+  "exKo": "인터넷을 고치러 기사 두 명이 왔다.",
   "order": [
-   "[기사]가",
-   "올 것이다",
+   "두 명의 [기사들]이",
+   "왔다",
    "고치려고",
    "인터넷을"
   ],
@@ -2179,12 +2229,13 @@
   "w": "spare part",
   "pos": "n.",
   "ko": "예비 부품",
-  "ex": "They have to order a spare part from Japan.",
-  "exKo": "일본에서 예비 부품을 주문해야 한다.",
+  "ex": "They have to order spare parts from Japan.",
+  "f": "spare parts",
+  "exKo": "일본에서 예비 부품들을 주문해야 한다.",
   "order": [
    "그들은",
    "주문해야 한다",
-   "[예비 부품]을",
+   "[예비 부품들]을",
    "일본에서"
   ],
   "set": "daily",
@@ -2196,28 +2247,33 @@
   "w": "repairman",
   "pos": "n.",
   "ko": "수리공",
-  "ex": "The repairman fixed our washing machine.",
-  "exKo": "수리 기사가 세탁기를 고쳐 줬다.",
+  "ex": "The repairmen fixed our washing machine in an hour.",
+  "f": "repairmen",
+  "exKo": "수리 기사들이 한 시간 만에 세탁기를 고쳤다.",
   "order": [
-   "[수리공]이",
+   "[수리공들]이",
    "고쳤다",
-   "우리 세탁기를"
+   "우리 세탁기를",
+   "한 시간 만에"
   ],
   "set": "daily",
   "rank": 1133,
-  "tag": "shopping"
+  "tag": "shopping",
+  "note": "복수형 repairmen"
  },
  {
   "id": "dl1134",
   "w": "size up",
   "pos": "expr.",
   "ko": "한 치수 큰 것으로 사다",
-  "ex": "These shoes are tight; I should size up.",
-  "exKo": "이 신발은 꽉 끼니 한 치수 크게 사야겠다.",
+  "ex": "These shoes were tight, so I sized up.",
+  "f": "sized up",
+  "exKo": "신발이 꽉 껴서 한 치수 크게 샀다.",
   "order": [
    "이 신발은",
-   "꽉 낀다",
-   "나는 [한 치수 크게 사야겠다]"
+   "꽉 꼈다",
+   "그래서 나는",
+   "[한 치수 크게 샀다]"
   ],
   "set": "daily",
   "rank": 1134,
@@ -2294,16 +2350,18 @@
   "w": "baggy",
   "pos": "adj.",
   "ko": "헐렁한",
-  "ex": "These jeans are too baggy for me.",
-  "exKo": "이 청바지는 나한테 너무 헐렁하다.",
+  "ex": "These jeans are baggier than my old ones.",
+  "f": "baggier",
+  "exKo": "이 청바지는 예전 것보다 더 헐렁하다.",
   "order": [
    "이 청바지는",
-   "너무 [헐렁하다]",
-   "나에게"
+   "[더 헐렁하다]",
+   "내 예전 것들보다"
   ],
   "set": "daily",
   "rank": 1139,
-  "tag": "shopping"
+  "tag": "shopping",
+  "note": "비교급 baggier"
  },
  {
   "id": "dl1140",
@@ -2360,10 +2418,11 @@
   "w": "alteration",
   "pos": "n.",
   "ko": "옷 수선",
-  "ex": "The alteration will take three days.",
+  "ex": "The alterations will take three days.",
+  "f": "alterations",
   "exKo": "수선은 3일 걸린다.",
   "order": [
-   "[수선]은",
+   "[수선들]은",
    "걸릴 것이다",
    "3일"
   ],
@@ -2410,32 +2469,37 @@
   "w": "trendy",
   "pos": "adj.",
   "ko": "최신 유행의",
-  "ex": "She always wears trendy clothes.",
-  "exKo": "그녀는 늘 최신 유행 옷을 입는다.",
+  "ex": "She always wears the trendiest clothes.",
+  "f": "trendiest",
+  "exKo": "그녀는 늘 가장 유행하는 옷을 입는다.",
   "order": [
    "그녀는",
    "늘 입는다",
-   "[유행하는] 옷을"
+   "[가장 유행하는] 옷을"
   ],
   "set": "daily",
   "rank": 1146,
-  "tag": "shopping"
+  "tag": "shopping",
+  "note": "최상급 trendiest"
  },
  {
   "id": "dl1147",
   "w": "fashionable",
   "pos": "adj.",
   "ko": "유행하는; 멋진",
-  "ex": "Long coats are fashionable this winter.",
-  "exKo": "이번 겨울엔 롱코트가 유행이다.",
+  "ex": "She is always fashionably dressed.",
+  "f": "fashionably",
+  "exKo": "그녀는 늘 유행에 맞게 차려입는다.",
   "order": [
-   "롱코트가",
-   "[유행이다]",
-   "이번 겨울"
+   "그녀는",
+   "늘",
+   "[유행에 맞게]",
+   "차려입었다"
   ],
   "set": "daily",
   "rank": 1147,
-  "tag": "shopping"
+  "tag": "shopping",
+  "note": "-ly 부사: 유행에 맞게"
  },
  {
   "id": "dl1148",
@@ -2494,13 +2558,14 @@
   "w": "hoodie",
   "pos": "n.",
   "ko": "후드티",
-  "ex": "My son wears a hoodie every day.",
-  "exKo": "아들은 매일 후드티를 입는다.",
+  "ex": "My son has five hoodies in different colors.",
+  "f": "hoodies",
+  "exKo": "아들은 색깔별로 후드티가 다섯 벌 있다.",
   "order": [
    "내 아들은",
-   "입는다",
-   "[후드티]를",
-   "매일"
+   "가지고 있다",
+   "다섯 벌의 [후드티들]을",
+   "다른 색깔로"
   ],
   "set": "daily",
   "rank": 1151,
@@ -2511,12 +2576,14 @@
   "w": "sweater",
   "pos": "n.",
   "ko": "스웨터",
-  "ex": "Take a sweater; it gets cold at night.",
-  "exKo": "밤엔 추워지니 스웨터 챙겨.",
+  "ex": "I packed two warm sweaters for the trip.",
+  "f": "sweaters",
+  "exKo": "여행 가려고 따뜻한 스웨터 두 벌을 쌌다.",
   "order": [
-   "가져가",
-   "[스웨터]를",
-   "밤에 추워진다"
+   "나는",
+   "쌌다",
+   "두 벌의 따뜻한 [스웨터들]을",
+   "여행을 위해"
   ],
   "set": "daily",
   "rank": 1152,
@@ -2631,12 +2698,13 @@
   "w": "blouse",
   "pos": "n.",
   "ko": "블라우스",
-  "ex": "She bought a silk blouse for work.",
-  "exKo": "그녀는 출근용 실크 블라우스를 샀다.",
+  "ex": "She bought two silk blouses for work.",
+  "f": "blouses",
+  "exKo": "그녀는 출근용 실크 블라우스를 두 벌 샀다.",
   "order": [
    "그녀는",
    "샀다",
-   "실크 [블라우스]를",
+   "두 벌의 실크 [블라우스들]을",
    "직장용으로"
   ],
   "set": "daily",
@@ -2648,12 +2716,13 @@
   "w": "turtleneck",
   "pos": "n.",
   "ko": "터틀넥; 목폴라",
-  "ex": "I wear a turtleneck when it's cold.",
-  "exKo": "추울 때 목폴라를 입는다.",
+  "ex": "I wear turtlenecks when it's cold.",
+  "f": "turtlenecks",
+  "exKo": "추울 때는 목폴라를 입는다.",
   "order": [
    "나는",
    "입는다",
-   "[목폴라]를",
+   "[목폴라들]을",
    "추울 때"
   ],
   "set": "daily",
@@ -3107,10 +3176,11 @@
   "w": "shoelace",
   "pos": "n.",
   "ko": "신발 끈",
-  "ex": "Your shoelace is untied; be careful.",
+  "ex": "Your shoelaces are untied; be careful.",
+  "f": "shoelaces",
   "exKo": "신발 끈 풀렸어, 조심해.",
   "order": [
-   "너의 [신발 끈]이",
+   "너의 [신발 끈들]이",
    "풀렸다",
    "조심해"
   ],
@@ -3142,12 +3212,13 @@
   "w": "baseball cap",
   "pos": "n.",
   "ko": "야구 모자",
-  "ex": "He always wears a baseball cap.",
-  "exKo": "그는 늘 야구 모자를 쓴다.",
+  "ex": "He has a lot of baseball caps.",
+  "f": "baseball caps",
+  "exKo": "그는 야구 모자가 많다.",
   "order": [
    "그는",
-   "늘 쓴다",
-   "[야구 모자]를"
+   "가지고 있다",
+   "많은 [야구 모자들]을"
   ],
   "set": "daily",
   "rank": 1189,
@@ -3311,12 +3382,14 @@
   "w": "backpack",
   "pos": "n.",
   "ko": "배낭; 백팩",
-  "ex": "My laptop fits in my backpack.",
-  "exKo": "노트북이 내 백팩에 들어간다.",
+  "ex": "The students left their backpacks in the classroom.",
+  "f": "backpacks",
+  "exKo": "학생들이 교실에 가방을 두고 갔다.",
   "order": [
-   "내 노트북이",
-   "들어간다",
-   "나의 [백팩]에"
+   "학생들은",
+   "두고 갔다",
+   "그들의 [백팩들]을",
+   "교실에"
   ],
   "set": "daily",
   "rank": 1199,
@@ -3327,13 +3400,14 @@
   "w": "necklace",
   "pos": "n.",
   "ko": "목걸이",
-  "ex": "He gave his wife a gold necklace.",
-  "exKo": "그는 아내에게 금목걸이를 선물했다.",
+  "ex": "She keeps her necklaces in a small box.",
+  "f": "necklaces",
+  "exKo": "그녀는 목걸이들을 작은 상자에 보관한다.",
   "order": [
-   "그는",
-   "줬다",
-   "그의 아내에게",
-   "금 [목걸이]를"
+   "그녀는",
+   "보관한다",
+   "그녀의 [목걸이들]을",
+   "작은 상자에"
   ],
   "set": "daily",
   "rank": 1200,
@@ -3360,13 +3434,14 @@
   "w": "bracelet",
   "pos": "n.",
   "ko": "팔찌",
-  "ex": "My daughter made me a bracelet.",
-  "exKo": "딸이 나에게 팔찌를 만들어 줬다.",
+  "ex": "My daughter made me two bracelets.",
+  "f": "bracelets",
+  "exKo": "딸이 나에게 팔찌를 두 개 만들어 줬다.",
   "order": [
    "내 딸이",
    "만들어 줬다",
    "나에게",
-   "[팔찌]를"
+   "두 개의 [팔찌들]을"
   ],
   "set": "daily",
   "rank": 1202,
@@ -3377,12 +3452,14 @@
   "w": "keychain",
   "pos": "n.",
   "ko": "열쇠고리",
-  "ex": "I bought a keychain as a souvenir.",
-  "exKo": "기념품으로 열쇠고리를 샀다.",
+  "ex": "I bought keychains for my coworkers as souvenirs.",
+  "f": "keychains",
+  "exKo": "동료들에게 줄 기념품으로 열쇠고리를 샀다.",
   "order": [
    "나는",
    "샀다",
-   "[열쇠고리]를",
+   "[열쇠고리들]을",
+   "내 동료들을 위해",
    "기념품으로"
   ],
   "set": "daily",
@@ -4007,13 +4084,13 @@
   "w": "delivery driver",
   "pos": "n.",
   "ko": "배달 기사; 택배 기사",
-  "ex": "The delivery driver called me from the lobby.",
-  "exKo": "배달 기사가 로비에서 전화했다.",
+  "ex": "Delivery drivers work very long hours.",
+  "f": "Delivery drivers",
+  "exKo": "배달 기사들은 아주 오랜 시간 일한다.",
   "order": [
-   "[배달 기사]가",
-   "전화했다",
-   "나에게",
-   "로비에서"
+   "[배달 기사들]은",
+   "일한다",
+   "아주 긴 시간을"
   ],
   "set": "daily",
   "rank": 1241,
@@ -4090,13 +4167,14 @@
   "w": "thrift store",
   "pos": "n.",
   "ko": "중고품 가게",
-  "ex": "I found this jacket at a thrift store.",
-  "exKo": "이 재킷은 중고품 가게에서 찾았다.",
+  "ex": "I buy most of my clothes at thrift stores.",
+  "f": "thrift stores",
+  "exKo": "나는 옷 대부분을 중고품 가게에서 산다.",
   "order": [
    "나는",
-   "찾았다",
-   "이 재킷을",
-   "[중고품 가게]에서"
+   "산다",
+   "대부분의 내 옷을",
+   "[중고품 가게들]에서"
   ],
   "set": "daily",
   "rank": 1246,
