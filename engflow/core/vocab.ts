@@ -88,7 +88,7 @@ export function meaningOptions(entry: VocabEntry, pool: VocabEntry[], seed: stri
   return { options, answer };
 }
 
-const SET_ORDER = ["bigvoca", "daily", "expression", "phrasal", "business", "engineering", "science", "math"];
+const SET_ORDER = ["bigvoca", "emotion", "daily", "expression", "phrasal", "business", "engineering", "science", "math"];
 
 /** Words never taught, in teaching order: the focus set, else BIG VOCA by frequency first, then the other sets. */
 export function newWordQueue(state: VocabState, entries: VocabEntry[]): VocabEntry[] {

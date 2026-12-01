@@ -13,7 +13,7 @@ import {
   Button, Card, EmptyState, Eyebrow, IconButton, NumberTicker, Pressable, Progress, ProgressRing, RevealGroup, RevealItem, Tag, cn, useReduced,
 } from "../kit";
 
-const SETS = ["all", "bigvoca", "daily", "expression", "phrasal", "business", "engineering", "science", "math"] as const;
+const SETS = ["all", "bigvoca", "emotion", "daily", "expression", "phrasal", "business", "engineering", "science", "math"] as const;
 
 /* ───────────── Pieces ───────────── */
 

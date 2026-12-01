@@ -8,6 +8,7 @@
 export type VocabSet =
   | "bigvoca" // Core BIG VOCA 4000 (frequency order)
   | "daily" // everyday-life essentials not in BIG VOCA (home, food, travel, body, shopping, city…)
+  | "emotion" // feelings, moods, reactions and personality, as finely as Korean expresses them
   | "business" // office, meetings, sales, finance, HR
   | "engineering" // process / chemical / mechanical engineering
   | "math"
@@ -42,9 +43,9 @@ export interface VocabEntry {
 }
 
 export const SET_PREFIX: Record<VocabSet, string> = {
-  bigvoca: "bv", daily: "dl", business: "bz", engineering: "en", math: "ma", science: "sc", phrasal: "pv", expression: "xp",
+  bigvoca: "bv", daily: "dl", emotion: "em", business: "bz", engineering: "en", math: "ma", science: "sc", phrasal: "pv", expression: "xp",
 };
 
 export const SET_LABEL_KO: Record<VocabSet, string> = {
-  bigvoca: "BIG VOCA 4000", daily: "일상 필수", business: "비즈니스", engineering: "엔지니어링", math: "수학", science: "과학", phrasal: "구동사", expression: "생활 표현·약어",
+  bigvoca: "BIG VOCA 4000", daily: "일상 필수", emotion: "감정·기분·성격", business: "비즈니스", engineering: "엔지니어링", math: "수학", science: "과학", phrasal: "구동사", expression: "생활 표현·약어",
 };
