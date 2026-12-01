@@ -400,55 +400,58 @@
  },
  {
   "id": "em0024",
-  "w": "cheer up",
-  "pos": "phr.v.",
-  "ko": "기운 내다; 기운 나게 하다",
-  "ex": "Cheer up! You'll do better next time.",
-  "exKo": "힘내! 다음엔 더 잘할 거야.",
+  "w": "lift my spirits",
+  "pos": "expr.",
+  "ko": "기분을 북돋우다; 기운 나게 하다",
+  "ex": "A walk in the sun always lifts my spirits.",
+  "f": "lifts my spirits",
+  "exKo": "햇볕 아래 산책하면 늘 기분이 좋아진다.",
   "order": [
-   "[힘내]",
-   "너는 더 잘할 거야",
-   "다음번에"
+   "산책은",
+   "햇볕 속의",
+   "항상",
+   "[기분을 북돋운다]"
   ],
   "set": "emotion",
   "rank": 24,
   "tag": "phrase",
-  "note": "cheer someone up: ~을 기운 나게 하다"
+  "note": "우울할 때 기분을 끌어올림"
  },
  {
   "id": "em0025",
-  "w": "calm down",
-  "pos": "phr.v.",
-  "ko": "진정하다; 진정시키다",
-  "ex": "Calm down and tell me what happened.",
-  "exKo": "진정하고 무슨 일인지 말해 봐.",
+  "w": "calm my nerves",
+  "pos": "expr.",
+  "ko": "마음을 진정시키다",
+  "ex": "I drink chamomile tea to calm my nerves.",
+  "exKo": "마음을 진정시키려고 캐모마일 차를 마신다.",
   "order": [
-   "[진정해]",
-   "그리고 말해 줘",
-   "무슨 일이 있었는지"
+   "나는",
+   "마신다",
+   "캐모마일 차를",
+   "[마음을 진정시키려고]"
   ],
   "set": "emotion",
   "rank": 25,
   "tag": "phrase",
-  "note": "화난 사람에게 직접 말하면 무례할 수 있음"
+  "note": "긴장·불안을 가라앉힐 때"
  },
  {
   "id": "em0026",
-  "w": "look forward to",
-  "pos": "phr.v.",
-  "ko": "기대하다; 고대하다",
-  "ex": "I'm looking forward to the long weekend.",
-  "f": "looking forward to",
-  "exKo": "긴 주말을 기대하고 있다.",
+  "w": "count the days",
+  "pos": "expr.",
+  "ko": "손꼽아 기다리다",
+  "ex": "I'm counting the days until my vacation.",
+  "f": "counting the days",
+  "exKo": "휴가만 손꼽아 기다리고 있다.",
   "order": [
    "나는",
-   "[고대하고 있다]",
-   "긴 주말을"
+   "[손꼽아 기다리고] 있다",
+   "내 휴가까지"
   ],
   "set": "emotion",
   "rank": 26,
   "tag": "phrase",
-  "note": "to 뒤에 명사·동사ing"
+  "note": "보통 진행형으로 씀"
  },
  {
   "id": "em0027",
@@ -577,21 +580,22 @@
  },
  {
   "id": "em0034",
-  "w": "sleepy",
-  "pos": "adj.",
-  "ko": "졸린",
-  "ex": "I always feel sleepy after lunch.",
-  "exKo": "점심 먹고 나면 항상 졸리다.",
+  "w": "half asleep",
+  "pos": "expr.",
+  "ko": "비몽사몽인; 반쯤 잠든",
+  "ex": "I answered the phone half asleep this morning.",
+  "exKo": "오늘 아침 비몽사몽으로 전화를 받았다.",
   "order": [
    "나는",
-   "항상",
-   "[졸림을] 느낀다",
-   "점심 후에"
+   "받았다",
+   "전화를",
+   "[비몽사몽으로]",
+   "오늘 아침"
   ],
   "set": "emotion",
   "rank": 34,
   "tag": "tired",
-  "note": "tired(피곤)와 다름: 잠이 오는 상태"
+  "note": "잠이 덜 깬 상태"
  },
  {
   "id": "em0035",
@@ -1453,20 +1457,19 @@
  },
  {
   "id": "em0086",
-  "w": "let down",
-  "pos": "adj.",
-  "ko": "실망한; 기대가 꺾인",
-  "ex": "I felt let down when he didn't come.",
-  "exKo": "그가 오지 않아서 실망했다.",
+  "w": "letdown",
+  "pos": "n.",
+  "ko": "실망; 기대 이하인 것",
+  "ex": "The new menu was a real letdown.",
+  "exKo": "새 메뉴는 정말 실망스러웠다.",
   "order": [
-   "나는",
-   "[실망했다]",
-   "그가 오지 않았을 때"
+   "새 메뉴는",
+   "정말 [실망]이었다"
   ],
   "set": "emotion",
   "rank": 86,
   "tag": "satisfaction",
-  "note": "let someone down: ~을 실망시키다"
+  "note": "let someone down(실망시키다)의 명사"
  },
  {
   "id": "em0087",
@@ -2393,20 +2396,20 @@
  },
  {
   "id": "em0141",
-  "w": "burnout",
-  "pos": "n.",
-  "ko": "번아웃; 극도의 피로",
-  "ex": "Working too much overtime can lead to burnout.",
-  "exKo": "초과 근무를 너무 많이 하면 번아웃이 올 수 있다.",
+  "w": "running on empty",
+  "pos": "expr.",
+  "ko": "기운이 바닥난",
+  "ex": "I've been running on empty all week.",
+  "exKo": "일주일 내내 기운이 바닥난 상태다.",
   "order": [
-   "일하는 것은",
-   "너무 많은 초과 근무를",
-   "이어질 수 있다",
-   "[번아웃]으로"
+   "나는",
+   "[기운이 바닥난] 상태였다",
+   "일주일 내내"
   ],
   "set": "emotion",
   "rank": 141,
-  "tag": "tired"
+  "tag": "tired",
+  "note": "연료 없이 달리는 차에 비유"
  },
  {
   "id": "em0142",
@@ -2427,20 +2430,20 @@
  },
  {
   "id": "em0143",
-  "w": "drowsy",
-  "pos": "adj.",
-  "ko": "나른한; 졸리는",
-  "ex": "This cold medicine makes me drowsy.",
-  "exKo": "이 감기약을 먹으면 졸린다.",
+  "w": "can't keep my eyes open",
+  "pos": "expr.",
+  "ko": "눈이 감겨서 못 버티다",
+  "ex": "I'm so tired I can't keep my eyes open.",
+  "exKo": "너무 피곤해서 눈을 뜨고 있을 수가 없다.",
   "order": [
-   "이 감기약은",
-   "나를 만든다",
-   "[졸리게]"
+   "나는",
+   "너무 피곤하다",
+   "나는 [눈을 뜨고 있을 수 없다]"
   ],
   "set": "emotion",
   "rank": 143,
   "tag": "tired",
-  "note": "약 설명서에 자주 나옴"
+  "note": "아주 졸릴 때"
  },
  {
   "id": "em0144",
@@ -2529,16 +2532,15 @@
  },
  {
   "id": "em0149",
-  "w": "yawn",
-  "pos": "v. / n.",
-  "ko": "하품하다; 하품",
-  "ex": "He kept yawning during the training.",
-  "f": "yawning",
-  "exKo": "그는 교육 중에 계속 하품을 했다.",
+  "w": "need a break",
+  "pos": "expr.",
+  "ko": "좀 쉬어야 하다",
+  "ex": "I need a break after three hours of meetings.",
+  "exKo": "세 시간 회의했더니 좀 쉬어야겠다.",
   "order": [
-   "그는",
-   "계속 [하품했다]",
-   "교육 중에"
+   "나는",
+   "[좀 쉬어야 한다]",
+   "세 시간 회의 후에"
   ],
   "set": "emotion",
   "rank": 149,
@@ -3069,21 +3071,20 @@
  },
  {
   "id": "em0181",
-  "w": "care about",
-  "pos": "phr.v.",
-  "ko": "신경 쓰다; 아끼다",
-  "ex": "I really care about my team.",
-  "exKo": "나는 우리 팀을 정말 아낀다.",
+  "w": "close to",
+  "pos": "expr.",
+  "ko": "와 친한; 가까운",
+  "ex": "I'm very close to my older sister.",
+  "exKo": "나는 언니와 아주 친하다.",
   "order": [
    "나는",
-   "정말",
-   "[아낀다]",
-   "내 팀을"
+   "아주 [친하다]",
+   "내 언니와"
   ],
   "set": "emotion",
   "rank": 181,
   "tag": "love",
-  "note": "care for: 돌보다"
+  "note": "가족·친구 사이가 가까울 때"
  },
  {
   "id": "em0182",
