@@ -575,25 +575,36 @@ test("word learning: type the word from its meaning, hints, pass and copy, then 
   const first = page.locator("[data-testid='vocab-card'][data-step='0']");
   await expect(first.getByTestId("vocab-cloze")).toBeVisible();
   await expect(first.getByLabel("영어 어순으로 본 뜻")).toBeVisible();
-  await first.getByRole("button", { name: /힌트 1/ }).click();
+  // Hints from the bot (click) and the button.
+  await first.getByTestId("hint-bot").click();
   await expect(first.getByTestId("vocab-hint-half")).toBeVisible();
-  await first.getByRole("button", { name: /힌트 2/ }).click();
+  await page.getByRole("button", { name: /힌트 2/ }).click();
   await expect(first.getByTestId("vocab-hint-example")).toBeVisible();
   for (let k = 0; k < 4; k++) {
     const card = page.locator(`[data-testid='vocab-card'][data-step='${k}']`);
     await expect(card).toBeVisible();
     // Pass shows the answer with listen buttons; the word must be typed once to go on.
-    await card.getByRole("button", { name: "패스" }).click();
+    await page.getByRole("button", { name: "패스" }).click();
     await expect(card.getByTestId("vocab-verdict")).toBeVisible();
     await expect(card.getByRole("button", { name: "단어 듣기" })).toBeVisible();
     await expect(card.getByRole("button", { name: "단어 천천히 듣기" })).toBeVisible();
-    const next = card.getByRole("button", { name: /^다음/ });
+    const next = page.getByRole("button", { name: /^다음/ });
     await expect(next).toBeDisabled();
-    const copy = card.locator("#vocab-copy");
-    await copy.fill((await copy.getAttribute("placeholder")) ?? "");
+    const copy = page.locator("#vocab-answer");
+    await copy.fill((await copy.getAttribute("data-copy")) ?? "");
     await expect(next).toBeEnabled();
     await next.click();
   }
+  // Keyboard only: Shift+Enter passes, the answer is typed into the same box, Enter goes on — no clicks.
+  const kb = page.locator("[data-testid='vocab-card'][data-step='4']");
+  await expect(kb).toBeVisible();
+  await page.locator("#vocab-answer").focus();
+  await page.keyboard.press("Shift+Enter");
+  await expect(kb.getByTestId("vocab-verdict")).toBeVisible();
+  await page.keyboard.type((await page.locator("#vocab-answer").getAttribute("data-copy")) ?? "");
+  await page.keyboard.press("Enter");
+  await expect(page.locator("[data-testid='vocab-card'][data-step='5']")).toBeVisible();
+  await expect(page.locator("#vocab-answer")).toBeFocused();
   await page.getByRole("button", { name: "세션 종료" }).click();
   await expect(page.getByRole("heading", { name: "단어 학습" })).toBeVisible();
   await nav(page, "진도");

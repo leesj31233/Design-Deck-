@@ -8,9 +8,12 @@ import {
   type RecallVerdict, type VocabStep,
 } from "../../core/vocab";
 import { useApp } from "../store";
+import { useNav } from "../app";
+import { otherExamples, wordForms } from "../../core/forms";
+import { BotBubble, HintBot, type BotMood } from "../hintbot";
 import { ListenText, speak } from "../speech";
 import {
-  Button, Card, EmptyState, Eyebrow, IconButton, NumberTicker, Pressable, Progress, ProgressRing, RevealGroup, RevealItem, Tag, cn, useReduced,
+  Button, Card, EmptyState, Eyebrow, IconButton, Kbd, NumberTicker, Pressable, Progress, ProgressRing, RevealGroup, RevealItem, Tag, cn, useReduced,
 } from "../kit";
 
 const SETS = ["all", "basic", "advanced", "daily", "expression", "emotion", "phrasal", "bigvoca", "business", "engineering", "science", "math"] as const;
@@ -91,39 +94,113 @@ interface Answered {
   verdict: RecallVerdict;
 }
 
+/** Word study after an answer: meaning, the forms worth knowing (the one in this sentence marked), other examples. */
+function WordStudy({ entry }: { entry: VocabEntry }) {
+  const forms = React.useMemo(() => wordForms(entry), [entry]);
+  const more = React.useMemo(() => otherExamples(entry, VOCAB, 3), [entry]);
+  const used = (entry.f ?? entry.w).toLowerCase();
+  return (
+    <div className="space-y-3" data-testid="word-study">
+      <WordHead entry={entry} />
+      {forms.length ? (
+        <div>
+          <div className="mb-1.5 text-[12px] font-semibold text-[var(--muted)]">자주 쓰는 형태</div>
+          <ul className="flex flex-wrap gap-1.5">
+            {forms.map((f) => {
+              const hit = f.form.toLowerCase() === used;
+              return (
+                <li key={f.label} className={cn("rounded-xl border px-2.5 py-1.5", hit ? "border-transparent bg-[var(--ef-brand)] text-white" : "border-[var(--line)] bg-[var(--surface-strong)]")}>
+                  <div className={cn("text-[10.5px] font-semibold", hit ? "text-white/80" : "text-[var(--muted)]")}>{f.label}{hit ? " · 이 문장" : ""}</div>
+                  <div className="ef-en text-[15px] font-semibold">{f.form}</div>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      ) : null}
+      <ExampleBlock entry={entry} />
+      {more.length ? (
+        <div>
+          <div className="mb-1.5 text-[12px] font-semibold text-[var(--muted)]">이 단어가 쓰인 다른 문장</div>
+          <ul className="space-y-1.5">
+            {more.map((m) => (
+              <li key={m.id} className="rounded-xl border border-[var(--line)] px-3 py-2">
+                <ListenText text={m.ex} emphasis={entry.w} label="문장" size="md" />
+                <p className="ef-ko text-[12.5px] text-[var(--muted)]">{m.exKo}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+const AUTO_KEY = "ef-vocab-auto-next";
+const isFine = () => typeof window !== "undefined" && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
 /**
- * One typed recall at a time: the Korean meaning (or the example's Korean with the word's chunk blanked) → type the
- * English word. Two hints at most (half the letters; the example), pass shows the answer. After a miss or a pass the
- * learner types the word once to go on, and it comes back four cards later from its example.
+ * Keyboard-first word quiz: one input that never leaves the screen (so focus and the phone keyboard stay up), the card
+ * above it swaps. Enter checks, a right answer moves on by itself (or as soon as the next word is typed), Enter again
+ * after a close one; after a miss the word is typed once to go on. Shift+Enter passes, ↑ asks the bot for a hint,
+ * ↓ plays the word, Esc ends.
  */
 function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; title: string; onDone: () => void }) {
   const app = useApp();
+  const nav = useNav();
+  // Focus mode: no tab bar or top bar, so the answer bar sits right above the keyboard.
+  React.useEffect(() => {
+    nav.setFocus(true);
+    return () => nav.setFocus(false);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const reduced = useReduced();
   const [steps, setSteps] = React.useState(initial);
   const [i, setI] = React.useState(0);
   const [typed, setTyped] = React.useState("");
-  const [copy, setCopy] = React.useState("");
+  const [answered, setAnswered] = React.useState("");
   const [verdict, setVerdict] = React.useState<RecallVerdict | "pass" | null>(null);
   const [hints, setHints] = React.useState(0);
+  const [hold, setHold] = React.useState(false);
+  const [auto, setAuto] = React.useState(true);
   const [log, setLog] = React.useState<Answered[]>([]);
+  const [shake, setShake] = React.useState(0);
   const inputRef = React.useRef<HTMLInputElement>(null);
-  const copyRef = React.useRef<HTMLInputElement>(null);
   const step = steps[i];
   const entry = step ? VOCAB_BY_ID[step.id] : undefined;
   const done = !step;
+  const form = entry ? entry.f ?? entry.w : "";
+
+  React.useEffect(() => {
+    try {
+      setAuto(window.localStorage.getItem(AUTO_KEY) !== "off");
+    } catch {}
+  }, []);
+  const toggleAuto = () =>
+    setAuto((a) => {
+      try {
+        window.localStorage.setItem(AUTO_KEY, a ? "off" : "on");
+      } catch {}
+      return !a;
+    });
 
   // A step whose word is no longer in the book (data updated) is skipped.
   React.useEffect(() => {
     if (step && !entry) setI((k) => k + 1);
   }, [step, entry]);
 
+  const focus = React.useCallback(() => {
+    const el = inputRef.current;
+    if (el && document.activeElement !== el) el.focus({ preventScroll: true });
+  }, []);
   React.useEffect(() => {
-    setTyped("");
-    setCopy("");
     setVerdict(null);
     setHints(0);
-    if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) setTimeout(() => inputRef.current?.focus(), 60);
-  }, [i]);
+    setHold(false);
+    setAnswered("");
+    // Same input element across cards: on phones the keyboard stays up, on desktop typing continues with no click.
+    if (isFine() || document.activeElement === inputRef.current) focus();
+  }, [i, focus]);
 
   const requeue = () =>
     setSteps((s) => {
@@ -138,33 +215,107 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
     setLog((l) => [...l, { id: step.id, intro: !!step.intro, verdict: v }]);
   };
 
+  const missed = verdict === "wrong" || verdict === "pass";
+  const copied = !!entry && missed && checkRecall(entry, typed, "context") === "correct";
+  const canNext = !!verdict && (!missed || copied);
+  const next = React.useCallback(() => {
+    setTyped("");
+    setI((k) => k + 1);
+  }, []);
+
   const submit = () => {
     if (!entry || verdict) return;
+    if (!typed.trim()) {
+      setShake((k) => k + 1);
+      return;
+    }
     const raw = checkRecall(entry, typed, step.prompt);
     const v: RecallVerdict = hints && raw === "correct" ? "close" : raw;
     setVerdict(v);
+    setAnswered(typed);
     record(v);
     if (v === "wrong") {
       requeue();
-      setTimeout(() => copyRef.current?.focus(), 60);
+      setTyped("");
+      setShake((k) => k + 1);
     }
-    speak(entry.f ?? entry.w);
+    speak(form);
   };
 
   const pass = () => {
     if (!entry || verdict) return;
     setVerdict("pass");
+    setAnswered("");
+    setTyped("");
     record("wrong");
     requeue();
-    speak(entry.f ?? entry.w);
-    setTimeout(() => copyRef.current?.focus(), 60);
+    speak(form);
+    focus();
   };
 
-  // After a miss the word must be typed once to go on (writing it out is part of learning it).
-  const missed = verdict === "wrong" || verdict === "pass";
-  const copied = !!entry && checkRecall(entry, copy, step?.prompt ?? "meaning") === "correct";
-  const canNext = !!verdict && (!missed || copied);
-  const next = () => canNext && setI((k) => k + 1);
+  const hint = () => {
+    if (verdict) return;
+    setHints((h) => Math.min(2, h + 1));
+    focus();
+  };
+
+  // A right answer moves on by itself unless the learner holds the card (↓, or the study panel).
+  React.useEffect(() => {
+    if (verdict !== "correct" || !auto || hold) return;
+    const t = setTimeout(next, 900);
+    return () => clearTimeout(t);
+  }, [verdict, auto, hold, next]);
+
+  const onKey = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.nativeEvent.isComposing) return;
+    if (e.key === "Enter") {
+      e.preventDefault();
+      if (e.shiftKey) return pass();
+      if (!verdict) return submit();
+      if (canNext) return next();
+      setShake((k) => k + 1);
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      hint();
+    } else if (e.key === "ArrowDown") {
+      e.preventDefault();
+      if (verdict) {
+        setHold(true);
+        speak(entry?.ex ?? "");
+      }
+    } else if (e.key === "Escape") {
+      e.preventDefault();
+      onDone();
+    }
+  };
+
+  // Desktop: if focus wandered (a click elsewhere), typing or the shortcut keys bring it back to the answer box.
+  const keyRef = React.useRef(onKey);
+  keyRef.current = onKey;
+  React.useEffect(() => {
+    const h = (e: KeyboardEvent) => {
+      const el = inputRef.current;
+      const t = e.target as HTMLElement | null;
+      if (!el || t === el || (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (document.querySelector("[role='dialog']")) return;
+      if (e.key.length === 1 || ["Enter", "ArrowUp", "ArrowDown", "Escape"].includes(e.key)) {
+        el.focus({ preventScroll: true });
+        if (e.key.length !== 1) keyRef.current({ ...e, preventDefault: () => e.preventDefault(), nativeEvent: e } as unknown as React.KeyboardEvent<HTMLInputElement>);
+      }
+    };
+    window.addEventListener("keydown", h);
+    return () => window.removeEventListener("keydown", h);
+  }, []);
+
+  const onChange = (v: string) => {
+    // Typing the next word right after a correct answer moves on and keeps the new letters.
+    if (verdict === "correct" && v.length > answered.length && v.startsWith(answered)) {
+      setI((k) => k + 1);
+      setTyped(v.slice(answered.length));
+      return;
+    }
+    setTyped(v);
+  };
 
   if (done) {
     const tests = log;
@@ -173,15 +324,18 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
     const learned = new Set(log.filter((a) => a.intro).map((a) => a.id)).size;
     return (
       <div className="mx-auto max-w-2xl space-y-4">
-        <Card className="p-5 text-center">
-          <Eyebrow>{title}</Eyebrow>
-          <h2 className="mt-2 text-[24px] font-semibold tracking-[-.03em]">세션 완료</h2>
-          <div className="mt-4 grid grid-cols-3 gap-2">
-            <div className="rounded-xl bg-[var(--background)] p-3"><div className="text-[11px] text-[var(--muted)]">새 단어</div><div className="ef-num text-[22px] font-semibold"><NumberTicker value={learned} /></div></div>
-            <div className="rounded-xl bg-[var(--background)] p-3"><div className="text-[11px] text-[var(--muted)]">정답률</div><div className="ef-num text-[22px] font-semibold"><NumberTicker value={tests.length ? Math.round((right / tests.length) * 100) : 0} />%</div></div>
-            <div className="rounded-xl bg-[var(--background)] p-3"><div className="text-[11px] text-[var(--muted)]">틀린 단어</div><div className="ef-num text-[22px] font-semibold"><NumberTicker value={missedIds.length} /></div></div>
+        <section className="ef-hero p-6 text-center">
+          <div className="relative z-[1]">
+            <div className="flex justify-center"><HintBot mood="happy" onClick={() => undefined} hintsLeft={0} size={84} /></div>
+            <div className="mt-2 text-[13px] font-semibold text-white/80">{title}</div>
+            <h2 className="text-[26px] font-bold tracking-[-.03em]">세션 완료!</h2>
+            <div className="mt-4 grid grid-cols-3 gap-2">
+              {[{ l: "새 단어", v: learned, s: "" }, { l: "정답률", v: tests.length ? Math.round((right / tests.length) * 100) : 0, s: "%" }, { l: "틀린 단어", v: missedIds.length, s: "" }].map((x) => (
+                <div key={x.l} className="rounded-2xl bg-white/15 p-3"><div className="text-[12px] text-white/80">{x.l}</div><div className="ef-num text-[24px] font-bold"><NumberTicker value={x.v} />{x.s}</div></div>
+              ))}
+            </div>
           </div>
-        </Card>
+        </section>
         {missedIds.length ? (
           <Card className="p-4">
             <Eyebrow>이번에 틀린 단어 · 다음 복습에 먼저 나옵니다</Eyebrow>
@@ -202,8 +356,24 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
 
   if (!entry) return null;
   const card = app.state.vocab?.cards[entry.id];
+  const mood: BotMood = verdict === "correct" ? "happy" : verdict === "wrong" || verdict === "pass" ? "sad" : hints ? "think" : "idle";
+  const message =
+    verdict === "correct"
+      ? "정답!"
+      : verdict === "close"
+        ? hints && checkRecall(entry, answered, step.prompt) === "correct"
+          ? "정답 · 힌트를 봤으니 조금 일찍 다시 나와요"
+          : closeReason(entry, answered) === "form"
+            ? `단어는 맞아요 · 이 문장에서는 ${form}`
+            : `거의 맞았어요 · 철자는 ${form}`
+        : verdict === "pass"
+          ? `정답은 ${form} · 한 번 따라 쓰면 넘어가요`
+          : verdict === "wrong"
+            ? `정답은 ${form} · 한 번 따라 쓰면 넘어가요`
+            : null;
+
   return (
-    <div className="mx-auto max-w-2xl">
+    <div className="mx-auto max-w-2xl pb-40 md:pb-8">
       <div className="flex items-center gap-3">
         <IconButton label="세션 종료" variant="ghost" onClick={onDone} className="-ml-2 text-[var(--muted)]"><X className="size-5" /></IconButton>
         <div className="min-w-0 flex-1">
@@ -211,101 +381,150 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
             <span className="font-semibold">{title}</span>
             <span className="ef-num text-[var(--muted)]" data-testid="vocab-progress">{i + 1} / {steps.length}</span>
           </div>
-          <Progress value={(i / steps.length) * 100} className="mt-1.5" />
+          <Progress value={((i + (verdict ? 1 : 0)) / steps.length) * 100} className="mt-1.5" />
         </div>
+        <button type="button" onMouseDown={(e) => e.preventDefault()} onClick={toggleAuto} aria-pressed={auto} className={cn("dd-focus shrink-0 rounded-full px-2.5 py-1 text-[11px] font-semibold", auto ? "bg-[var(--ef-brand-soft)] text-[var(--ef-brand-ink)]" : "bg-[var(--ef-track)] text-[var(--muted)]")} title="정답이면 자동으로 다음 카드">
+          자동 넘김 {auto ? "ON" : "OFF"}
+        </button>
       </div>
 
-      <AnimatePresence mode="wait" initial={false}>
-        <motion.div key={`${i}-${step.id}`} className="mt-5" data-testid="vocab-card" data-step={i} data-prompt={step.prompt} initial={reduced ? { opacity: 0 } : { opacity: 0, x: 16 }} animate={{ opacity: 1, x: 0 }} exit={reduced ? { opacity: 0 } : { opacity: 0, x: -16 }} transition={{ duration: 0.18 }}>
-          <Card className="space-y-4 p-5 md:p-6">
-            <div className="flex flex-wrap items-center gap-1.5">
-              {step.intro ? <Tag tone="accent">새 단어</Tag> : step.review ? <Tag tone="warn">복습</Tag> : step.retry ? <Tag tone="bad">다시 · {step.retry}</Tag> : <Tag tone="violet">예문으로 확인</Tag>}
-              <Tag>{tierOf(entry) === "basic" ? "기초" : "심화"} · {SET_LABEL_KO[entry.set]}</Tag>
-              {isLeech(card) ? <Tag tone="bad">자주 틀림</Tag> : null}
+      <AnimatePresence mode="popLayout" initial={false}>
+        <motion.div
+          key={`${i}-${step.id}`}
+          className="mt-5"
+          data-testid="vocab-card"
+          data-step={i}
+          data-prompt={step.prompt}
+          initial={reduced ? { opacity: 0 } : { opacity: 0, x: 40, scale: 0.98 }}
+          animate={reduced ? { opacity: 1 } : { opacity: 1, x: 0, scale: 1 }}
+          exit={reduced ? { opacity: 0 } : { opacity: 0, x: -40, scale: 0.98 }}
+          transition={{ type: "spring", stiffness: 520, damping: 40, mass: 0.7 }}
+        >
+          <Card className={cn("space-y-4 p-5 transition-shadow duration-300 md:p-6", verdict === "correct" && "shadow-[0_0_0_3px_var(--ef-ok-fill),0_10px_30px_rgba(48,177,88,.18)]", missed && "shadow-[0_0_0_3px_var(--ef-bad-fill)]")}>
+            <div className="flex items-start gap-3">
+              <div className="min-w-0 flex-1">
+                <div className="flex flex-wrap items-center gap-1.5">
+                  {step.intro ? <Tag tone="accent">새 단어</Tag> : step.review ? <Tag tone="warn">복습</Tag> : step.retry ? <Tag tone="bad">다시 · {step.retry}</Tag> : <Tag tone="violet">한 번 더</Tag>}
+                  <Tag>{tierOf(entry) === "basic" ? "기초" : "심화"} · {SET_LABEL_KO[entry.set]}</Tag>
+                  {isLeech(card) ? <Tag tone="bad">자주 틀림</Tag> : null}
+                </div>
+                <div className="mt-2 text-[12px] text-[var(--muted)]">빈칸에 들어갈 영어 · 문장에 맞는 형태로</div>
+              </div>
+              <HintBot mood={mood} onClick={hint} hintsLeft={verdict ? 0 : 2 - hints} size={64} className="-mr-1 -mt-1" />
             </div>
 
+            <ClozeLine entry={entry} answer={verdict ? form : null} />
             <div>
-              <div className="text-[12px] text-[var(--muted)]">빈칸에 들어갈 영어 · 문장에 맞는 형태로 (-ing, 과거형, 복수…)</div>
-              <ClozeLine entry={entry} answer={verdict ? entry.f ?? entry.w : null} />
-              <div className="mt-3">
-                <div className="mb-1 text-[11px] font-semibold text-[var(--muted)]">영어 어순으로 읽으면</div>
-                <OrderLine entry={entry} />
-              </div>
+              <div className="mb-1 text-[11px] font-semibold text-[var(--muted)]">영어 어순으로 읽으면</div>
+              <OrderLine entry={entry} />
             </div>
 
-            {!verdict && hints >= 1 ? <p className="ef-en text-[22px] tracking-[.18em] text-[var(--ef-accent-ink)]" data-testid="vocab-hint-half" aria-label="절반 힌트">{halfHint(entry)}</p> : null}
-            {!verdict && hints >= 2 ? (
-              <div className="rounded-2xl bg-[var(--background)] p-3" data-testid="vocab-hint-example">
-                <p className="ef-ko text-[14px]">기본형 <b className="ef-en">{entry.w}</b> <span className="text-[var(--muted)]">{entry.pos}</span> · {entry.ko}</p>
-                <p className="ef-ko mt-0.5 text-[13px] text-[var(--ef-ink-2)]">{entry.exKo}</p>
-              </div>
-            ) : null}
+            <AnimatePresence initial={false}>
+              {!verdict && hints >= 1 ? (
+                <BotBubble key="h1">
+                  <span className="text-[12px] font-semibold text-[var(--ef-brand-ink)]">힌트 1 · 철자 절반</span>
+                  <span className="ef-en mt-0.5 block text-[22px] tracking-[.18em] text-[var(--ef-accent-ink)]" data-testid="vocab-hint-half">{halfHint(entry)}</span>
+                </BotBubble>
+              ) : null}
+              {!verdict && hints >= 2 ? (
+                <BotBubble key="h2">
+                  <span className="block" data-testid="vocab-hint-example">
+                    <span className="text-[12px] font-semibold text-[var(--ef-brand-ink)]">힌트 2 · 뜻과 해석</span>
+                    {entry.f && entry.f.toLowerCase() !== entry.w.toLowerCase() ? (
+                      <span className="ef-ko mt-0.5 block">기본형 <b className="ef-en">{entry.w}</b> <span className="text-[var(--muted)]">{entry.pos}</span> · {entry.ko} — 문장에 맞게 형태를 바꾸세요</span>
+                    ) : (
+                      <span className="ef-ko mt-0.5 block"><span className="text-[var(--muted)]">{entry.pos}</span> {entry.ko} · 첫 글자 <b className="ef-en">{form[0]}</b> · {form.replace(/ /g, "").length}글자{form.includes(" ") ? ` (${form.split(" ").length}단어)` : ""}</span>
+                    )}
+                    <span className="ef-ko block text-[13px] text-[var(--ef-ink-2)]">{entry.exKo}</span>
+                  </span>
+                </BotBubble>
+              ) : null}
+            </AnimatePresence>
 
-            <form onSubmit={(e) => { e.preventDefault(); if (verdict) next(); else submit(); }} className="flex gap-2">
-              <input
-                ref={inputRef}
-                value={typed}
-                onChange={(e) => setTyped(e.target.value)}
-                readOnly={!!verdict}
-                aria-label="영어 단어"
-                id="vocab-answer"
-                autoCapitalize="off"
-                autoCorrect="off"
-                autoComplete="off"
-                spellCheck={false}
-                lang="en"
-                placeholder="빈칸의 영어를 쓰세요"
-                className={cn(
-                  "dd-focus ef-en h-12 min-w-0 flex-1 rounded-xl border bg-[var(--surface-strong)] px-4 text-[18px]",
-                  verdict === "correct" ? "border-[var(--ef-ok-fill)]" : verdict === "close" ? "border-[var(--ef-warn-fill)]" : missed ? "border-[var(--ef-bad-fill)]" : "border-[var(--line)]",
-                )}
-              />
-              {!verdict ? <Button type="submit" variant="primary" size="lg" disabled={!typed.trim()}>확인</Button> : null}
-            </form>
-
-            {!verdict ? (
-              <div className="flex flex-wrap gap-2">
-                <Button variant="secondary" size="sm" onClick={() => setHints((h) => Math.min(2, h + 1))} disabled={hints >= 2}>
-                  <Lightbulb className="size-3.5" /> {hints === 0 ? "힌트 1 · 절반 보기" : "힌트 2 · 기본형·해석 보기"}
-                </Button>
-                <Button variant="ghost" size="sm" onClick={pass}>패스</Button>
-              </div>
-            ) : (
-              <div className="space-y-3" data-testid="vocab-verdict">
+            {verdict ? (
+              <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.18 }} className="space-y-3" data-testid="vocab-verdict" onPointerDown={() => setHold(true)}>
                 <p className={cn("ef-ko flex items-center gap-2 rounded-2xl px-4 py-3 text-[15px] font-bold", verdict === "correct" ? "bg-[var(--ef-ok-soft)] text-[var(--ef-ok)]" : verdict === "close" ? "bg-[var(--ef-warn-soft)] text-[var(--ef-warn)]" : "bg-[var(--ef-bad-soft)] text-[var(--ef-bad)]")}>
                   <span className={cn("grid size-7 shrink-0 place-items-center rounded-full text-white", verdict === "correct" ? "bg-[var(--ef-ok-fill)]" : verdict === "close" ? "bg-[var(--ef-warn-fill)]" : "bg-[var(--ef-bad-fill)]")}>{verdict === "correct" ? <Check className="size-4" /> : verdict === "close" ? "!" : <X className="size-4" />}</span>
-                  {verdict === "correct" ? "정답!" : verdict === "close" ? (hints && checkRecall(entry, typed, step.prompt) === "correct" ? "정답 · 힌트를 봤으니 조금 일찍 다시 나옵니다" : closeReason(entry, typed) === "form" ? `단어는 맞아요 · 이 문장에서는 형태를 바꿔 ${entry.f ?? entry.w}` : `거의 맞았어요 · 철자: ${entry.f ?? entry.w}`) : `정답은 ${entry.f ?? entry.w} · 조금 뒤에 예문으로 다시 나옵니다`}
+                  <span className="min-w-0">
+                    {message}
+                    {missed && answered ? <span className="ef-en block text-[12.5px] font-medium opacity-80">내 답: <s>{answered}</s></span> : null}
+                  </span>
                 </p>
-                <WordHead entry={entry} />
-                <ExampleBlock entry={entry} />
-                {missed ? (
-                  <label className="block">
-                    <span className="ef-ko text-[13px] text-[var(--muted)]">정답을 한 번 써 보세요</span>
-                    <input
-                      ref={copyRef}
-                      value={copy}
-                      onChange={(e) => setCopy(e.target.value)}
-                      onKeyDown={(e) => { if (e.key === "Enter" && !e.nativeEvent.isComposing) { e.preventDefault(); next(); } }}
-                      aria-label="정답 따라 쓰기"
-                      id="vocab-copy"
-                      autoCapitalize="off"
-                      autoCorrect="off"
-                      autoComplete="off"
-                      spellCheck={false}
-                      lang="en"
-                      placeholder={entry.f ?? entry.w}
-                      className={cn("dd-focus ef-en mt-1 h-12 w-full rounded-xl border bg-[var(--surface-strong)] px-4 text-[18px]", copied ? "border-[var(--ef-ok-fill)]" : "border-[var(--line)]")}
-                    />
-                  </label>
+                {verdict === "correct" && auto && !hold ? (
+                  <p className="text-center text-[12px] text-[var(--muted)]">곧 다음 카드 · 단어 공부를 보려면 ↓ 또는 아래를 누르세요</p>
                 ) : null}
-                <Button variant="primary" size="lg" className="w-full" disabled={!canNext} onClick={next}>
-                  다음 <ArrowRight className="size-4" />
-                </Button>
-              </div>
-            )}
+                {verdict !== "correct" || hold || !auto ? <WordStudy entry={entry} /> : (
+                  <button type="button" onMouseDown={(e) => e.preventDefault()} onClick={() => setHold(true)} className="dd-focus w-full rounded-2xl border border-dashed border-[var(--line)] py-2.5 text-[13px] font-semibold text-[var(--ef-brand-ink)]">단어 공부 보기 (형태 · 다른 예문)</button>
+                )}
+              </motion.div>
+            ) : null}
           </Card>
         </motion.div>
       </AnimatePresence>
+
+      {/* The answer bar: the same input for every card (fixed above the keyboard on phones). */}
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--line)] bg-[var(--background)]/92 px-4 pb-[calc(env(safe-area-inset-bottom,0px)+10px)] pt-3 backdrop-blur-xl md:static md:mt-4 md:border-0 md:bg-transparent md:p-0 md:backdrop-blur-0">
+        <div className="mx-auto max-w-2xl">
+          <motion.form
+            key={shake}
+            animate={shake && !reduced ? { x: [0, -10, 10, -6, 6, 0] } : {}}
+            transition={{ duration: 0.32 }}
+            onSubmit={(e) => e.preventDefault()}
+            className="flex gap-2"
+          >
+            <input
+              ref={inputRef}
+              value={typed}
+              onChange={(e) => onChange(e.target.value)}
+              onKeyDown={onKey}
+              aria-label={missed ? "정답 따라 쓰기" : "영어 단어"}
+              id="vocab-answer"
+              data-copy={missed ? form : undefined}
+              autoCapitalize="off"
+              autoCorrect="off"
+              autoComplete="off"
+              spellCheck={false}
+              enterKeyHint={verdict ? "next" : "done"}
+              lang="en"
+              placeholder={missed ? `따라 쓰기: ${form}` : verdict ? "Enter로 다음" : "빈칸의 영어를 쓰세요"}
+              className={cn(
+                "dd-focus ef-en h-14 min-w-0 flex-1 rounded-2xl border-2 bg-[var(--surface-strong)] px-4 text-[19px] font-medium transition-colors",
+                verdict === "correct" ? "border-[var(--ef-ok-fill)] text-[var(--ef-ok)]" : verdict === "close" ? "border-[var(--ef-warn-fill)]" : missed ? (copied ? "border-[var(--ef-ok-fill)]" : "border-[var(--ef-bad-fill)]") : "border-[var(--line)] focus:border-[var(--ef-brand)]",
+              )}
+            />
+            <Button
+              type="button"
+              variant="primary"
+              size="lg"
+              onMouseDown={(e) => e.preventDefault()}
+              onClick={() => (!verdict ? submit() : canNext ? next() : setShake((k) => k + 1))}
+              disabled={verdict ? !canNext : !typed.trim()}
+              className="h-14 min-w-[84px] rounded-2xl"
+            >
+              {verdict ? <>다음 <ArrowRight className="size-4" /></> : "확인"}
+            </Button>
+          </motion.form>
+          <div className="mt-2 flex items-center gap-2">
+            {!verdict ? (
+              <>
+                <Button variant="secondary" size="sm" onMouseDown={(e) => e.preventDefault()} onClick={hint} disabled={hints >= 2} className="rounded-full">
+                  <Lightbulb className="size-3.5" /> {hints === 0 ? "힌트 1 · 절반 보기" : "힌트 2 · 뜻·해석"}
+                </Button>
+                <Button variant="ghost" size="sm" onMouseDown={(e) => e.preventDefault()} onClick={pass} className="rounded-full">패스</Button>
+              </>
+            ) : (
+              <Button variant="ghost" size="sm" onMouseDown={(e) => e.preventDefault()} onClick={() => { setHold(true); speak(entry.ex); }} className="rounded-full">예문 다시 듣기</Button>
+            )}
+            <span className="ef-kbd-hint ml-auto items-center gap-2.5 text-[11px] text-[var(--muted)]">
+              <span><Kbd>Enter</Kbd> {verdict ? "다음" : "확인"}</span>
+              <span><Kbd>Shift</Kbd>+<Kbd>Enter</Kbd> 패스</span>
+              <span><Kbd>↑</Kbd> 힌트</span>
+              <span><Kbd>↓</Kbd> 듣기</span>
+              <span><Kbd>Esc</Kbd> 종료</span>
+            </span>
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
