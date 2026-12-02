@@ -13,7 +13,7 @@ import { otherExamples, wordForms } from "../../core/forms";
 import { BotBubble, HintBot, type BotMood } from "../hintbot";
 import { ListenText, speak } from "../speech";
 import {
-  Button, Card, EmptyState, Eyebrow, IconButton, Kbd, NumberTicker, Pressable, Progress, ProgressRing, RevealGroup, RevealItem, Tag, cn, useReduced,
+  Button, Card, EmptyState, Eyebrow, IconButton, Kbd, NumberTicker, useMediaQuery, Pressable, Progress, ProgressRing, RevealGroup, RevealItem, Tag, cn, useReduced,
 } from "../kit";
 
 const SETS = ["all", "basic", "advanced", "daily", "expression", "emotion", "phrasal", "bigvoca", "business", "engineering", "science", "math"] as const;
@@ -45,7 +45,7 @@ function ClozeLine({ entry, answer }: { entry: VocabEntry; answer: string | null
   const [before, after = ""] = clozeSentence(entry).split("____");
   const width = Math.max(6, (entry.f ?? entry.w).length + 2);
   return (
-    <p className="ef-en mt-1.5 text-[22px] font-medium leading-9 tracking-[-.01em]" data-testid="vocab-cloze">
+    <p className="ef-en mt-1 text-[20px] font-medium leading-8 tracking-[-.01em] md:mt-1.5 md:text-[22px] md:leading-9" data-testid="vocab-cloze">
       {before}
       <span className={cn("mx-0.5 inline-block rounded-lg border-b-2 px-1 text-center", answer ? "border-[var(--ef-accent)] text-[var(--ef-accent-ink)]" : "border-[var(--muted)]/50 text-transparent")} style={{ minWidth: `${width * 0.62}em` }}>
         {answer ?? "\u00a0"}
@@ -136,6 +136,25 @@ function WordStudy({ entry }: { entry: VocabEntry }) {
   );
 }
 
+/** The visible area (above the on-screen keyboard), so a fixed screen can fit it exactly. */
+function useVisualViewport(): { top: number; height: number } {
+  const [v, setV] = React.useState({ top: 0, height: typeof window === "undefined" ? 800 : window.innerHeight });
+  React.useEffect(() => {
+    const vp = window.visualViewport;
+    const on = () => setV({ top: vp ? vp.offsetTop : 0, height: vp ? vp.height : window.innerHeight });
+    on();
+    vp?.addEventListener("resize", on);
+    vp?.addEventListener("scroll", on);
+    window.addEventListener("resize", on);
+    return () => {
+      vp?.removeEventListener("resize", on);
+      vp?.removeEventListener("scroll", on);
+      window.removeEventListener("resize", on);
+    };
+  }, []);
+  return v;
+}
+
 const AUTO_KEY = "ef-vocab-auto-next";
 const isFine = () => typeof window !== "undefined" && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
@@ -148,6 +167,21 @@ const isFine = () => typeof window !== "undefined" && window.matchMedia("(hover:
 function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; title: string; onDone: () => void }) {
   const app = useApp();
   const nav = useNav();
+  const phone = useMediaQuery("(max-width: 767px)");
+  const vv = useVisualViewport();
+  const scrollRef = React.useRef<HTMLDivElement>(null);
+  // Phones: the page itself never scrolls during a session — the screen is exactly the area above the keyboard.
+  React.useEffect(() => {
+    if (!phone) return;
+    const html = document.documentElement;
+    const prev = [html.style.overflow, document.body.style.overflow];
+    html.style.overflow = "hidden";
+    document.body.style.overflow = "hidden";
+    return () => {
+      html.style.overflow = prev[0];
+      document.body.style.overflow = prev[1];
+    };
+  }, [phone]);
   // Focus mode: no tab bar or top bar, so the answer bar sits right above the keyboard.
   React.useEffect(() => {
     nav.setFocus(true);
@@ -198,6 +232,7 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
     setHints(0);
     setHold(false);
     setAnswered("");
+    scrollRef.current?.scrollTo({ top: 0 });
     // Same input element across cards: on phones the keyboard stays up, on desktop typing continues with no click.
     if (isFine() || document.activeElement === inputRef.current) focus();
   }, [i, focus]);
@@ -258,6 +293,21 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
     setHints((h) => Math.min(2, h + 1));
     focus();
   };
+
+  // Phones: a new hint or the result scrolls into view inside the card area (the page itself stays put).
+  React.useEffect(() => {
+    if (!phone || (!hints && !verdict)) return;
+    const box = scrollRef.current;
+    const t = setTimeout(() => {
+      if (!box) return;
+      const all = box.querySelectorAll<HTMLElement>(verdict ? "[data-testid='vocab-verdict']" : "[data-hint]");
+      const el = all[all.length - 1];
+      if (!el) return;
+      const top = el.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop - 12;
+      box.scrollTo({ top: Math.max(0, top), behavior: reduced ? "auto" : "smooth" });
+    }, 60);
+    return () => clearTimeout(t);
+  }, [hints, verdict, phone, reduced]);
 
   // A right answer moves on by itself unless the learner holds the card (↓, or the study panel).
   React.useEffect(() => {
@@ -373,8 +423,12 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
             : null;
 
   return (
-    <div className="mx-auto max-w-2xl pb-40 md:pb-8">
-      <div className="flex items-center gap-3">
+    <div
+      className={phone ? "fixed inset-x-0 z-50 flex flex-col bg-[var(--background)]" : "mx-auto max-w-2xl pb-8"}
+      style={phone ? { top: vv.top, height: vv.height } : undefined}
+      data-testid="vocab-session"
+    >
+      <div className={cn("flex items-center gap-3", phone && "ef-session-top shrink-0 px-4 pb-2")}>
         <IconButton label="세션 종료" variant="ghost" onClick={onDone} className="-ml-2 text-[var(--muted)]"><X className="size-5" /></IconButton>
         <div className="min-w-0 flex-1">
           <div className="flex justify-between text-[12px]">
@@ -388,19 +442,20 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
         </button>
       </div>
 
-      <AnimatePresence mode="popLayout" initial={false}>
+      <div ref={scrollRef} className={phone ? "min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 pb-3" : undefined}>
+      <AnimatePresence mode={phone ? "wait" : "popLayout"} initial={false}>
         <motion.div
           key={`${i}-${step.id}`}
-          className="mt-5"
+          className={phone ? "mt-1" : "mt-5"}
           data-testid="vocab-card"
           data-step={i}
           data-prompt={step.prompt}
-          initial={reduced ? { opacity: 0 } : { opacity: 0, x: 40, scale: 0.98 }}
-          animate={reduced ? { opacity: 1 } : { opacity: 1, x: 0, scale: 1 }}
-          exit={reduced ? { opacity: 0 } : { opacity: 0, x: -40, scale: 0.98 }}
-          transition={{ type: "spring", stiffness: 520, damping: 40, mass: 0.7 }}
+          initial={reduced || phone ? { opacity: 0 } : { opacity: 0, x: 40, scale: 0.98 }}
+          animate={reduced || phone ? { opacity: 1 } : { opacity: 1, x: 0, scale: 1 }}
+          exit={reduced || phone ? { opacity: 0 } : { opacity: 0, x: -40, scale: 0.98 }}
+          transition={phone ? { duration: 0.1 } : { type: "spring", stiffness: 520, damping: 40, mass: 0.7 }}
         >
-          <Card className={cn("space-y-4 p-5 transition-shadow duration-300 md:p-6", verdict === "correct" && "shadow-[0_0_0_3px_var(--ef-ok-fill),0_10px_30px_rgba(48,177,88,.18)]", missed && "shadow-[0_0_0_3px_var(--ef-bad-fill)]")}>
+          <Card className={cn("space-y-3.5 p-4 transition-shadow duration-300 md:space-y-4 md:p-6", verdict === "correct" && "shadow-[0_0_0_3px_var(--ef-ok-fill),0_10px_30px_rgba(48,177,88,.18)]", missed && "shadow-[0_0_0_3px_var(--ef-bad-fill)]")}>
             <div className="flex items-start gap-3">
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-1.5">
@@ -408,9 +463,9 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
                   <Tag>{tierOf(entry) === "basic" ? "기초" : "심화"} · {SET_LABEL_KO[entry.set]}</Tag>
                   {isLeech(card) ? <Tag tone="bad">자주 틀림</Tag> : null}
                 </div>
-                <div className="mt-2 text-[12px] text-[var(--muted)]">빈칸에 들어갈 영어 · 문장에 맞는 형태로</div>
+                <div className="mt-2 hidden text-[12px] text-[var(--muted)] md:block">빈칸에 들어갈 영어 · 문장에 맞는 형태로</div>
               </div>
-              <HintBot mood={mood} onClick={hint} hintsLeft={verdict ? 0 : 2 - hints} size={64} className="-mr-1 -mt-1" />
+              <HintBot mood={mood} onClick={hint} hintsLeft={verdict ? 0 : 2 - hints} size={phone ? 48 : 64} still={phone} className="-mr-1 -mt-1" />
             </div>
 
             <ClozeLine entry={entry} answer={verdict ? form : null} />
@@ -421,13 +476,13 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
 
             <AnimatePresence initial={false}>
               {!verdict && hints >= 1 ? (
-                <BotBubble key="h1">
+                <BotBubble key="h1" data-hint>
                   <span className="text-[12px] font-semibold text-[var(--ef-brand-ink)]">힌트 1 · 철자 절반</span>
                   <span className="ef-en mt-0.5 block text-[22px] tracking-[.18em] text-[var(--ef-accent-ink)]" data-testid="vocab-hint-half">{halfHint(entry)}</span>
                 </BotBubble>
               ) : null}
               {!verdict && hints >= 2 ? (
-                <BotBubble key="h2">
+                <BotBubble key="h2" data-hint>
                   <span className="block" data-testid="vocab-hint-example">
                     <span className="text-[12px] font-semibold text-[var(--ef-brand-ink)]">힌트 2 · 뜻과 해석</span>
                     {entry.f && entry.f.toLowerCase() !== entry.w.toLowerCase() ? (
@@ -461,9 +516,10 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
           </Card>
         </motion.div>
       </AnimatePresence>
+      </div>
 
-      {/* The answer bar: the same input for every card (fixed above the keyboard on phones). */}
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--line)] bg-[var(--background)]/92 px-4 pb-[calc(env(safe-area-inset-bottom,0px)+10px)] pt-3 backdrop-blur-xl md:static md:mt-4 md:border-0 md:bg-transparent md:p-0 md:backdrop-blur-0">
+      {/* The answer bar: the same input for every card; on phones it sits right above the keyboard. */}
+      <div className={phone ? "shrink-0 border-t border-[var(--line)] bg-[var(--background)] px-4 pb-[max(env(safe-area-inset-bottom,0px),8px)] pt-2" : "mt-4"}>
         <div className="mx-auto max-w-2xl">
           <motion.form
             key={shake}

@@ -280,3 +280,11 @@
 /* Design Deck progress bars take the brand colour inside EngFlow. */
 .ef-root [role="progressbar"] > div { background: var(--ef-brand); }
 .ef-root [role="progressbar"] { height: 8px; background: var(--ef-track); }
+/* Phone word session: a fixed screen sized to the visible area; clear the status bar (and, inside the Claude app,
+ * its floating back/menu buttons). */
+.ef-session-top { padding-top: calc(env(safe-area-inset-top, 0px) + 10px); }
+@media (pointer: coarse) {
+  .ef-artifact .ef-session-top { padding-top: calc(env(safe-area-inset-top, 0px) + 62px); }
+}
+/* No rubber-band scroll or text-size jumps while typing in the session. */
+.ef-root [data-testid="vocab-session"] { overscroll-behavior: contain; touch-action: manipulation; }

@@ -9,7 +9,7 @@ export type BotMood = "idle" | "think" | "happy" | "sad";
  * "플로": a small 3D-shaded robot that lives beside the word card. Click it (or press ↑) for a hint; it cheers on a
  * right answer and droops on a miss. Pure SVG + motion — no assets, works offline in the artifact.
  */
-export function HintBot({ mood, onClick, hintsLeft, size = 72, className }: { mood: BotMood; onClick: () => void; hintsLeft: number; size?: number; className?: string }) {
+export function HintBot({ mood, onClick, hintsLeft, size = 72, className, still }: { mood: BotMood; onClick: () => void; hintsLeft: number; size?: number; className?: string; still?: boolean }) {
   const reduced = useReduced();
   const [blink, setBlink] = React.useState(false);
   React.useEffect(() => {
@@ -29,7 +29,9 @@ export function HintBot({ mood, onClick, hintsLeft, size = 72, className }: { mo
         ? { y: 4, rotate: -8, transition: { type: "spring" as const, stiffness: 200, damping: 12 } }
         : mood === "think"
           ? { y: [0, -3, 0], rotate: 6, transition: { duration: 0.5 } }
-          : { y: [0, -5, 0], rotate: 0, transition: { duration: 2.6, repeat: Infinity, ease: "easeInOut" as const } };
+          : still
+            ? { y: 0, rotate: 0 }
+            : { y: [0, -5, 0], rotate: 0, transition: { duration: 2.6, repeat: Infinity, ease: "easeInOut" as const } };
 
   const eyes =
     mood === "happy" ? (
@@ -122,7 +124,7 @@ export function HintBot({ mood, onClick, hintsLeft, size = 72, className }: { mo
 }
 
 /** The bot's speech bubble (hint text, cheers). */
-export function BotBubble({ children, tone = "neutral" }: { children: React.ReactNode; tone?: "neutral" | "ok" | "bad" }) {
+export function BotBubble({ children, tone = "neutral", ...rest }: { children: React.ReactNode; tone?: "neutral" | "ok" | "bad"; "data-hint"?: boolean }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 6, scale: 0.96 }}
@@ -134,6 +136,7 @@ export function BotBubble({ children, tone = "neutral" }: { children: React.Reac
         tone === "ok" ? "bg-[var(--ef-ok-soft)] text-[var(--ef-ok)]" : tone === "bad" ? "bg-[var(--ef-bad-soft)] text-[var(--ef-bad)]" : "bg-[var(--ef-brand-soft)] text-[var(--foreground)]",
       )}
       role="status"
+      data-hint={rest["data-hint"] ? "" : undefined}
     >
       {children}
     </motion.div>
