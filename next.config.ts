@@ -5,9 +5,9 @@ const nextConfig: NextConfig = {
   agentRules: false,
   // PGlite ships WASM and postgres-js uses Node sockets: load them at runtime instead of bundling.
   serverExternalPackages: ["@electric-sql/pglite", "postgres"],
-  // On the EngFlow domain the root opens the app directly (the Design Deck showcase stays on other domains).
+  // The deployed site is EngFlow: the root opens the app; the Design Deck showcase lives at /deck.
   async redirects() {
-    return [{ source: "/", has: [{ type: "host", value: "engflow.vercel.app" }], destination: "/engflow", permanent: false }];
+    return [{ source: "/", destination: "/engflow", permanent: false }];
   },
   outputFileTracingIncludes: {
     "/api/engflow/**": ["./db/migrations/**"],
