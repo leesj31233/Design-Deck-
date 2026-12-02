@@ -8,7 +8,7 @@ import { useRouter, usePathname } from "next/navigation";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { MotionConfig } from "motion/react";
 import { CommandMenu, type CommandItemDef } from "@/components/ui/command-menu";
-import { PaperflowContext, type ReaderCommands } from "./paperflow-context";
+import { PaperflowContext, type ImportOptions, type ReaderCommands } from "./paperflow-context";
 import { useShortcuts } from "@/lib/paperflow/state/use-shortcuts";
 import { readableError } from "@/lib/paperflow/errors";
 import { useReaderStore } from "@/lib/paperflow/state/reader-store";
@@ -46,16 +46,27 @@ function AppControls({ children, client }: { children: React.ReactNode; client: 
   const openCommand = useCallback(() => { returnFocus.current = document.activeElement as HTMLElement; setOpen(true); }, []);
   const changeOpen = (value: boolean) => { setOpen(value); if (!value) setTimeout(() => returnFocus.current?.focus(), 0); };
   const openImport = useCallback(() => input.current?.click(), []);
-  const importFiles = useCallback(async (files: File[]) => {
+  const importFiles = useCallback(async (picked: File[], options?: ImportOptions) => {
+    const files = picked.filter(file => file.type === "application/pdf" || /.pdf$/i.test(file.name));
+    if (picked.length && !files.length) { setMessage("PDF 파일만 가져올 수 있습니다."); return; }
     if (busy.current || !files.length) return;
+    const filing = options && "archiveFolder" in options;
     busy.current = true; setImporting(true); setMessage("PDF를 확인하고 기기에 저장하는 중…");
     let firstId: string | undefined; const errors: string[] = [];
     try {
       const { importDocument } = await import("@/lib/paperflow/pdf/import-document");
-      for (const file of files) { try { const doc = await importDocument(file); firstId ??= doc.id; } catch (error) { errors.push(`${file.name}: ${readableError(error)}`); } }
+      let saved = 0;
+      for (const file of files) {
+        try {
+          const doc = await importDocument(file); firstId ??= doc.id; saved++;
+          if (filing) { const { documentRepository } = await import("@/lib/paperflow/persistence/document-repository"); await documentRepository.updateDocument(doc.id, { archived: true, archiveFolder: options!.archiveFolder ?? null }); }
+        } catch (error) { errors.push(`${file.name}: ${readableError(error)}`); }
+      }
       await client.invalidateQueries({ queryKey: ["documents"] });
-      setMessage(errors.length ? errors.join(" · ") : `${files.length}개 PDF 저장 완료. 원본은 그대로 보존됩니다.`);
-      if (firstId) router.push(`/reader/${firstId}`);
+      const where = filing ? (options!.archiveFolder ? `"${options!.archiveFolder.name}" 폴더에 ` : "아카이브에 ") : "";
+      setMessage(errors.length ? errors.join(" · ") : `${where}${saved}개 PDF 저장 완료. 원본은 그대로 보존됩니다.`);
+      // Dropped into a folder: stay with the folder. Otherwise open the first paper.
+      if (firstId && !filing) router.push(`/reader/${firstId}`);
     } catch (error) { setMessage(readableError(error)); }
     finally { busy.current = false; setImporting(false); if (input.current) input.current.value = ""; }
   }, [client, router]);

@@ -46,16 +46,22 @@ export function FolderPicker({ open, title, folders, counts, current, moving, on
 }
 
 /** The archive's folders as a shelf of tiles: all papers, each folder, unfiled, and a new-folder tile. Papers can be dropped on a tile. */
-export function FolderShelf({ folders, counts, total, unfiled, active, onSelect, onCreate, onEdit, onDelete, onDropPaper }: {
+export function FolderShelf({ folders, counts, total, unfiled, active, onSelect, onCreate, onEdit, onDelete, onDropPaper, onDropFiles }: {
   folders: ArchiveFolder[]; counts: Map<string, number>; total: number; unfiled: number; active: string;
   onSelect: (id: string) => void; onCreate: (folder: ArchiveFolder) => void; onEdit: (folder: ArchiveFolder) => void; onDelete: (folder: ArchiveFolder) => void; onDropPaper: (paperId: string, folder: ArchiveFolder | null) => void;
+  /** PDF files dragged from the computer onto a folder: imported straight into it. */
+  onDropFiles?: (files: File[], folder: ArchiveFolder | null) => void;
 }) {
   const [creating, setCreating] = useState(false), [editing, setEditing] = useState<ArchiveFolder | null>(null), [over, setOver] = useState<string | null>(null);
   const paperOf = (event: React.DragEvent) => { const uri = event.dataTransfer.getData("text/uri-list") || event.dataTransfer.getData("text/plain"); return /\/reader\/([^/?#\s]+)/.exec(uri)?.[1] ?? null; };
   const drop = (key: string, folder: ArchiveFolder | null) => ({
-    onDragOver: (event: React.DragEvent) => { if (event.dataTransfer.types.includes("Files")) return; event.preventDefault(); event.stopPropagation(); setOver(key); },
+    onDragOver: (event: React.DragEvent) => { if (event.dataTransfer.types.includes("Files") && !onDropFiles) return; event.preventDefault(); event.stopPropagation(); setOver(key); },
     onDragLeave: () => setOver(current => current === key ? null : current),
-    onDrop: (event: React.DragEvent) => { const id = paperOf(event); setOver(null); if (!id) return; event.preventDefault(); event.stopPropagation(); onDropPaper(id, folder); }
+    onDrop: (event: React.DragEvent) => {
+      setOver(null);
+      if (event.dataTransfer.files.length && onDropFiles) { event.preventDefault(); event.stopPropagation(); onDropFiles(Array.from(event.dataTransfer.files), folder); return; }
+      const id = paperOf(event); if (!id) return; event.preventDefault(); event.stopPropagation(); onDropPaper(id, folder);
+    }
   });
   return <section className="pf-folder-shelf" aria-label="아카이브 폴더">
     <div className="pf-folder-grid">
