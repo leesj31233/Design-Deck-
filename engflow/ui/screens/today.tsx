@@ -1,7 +1,8 @@
 "use client";
 import * as React from "react";
 import { RecommendCard } from "../recommend";
-import { ArrowRight, BookOpen, ClipboardCheck, Flame, RotateCcw, Sparkles } from "lucide-react";
+import { ArrowRight, BarChart3, BookA, BookOpen, Check, ChevronRight, ClipboardCheck, Flame, Layers, NotebookPen, PenLine, RotateCcw, Sparkles } from "lucide-react";
+import { dueCards as vocabDue } from "../../core/vocab";
 import { buildSession, dueItems, weakSkills } from "../../core/session";
 import { levelEstimate, streakDays, weekSeries } from "../../core/store";
 import { localDayKey } from "../../core/mastery";
@@ -50,14 +51,30 @@ export function TodayScreen() {
   const suggestion = weakest ? SKILL_BY_ID[weakest.skill] : nextNew;
   const suggestionCategory = suggestion ? app.questions.find((q) => q.skills[0] === suggestion.id && !q.variation)?.category : undefined;
 
-  return (
-    <div className="space-y-4">
-      <div>
-        <Eyebrow>{dateKo(now)} · 오늘</Eyebrow>
-        <h1 className="mt-1.5 text-[28px] font-semibold tracking-[-.04em] md:text-[34px]">회의와 일상에서 바로 쓰는 한마디씩.</h1>
-      </div>
+  const vocab = s.vocab;
+  const vToday = vocab?.days[localDayKey(now)]?.newCount ?? 0;
+  const vGoal = vocab?.dailyNew ?? 50;
+  const vDue = vocab ? vocabDue(vocab, now).length : 0;
+  const missions: Mission[] = [
+    { key: "word", label: "새 단어", done: vToday, goal: vGoal, unit: "개", icon: BookA, onClick: () => nav.go("vocab") },
+    { key: "sent", label: "문장 작문", done: answered, goal: target, unit: "문장", icon: PenLine, onClick: () => start() },
+    { key: "review", label: "복습", done: 0, goal: due.length + vDue, unit: "개", icon: RotateCcw, onClick: () => (due.length ? start({ reviewOnly: true, size: Math.min(15, due.length), title: "복습" }) : nav.go("vocab")), pending: true },
+  ];
+  const doneCount = missions.filter((m) => (m.pending ? m.goal === 0 : m.done >= m.goal)).length;
 
-      {s.profile.onboarded ? <RecommendCard onLesson={() => start()} /> : null}
+  return (
+    <div className="space-y-5">
+      <header className="flex items-end justify-between gap-3">
+        <div className="min-w-0">
+          <div className="text-[13px] font-medium text-[var(--muted)]">{dateKo(now)}</div>
+          <h1 className="mt-0.5 text-[26px] font-bold tracking-[-.04em] md:text-[32px]">{doneCount === missions.length ? "오늘 미션 완료! 🎉" : "오늘도 한 걸음씩"}</h1>
+        </div>
+        <div className="flex shrink-0 items-center gap-1.5">
+          <span className={cn("inline-flex h-9 items-center gap-1 rounded-full px-3 text-[14px] font-bold", streak ? "bg-[var(--ef-act-review-soft)] text-[var(--ef-act-review)]" : "bg-[var(--ef-track)] text-[var(--muted)]")} aria-label={`연속 학습 ${streak}일`}>
+            <Flame className="size-4" /> <NumberTicker value={streak} className="ef-num" />
+          </span>
+        </div>
+      </header>
 
       {!s.profile.onboarded ? (
         <Card className="overflow-hidden p-5">
@@ -82,101 +99,82 @@ export function TodayScreen() {
         </Card>
       ) : null}
 
-      <div className="grid gap-3 lg:grid-cols-[1.35fr_1fr]">
-        <Card className="overflow-hidden p-0">
-          <Spotlight className="h-full p-5">
-          <div className="flex items-center gap-5">
-            <ScoreRingTarget answered={answered} target={target} />
-            <div className="min-w-0 flex-1">
-              <Eyebrow>오늘의 목표</Eyebrow>
-              <div className="mt-1 text-[22px] font-semibold tracking-[-.03em]">
-                <NumberTicker value={answered} className="ef-num" />
-                <span className="text-[var(--muted)]"> / {target}문항</span>
-              </div>
-              <p className="ef-ko mt-0.5 text-[13px] text-[var(--muted)]">
-                {answered >= target ? "오늘 목표를 채웠습니다. 더 하면 복습 간격이 더 정확해집니다." : `새 학습 약 70% · 복습 30%로 구성됩니다.`}
-              </p>
+      <section className="ef-hero p-5 md:p-6" data-testid="today-missions">
+        <div className="relative z-[1]">
+          <div className="flex items-center justify-between">
+            <div>
+              <div className="text-[13px] font-semibold text-white/80">오늘의 미션</div>
+              <div className="mt-0.5 text-[22px] font-bold tracking-[-.03em]">{doneCount} / {missions.length} 완료</div>
+            </div>
+            <div className="ef-num grid size-14 place-items-center rounded-2xl bg-white/15 text-[13px] font-bold">
+              {Math.round(((answered / Math.max(1, target)) * 50 + Math.min(1, vToday / Math.max(1, vGoal)) * 50))}%
             </div>
           </div>
-          <Button variant="primary" size="lg" onClick={() => start()} className="mt-5 h-[52px] w-full text-[16px] font-semibold">
-            {answered ? "이어서 학습하기" : "학습 시작하기"} <ArrowRight className="size-4" />
-          </Button>
-          </Spotlight>
-        </Card>
-
-        <Card className="flex flex-col p-5">
-          <div className="flex items-center justify-between">
-            <Eyebrow>복습</Eyebrow>
-            <RotateCcw className="size-4 text-[var(--muted)]" />
-          </div>
-          <div className="mt-1 text-[22px] font-semibold tracking-[-.03em]">
-            {due.length ? (
-              <>
-                <NumberTicker value={due.length} className="ef-num" />개 대기 중
-              </>
-            ) : (
-              "대기 없음"
-            )}
-          </div>
-          <p className="ef-ko mt-0.5 text-[13px] text-[var(--muted)]">
-            {due.length ? `가장 오래된 항목: ${due[0].label}` : nextDue ? `다음 복습: ${nextDue.label} · ${relTimeKo(nextDue.due, now)}` : "틀린 문장이 생기면 여기에 쌓입니다."}
-          </p>
-          <Button
-            variant="secondary"
-            disabled={!due.length}
-            onClick={() => start({ reviewOnly: true, size: Math.min(15, due.length), title: "복습" })}
-            className="mt-5 h-11 text-[14px] font-semibold lg:mt-auto"
-          >
-            복습 시작 <ArrowRight className="size-4" />
-          </Button>
-        </Card>
-      </div>
-
-      {/* Phones: one compact row; wider screens: three cards with the week chart. */}
-      <Card className="grid grid-cols-3 divide-x divide-[var(--line)] p-0 sm:hidden">
-        <Pressable lift={0} onClick={() => nav.go("test")} className="rounded-l-[var(--radius)] px-3 py-3">
-          <div className="text-[11px] text-[var(--muted)]">레벨</div>
-          <div className="mt-0.5 truncate text-[16px] font-semibold">{lvl.label}</div>
-        </Pressable>
-        <div className="px-3 py-3">
-          <div className="text-[11px] text-[var(--muted)]">연속 학습</div>
-          <div className="mt-0.5 flex items-center gap-1 text-[16px] font-semibold">
-            <Flame className={cn("size-4", streak ? "text-[var(--ef-warn-fill)]" : "text-[var(--muted)]")} />
-            <NumberTicker value={streak} className="ef-num" />일
+          <ul className="mt-4 space-y-2 lg:grid lg:grid-cols-3 lg:gap-2 lg:space-y-0">
+            {missions.map((m) => {
+              const Icon = m.icon;
+              const pct = m.pending ? (m.goal ? 0 : 100) : Math.min(100, (m.done / Math.max(1, m.goal)) * 100);
+              const complete = pct >= 100;
+              return (
+                <li key={m.key}>
+                  <button type="button" onClick={m.onClick} className="dd-focus flex w-full items-center gap-3 rounded-2xl bg-white/12 px-3 py-2.5 text-left transition hover:bg-white/20 active:scale-[.99]">
+                    <span className={cn("grid size-9 shrink-0 place-items-center rounded-xl", complete ? "bg-white text-[var(--ef-brand)]" : "bg-white/20")}>
+                      {complete ? <Check className="size-5" /> : <Icon className="size-[18px]" />}
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="flex items-baseline justify-between gap-2">
+                        <span className="text-[15px] font-semibold">{m.label}</span>
+                        <span className="ef-num text-[13px] text-white/85">{m.pending ? (m.goal ? `${m.goal}${m.unit} 대기` : "없음") : `${m.done} / ${m.goal}${m.unit}`}</span>
+                      </span>
+                      <span className="ef-hero-track mt-1.5 block h-1.5 overflow-hidden rounded-full">
+                        <span className="ef-hero-fill block h-full rounded-full transition-[width] duration-500" style={{ width: `${pct}%` }} />
+                      </span>
+                    </span>
+                    <ChevronRight className="size-4 shrink-0 text-white/70" />
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+          <div className="mt-4 grid grid-cols-2 gap-2">
+            <button type="button" onClick={() => nav.go("vocab")} className="dd-focus h-[52px] rounded-2xl bg-white text-[15px] font-bold text-[var(--ef-brand-ink)] shadow-sm transition active:scale-[.98]">
+              단어 학습
+            </button>
+            <button type="button" onClick={() => start()} className="dd-focus inline-flex h-[52px] items-center justify-center gap-1.5 rounded-2xl bg-white/20 text-[15px] font-bold text-white transition hover:bg-white/25 active:scale-[.98]">
+              {answered ? "이어서 학습하기" : "학습 시작하기"} <ArrowRight className="size-4" />
+            </button>
           </div>
         </div>
-        <div className="px-3 py-3">
-          <div className="text-[11px] text-[var(--muted)]">이번 주</div>
-          <div className="ef-num mt-0.5 text-[16px] font-semibold"><NumberTicker value={weekTotal} />문항</div>
+      </section>
+
+      {s.profile.onboarded ? <RecommendCard onLesson={() => start()} /> : null}
+
+      <section>
+        <h2 className="ef-section mb-2.5">바로 시작</h2>
+        <div className="grid grid-cols-3 gap-2.5 sm:grid-cols-6">
+          {QUICK.map((q) => {
+            const Icon = q.icon;
+            return (
+              <Pressable key={q.key} onClick={() => (q.key === "pattern" ? nav.go("learn") : q.key === "word" ? nav.go("vocab") : q.key === "review" ? nav.go("review") : q.key === "note" ? nav.go("mistakes") : q.key === "test" ? nav.go("test") : nav.go("progress"))} className="ef-card flex flex-col items-center gap-2 rounded-[20px] bg-[var(--surface-strong)] px-2 py-3.5">
+                <span className="ef-icon-tile size-11" style={{ background: `var(--ef-act-${q.color}-soft)`, color: `var(--ef-act-${q.color})` }}><Icon className="size-[22px]" /></span>
+                <span className="text-[13px] font-semibold">{q.label}</span>
+              </Pressable>
+            );
+          })}
+        </div>
+      </section>
+
+      <Card className="hidden p-4 sm:block">
+        <div className="flex items-baseline justify-between">
+          <h2 className="ef-section">이번 주</h2>
+          <span className="ef-num text-[13px] text-[var(--muted)]"><NumberTicker value={weekTotal} />문장 · 복습 {due.length}개 대기{nextDue && !due.length ? ` · 다음 ${relTimeKo(nextDue.due, now)}` : ""}</span>
+        </div>
+        <div className="mt-2">
+          <WeekBars data={week} target={target} />
         </div>
       </Card>
-      <div className="hidden gap-3 sm:grid sm:grid-cols-3">
-        <Pressable onClick={() => nav.go("test")} className="rounded-[var(--radius)]">
-          <Card className="h-full p-4">
-            <Eyebrow>레벨 추정</Eyebrow>
-            <div className="mt-1.5 text-[20px] font-semibold tracking-[-.02em]">{lvl.label}</div>
-            <p className="ef-ko mt-0.5 text-[12px] text-[var(--muted)]">{lvl.source === "diagnostic" ? `작문 기반 추정 · 신뢰도 ${lvl.confidence === "high" ? "높음" : lvl.confidence === "medium" ? "보통" : "낮음"}` : "레벨 테스트 전 가정값"}</p>
-          </Card>
-        </Pressable>
-        <Card className="p-4">
-          <Eyebrow>연속 학습</Eyebrow>
-          <div className="mt-1.5 flex items-center gap-1.5 text-[20px] font-semibold">
-            <Flame className={cn("size-5", streak ? "text-[var(--ef-warn-fill)]" : "text-[var(--muted)]")} />
-            <NumberTicker value={streak} className="ef-num" />일
-          </div>
-          <p className="ef-ko mt-0.5 text-[12px] text-[var(--muted)]">하루 한 문항 이상 풀면 이어집니다.</p>
-        </Card>
-        <Card className="p-4">
-          <div className="flex items-baseline justify-between">
-            <Eyebrow>이번 주</Eyebrow>
-            <span className="ef-num text-[12px] text-[var(--muted)]"><NumberTicker value={weekTotal} />문항</span>
-          </div>
-          <div className="mt-2">
-            <WeekBars data={week} target={target} />
-          </div>
-        </Card>
-      </div>
 
+      <h2 className="ef-section !mb-[-6px] pt-1">문법 · 표현 연습</h2>
       <div className="grid gap-3 lg:grid-cols-2">
         {suggestion ? (
           <Card className="p-5">
@@ -224,6 +222,7 @@ export function TodayScreen() {
         </Card>
       </div>
 
+      <h2 className="ef-section !mb-[-6px] pt-1">말하기 · 대화</h2>
       <MeetingCard />
       <RoleplayShortcut />
       <LadderCard situation="all" compact />
@@ -234,6 +233,17 @@ export function TodayScreen() {
     </div>
   );
 }
+
+interface Mission { key: string; label: string; done: number; goal: number; unit: string; icon: React.ElementType; onClick: () => void; pending?: boolean }
+
+const QUICK = [
+  { key: "word", label: "단어", icon: BookA, color: "word" },
+  { key: "pattern", label: "문장 패턴", icon: Layers, color: "pattern" },
+  { key: "review", label: "복습", icon: RotateCcw, color: "review" },
+  { key: "note", label: "표현 노트", icon: NotebookPen, color: "sent" },
+  { key: "test", label: "레벨 테스트", icon: ClipboardCheck, color: "test" },
+  { key: "progress", label: "진도", icon: BarChart3, color: "talk" },
+] as const;
 
 function ScoreRingTarget({ answered, target }: { answered: number; target: number }) {
   return <ProgressRing value={(answered / Math.max(1, target)) * 100} label="달성" />;

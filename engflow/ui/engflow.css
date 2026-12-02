@@ -210,3 +210,73 @@
   box-shadow: 0 1px 2px rgba(16, 17, 20, .04), 0 8px 28px rgba(16, 17, 20, .05);
   background: var(--surface-strong);
 }
+
+/* ───────────── EngFlow brand theme (v2) ─────────────
+ * A learning app, not a dashboard: one brand violet for "what to do next", one colour per activity,
+ * big rounded cards on a soft tinted canvas, chunky primary buttons. Overrides Design Deck tokens inside .ef-root. */
+.ef-root {
+  --ef-brand: #5b4cf5;
+  --ef-brand-2: #8a5cff;
+  --ef-brand-ink: #4a3bdc;
+  --ef-brand-soft: rgba(91, 76, 245, 0.10);
+  --ef-brand-grad: linear-gradient(135deg, #5b4cf5 0%, #7a4ff7 55%, #a35cf6 100%);
+  --ef-brand-shadow: 0 10px 30px rgba(91, 76, 245, .28);
+  /* One colour per activity (calendar, tiles, missions). */
+  --ef-act-word: #7c4dff;   --ef-act-word-soft: rgba(124, 77, 255, .12);
+  --ef-act-sent: #2f7cf6;   --ef-act-sent-soft: rgba(47, 124, 246, .12);
+  --ef-act-review: #f2761b; --ef-act-review-soft: rgba(242, 118, 27, .13);
+  --ef-act-talk: #16a571;   --ef-act-talk-soft: rgba(22, 165, 113, .13);
+  --ef-act-pattern: #e0457b; --ef-act-pattern-soft: rgba(224, 69, 123, .12);
+  --ef-act-test: #0ea5b7;   --ef-act-test-soft: rgba(14, 165, 183, .13);
+  --accent: var(--ef-brand);
+  --ef-accent-ink: var(--ef-brand-ink);
+  --ef-accent-soft: var(--ef-brand-soft);
+  --background: #f4f3fa;
+  --radius: 22px;
+  background: var(--background);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .ef-root {
+    --ef-brand: #8b7dff; --ef-brand-ink: #b3a9ff; --ef-brand-soft: rgba(139, 125, 255, .16);
+    --background: #0b0b10;
+  }
+}
+:root[data-theme="dark"] .ef-root {
+  --ef-brand: #8b7dff; --ef-brand-ink: #b3a9ff; --ef-brand-soft: rgba(139, 125, 255, .16);
+  --background: #0b0b10;
+}
+.ef-root .ef-card {
+  border-color: transparent;
+  border-radius: 22px;
+  background: var(--surface-strong);
+  box-shadow: 0 1px 2px rgba(30, 20, 80, .04), 0 10px 30px rgba(30, 20, 80, .06);
+}
+/* Hero surfaces: brand gradient with white text. */
+.ef-hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 26px;
+  background: var(--ef-brand-grad);
+  color: #fff;
+  box-shadow: var(--ef-brand-shadow);
+}
+.ef-hero::after {
+  content: "";
+  position: absolute;
+  right: -60px;
+  top: -80px;
+  width: 240px;
+  height: 240px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255,255,255,.22), rgba(255,255,255,0) 70%);
+  pointer-events: none;
+}
+.ef-hero .ef-hero-track { background: rgba(255,255,255,.22); }
+.ef-hero .ef-hero-fill { background: #fff; }
+/* Section heading between card groups. */
+.ef-section { font-size: 17px; font-weight: 700; letter-spacing: -.02em; }
+/* Activity icon tile. */
+.ef-icon-tile { display: grid; place-items: center; border-radius: 14px; }
+/* Design Deck progress bars take the brand colour inside EngFlow. */
+.ef-root [role="progressbar"] > div { background: var(--ef-brand); }
+.ef-root [role="progressbar"] { height: 8px; background: var(--ef-track); }

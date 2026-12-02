@@ -1,7 +1,7 @@
 "use client";
 import * as React from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { ArrowRight, BookOpen, Check, Flame, Lightbulb, RotateCcw, Search, Target, X } from "lucide-react";
+import { ArrowRight, BookOpen, Check, ChevronDown, Flame, Lightbulb, RotateCcw, Search, Target, X } from "lucide-react";
 import { VOCAB, VOCAB_BY_ID, SET_LABEL_KO, type VocabEntry } from "../../content/vocab";
 import {
   blankOrder, buildVocabSession, checkRecall, closeReason, clozeSentence, createVocabState, halfHint, isLeech, recordVocab, splitOrder, tierOf, vocabStats,
@@ -217,7 +217,7 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
 
       <AnimatePresence mode="wait" initial={false}>
         <motion.div key={`${i}-${step.id}`} className="mt-5" data-testid="vocab-card" data-step={i} data-prompt={step.prompt} initial={reduced ? { opacity: 0 } : { opacity: 0, x: 16 }} animate={{ opacity: 1, x: 0 }} exit={reduced ? { opacity: 0 } : { opacity: 0, x: -16 }} transition={{ duration: 0.18 }}>
-          <Card className="space-y-4 p-5">
+          <Card className="space-y-4 p-5 md:p-6">
             <div className="flex flex-wrap items-center gap-1.5">
               {step.intro ? <Tag tone="accent">새 단어</Tag> : step.review ? <Tag tone="warn">복습</Tag> : step.retry ? <Tag tone="bad">다시 · {step.retry}</Tag> : <Tag tone="violet">예문으로 확인</Tag>}
               <Tag>{tierOf(entry) === "basic" ? "기초" : "심화"} · {SET_LABEL_KO[entry.set]}</Tag>
@@ -272,7 +272,8 @@ function VocabSession({ steps: initial, title, onDone }: { steps: VocabStep[]; t
               </div>
             ) : (
               <div className="space-y-3" data-testid="vocab-verdict">
-                <p className={cn("ef-ko text-[15px] font-semibold", verdict === "correct" ? "text-[var(--ef-ok)]" : verdict === "close" ? "text-[var(--ef-warn)]" : "text-[var(--ef-bad)]")}>
+                <p className={cn("ef-ko flex items-center gap-2 rounded-2xl px-4 py-3 text-[15px] font-bold", verdict === "correct" ? "bg-[var(--ef-ok-soft)] text-[var(--ef-ok)]" : verdict === "close" ? "bg-[var(--ef-warn-soft)] text-[var(--ef-warn)]" : "bg-[var(--ef-bad-soft)] text-[var(--ef-bad)]")}>
+                  <span className={cn("grid size-7 shrink-0 place-items-center rounded-full text-white", verdict === "correct" ? "bg-[var(--ef-ok-fill)]" : verdict === "close" ? "bg-[var(--ef-warn-fill)]" : "bg-[var(--ef-bad-fill)]")}>{verdict === "correct" ? <Check className="size-4" /> : verdict === "close" ? "!" : <X className="size-4" />}</span>
                   {verdict === "correct" ? "정답!" : verdict === "close" ? (hints && checkRecall(entry, typed, step.prompt) === "correct" ? "정답 · 힌트를 봤으니 조금 일찍 다시 나옵니다" : closeReason(entry, typed) === "form" ? `단어는 맞아요 · 이 문장에서는 형태를 바꿔 ${entry.f ?? entry.w}` : `거의 맞았어요 · 철자: ${entry.f ?? entry.w}`) : `정답은 ${entry.f ?? entry.w} · 조금 뒤에 예문으로 다시 나옵니다`}
                 </p>
                 <WordHead entry={entry} />
@@ -368,76 +369,98 @@ export function VocabScreen() {
   if (session) return <VocabSession steps={session.steps} title={session.title} onDone={() => setSession(null)} />;
 
   const left = Math.max(0, stats.goal - stats.today.newCount);
+  const pct = Math.min(100, (stats.today.newCount / Math.max(1, stats.goal)) * 100);
   return (
-    <div className="space-y-4">
-      <div>
-        <Eyebrow>{VOCAB.length.toLocaleString()} words · 기초 {tierCount.basic.total.toLocaleString()} + 심화 {tierCount.advanced.total.toLocaleString()}</Eyebrow>
-        <h1 className="mt-1.5 text-[26px] font-semibold tracking-[-.04em]">단어 학습</h1>
-        <p className="ef-ko mt-1 text-[14px] text-[var(--muted)]">뜻을 보고 영어 단어를 직접 씁니다. 막히면 힌트(절반·예문)나 패스, 틀린 단어는 한 번 따라 쓰고 예문으로 다시 나옵니다.</p>
-      </div>
+    <div className="space-y-5">
+      <header>
+        <h1 className="text-[26px] font-bold tracking-[-.04em] md:text-[32px]">단어 학습</h1>
+        <p className="ef-ko mt-0.5 text-[14px] text-[var(--muted)]">
+          {VOCAB.length.toLocaleString()}단어 · 기초 {tierCount.basic.total.toLocaleString()} + 심화 {tierCount.advanced.total.toLocaleString()} · 예문 빈칸에 문장에 맞는 형태로 씁니다
+        </p>
+      </header>
 
-      <Card className="p-4 md:p-5">
-        <div className="flex items-center gap-4">
-          <ProgressRing value={Math.min(100, (stats.today.newCount / Math.max(1, stats.goal)) * 100)} label="오늘" />
-          <div className="min-w-0 flex-1">
-            <div className="text-[13px] text-[var(--muted)]">오늘의 새 단어</div>
-            <div className="ef-num text-[26px] font-semibold tracking-[-.03em]"><NumberTicker value={stats.today.newCount} /> <span className="text-[16px] text-[var(--muted)]">/ {stats.goal}</span></div>
-            <div className="mt-0.5 flex flex-wrap gap-1.5 text-[12px]">
-              <Tag tone="warn"><RotateCcw className="size-3" /> 복습 {stats.due}</Tag>
-              {stats.streakDays ? <Tag tone="bad"><Flame className="size-3" /> {stats.streakDays}일 연속</Tag> : null}
-              {stats.accuracy7d !== null ? <Tag tone="ok"><Target className="size-3" /> 7일 정답률 {stats.accuracy7d}%</Tag> : null}
+      <section className="ef-hero p-5 md:p-6">
+        <div className="relative z-[1]">
+          <div className="flex items-center gap-4">
+            <div className="relative grid size-[84px] shrink-0 place-items-center">
+              <svg viewBox="0 0 84 84" className="absolute inset-0 -rotate-90" aria-hidden>
+                <circle cx="42" cy="42" r="36" fill="none" stroke="rgba(255,255,255,.22)" strokeWidth="8" />
+                <circle cx="42" cy="42" r="36" fill="none" stroke="#fff" strokeWidth="8" strokeLinecap="round" strokeDasharray={2 * Math.PI * 36} strokeDashoffset={2 * Math.PI * 36 * (1 - pct / 100)} style={{ transition: "stroke-dashoffset .6s ease" }} />
+              </svg>
+              <span className="ef-num text-[18px] font-bold" role="img" aria-label={`오늘 ${Math.round(pct)}%`}>{Math.round(pct)}%</span>
+            </div>
+            <div className="min-w-0 flex-1">
+              <div className="text-[13px] font-semibold text-white/80">오늘의 새 단어</div>
+              <div className="ef-num text-[32px] font-bold leading-tight tracking-[-.03em]"><NumberTicker value={stats.today.newCount} /><span className="text-[18px] text-white/70"> / {stats.goal}</span></div>
+              <div className="mt-1 flex flex-wrap gap-1.5 text-[12px] font-semibold">
+                <span className="inline-flex items-center gap-1 rounded-full bg-white/18 px-2 py-0.5"><RotateCcw className="size-3" /> 복습 {stats.due}</span>
+                {stats.streakDays ? <span className="inline-flex items-center gap-1 rounded-full bg-white/18 px-2 py-0.5"><Flame className="size-3" /> {stats.streakDays}일 연속</span> : null}
+                {stats.accuracy7d !== null ? <span className="inline-flex items-center gap-1 rounded-full bg-white/18 px-2 py-0.5"><Target className="size-3" /> 정답률 {stats.accuracy7d}%</span> : null}
+              </div>
             </div>
           </div>
+          <button
+            type="button"
+            onClick={() => start(left ? "오늘의 단어" : "추가 단어 (더 어려운 단어)", { newCount: 10, reviewCount: Math.min(stats.due, 20) })}
+            className="dd-focus mt-5 inline-flex h-14 w-full items-center justify-center gap-2 rounded-2xl bg-white text-[16px] font-bold text-[var(--ef-brand-ink)] shadow-sm transition active:scale-[.98]"
+          >
+            <BookOpen className="size-5" /> {left ? `단어 10개 시작 · 오늘 ${left}개 남음` : "단어 10개 더 · 더 어려운 단어"}
+          </button>
         </div>
-        <div className="mt-4 grid gap-2 sm:grid-cols-3">
-          <Button variant="primary" size="lg" onClick={() => start(left ? "오늘의 단어" : "추가 단어 (더 어려운 단어)", { newCount: 10, reviewCount: Math.min(stats.due, 20) })}>
-            <BookOpen className="size-4" /> {left ? `단어 10개 (오늘 ${left}개 남음)` : "10개 더 · 더 어려운 단어"}
-          </Button>
-          <Button variant="secondary" size="lg" disabled={!stats.due} onClick={() => start("복습", { newCount: 0, reviewCount: 50 })}>
-            <RotateCcw className="size-4" /> 복습 {stats.due}개
-          </Button>
-          <Button variant="secondary" size="lg" disabled={!stats.leeches.length} onClick={() => start("자주 틀리는 단어", { newCount: 0, reviewCount: 30, leechesOnly: true })}>
-            자주 틀리는 단어 {stats.leeches.length}개
-          </Button>
-        </div>
-        <div className="mt-3 flex flex-wrap items-center gap-2 text-[12px] text-[var(--muted)]">
-          하루 목표
-          {[20, 30, 50, 80, 100].map((n) => (
-            <Button key={n} size="sm" variant={stats.goal === n ? "primary" : "secondary"} aria-pressed={stats.goal === n} onClick={() => app.updateVocab((v) => ({ ...v, dailyNew: n }))}>{n}</Button>
-          ))}
-        </div>
-      </Card>
+      </section>
 
-      <div className="grid gap-3 sm:grid-cols-3">
-        <Card className="p-4"><div className="text-[12px] text-[var(--muted)]">배운 단어</div><div className="ef-num text-[22px] font-semibold"><NumberTicker value={stats.learned} /></div></Card>
-        <Card className="p-4"><div className="text-[12px] text-[var(--muted)]">장기 기억 (3주+)</div><div className="ef-num text-[22px] font-semibold"><NumberTicker value={stats.mastered} /></div></Card>
-        <Card className="p-4"><div className="text-[12px] text-[var(--muted)]">자주 틀리는 단어</div><div className="ef-num text-[22px] font-semibold"><NumberTicker value={stats.leeches.length} /></div></Card>
+      <div className="grid grid-cols-2 gap-2.5">
+        <Pressable disabled={!stats.due} onClick={() => start("복습", { newCount: 0, reviewCount: 50 })} className="ef-card flex items-center gap-3 rounded-[20px] bg-[var(--surface-strong)] p-3.5 text-left disabled:opacity-50" aria-label={`복습 ${stats.due}개`}>
+          <span className="ef-icon-tile size-10 shrink-0" style={{ background: "var(--ef-act-review-soft)", color: "var(--ef-act-review)" }}><RotateCcw className="size-5" /></span>
+          <span className="min-w-0"><span className="block text-[14px] font-semibold">복습</span><span className="ef-num block text-[13px] text-[var(--muted)]">{stats.due}개 대기</span></span>
+        </Pressable>
+        <Pressable disabled={!stats.leeches.length} onClick={() => start("자주 틀리는 단어", { newCount: 0, reviewCount: 30, leechesOnly: true })} className="ef-card flex items-center gap-3 rounded-[20px] bg-[var(--surface-strong)] p-3.5 text-left disabled:opacity-50" aria-label={`자주 틀리는 단어 ${stats.leeches.length}개`}>
+          <span className="ef-icon-tile size-10 shrink-0" style={{ background: "var(--ef-bad-soft)", color: "var(--ef-bad)" }}><Target className="size-5" /></span>
+          <span className="min-w-0"><span className="block text-[14px] font-semibold">자주 틀리는</span><span className="ef-num block text-[13px] text-[var(--muted)]">{stats.leeches.length}개</span></span>
+        </Pressable>
       </div>
 
-      <Card className="p-4 md:p-5">
-        <Eyebrow>단어 묶음 · 새 단어를 어디서 가져올지</Eyebrow>
-        <div className="mt-3 grid gap-2 sm:grid-cols-2" role="radiogroup" aria-label="단어 묶음">
+      <Card className="grid grid-cols-3 divide-x divide-[var(--line)] p-0">
+        {[
+          { label: "배운 단어", value: stats.learned, color: "var(--ef-act-word)" },
+          { label: "장기 기억", value: stats.mastered, color: "var(--ef-act-talk)" },
+          { label: "자주 틀림", value: stats.leeches.length, color: "var(--ef-bad)" },
+        ].map((x) => (
+          <div key={x.label} className="px-3 py-3.5 text-center">
+            <div className="ef-num text-[22px] font-bold" style={{ color: x.color }}><NumberTicker value={x.value} /></div>
+            <div className="text-[12px] text-[var(--muted)]">{x.label}</div>
+          </div>
+        ))}
+      </Card>
+
+      <section>
+        <h2 className="ef-section mb-2.5">단어 묶음</h2>
+        <div className="ef-scroll-x -mx-4 flex gap-2 px-4 pb-1" role="radiogroup" aria-label="단어 묶음">
           {SETS.map((s) => {
             const b = s === "all" ? { total: VOCAB.length, learned: stats.learned } : s === "basic" || s === "advanced" ? tierCount[s] : stats.bySet[s] ?? { total: 0, learned: 0 };
             const active = vocab.focus === s;
             return (
-              <Pressable
+              <button
                 key={s}
+                type="button"
                 role="radio"
                 aria-checked={active}
                 onClick={() => app.updateVocab((v) => ({ ...v, focus: s }))}
-                className={cn("rounded-2xl border p-3", active ? "border-[var(--foreground)] bg-[var(--surface-strong)] ring-2 ring-[var(--foreground)]/10" : "border-[var(--line)] bg-[var(--surface-strong)]")}
+                className={cn("dd-focus shrink-0 rounded-2xl border px-3.5 py-2.5 text-left transition", active ? "border-transparent bg-[var(--ef-brand)] text-white shadow-[0_6px_18px_rgba(91,76,245,.25)]" : "border-[var(--line)] bg-[var(--surface-strong)]")}
               >
-                <div className="flex items-baseline justify-between gap-2">
-                  <span className="text-[14px] font-semibold">{SET_TITLE[s] ?? SET_LABEL_KO[s as keyof typeof SET_LABEL_KO]}</span>
-                  <span className="ef-num text-[12px] text-[var(--muted)]">{b.learned} / {b.total}</span>
-                </div>
-                <Progress value={b.total ? (b.learned / b.total) * 100 : 0} className="mt-2" />
-              </Pressable>
+                <span className="block whitespace-nowrap text-[14px] font-semibold">{SET_TITLE[s] ?? SET_LABEL_KO[s as keyof typeof SET_LABEL_KO]}</span>
+                <span className={cn("ef-num block text-[12px]", active ? "text-white/80" : "text-[var(--muted)]")}>{b.learned.toLocaleString()} / {b.total.toLocaleString()}</span>
+              </button>
             );
           })}
         </div>
-      </Card>
+        <div className="mt-3 flex flex-wrap items-center gap-1.5 text-[13px] font-medium text-[var(--muted)]">
+          <span className="mr-1">하루 목표</span>
+          {[20, 30, 50, 80, 100].map((n) => (
+            <button key={n} type="button" aria-pressed={stats.goal === n} onClick={() => app.updateVocab((v) => ({ ...v, dailyNew: n }))} className={cn("dd-focus ef-num h-8 rounded-full px-3.5 text-[13px] font-semibold transition", stats.goal === n ? "bg-[var(--foreground)] text-[var(--background)]" : "bg-[var(--surface-strong)] text-[var(--foreground)] ring-1 ring-[var(--line)]")}>{n}</button>
+          ))}
+        </div>
+      </section>
 
       {stats.missed.length ? (
         <Card className="p-4 md:p-5">
@@ -461,16 +484,18 @@ export function VocabScreen() {
         <div className="mt-2"><WordList query={query} /></div>
       </Card>
 
-      <Card className="p-4 md:p-5">
-        <Eyebrow>어떻게 외우나요</Eyebrow>
-        <ul className="ef-ko mt-2 list-disc space-y-1 pl-5 text-[13px] text-[var(--ef-ink-2)]">
-          <li><b>먼저 떠올려 쓰기</b> — 뜻만 보고 영어 단어를 직접 씁니다. 틀려도 먼저 떠올려 본 단어가 더 오래 남습니다 (생성 효과).</li>
-          <li><b>힌트는 두 번까지</b> — 절반 글자, 그다음 예문. 힌트로 맞히면 조금 일찍 다시 나옵니다.</li>
-          <li><b>틀리면 따라 쓰고, 예문으로 다시</b> — 정답을 한 번 써야 넘어가고, 몇 장 뒤 예문 문장으로 다시 나와 맞힐 때까지 반복합니다 (연속 재학습).</li>
-          <li><b>10개가 끝나면 예문으로 한 번 더</b> — 한국어 예문에서 빈칸의 영어 단어를 씁니다. 이 답으로 첫 복습 날짜가 정해집니다.</li>
-          <li><b>간격 복습과 자주 틀리는 단어</b> — 잊어버릴 즈음에 다시 나오고(FSRS), 자주 틀리는 단어는 매일 복습에 몇 개씩 돌아가며 섞입니다.</li>
-          <li><b>기초+심화 섞기</b> — 수준에 맞춰 기초와 심화를 섞고, 하루 목표 50개를 넘기면 더 어려운 단어가 나옵니다.</li>
-        </ul>
+      <Card className="p-0">
+        <details className="group p-4 md:p-5">
+          <summary className="flex cursor-pointer list-none items-center justify-between text-[15px] font-semibold">어떻게 외우나요 <ChevronDown className="size-4 text-[var(--muted)] transition group-open:rotate-180" /></summary>
+          <ul className="ef-ko mt-2 list-disc space-y-1 pl-5 text-[13px] text-[var(--ef-ink-2)]">
+            <li><b>예문 속에서 떠올려 쓰기</b> — 영어 예문의 빈칸과 영어 어순으로 읽은 한국어를 보고 단어를 씁니다. 문장 구조와 단어를 함께 익힙니다.</li>
+            <li><b>문장에 맞는 형태로</b> — riding, went, children, carefully처럼 문장이 요구하는 형태가 정답입니다.</li>
+            <li><b>힌트는 두 번까지</b> — 절반 글자, 그다음 기본형과 해석. 힌트로 맞히면 조금 일찍 다시 나옵니다.</li>
+            <li><b>틀리면 따라 쓰고 다시</b> — 정답을 한 번 써야 넘어가고, 몇 장 뒤 다시 나와 맞힐 때까지 반복합니다.</li>
+            <li><b>간격 복습</b> — 잊어버릴 즈음 다시 나오고(FSRS), 자주 틀리는 단어는 매일 몇 개씩 돌아가며 섞입니다.</li>
+            <li><b>기초+심화 섞기</b> — 수준에 맞춰 섞고, 하루 목표를 넘기면 더 어려운 단어가 나옵니다.</li>
+          </ul>
+        </details>
       </Card>
     </div>
   );

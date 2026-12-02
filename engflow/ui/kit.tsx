@@ -5,7 +5,7 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { GlassPanel } from "@/components/ui/glass-panel";
-import { Button } from "@/components/ui/button";
+import { Button as DDButton } from "@/components/ui/button";
 import { IconButton } from "@/components/ui/icon-button";
 import { Badge } from "@/components/ui/badge";
 import type { Cefr, MasteryStatus } from "../core/types";
@@ -13,7 +13,27 @@ import { STATUS_LABEL_KO } from "../core/mastery";
 
 export { cn };
 // EngFlow is built on Design Deck: these are the deck's own primitives and effects, re-exported for the product.
-export { Button, buttonVariants } from "@/components/ui/button";
+export { buttonVariants } from "@/components/ui/button";
+
+/**
+ * Design Deck's Button with EngFlow's learning-app voice: primary is the brand violet (the one thing to do next),
+ * large buttons are tall and bold for thumbs.
+ */
+export const Button = React.forwardRef<HTMLButtonElement, React.ComponentProps<typeof DDButton>>(({ className, variant, size, ...props }, ref) => (
+  <DDButton
+    ref={ref}
+    variant={variant}
+    size={size}
+    className={cn(
+      variant === "primary" && "bg-[var(--ef-brand)] text-white shadow-[0_6px_18px_rgba(91,76,245,.28)] hover:opacity-100 hover:brightness-110",
+      variant === "secondary" && "border-[var(--line)] bg-[var(--surface-strong)]",
+      size === "lg" && "h-[52px] rounded-2xl text-[15px] font-semibold",
+      className,
+    )}
+    {...props}
+  />
+));
+Button.displayName = "EfButton";
 export { IconButton } from "@/components/ui/icon-button";
 export { Badge } from "@/components/ui/badge";
 export { GlassPanel } from "@/components/ui/glass-panel";

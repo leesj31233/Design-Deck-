@@ -197,7 +197,7 @@ function Shell() {
           ) : null}
           <div ref={mainRef} className="min-w-0 flex-1">
             {!desktop && !focus ? (
-              <header className="ef-topbar sticky top-0 z-30 border-b border-[var(--line)] bg-[var(--background)]/85 pt-[env(safe-area-inset-top,0px)] backdrop-blur-xl">
+              <header className="ef-topbar sticky top-0 z-30 bg-[var(--background)]/85 pt-[env(safe-area-inset-top,0px)] backdrop-blur-xl">
                 <div className="flex h-14 items-center gap-2 px-4">
                   <Brand compact />
                   <div className="ml-auto flex items-center gap-1.5">
@@ -224,8 +224,10 @@ function Shell() {
                 const Icon = n.icon;
                 const active = route === n.id;
                 return (
-                  <Button key={n.id} variant="ghost" onClick={() => go(n.id)} className={cn("relative h-[58px] flex-1 flex-col gap-0.5 rounded-none px-0 text-[10.5px] hover:bg-transparent dark:hover:bg-transparent", active ? "text-[var(--foreground)]" : "text-[var(--muted)]")} aria-current={active ? "page" : undefined}>
-                    <Icon className={cn("size-[21px]", active && "stroke-[2.3]")} />
+                  <Button key={n.id} variant="ghost" onClick={() => go(n.id)} className={cn("relative h-[60px] flex-1 flex-col gap-1 rounded-none px-0 text-[10.5px] font-semibold hover:bg-transparent dark:hover:bg-transparent", active ? "text-[var(--ef-brand)]" : "text-[var(--muted)]")} aria-current={active ? "page" : undefined}>
+                    <span className={cn("grid h-7 w-12 place-items-center rounded-full transition-colors", active && "bg-[var(--ef-brand-soft)]")}>
+                      <Icon className={cn("size-[20px]", active && "stroke-[2.4]")} />
+                    </span>
                     {n.label}
                     {n.id === "review" && due ? <span className="ef-num absolute right-[calc(50%-20px)] top-1.5 min-w-4 rounded-full bg-[var(--ef-bad-fill)] px-1 text-center text-[9.5px] font-bold leading-4 text-white">{due > 99 ? "99+" : due}</span> : null}
                   </Button>
@@ -243,7 +245,7 @@ function Shell() {
 function Brand({ compact }: { compact?: boolean }) {
   return (
     <div className="flex items-center gap-2.5 px-1">
-      <div className="grid size-9 place-items-center rounded-[12px] bg-[var(--foreground)] text-[var(--background)]" aria-hidden>
+      <div className="grid size-9 place-items-center rounded-[12px] text-white shadow-[0_4px_14px_rgba(91,76,245,.35)]" style={{ background: "var(--ef-brand-grad)" }} aria-hidden>
         <svg viewBox="0 0 24 24" className="size-[18px]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M3 7h6l3 5 3-5h6" />
           <path d="M3 17h18" />
@@ -251,7 +253,7 @@ function Brand({ compact }: { compact?: boolean }) {
         </svg>
       </div>
       <div className="leading-tight">
-        <div className="text-[15px] font-semibold tracking-[-.02em]">EngFlow</div>
+        <div className="text-[16px] font-bold tracking-[-.03em]">EngFlow</div>
         {!compact ? <div className="text-[10.5px] text-[var(--muted)]">Engineering English for real meetings</div> : null}
       </div>
     </div>
@@ -265,7 +267,7 @@ function NavButton({ item, active, onClick, badge }: { item: (typeof NAV_ITEMS)[
       variant={active ? "primary" : "ghost"}
       onClick={onClick}
       aria-current={active ? "page" : undefined}
-      className={cn("justify-start gap-3 px-3 text-[14px]", !active && "text-[var(--ef-ink-2)]")}
+      className={cn("h-11 justify-start gap-3 rounded-xl px-3 text-[14px] font-semibold shadow-none", active ? "bg-[var(--ef-brand-soft)] text-[var(--ef-brand-ink)] hover:brightness-100" : "text-[var(--ef-ink-2)]")}
     >
       <Icon className="size-[18px]" />
       <span className="flex-1 text-left">{item.label}</span>
