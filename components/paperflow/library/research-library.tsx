@@ -39,6 +39,10 @@ import { DocumentCover } from "./document-cover";
 import { type TranslationJobStatus } from "@/lib/paperflow/translation/document-job";
 import { TranslateButton } from "./translate-button";
 import { backfillImpact, enrichDocument } from "@/lib/paperflow/scholar/enrich";
+import { rememberLibraryPlace } from "@/lib/paperflow/library/return-place";
+
+const LIBRARY_VIEWS = ["library", "archive", "notes", "map", "discover", "intel", "trash"];
+const libraryPlace = (view: string, folder: string) => view === "library" ? "/library" : `/library?view=${view}${view === "archive" && folder !== "all" ? `&folder=${encodeURIComponent(folder)}` : ""}`;
 
 export function ResearchLibrary() {
   const { openImport, importFiles, importing, openCommand, toggleTheme, dark, notify } = usePaperflow();
@@ -56,6 +60,20 @@ export function ResearchLibrary() {
   // Archive folders: which one is open, and the paper waiting for a folder before it is archived (or moved).
   const [folderView, setFolderView] = useState("all"), [picker, setPicker] = useState<{ doc: StoredDocument; moving: boolean } | null>(null), [folderTick, setFolderTick] = useState(0);
   useEffect(() => onFoldersChange(() => setFolderTick(tick => tick + 1)), []);
+  // The open tab and folder live in the address (/library?view=archive&folder=<id>), so going back from a
+  // paper returns to the folder it was opened from; the reader's back arrow reads the same place.
+  const [placeRead, setPlaceRead] = useState(false);
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search), saved = params.get("view"), folder = params.get("folder");
+    if (saved && LIBRARY_VIEWS.includes(saved) && !params.get("intel")) { setView(saved); if (saved === "archive" && folder) setFolderView(folder); }
+    setPlaceRead(true);
+  }, []);
+  useEffect(() => {
+    if (!placeRead) return;
+    const place = libraryPlace(view, folderView);
+    if (window.location.pathname + window.location.search !== place) window.history.replaceState(window.history.state, "", place);
+    rememberLibraryPlace(place);
+  }, [placeRead, view, folderView]);
   // "가이드 있는 논문만": read after mount so the server render and the first client render agree.
   const [guideOnly, setGuideOnly] = useState(false);
   useEffect(() => setGuideOnly(readGuideOnly()), []);
