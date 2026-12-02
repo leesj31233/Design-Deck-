@@ -1,44 +1,65 @@
-import { createServerClient } from "@supabase/ssr";
-import { createClient, type SupabaseClient, type User } from "@supabase/supabase-js";
-import { cookies } from "next/headers";
-import { cloudAnonKey, cloudEnabled, cloudUrl, isOwnerEmail, type AccountPlan, type StorageMode } from "./config";
+import type { SupabaseClient } from "@supabase/supabase-js";
+import { isOwnerEmail, type AccountPlan, type StorageMode } from "./config";
 import { PLANS, creditMonth, isPlanTier, type PlanTier } from "./plans";
 import { r2Enabled } from "./r2";
 import { blobPdfEnabled } from "./blob-pdf";
+import { QueryBuilder } from "./query";
+import { dbEnabled, runQuery, runRpc, scopeQuery } from "./sql";
+import { accountById, listAccounts, sessionUser, userOf, type CloudUser } from "./auth";
+import { sessionsEnabled } from "./session-token";
 
-/** Route-handler client acting as the signed-in user (row level security applies). */
+export type { CloudUser } from "./auth";
+/** Accounts and the database are on: Neon (DATABASE_URL) and a session secret. */
+export const accountsReady = () => dbEnabled() && sessionsEnabled();
+
+/**
+ * The database as the signed-in user: every query is limited to their rows (what Supabase's row
+ * level security did). Null when signed out.
+ */
 export async function userClient(): Promise<SupabaseClient | null> {
-  if (!cloudEnabled) return null;
-  const store = await cookies();
-  return createServerClient(cloudUrl, cloudAnonKey, {
-    cookies: {
-      getAll: () => store.getAll(),
-      setAll: items => { try { for (const { name, value, options } of items) store.set(name, value, options); } catch { /* Read-only in some contexts; the browser refreshes the session. */ } }
-    }
-  });
+  const user = accountsReady() ? await sessionUser() : null;
+  if (!user) return null;
+  return { from: (table: string) => new QueryBuilder(query => runQuery(scopeQuery(query, user.id)), table) } as unknown as SupabaseClient;
 }
 
-let admin: SupabaseClient | null | undefined;
-/** Service-role client for server-only work (quota checks, signed upload URLs, the shared cache). */
+const unavailable = async () => ({ data: null, error: { message: "Supabase storage is no longer used" } });
+const storage = { from: () => new Proxy({}, { get: () => unavailable }) };
+let admin: SupabaseClient | null = null;
+/**
+ * Server-only database access for work across accounts (quota checks, the admin page, the shared
+ * cache), with the same query shape the app used with Supabase's service client. File storage
+ * moved to Vercel Blob, so `storage` answers every call with an error.
+ */
 export function adminClient(): SupabaseClient | null {
-  if (admin !== undefined) return admin;
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
-  admin = cloudEnabled && key ? createClient(cloudUrl, key, { auth: { persistSession: false, autoRefreshToken: false } }) : null;
+  if (!dbEnabled()) return null;
+  admin ??= {
+    from: (table: string) => new QueryBuilder(runQuery, table),
+    rpc: (name: string, args: Record<string, unknown>) => runRpc(name, args),
+    storage,
+    auth: { admin: {
+      listUsers: async ({ page = 1, perPage = 50 }: { page?: number; perPage?: number } = {}) => {
+        try { return { data: { users: (await listAccounts((page - 1) * perPage, perPage)).map(userOf) }, error: null }; }
+        catch (error) { return { data: { users: [] }, error: { message: String(error) } }; }
+      },
+      getUserById: async (id: string) => {
+        try { const row = await accountById(id); return { data: { user: row ? userOf(row) : null }, error: null }; }
+        catch (error) { return { data: { user: null }, error: { message: String(error) } }; }
+      }
+    } }
+  } as unknown as SupabaseClient;
   return admin;
 }
 
-export async function currentUser(): Promise<User | null> {
-  const supabase = await userClient();
-  if (!supabase) return null;
-  const { data } = await supabase.auth.getUser();
-  return data.user ?? null;
+export async function currentUser(): Promise<CloudUser | null> {
+  if (!accountsReady()) return null;
+  try { return await sessionUser(); } catch { return null; }
 }
 
 /**
  * A user's plan. New accounts are Testers; the administrator sets Basic / Pro / Admin on the admin
  * page. Administrator e-mails (PAPERFLOW_OWNER_EMAILS) are always Admin: no storage or credit limit.
  */
-export async function accountPlan(user: User): Promise<AccountPlan> {
+export async function accountPlan(user: CloudUser): Promise<AccountPlan> {
   const owner = isOwnerEmail(user.email), db = adminClient(), month = creditMonth();
   let usedBytes = 0, creditsUsed = 0, tier: PlanTier = owner ? "admin" : "tester", mode: StorageMode = "cloud";
   if (db) {
@@ -55,7 +76,7 @@ export async function accountPlan(user: User): Promise<AccountPlan> {
   return { tier, mode, quotaBytes: spec.storageBytes, usedBytes, owner: owner || tier === "admin", store: blobPdfEnabled() ? "blob" : r2Enabled() ? "r2" : "supabase", credits: { used: creditsUsed, limit: spec.monthlyCredits, month } };
 }
 
-export async function isAdmin(user: User | null) {
+export async function isAdmin(user: CloudUser | null) {
   if (!user) return false;
   if (isOwnerEmail(user.email)) return true;
   const { data } = await adminClient()?.from("profiles").select("plan").eq("id", user.id).maybeSingle() ?? { data: null };
@@ -65,11 +86,11 @@ export async function isAdmin(user: User | null) {
 /**
  * Credit gate for an AI request that would cost `amount` credits. Returns a refusal Response when
  * the month's credits would run out, otherwise `charge(spent)` to record what was actually used.
- * Without cloud accounts (local development) nothing is counted.
+ * Without accounts (local development) nothing is counted.
  */
 export async function creditGate(amount: number): Promise<Response | { charge: (spent: number) => Promise<void> }> {
   const free = { charge: async () => undefined };
-  if (!cloudEnabled || !adminClient()) return free;
+  if (!accountsReady() || !adminClient()) return free;
   const user = await currentUser();
   if (!user) return Response.json({ error: "로그인이 필요합니다. 다시 로그인해 주세요.", kind: "auth" }, { status: 401 });
   const plan = await accountPlan(user), { used, limit, month } = plan.credits;

@@ -14,7 +14,6 @@ import { NotificationStack } from "../shell/notification-stack";
 import { ConfirmHost } from "../shell/confirm-host";
 import { notifyText } from "@/lib/paperflow/notifications";
 import { intelRepository, reportProgress, setRemoteCovers } from "@/lib/paperflow/intel/repository";
-import { cloudUrl } from "@/lib/paperflow/cloud/config";
 import type { IntelBrief, IntelItem } from "@/lib/paperflow/intel/types";
 import "./news.css";
 import { NEWS_DESCRIPTION, NEWS_TITLE } from "./meta";
@@ -31,6 +30,7 @@ function Opening() {
 /** Where a reader with an account translates and marks a PDF. */
 const PAPERFLOW = "https://temporary-speedy-thunder-fmo0cqz.vercel.app";
 /** The ready-made copy of the list (a public storage bucket on the CDN), and what this device last took from it. */
+const cloudUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
 const SNAPSHOT = cloudUrl ? `${cloudUrl}/storage/v1/object/public/naysor-news` : "";
 const VERSION_KEY = "naysor-news-version", COVERS_KEY = "naysor-news-covers";
 

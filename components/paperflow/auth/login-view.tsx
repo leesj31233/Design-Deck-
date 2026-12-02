@@ -1,43 +1,37 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { ArrowRight, Mail, RotateCw, Eye, EyeOff } from "lucide-react";
-import { MIN_PASSWORD, authMessage, resendConfirmation, sendPasswordReset, signInWithGoogle, signInWithPassword, signUpWithPassword } from "@/lib/paperflow/cloud/browser";
-import { googleEnabled } from "@/lib/paperflow/cloud/config";
+import { ArrowRight, KeyRound, Eye, EyeOff } from "lucide-react";
+import { MIN_PASSWORD, authMessage, signInWithPassword, signUpWithPassword } from "@/lib/paperflow/cloud/browser";
 import { PaperflowWordmark } from "../shell/paperflow-logo";
 
-const RESEND_SECONDS = 60;
 type Mode = "login" | "signup" | "forgot";
-type Sent = { kind: "signup" | "reset"; email: string } | null;
 
 /**
- * The first screen for everyone while accounts are on. Sign up with email and password, confirm by
- * the emailed link, then sign in with the same email and password on any device.
+ * The first screen for everyone while accounts are on. Sign up with email and password (the account
+ * opens at once), then sign in with the same email and password on any device. A forgotten password
+ * is reset by a one-time link the administrator makes on the admin page.
  */
 export function LoginView() {
   const params = useSearchParams(), reduced = useReducedMotion();
   const next = (() => { const value = params.get("next") ?? "/library"; return value.startsWith("/") && !value.startsWith("//") && value !== "/login" ? value : "/library"; })();
-  const [mode, setMode] = useState<Mode>("login"), [sent, setSent] = useState<Sent>(null);
+  const [mode, setMode] = useState<Mode>("login");
   const [email, setEmail] = useState(""), [password, setPassword] = useState(""), [confirm, setConfirm] = useState(""), [show, setShow] = useState(false);
-  const [busy, setBusy] = useState(false), [wait, setWait] = useState(0), [unconfirmed, setUnconfirmed] = useState(false);
-  const [error, setError] = useState(params.get("auth") === "failed" ? "확인 링크를 처리하지 못했습니다. 다시 시도해 주세요." : "");
-  useEffect(() => { if (wait <= 0) return; const timer = setTimeout(() => setWait(value => value - 1), 1000); return () => clearTimeout(timer); }, [wait]);
+  const [busy, setBusy] = useState(false), [error, setError] = useState("");
 
   const run = async (task: () => Promise<void>) => { setBusy(true); setError(""); try { await task(); } catch (cause) { setError(authMessage(cause)); } finally { setBusy(false); } };
   const login = (event: React.FormEvent) => { event.preventDefault(); void run(async () => {
-    try { await signInWithPassword(email, password); }
-    catch (cause) { setUnconfirmed(/이메일 확인/.test(authMessage(cause))); throw cause; }
+    await signInWithPassword(email, password);
     // A full navigation, so the server-side gate sees the new session cookie.
     window.location.replace(next);
   }); };
   const signup = (event: React.FormEvent) => { event.preventDefault(); void run(async () => {
     if (password !== confirm) throw new Error("두 비밀번호가 다릅니다.");
-    await signUpWithPassword(email, password, next); setSent({ kind: "signup", email: email.trim() }); setWait(RESEND_SECONDS);
+    await signUpWithPassword(email, password);
+    window.location.replace(next);
   }); };
-  const forgot = (event: React.FormEvent) => { event.preventDefault(); void run(async () => { await sendPasswordReset(email); setSent({ kind: "reset", email: email.trim() }); setWait(RESEND_SECONDS); }); };
-  const resend = () => void run(async () => { if (!sent || sent.kind === "signup") await resendConfirmation(sent?.email ?? email, next); else await sendPasswordReset(sent.email); setWait(RESEND_SECONDS); });
-  const switchMode = (value: Mode) => { setMode(value); setSent(null); setError(""); setUnconfirmed(false); setConfirm(""); };
+  const switchMode = (value: Mode) => { setMode(value); setError(""); setConfirm(""); };
   const swap = reduced ? {} : { initial: { opacity: 0, x: 18 }, animate: { opacity: 1, x: 0 }, exit: { opacity: 0, x: -18 }, transition: { type: "spring" as const, stiffness: 340, damping: 32 } };
   const passwordField = (id: string, label: string, value: string, onChange: (value: string) => void, autoComplete: string) => <>
     <label htmlFor={id}>{label}</label>
@@ -57,25 +51,15 @@ export function LoginView() {
 
     <section className="pf-login-panel">
       <motion.div className="pf-login-card" initial={reduced ? false : { opacity: 0, y: 14, scale: .985 }} animate={{ opacity: 1, y: 0, scale: 1 }} transition={{ type: "spring", stiffness: 260, damping: 28 }}>
-        {!sent && mode !== "forgot" && <div className="pf-login-tabs" role="tablist" aria-label="로그인 또는 회원가입">
+        {mode !== "forgot" && <div className="pf-login-tabs" role="tablist" aria-label="로그인 또는 회원가입">
           {(["login", "signup"] as const).map(value => <button key={value} type="button" role="tab" aria-selected={mode === value} onClick={() => switchMode(value)}>
             {mode === value && <motion.span layoutId="pf-login-tab" className="pf-login-tab-pill" transition={reduced ? { duration: 0 } : { type: "spring", stiffness: 480, damping: 36 }}/>}
             <span>{value === "login" ? "로그인" : "회원가입"}</span>
           </button>)}
         </div>}
         <AnimatePresence mode="wait" initial={false}>
-          {sent ? <motion.div key="sent" {...swap}>
-            <span className="pf-login-mail"><Mail size={20}/></span>
-            <h2>메일함을 확인해 주세요</h2>
-            <p className="pf-login-sent"><b>{sent.email}</b>{sent.kind === "signup" ? "로 보낸 링크를 누르면 가입이 완료됩니다." : "로 보낸 링크에서 새 비밀번호를 정해 주세요."}</p>
-            <div className="pf-login-secondary">
-              <button type="button" onClick={resend} disabled={busy || wait > 0}><RotateCw size={13}/>{wait > 0 ? `다시 보내기 ${wait}초` : "메일 다시 보내기"}</button>
-              <button type="button" onClick={() => switchMode("login")}>로그인으로</button>
-            </div>
-          </motion.div>
-          : mode === "login" ? <motion.div key="login" {...swap}>
+          {mode === "login" ? <motion.div key="login" {...swap}>
             <h2>로그인</h2>
-            {googleEnabled && <><button type="button" className="pf-login-google" onClick={() => void signInWithGoogle(next).catch(cause => setError(authMessage(cause)))}><span className="pf-login-g" aria-hidden="true">G</span>Google로 계속하기</button><div className="pf-login-or"><span>또는</span></div></>}
             <form onSubmit={login} className="pf-login-form">
               <label htmlFor="pf-login-email">이메일</label>
               <input id="pf-login-email" type="email" inputMode="email" autoComplete="email" required placeholder="name@company.com" value={email} onChange={event => setEmail(event.target.value)} autoFocus/>
@@ -84,7 +68,6 @@ export function LoginView() {
             </form>
             <div className="pf-login-secondary">
               <button type="button" onClick={() => switchMode("forgot")}>비밀번호를 잊으셨나요?</button>
-              {unconfirmed && <button type="button" onClick={resend} disabled={busy || wait > 0}><RotateCw size={13}/>{wait > 0 ? `확인 메일 ${wait}초` : "확인 메일 다시 받기"}</button>}
             </div>
           </motion.div>
           : mode === "signup" ? <motion.div key="signup" {...swap}>
@@ -100,12 +83,9 @@ export function LoginView() {
             </form>
           </motion.div>
           : <motion.div key="forgot" {...swap}>
+            <span className="pf-login-mail"><KeyRound size={20}/></span>
             <h2>비밀번호 재설정</h2>
-            <form onSubmit={forgot} className="pf-login-form">
-              <label htmlFor="pf-forgot-email">가입한 이메일</label>
-              <input id="pf-forgot-email" type="email" inputMode="email" autoComplete="email" required placeholder="name@company.com" value={email} onChange={event => setEmail(event.target.value)} autoFocus/>
-              <button type="submit" className="pf-login-primary" disabled={busy || !email}>{busy ? "보내는 중…" : <>재설정 링크 받기 <ArrowRight size={16}/></>}</button>
-            </form>
+            <p className="pf-login-sent">PAPERFLOW 관리자에게 가입한 이메일을 알려 주세요. 관리자가 보내 주는 <b>비밀번호 설정 링크</b>(3일 동안 유효)에서 새 비밀번호를 정하면 바로 서재가 열립니다.</p>
             <div className="pf-login-secondary"><button type="button" onClick={() => switchMode("login")}>로그인으로</button></div>
           </motion.div>}
         </AnimatePresence>

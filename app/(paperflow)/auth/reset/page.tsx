@@ -1,24 +1,31 @@
 "use client";
 import { useEffect, useState } from "react";
+
+// Read once per page load: the address loses its token right away, and a second effect run must not see a bare address.
+let landing: string | null = null;
 import Link from "next/link";
 import { ArrowRight, Eye, EyeOff } from "lucide-react";
 import { PaperflowMark } from "@/components/paperflow/shell/paperflow-logo";
-import { MIN_PASSWORD, adoptEmailSession, authMessage, updatePassword } from "@/lib/paperflow/cloud/browser";
+import { MIN_PASSWORD, authMessage, cloudClient, resetWithToken, updatePassword } from "@/lib/paperflow/cloud/browser";
 
-/** Where the password-reset link lands: keep the recovery session, set the new password, open the library. */
+/**
+ * Where an administrator's one-time link lands (#token=…): set the password, open the library.
+ * Opened without a link while signed in, it changes the current password.
+ */
 export default function ResetPage() {
   const [state, setState] = useState<"checking" | "ready" | "failed">("checking"), [error, setError] = useState("");
-  const [password, setPassword] = useState(""), [confirm, setConfirm] = useState(""), [show, setShow] = useState(false), [busy, setBusy] = useState(false);
+  const [password, setPassword] = useState(""), [confirm, setConfirm] = useState(""), [show, setShow] = useState(false), [busy, setBusy] = useState(false), [token, setToken] = useState("");
   useEffect(() => {
-    const hash = window.location.hash;
-    history.replaceState(null, "", window.location.pathname);
-    adoptEmailSession(hash)
-      .then(ok => { if (ok) setState("ready"); else { setState("failed"); setError("설정 정보가 없는 링크입니다. 로그인 화면에서 다시 요청해 주세요."); } })
-      .catch(cause => { setState("failed"); setError(authMessage(cause)); });
+    landing ??= window.location.hash;
+    if (window.location.hash) history.replaceState(null, "", window.location.pathname);
+    const given = new URLSearchParams(landing.replace(/^#/, "")).get("token") ?? "";
+    if (given) { setToken(given); setState("ready"); return; }
+    void (cloudClient()?.auth.getSession() ?? Promise.resolve({ data: { session: null } }))
+      .then(({ data }) => { if (data.session) setState("ready"); else { setState("failed"); setError("설정 정보가 없는 링크입니다. 관리자에게 비밀번호 설정 링크를 요청해 주세요."); } });
   }, []);
   const save = async (event: React.FormEvent) => {
     event.preventDefault(); setBusy(true); setError("");
-    try { if (password !== confirm) throw new Error("두 비밀번호가 다릅니다."); await updatePassword(password); window.location.replace("/library"); }
+    try { if (password !== confirm) throw new Error("두 비밀번호가 다릅니다."); if (token) await resetWithToken(token, password); else await updatePassword(password); window.location.replace("/library"); }
     catch (cause) { setError(authMessage(cause)); setBusy(false); }
   };
   return <main className="pf-login-confirm">

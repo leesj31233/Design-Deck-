@@ -1,4 +1,16 @@
-# PAPERFLOW 계정·클라우드 설정 (Supabase, 이메일·비밀번호 로그인)
+# PAPERFLOW 계정·클라우드 설정
+
+> **2026-12-02부터 Supabase를 쓰지 않는다.** Supabase 무료 용량 초과로 프로젝트가 막혀 Vercel 쪽으로 옮겼다.
+> - **DB:** Vercel Marketplace의 Neon Postgres `paperflow-db`(무료, sin1). 스키마 `db/neon/*.sql`, 적용 `node scripts/neon-migrate.mjs`(DATABASE_URL 필요). 테이블은 Supabase 때와 같고 `accounts` 테이블이 추가됐다.
+> - **로그인:** 자체 계정(이메일 + 비밀번호, scrypt) + 서명된 세션 쿠키 `pf_session`(HMAC, `PAPERFLOW_SESSION_SECRET`, 30일). 가입 즉시 로그인되며 확인 메일은 없다. 계정 기능은 `NEXT_PUBLIC_PAPERFLOW_CLOUD=1`일 때 켜진다.
+> - **비밀번호 재설정:** 메일 발송이 없다. 관리자 페이지(/admin)에서 계정 옆 열쇠 버튼으로 일회용 링크(3일)를 복사해 본인에게 전달한다. 비밀번호가 바뀌면 링크는 무효가 된다.
+> - **질의:** 기존 코드의 `from(...).select().eq()` 형태를 그대로 쓰는 빌더(`lib/paperflow/cloud/query.ts`)가 서버에서 SQL로 바뀐다(`sql.ts`). 브라우저 질의는 `/api/cloud/db`에서 로그인한 계정의 행으로만 제한된다(RLS 대신).
+> - **PDF:** 비공개 Vercel Blob `paperflow-pdfs`.
+> - **Supabase 데이터 이전:** `/api/cloud/migrate`(소유자 토큰). Supabase가 막혀 있는 동안에는 읽을 수 없다.
+>
+> 아래는 Supabase 시절 기록이다.
+
+## (기록) Supabase, 이메일·비밀번호 로그인
 
 **현재 상태(2026-10-03):** 운영 사이트에 연결되어 동작 중이다. 프로젝트 `uwyixapgprhrppwkvayb`(Seoul), 마이그레이션 적용, 인증 주소·최소 비밀번호 8자는 `supabase/config.toml`로 관리한다(`supabase config push`).
 

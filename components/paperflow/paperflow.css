@@ -880,6 +880,9 @@ html[data-pf-theme="dark"] .paperflow .dd-glass { box-shadow:var(--shadow-soft);
 .pf-admin-email { display:flex; align-items:center; gap:6px; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:550; }
 .pf-admin-email em { flex-shrink:0; padding:1px 6px; border-radius:6px; font-style:normal; font-size:9.5px; background:color-mix(in srgb,var(--danger) 12%,transparent); color:var(--danger); }
 .pf-admin-email svg { flex-shrink:0; color:var(--accent); }
+.pf-admin-reset { flex-shrink:0; display:inline-grid; place-items:center; width:22px; height:22px; margin-left:auto; border:1px solid var(--line, rgba(0,0,0,.12)); border-radius:6px; background:transparent; color:var(--muted, inherit); cursor:pointer; }
+.pf-admin-reset:hover { color:var(--accent); border-color:var(--accent); }
+.pf-admin-reset svg { color:inherit; }
 .pf-admin-row select { width:100%; height:30px; padding:0 8px; border:1px solid var(--line); border-radius:9px; background:var(--background); color:var(--foreground); font-size:12px; font-weight:600; }
 .pf-admin-row select[data-tier="basic"], .pf-admin-row select[data-tier="pro"] { border-color:color-mix(in srgb,var(--accent) 45%,var(--line)); color:var(--accent); }
 .pf-admin-empty { padding:24px; text-align:center; font-size:12px; color:var(--muted); }

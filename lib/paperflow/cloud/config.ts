@@ -1,13 +1,11 @@
 /**
  * Cloud library configuration. Everything comes from environment variables; nothing secret is in
- * the source. Without NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_ANON_KEY the app runs as
- * before: a local library in this browser, no account.
+ * the source. Accounts (Neon Postgres + a signed session cookie) are on when
+ * NEXT_PUBLIC_PAPERFLOW_CLOUD=1; without it the app runs as a local library in this browser, no account.
  */
-export const cloudUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
-export const cloudAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
-export const cloudEnabled = Boolean(cloudUrl && cloudAnonKey);
-/** Google sign-in shows only once the Google provider is configured in Supabase (NEXT_PUBLIC_PAPERFLOW_GOOGLE=1). */
-export const googleEnabled = process.env.NEXT_PUBLIC_PAPERFLOW_GOOGLE === "1";
+export const cloudEnabled = process.env.NEXT_PUBLIC_PAPERFLOW_CLOUD === "1";
+/** Google sign-in is not offered since accounts left Supabase (2026-12-02). */
+export const googleEnabled = false;
 
 export const PAPER_BUCKET = "papers";
 

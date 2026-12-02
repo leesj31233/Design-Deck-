@@ -3,7 +3,8 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { motion, useReducedMotion } from "motion/react";
-import { ArrowLeft, Layers, Search, ShieldCheck } from "lucide-react";
+import { ArrowLeft, KeyRound, Layers, Search, ShieldCheck } from "lucide-react";
+import { createResetLink } from "@/lib/paperflow/cloud/browser";
 import { PLANS, PLAN_TIERS, papersFor, type PlanTier } from "@/lib/paperflow/cloud/plans";
 import { PaperflowMark } from "../shell/paperflow-logo";
 
@@ -28,6 +29,14 @@ export function AdminView() {
     onSuccess: (_, { plan }) => { setNotice(`등급을 ${PLANS[plan].label}(으)로 바꿨습니다.`); void client.invalidateQueries({ queryKey: ["admin-users"] }); },
     onError: error => setNotice(error instanceof Error ? error.message : "등급을 바꾸지 못했습니다.")
   });
+  // There is no mail sender: the administrator copies a one-time link (3 days) and sends it to the account's owner.
+  const resetLink = async (email: string) => {
+    try {
+      const link = await createResetLink(email);
+      try { await navigator.clipboard.writeText(link); setNotice(`${email}의 비밀번호 설정 링크를 복사했습니다 (3일 유효). 본인에게 전달해 주세요.`); }
+      catch { window.prompt(`${email}의 비밀번호 설정 링크 (3일 유효)`, link); }
+    } catch (error) { setNotice(error instanceof Error ? error.message : "링크를 만들지 못했습니다."); }
+  };
   const list = useMemo(() => (users.data?.users ?? []).filter(user => user.email.toLowerCase().includes(query.trim().toLowerCase())), [users.data, query]);
   const counts = useMemo(() => Object.fromEntries(PLAN_TIERS.map(tier => [tier, (users.data?.users ?? []).filter(user => user.plan === tier).length])), [users.data]);
 
@@ -51,7 +60,8 @@ export function AdminView() {
         : <div className="pf-admin-table" role="table" aria-label="가입자 목록">
           <div className="pf-admin-row pf-admin-head" role="row"><span>이메일</span><span>가입</span><span>최근 로그인</span><span>등급</span><span>저장</span><span>이번 달 크레딧</span></div>
           {list.map((user, index) => <motion.div key={user.id} className="pf-admin-row" role="row" initial={reduced ? false : { opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: Math.min(index, 12) * .02 }}>
-            <span className="pf-admin-email">{user.email}{!user.confirmed && <em>메일 미확인</em>}{user.owner && <ShieldCheck size={13} aria-label="관리자 이메일"/>}</span>
+            <span className="pf-admin-email">{user.email}{!user.confirmed && <em>메일 미확인</em>}{user.owner && <ShieldCheck size={13} aria-label="관리자 이메일"/>}
+              <button type="button" className="pf-admin-reset" onClick={() => void resetLink(user.email)} title="비밀번호 설정 링크 복사" aria-label={`${user.email} 비밀번호 설정 링크 복사`}><KeyRound size={12}/></button></span>
             <span>{day(user.createdAt)}</span>
             <span>{day(user.lastSignInAt)}</span>
             <span><select aria-label={`${user.email} 등급`} value={user.plan} disabled={user.owner || change.isPending} data-tier={user.plan} onChange={event => change.mutate({ userId: user.id, plan: event.target.value as PlanTier })}>

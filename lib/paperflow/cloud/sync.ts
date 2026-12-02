@@ -1,8 +1,7 @@
 "use client";
 import { create } from "zustand";
-import type { Session, SupabaseClient } from "@supabase/supabase-js";
-import { cloudClient } from "./browser";
-import { PAPER_BUCKET, isExternalPath, paperPath, storePrefix, type AccountPlan } from "./config";
+import { cloudClient, type CloudSession } from "./browser";
+import { isExternalPath, storePrefix, type AccountPlan } from "./config";
 import { documentRepository } from "../persistence/document-repository";
 import { annotationRepository } from "../persistence/annotation-repository";
 import { translationRepository, TRANSLATION_PROMPT_VERSION } from "../persistence/translation-repository";
@@ -32,8 +31,8 @@ interface CloudState {
 export const useCloud = create<CloudState>(() => ({ status: "loading", syncing: false }));
 const set = (patch: Partial<CloudState>) => useCloud.setState(patch);
 
-let session: Session | null = null;
-const supabase = () => cloudClient() as SupabaseClient;
+let session: CloudSession | null = null;
+const supabase = () => cloudClient()!;
 
 async function refreshPlan() {
   try { const account = await (await fetch("/api/cloud/account")).json(); if (account.plan) set({ plan: account.plan }); } catch { /* Keep the previous plan. */ }
@@ -57,13 +56,11 @@ async function uploadPdf(doc: StoredDocument): Promise<string | null> {
     if (!put?.ok) { set({ error: `"${doc.title}" PDF를 클라우드에 올리지 못했습니다. 다음 동기화 때 다시 시도합니다.` }); return null; }
     return body.path as string;
   }
-  const { error } = await supabase().storage.from(PAPER_BUCKET).uploadToSignedUrl(body.path, body.token, blob, { contentType: "application/pdf", upsert: true });
-  if (error) { set({ error: `"${doc.title}" PDF를 클라우드에 올리지 못했습니다. 다음 동기화 때 다시 시도합니다.` }); return null; }
-  return body.path as string;
+  set({ error: `"${doc.title}" PDF를 클라우드에 올리지 못했습니다. 다음 동기화 때 다시 시도합니다.` });
+  return null;
 }
 /** A copy kept somewhere this deployment no longer stores PDFs (the old Supabase bucket, say): it counts as missing. */
 const misplaced = (path: string) => { const prefix = storePrefix(useCloud.getState().plan?.store); return Boolean(prefix && !path.startsWith(prefix)); };
-const offSupabase = () => Boolean(storePrefix(useCloud.getState().plan?.store));
 /** The bucket's per-file limit (supabase/migrations/20261003000001_paperflow_cloud.sql). */
 const MAX_PDF_BYTES = 52428800;
 
@@ -111,7 +108,7 @@ async function intelDates() {
   for (let from = 0; ; from += 1000) {
     const { data, error } = await supabase().from("annotations").select("id, updated_at").eq("document_id", INTEL).order("id").range(from, from + 999);
     if (error) return { data: rows.length ? rows : null };
-    rows.push(...(data ?? []));
+    rows.push(...((data ?? []) as { id: string; updated_at: string }[]));
     if (!data || data.length < 1000) return { data: rows };
   }
 }
@@ -139,8 +136,7 @@ function setPendingPurges(items: Purge[]) { try { if (items.length) localStorage
 async function purgeRemote(item: Purge) {
   if (!session) return false;
   const db = supabase(), uid = session.user.id, now = new Date().toISOString();
-  await db.storage.from(PAPER_BUCKET).remove([paperPath(uid, item.id)]).catch(() => undefined);
-  if (offSupabase()) await fetch(`/api/cloud/pdf?documentId=${item.id}`, { method: "DELETE" }).catch(() => undefined);
+  await fetch(`/api/cloud/pdf?documentId=${item.id}`, { method: "DELETE" }).catch(() => undefined);
   const [notes, texts] = await Promise.all([db.from("annotations").delete().eq("document_id", item.id), db.from("translations").delete().eq("document_id", item.id)]);
   const { error } = await db.from("documents").upsert({ user_id: uid, id: item.id, filename: item.filename || "deleted.pdf", title: item.title || "deleted", byte_length: Math.max(1, item.byteLength), page_count: item.pageCount || 1, storage_path: null, metadata: { purged: true }, archived: false, updated_at: now }, { onConflict: "user_id,id" });
   return !error && !notes.error && !texts.error;
@@ -320,11 +316,12 @@ async function downloadPdf(documentId: string): Promise<Blob | null> {
       return file.ok ? await file.blob() : null;
     } catch { return null; }
   }
-  const { data, error } = await supabase().storage.from(PAPER_BUCKET).download(storagePath);
-  return error ? null : data;
+  // A copy left in the old Supabase bucket cannot be reached any more; a device that has the file uploads it again.
+  return null;
 }
 
-const ACCOUNT_KEY = "paperflow-account";
+// "-v2" since accounts moved off Supabase (2026-12-02): the first sign-in to the new accounts adopts what is on the device.
+const ACCOUNT_KEY = "paperflow-account-v2";
 /**
  * The local library belongs to one account. A first sign-in adopts what is already on this device
  * (it is uploaded); signing in as someone else clears it first, so libraries never mix.
@@ -341,7 +338,7 @@ async function adoptDevice(userId: string) {
   try { localStorage.setItem(ACCOUNT_KEY, userId); } catch { /* Next sign-in adopts again. */ }
 }
 
-async function applySession(next: Session | null) {
+async function applySession(next: CloudSession | null) {
   session = next;
   if (!next) { set({ status: "signed-out", email: undefined, name: undefined, avatar: undefined, plan: undefined }); return; }
   const meta = next.user.user_metadata ?? {};
